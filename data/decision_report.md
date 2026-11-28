@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-28T22:46:19.663475+00:00
+- generated_at: 2026-11-28T22:51:18.803428+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **19861**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-28T22:46:05.467661+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.12% price=59346.7
+- 更新: 2026-11-28T22:51:04.670490+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.14% price=59355.0
 - Funnel: target 1101 → liquid 104 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| EVAA/USDT:USDT | +24.26% | $54,590,354.66 |
-| IDOL/USDT:USDT | +7.72% | $1,898,654.56 |
-| VELVET/USDT:USDT | +5.87% | $3,421,394.00 |
-| LISTA/USDT:USDT | +4.60% | $3,477,176.94 |
-| PONS/USDT:USDT | +3.34% | $1,273,819.43 |
+| EVAA/USDT:USDT | +24.06% | $54,815,986.98 |
+| IDOL/USDT:USDT | +7.96% | $1,902,590.22 |
+| VELVET/USDT:USDT | +5.64% | $3,436,272.21 |
+| LISTA/USDT:USDT | +4.29% | $3,484,030.30 |
+| AKE/USDT:USDT | +3.38% | $5,182,738.02 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| IDOL/USDT:USDT | below_1h_threshold | +2.89% | +2.77% |
-| PONS/USDT:USDT | below_1h_threshold | +2.04% | +1.92% |
-| VELVET/USDT:USDT | below_1h_threshold | +1.43% | +1.30% |
-| AKE/USDT:USDT | below_1h_threshold | +1.08% | +0.96% |
-| BLUR/USDT:USDT | below_1h_threshold | +1.02% | +0.89% |
+| IDOL/USDT:USDT | below_1h_threshold | +3.12% | +2.98% |
+| PONS/USDT:USDT | below_1h_threshold | +1.56% | +1.42% |
+| AKE/USDT:USDT | below_1h_threshold | +1.53% | +1.39% |
+| VELVET/USDT:USDT | below_1h_threshold | +1.21% | +1.07% |
+| BLUR/USDT:USDT | below_1h_threshold | +1.19% | +1.05% |
 
 ## 7. 次に見るべき不足
 
