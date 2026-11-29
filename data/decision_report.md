@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-29T19:51:16.279912+00:00
+- generated_at: 2026-11-29T19:56:14.849920+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **19924**
 
@@ -70,30 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-29T19:51:04.992689+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.35% price=60394.0
-- Funnel: target 1096 → liquid 113 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-11-29T19:56:05.090149+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.28% price=60432.4
+- Funnel: target 1096 → liquid 114 → pre 50 → checked 50 → surge 1 → strict 0
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 77.5 >= 65=1
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| FIGHT/USDT:USDT | +135.31% | $2,581,321.46 |
-| EVAA/USDT:USDT | +30.36% | $133,365,982.74 |
-| AKE/USDT:USDT | +12.93% | $4,560,573.21 |
-| BULLA/USDT:USDT | +10.53% | $1,808,998.83 |
-| NIUBI/USDT:USDT | +9.28% | $1,679,181.93 |
+| FIGHT/USDT:USDT | +136.60% | $2,609,993.12 |
+| EVAA/USDT:USDT | +32.65% | $133,929,602.76 |
+| BULLA/USDT:USDT | +10.57% | $1,810,459.62 |
+| AKE/USDT:USDT | +10.25% | $4,635,574.96 |
+| NIUBI/USDT:USDT | +7.92% | $1,680,677.72 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| EVAA/USDT:USDT | below_1h_threshold | +4.67% | +5.01% |
-| NIUBI/USDT:USDT | below_1h_threshold | +4.44% | +4.79% |
-| AKE/USDT:USDT | below_1h_threshold | +3.58% | +3.93% |
-| ICNT/USDT:USDT | below_1h_threshold | +2.70% | +3.05% |
-| SEI/USDT:USDT | below_1h_threshold | +2.64% | +2.99% |
+| NIUBI/USDT:USDT | below_1h_threshold | +3.13% | +3.42% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +2.62% | +2.91% |
+| SEI/USDT:USDT | below_1h_threshold | +2.38% | +2.66% |
+| ELSA/USDT:USDT | below_1h_threshold | +2.33% | +2.61% |
+| ICNT/USDT:USDT | below_1h_threshold | +2.25% | +2.54% |
 
 ## 7. 次に見るべき不足
 
