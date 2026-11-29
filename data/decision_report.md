@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-29T06:51:20.579067+00:00
+- generated_at: 2026-11-29T06:56:21.781104+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **19870**
 
@@ -63,37 +63,38 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8027件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8028件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `MARKET` (selected_by_causal_log_growth) / causal_score +0.000167 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-29T06:51:10.378178+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.19% price=59440.2
-- Funnel: target 1101 → liquid 99 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-11-29T06:56:05.406145+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.19% price=59440.4
+- Funnel: target 1101 → liquid 99 → pre 50 → checked 50 → surge 1 → strict 1
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| CFG/USDT:USDT | +10.50% | $2,573,330.66 |
-| ARIA/USDT:USDT | +10.38% | $1,399,291.26 |
-| VELVET/USDT:USDT | +8.06% | $2,785,067.30 |
-| NIGHT/USDT:USDT | +7.42% | $3,550,970.82 |
-| IDOL/USDT:USDT | +5.88% | $1,918,343.19 |
+| ARIA/USDT:USDT | +10.71% | $1,407,252.12 |
+| CFG/USDT:USDT | +9.79% | $2,574,422.26 |
+| VELVET/USDT:USDT | +8.18% | $2,788,266.67 |
+| NIGHT/USDT:USDT | +7.75% | $3,572,415.01 |
+| IDOL/USDT:USDT | +6.19% | $1,922,516.65 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| PIEVERSE/USDT:USDT | below_1h_threshold | +4.57% | +4.75% |
-| CFG/USDT:USDT | below_1h_threshold | +2.45% | +2.63% |
+| CFG/USDT:USDT | below_1h_threshold | +1.87% | +2.06% |
 | SNXX/USDT:USDT | below_1h_threshold | +1.53% | +1.71% |
-| LIT/USDT:USDT | below_1h_threshold | +1.33% | +1.52% |
+| LIT/USDT:USDT | below_1h_threshold | +1.32% | +1.51% |
 | KORU/USDT:USDT | below_1h_threshold | +1.16% | +1.34% |
+| IDOL/USDT:USDT | below_1h_threshold | +0.91% | +1.10% |
 
 ## 7. 次に見るべき不足
 
