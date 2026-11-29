@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-29T11:56:46.500154+00:00
+- generated_at: 2026-11-29T12:01:21.387627+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **19877**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-29T11:56:29.627149+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.90% price=59008.8
-- Funnel: target 1096 → liquid 107 → pre 50 → checked 49 → surge 2 → strict 1
-- Surge前reject: below_1h_threshold=47, below_relative_strength=0, invalid_ohlcv=0, errors=1
-- Strict後reject: 4h RSI 68.5 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-11-29T12:01:11.138091+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.07% price=59029.9
+- Funnel: target 1096 → liquid 107 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| TAG/USDT:USDT | +30.88% | $1,911,417.25 |
-| EVAA/USDT:USDT | +26.97% | $76,902,150.18 |
-| ICNT/USDT:USDT | +18.56% | $1,554,471.81 |
-| ELSA/USDT:USDT | +12.41% | $1,466,386.81 |
-| INIT/USDT:USDT | +7.17% | $1,246,792.91 |
+| TAG/USDT:USDT | +28.10% | $1,868,854.30 |
+| EVAA/USDT:USDT | +27.40% | $72,858,139.03 |
+| ICNT/USDT:USDT | +18.33% | $1,525,522.18 |
+| ELSA/USDT:USDT | +11.27% | $1,441,558.49 |
+| KORU/USDT:USDT | +6.28% | $1,670,637.85 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| INIT/USDT:USDT | below_1h_threshold | +4.98% | +4.08% |
-| LDO/USDT:USDT | below_1h_threshold | +3.94% | +3.05% |
-| IDOL/USDT:USDT | below_1h_threshold | +3.40% | +2.50% |
-| TAG/USDT:USDT | below_1h_threshold | +3.31% | +2.42% |
-| LIT/USDT:USDT | below_1h_threshold | +3.10% | +2.20% |
+| SNXX/USDT:USDT | below_1h_threshold | +3.12% | +3.19% |
+| KORU/USDT:USDT | below_1h_threshold | +3.12% | +3.19% |
+| SOXL/USDT:USDT | below_1h_threshold | +2.48% | +2.55% |
+| MUU/USDT:USDT | below_1h_threshold | +2.41% | +2.48% |
+| SNDKSTOCK/USDT:USDT | below_1h_threshold | +1.37% | +1.44% |
 
 ## 7. 次に見るべき不足
 
