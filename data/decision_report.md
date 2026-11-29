@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-29T09:41:24.628401+00:00
+- generated_at: 2026-11-29T09:46:29.670513+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **19871**
 
@@ -63,37 +63,38 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8032件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8033件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `LIMIT_2PCT_LONG` (selected_by_causal_log_growth) / causal_score +0.000219 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-29T09:41:10.479434+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.13% price=58620.2
-- Funnel: target 1096 → liquid 105 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-11-29T09:46:14.721577+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.36% price=58484.3
+- Funnel: target 1096 → liquid 105 → pre 50 → checked 50 → surge 1 → strict 1
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ICNT/USDT:USDT | +17.17% | $1,354,233.94 |
-| TAG/USDT:USDT | +12.20% | $2,492,296.97 |
-| ARIA/USDT:USDT | +7.37% | $1,645,398.08 |
-| NIGHT/USDT:USDT | +4.52% | $4,357,768.93 |
-| VELVET/USDT:USDT | +3.64% | $2,905,616.89 |
+| ICNT/USDT:USDT | +17.64% | $1,360,199.34 |
+| TAG/USDT:USDT | +12.39% | $2,493,340.45 |
+| ARIA/USDT:USDT | +8.20% | $1,649,892.39 |
+| NIGHT/USDT:USDT | +4.73% | $4,388,626.37 |
+| EVAA/USDT:USDT | +4.31% | $75,759,248.84 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| INIT/USDT:USDT | below_1h_threshold | +4.12% | +4.25% |
-| VELVET/USDT:USDT | below_1h_threshold | +3.57% | +3.71% |
-| SOXS/USDT:USDT | below_1h_threshold | +1.42% | +1.55% |
-| EVAA/USDT:USDT | below_1h_threshold | +0.97% | +1.10% |
-| ARIA/USDT:USDT | below_1h_threshold | +0.37% | +0.50% |
+| VELVET/USDT:USDT | below_1h_threshold | +3.41% | +3.77% |
+| INIT/USDT:USDT | below_1h_threshold | +2.39% | +2.75% |
+| SOXS/USDT:USDT | below_1h_threshold | +1.42% | +1.79% |
+| ARIA/USDT:USDT | below_1h_threshold | +1.14% | +1.51% |
+| TAG/USDT:USDT | below_1h_threshold | +0.50% | +0.86% |
 
 ## 7. 次に見るべき不足
 
