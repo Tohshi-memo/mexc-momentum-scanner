@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-29T07:26:26.665207+00:00
+- generated_at: 2026-11-29T07:31:16.978077+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **19870**
 
@@ -70,31 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-29T07:26:10.620894+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.13% price=59520.0
-- Funnel: target 1096 → liquid 100 → pre 50 → checked 50 → surge 1 → strict 1
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-11-29T07:31:04.933203+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.25% price=59589.6
+- Funnel: target 1096 → liquid 100 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ICNT/USDT:USDT | +18.63% | $1,027,663.33 |
-| CFG/USDT:USDT | +9.58% | $2,542,295.79 |
-| NIGHT/USDT:USDT | +8.42% | $3,682,022.71 |
-| ARIA/USDT:USDT | +7.63% | $1,438,937.66 |
-| TAG/USDT:USDT | +6.86% | $3,654,903.29 |
+| ICNT/USDT:USDT | +20.59% | $1,051,393.83 |
+| CFG/USDT:USDT | +8.94% | $2,546,144.58 |
+| TAG/USDT:USDT | +8.79% | $3,675,894.35 |
+| NIGHT/USDT:USDT | +8.23% | $3,706,523.69 |
+| IDOL/USDT:USDT | +6.80% | $1,899,347.34 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| ICNT/USDT:USDT | below_1h_threshold | +2.93% | +2.80% |
-| TAG/USDT:USDT | below_1h_threshold | +2.16% | +2.02% |
-| LISTA/USDT:USDT | below_1h_threshold | +0.68% | +0.55% |
-| NIGHT/USDT:USDT | below_1h_threshold | +0.50% | +0.37% |
-| LINK/USDT:USDT | below_1h_threshold | +0.41% | +0.28% |
+| ACE/USDT:USDT | below_1h_threshold | +4.79% | +4.54% |
+| ICNT/USDT:USDT | below_1h_threshold | +4.63% | +4.38% |
+| TAG/USDT:USDT | below_1h_threshold | +3.94% | +3.69% |
+| LISTA/USDT:USDT | below_1h_threshold | +1.63% | +1.38% |
+| LINK/USDT:USDT | below_1h_threshold | +0.63% | +0.38% |
 
 ## 7. 次に見るべき不足
 
