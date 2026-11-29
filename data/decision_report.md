@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-29T23:51:16.664571+00:00
+- generated_at: 2026-11-29T23:56:15.030013+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **19949**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-29T23:51:06.278629+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.89% price=59908.8
-- Funnel: target 1096 → liquid 119 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 77.6 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-11-29T23:56:02.614287+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +1.08% price=60019.4
+- Funnel: target 1096 → liquid 119 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| FIGHT/USDT:USDT | +194.56% | $4,655,126.91 |
-| EVAA/USDT:USDT | +68.59% | $154,734,040.26 |
-| NIUBI/USDT:USDT | +27.59% | $1,825,311.09 |
-| IDOL/USDT:USDT | +13.36% | $1,060,135.04 |
-| PONS/USDT:USDT | +8.87% | $1,877,748.39 |
+| FIGHT/USDT:USDT | +186.51% | $4,669,596.13 |
+| EVAA/USDT:USDT | +66.89% | $155,038,440.97 |
+| NIUBI/USDT:USDT | +22.54% | $1,829,275.08 |
+| PONS/USDT:USDT | +10.99% | $1,902,048.60 |
+| IDOL/USDT:USDT | +10.25% | $1,064,688.55 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| EVAA/USDT:USDT | below_1h_threshold | +3.64% | +2.75% |
-| IDOL/USDT:USDT | below_1h_threshold | +3.46% | +2.57% |
-| SEI/USDT:USDT | below_1h_threshold | +2.67% | +1.77% |
-| ZEC/USDT:USDT | below_1h_threshold | +2.66% | +1.77% |
-| ETHFI/USDT:USDT | below_1h_threshold | +2.58% | +1.69% |
+| PONS/USDT:USDT | below_1h_threshold | +3.98% | +2.90% |
+| NIUBI/USDT:USDT | below_1h_threshold | +3.94% | +2.86% |
+| ZEC/USDT:USDT | below_1h_threshold | +3.25% | +2.17% |
+| LIT/USDT:USDT | below_1h_threshold | +2.95% | +1.87% |
+| ETHFI/USDT:USDT | below_1h_threshold | +2.95% | +1.86% |
 
 ## 7. 次に見るべき不足
 
