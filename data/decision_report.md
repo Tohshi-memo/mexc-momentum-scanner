@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-29T01:21:18.942007+00:00
+- generated_at: 2026-11-29T01:26:28.281753+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **19863**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-29T01:21:08.744208+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.14% price=59132.6
-- Funnel: target 1101 → liquid 103 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 66.2 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-11-29T01:26:14.458156+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.17% price=59113.0
+- Funnel: target 1101 → liquid 103 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| EVAA/USDT:USDT | +23.62% | $60,215,306.28 |
-| CFG/USDT:USDT | +14.76% | $2,719,371.36 |
-| VELVET/USDT:USDT | +7.30% | $3,081,835.95 |
-| LISTA/USDT:USDT | +5.46% | $3,911,980.54 |
-| IDOL/USDT:USDT | +4.73% | $1,891,297.45 |
+| EVAA/USDT:USDT | +20.89% | $60,420,729.50 |
+| CFG/USDT:USDT | +14.47% | $2,734,426.04 |
+| VELVET/USDT:USDT | +7.59% | $3,087,868.23 |
+| LISTA/USDT:USDT | +5.59% | $3,924,632.59 |
+| PONS/USDT:USDT | +4.42% | $1,262,127.21 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| PIEVERSE/USDT:USDT | below_1h_threshold | +0.90% | +1.04% |
-| VELVET/USDT:USDT | below_1h_threshold | +0.84% | +0.98% |
-| PEPE/USDT:USDT | below_1h_threshold | +0.61% | +0.75% |
-| STX/USDT:USDT | below_1h_threshold | +0.57% | +0.71% |
-| ONDO/USDT:USDT | below_1h_threshold | +0.52% | +0.66% |
+| CFG/USDT:USDT | below_1h_threshold | +4.75% | +4.92% |
+| VELVET/USDT:USDT | below_1h_threshold | +1.22% | +1.39% |
+| PEPE/USDT:USDT | below_1h_threshold | +0.94% | +1.11% |
+| NIGHT/USDT:USDT | below_1h_threshold | +0.69% | +0.86% |
+| TRUMPOFFICIAL/USDT:USDT | below_1h_threshold | +0.53% | +0.71% |
 
 ## 7. 次に見るべき不足
 
