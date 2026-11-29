@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-29T02:46:11.311747+00:00
+- generated_at: 2026-11-29T02:51:21.961575+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **19865**
 
@@ -63,37 +63,38 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8023件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8024件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `LIMIT_2PCT_LONG` (selected_by_causal_log_growth) / causal_score +0.000319 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-29T02:46:01.840384+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.15% price=59308.8
-- Funnel: target 1101 → liquid 102 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-11-29T02:51:08.422078+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.15% price=59308.0
+- Funnel: target 1101 → liquid 102 → pre 50 → checked 50 → surge 1 → strict 1
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| EVAA/USDT:USDT | +9.18% | $63,599,363.64 |
-| VELVET/USDT:USDT | +8.98% | $3,095,380.01 |
-| CFG/USDT:USDT | +6.57% | $2,762,701.55 |
-| NIGHT/USDT:USDT | +6.19% | $2,842,958.95 |
-| LISTA/USDT:USDT | +3.93% | $4,120,004.20 |
+| VELVET/USDT:USDT | +8.89% | $3,100,371.96 |
+| NIGHT/USDT:USDT | +7.17% | $2,883,756.68 |
+| EVAA/USDT:USDT | +6.14% | $63,902,128.87 |
+| CFG/USDT:USDT | +5.70% | $2,763,481.00 |
+| PORTAL/USDT:USDT | +4.21% | $5,214,181.72 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| NIGHT/USDT:USDT | below_1h_threshold | +0.91% | +0.76% |
-| ZEC/USDT:USDT | below_1h_threshold | +0.79% | +0.64% |
-| VELVET/USDT:USDT | below_1h_threshold | +0.71% | +0.56% |
-| PUMPFUN/USDT:USDT | below_1h_threshold | +0.62% | +0.47% |
-| LNGSTOCK/USDT:USDT | below_1h_threshold | +0.54% | +0.39% |
+| NIGHT/USDT:USDT | below_1h_threshold | +1.87% | +1.72% |
+| ZEC/USDT:USDT | below_1h_threshold | +0.98% | +0.84% |
+| PUMPFUN/USDT:USDT | below_1h_threshold | +0.98% | +0.83% |
+| VELVET/USDT:USDT | below_1h_threshold | +0.62% | +0.47% |
+| IDOL/USDT:USDT | below_1h_threshold | +0.55% | +0.40% |
 
 ## 7. 次に見るべき不足
 
