@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-29T14:11:27.628186+00:00
+- generated_at: 2026-11-29T14:16:25.308145+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **19884**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-29T14:11:13.170057+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.06% price=59692.8
+- 更新: 2026-11-29T14:16:13.657462+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.09% price=59599.0
 - Funnel: target 1096 → liquid 109 → pre 50 → checked 50 → surge 1 → strict 0
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 68.3 >= 65=1
+- Strict後reject: 4h RSI 69.5 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| EVAA/USDT:USDT | +80.60% | $88,853,642.50 |
-| NIUBI/USDT:USDT | +50.89% | $1,106,625.69 |
-| TAG/USDT:USDT | +37.55% | $2,744,884.89 |
-| ICNT/USDT:USDT | +14.18% | $1,719,174.37 |
-| KORU/USDT:USDT | +9.59% | $1,871,539.11 |
+| EVAA/USDT:USDT | +80.44% | $89,581,539.02 |
+| NIUBI/USDT:USDT | +54.89% | $1,114,318.72 |
+| TAG/USDT:USDT | +36.99% | $2,753,543.78 |
+| ICNT/USDT:USDT | +12.33% | $1,722,542.76 |
+| KORU/USDT:USDT | +9.38% | $1,873,492.43 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| SNXX/USDT:USDT | below_1h_threshold | +2.94% | +2.88% |
-| KORU/USDT:USDT | below_1h_threshold | +2.78% | +2.72% |
-| CRCLSTOCK/USDT:USDT | below_1h_threshold | +1.69% | +1.63% |
-| SNDKSTOCK/USDT:USDT | below_1h_threshold | +1.62% | +1.56% |
-| OP/USDT:USDT | below_1h_threshold | +1.62% | +1.55% |
+| SNXX/USDT:USDT | below_1h_threshold | +2.94% | +3.03% |
+| KORU/USDT:USDT | below_1h_threshold | +2.78% | +2.88% |
+| VELVET/USDT:USDT | below_1h_threshold | +2.00% | +2.10% |
+| ARIA/USDT:USDT | below_1h_threshold | +1.85% | +1.94% |
+| CRCLSTOCK/USDT:USDT | below_1h_threshold | +1.69% | +1.78% |
 
 ## 7. 次に見るべき不足
 
