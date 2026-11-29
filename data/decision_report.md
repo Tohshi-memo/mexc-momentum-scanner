@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-29T06:06:16.837564+00:00
+- generated_at: 2026-11-29T06:11:17.317902+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **19869**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-29T06:06:03.867221+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.03% price=59535.4
+- 更新: 2026-11-29T06:11:07.052588+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.10% price=59491.8
 - Funnel: target 1101 → liquid 99 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ARIA/USDT:USDT | +12.30% | $1,306,640.68 |
-| VELVET/USDT:USDT | +9.45% | $2,709,587.99 |
-| CFG/USDT:USDT | +8.68% | $2,563,290.06 |
-| NIGHT/USDT:USDT | +6.88% | $3,472,067.03 |
-| PORTAL/USDT:USDT | +5.98% | $2,147,786.28 |
+| ARIA/USDT:USDT | +12.70% | $1,353,746.79 |
+| CFG/USDT:USDT | +9.40% | $2,563,755.15 |
+| VELVET/USDT:USDT | +9.17% | $2,721,560.21 |
+| PORTAL/USDT:USDT | +6.66% | $2,149,736.52 |
+| NIGHT/USDT:USDT | +6.63% | $3,474,297.55 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| LIT/USDT:USDT | below_1h_threshold | +2.27% | +2.30% |
-| SNXX/USDT:USDT | below_1h_threshold | +1.53% | +1.55% |
-| ARIA/USDT:USDT | below_1h_threshold | +1.37% | +1.40% |
-| KORU/USDT:USDT | below_1h_threshold | +1.16% | +1.18% |
-| CFG/USDT:USDT | below_1h_threshold | +0.76% | +0.78% |
+| LIT/USDT:USDT | below_1h_threshold | +2.32% | +2.42% |
+| ARIA/USDT:USDT | below_1h_threshold | +1.74% | +1.84% |
+| CFG/USDT:USDT | below_1h_threshold | +1.61% | +1.71% |
+| SNXX/USDT:USDT | below_1h_threshold | +1.53% | +1.63% |
+| KORU/USDT:USDT | below_1h_threshold | +1.16% | +1.26% |
 
 ## 7. 次に見るべき不足
 
