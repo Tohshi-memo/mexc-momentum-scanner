@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-29T02:41:12.678468+00:00
+- generated_at: 2026-11-29T02:46:11.311747+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **19865**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-29T02:41:01.104005+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.00% price=59217.5
+- 更新: 2026-11-29T02:46:01.840384+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.15% price=59308.8
 - Funnel: target 1101 → liquid 102 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| EVAA/USDT:USDT | +13.27% | $63,200,274.74 |
-| VELVET/USDT:USDT | +8.69% | $3,078,040.21 |
-| CFG/USDT:USDT | +7.35% | $2,761,929.00 |
-| NIGHT/USDT:USDT | +5.25% | $2,811,321.96 |
-| LISTA/USDT:USDT | +4.15% | $4,087,916.56 |
+| EVAA/USDT:USDT | +9.18% | $63,599,363.64 |
+| VELVET/USDT:USDT | +8.98% | $3,095,380.01 |
+| CFG/USDT:USDT | +6.57% | $2,762,701.55 |
+| NIGHT/USDT:USDT | +6.19% | $2,842,958.95 |
+| LISTA/USDT:USDT | +3.93% | $4,120,004.20 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| LNGSTOCK/USDT:USDT | below_1h_threshold | +0.54% | +0.54% |
-| VELVET/USDT:USDT | below_1h_threshold | +0.44% | +0.44% |
-| ZEC/USDT:USDT | below_1h_threshold | +0.38% | +0.39% |
-| MUU/USDT:USDT | below_1h_threshold | +0.28% | +0.28% |
-| LISTA/USDT:USDT | below_1h_threshold | +0.24% | +0.25% |
+| NIGHT/USDT:USDT | below_1h_threshold | +0.91% | +0.76% |
+| ZEC/USDT:USDT | below_1h_threshold | +0.79% | +0.64% |
+| VELVET/USDT:USDT | below_1h_threshold | +0.71% | +0.56% |
+| PUMPFUN/USDT:USDT | below_1h_threshold | +0.62% | +0.47% |
+| LNGSTOCK/USDT:USDT | below_1h_threshold | +0.54% | +0.39% |
 
 ## 7. 次に見るべき不足
 
