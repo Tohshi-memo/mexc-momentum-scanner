@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-29T16:21:30.607008+00:00
+- generated_at: 2026-11-29T16:26:25.748570+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **19902**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-29T16:21:13.701132+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.03% price=59941.2
+- 更新: 2026-11-29T16:26:11.583538+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.02% price=59968.1
 - Funnel: target 1096 → liquid 111 → pre 50 → checked 50 → surge 1 → strict 0
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 73.4 >= 65=1
+- Strict後reject: 4h RSI 73.2 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| NIUBI/USDT:USDT | +12.97% | $1,206,096.68 |
-| EVAA/USDT:USDT | +4.34% | $118,116,632.08 |
-| MMT/USDT:USDT | +1.58% | $2,052,013.33 |
-| ZRO/USDT:USDT | +1.45% | $2,598,001.35 |
-| PIEVERSE/USDT:USDT | +1.33% | $3,085,269.88 |
+| NIUBI/USDT:USDT | +15.16% | $1,216,849.84 |
+| EVAA/USDT:USDT | +5.09% | $118,580,774.60 |
+| ZRO/USDT:USDT | +1.61% | $2,628,354.66 |
+| ELSA/USDT:USDT | +1.50% | $1,703,048.23 |
+| KORU/USDT:USDT | +1.40% | $1,998,549.80 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| EVAA/USDT:USDT | below_1h_threshold | +3.82% | +3.85% |
-| MMT/USDT:USDT | below_1h_threshold | +1.58% | +1.61% |
-| ZRO/USDT:USDT | below_1h_threshold | +1.45% | +1.48% |
-| ICNT/USDT:USDT | below_1h_threshold | +1.45% | +1.48% |
-| PIEVERSE/USDT:USDT | below_1h_threshold | +1.33% | +1.36% |
+| EVAA/USDT:USDT | below_1h_threshold | +4.42% | +4.41% |
+| ZRO/USDT:USDT | below_1h_threshold | +1.62% | +1.60% |
+| ELSA/USDT:USDT | below_1h_threshold | +1.43% | +1.41% |
+| ICNT/USDT:USDT | below_1h_threshold | +1.22% | +1.20% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +1.20% | +1.18% |
 
 ## 7. 次に見るべき不足
 
