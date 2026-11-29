@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-29T11:51:28.976730+00:00
+- generated_at: 2026-11-29T11:56:46.500154+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **19877**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-29T11:51:11.405271+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.98% price=59056.9
-- Funnel: target 1096 → liquid 106 → pre 50 → checked 50 → surge 2 → strict 1
-- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 68.9 >= 65=1
+- 更新: 2026-11-29T11:56:29.627149+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.90% price=59008.8
+- Funnel: target 1096 → liquid 107 → pre 50 → checked 49 → surge 2 → strict 1
+- Surge前reject: below_1h_threshold=47, below_relative_strength=0, invalid_ohlcv=0, errors=1
+- Strict後reject: 4h RSI 68.5 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| EVAA/USDT:USDT | +25.98% | $76,626,868.94 |
-| TAG/USDT:USDT | +25.71% | $1,850,628.73 |
-| ICNT/USDT:USDT | +18.37% | $1,545,257.84 |
-| ELSA/USDT:USDT | +13.78% | $1,453,664.01 |
-| INIT/USDT:USDT | +6.20% | $1,235,445.46 |
+| TAG/USDT:USDT | +30.88% | $1,911,417.25 |
+| EVAA/USDT:USDT | +26.97% | $76,902,150.18 |
+| ICNT/USDT:USDT | +18.56% | $1,554,471.81 |
+| ELSA/USDT:USDT | +12.41% | $1,466,386.81 |
+| INIT/USDT:USDT | +7.17% | $1,246,792.91 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| INIT/USDT:USDT | below_1h_threshold | +4.03% | +3.05% |
-| LDO/USDT:USDT | below_1h_threshold | +3.26% | +2.29% |
-| ZEC/USDT:USDT | below_1h_threshold | +3.12% | +2.14% |
-| LIT/USDT:USDT | below_1h_threshold | +2.85% | +1.87% |
-| PIEVERSE/USDT:USDT | below_1h_threshold | +2.23% | +1.25% |
+| INIT/USDT:USDT | below_1h_threshold | +4.98% | +4.08% |
+| LDO/USDT:USDT | below_1h_threshold | +3.94% | +3.05% |
+| IDOL/USDT:USDT | below_1h_threshold | +3.40% | +2.50% |
+| TAG/USDT:USDT | below_1h_threshold | +3.31% | +2.42% |
+| LIT/USDT:USDT | below_1h_threshold | +3.10% | +2.20% |
 
 ## 7. 次に見るべき不足
 
