@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-29T18:21:15.955792+00:00
+- generated_at: 2026-11-29T18:26:21.587661+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **19916**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-29T18:21:05.465944+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.55% price=60372.8
-- Funnel: target 1096 → liquid 113 → pre 50 → checked 50 → surge 2 → strict 0
-- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 75.4 >= 65=1, 4h RSI 95.8 >= 65=1
+- 更新: 2026-11-29T18:26:08.411233+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.52% price=60355.2
+- Funnel: target 1096 → liquid 113 → pre 50 → checked 50 → surge 1 → strict 0
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 75.6 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| FIGHT/USDT:USDT | +133.91% | $1,676,270.72 |
-| EVAA/USDT:USDT | +19.81% | $125,739,234.94 |
-| SI/USDT:USDT | +12.21% | $1,001,113.05 |
-| NIUBI/USDT:USDT | +8.60% | $1,661,277.02 |
-| BULLA/USDT:USDT | +7.15% | $1,695,730.55 |
+| FIGHT/USDT:USDT | +131.22% | $1,713,136.25 |
+| EVAA/USDT:USDT | +19.80% | $126,461,215.23 |
+| SI/USDT:USDT | +9.42% | $1,005,615.56 |
+| BULLA/USDT:USDT | +7.99% | $1,703,415.00 |
+| NIUBI/USDT:USDT | +7.65% | $1,661,862.81 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| TIA/USDT:USDT | below_1h_threshold | +1.57% | +1.02% |
-| NIUBI/USDT:USDT | below_1h_threshold | +1.40% | +0.85% |
-| AKE/USDT:USDT | below_1h_threshold | +1.29% | +0.73% |
-| ZRO/USDT:USDT | below_1h_threshold | +1.21% | +0.65% |
-| SNXX/USDT:USDT | below_1h_threshold | +1.00% | +0.45% |
+| FIGHT/USDT:USDT | below_1h_threshold | +4.39% | +3.87% |
+| ZRO/USDT:USDT | below_1h_threshold | +1.30% | +0.77% |
+| BULLA/USDT:USDT | below_1h_threshold | +1.23% | +0.70% |
+| TIA/USDT:USDT | below_1h_threshold | +1.19% | +0.66% |
+| CFG/USDT:USDT | below_1h_threshold | +1.03% | +0.51% |
 
 ## 7. 次に見るべき不足
 
