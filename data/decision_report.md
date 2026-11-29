@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-29T12:11:28.347708+00:00
+- generated_at: 2026-11-29T12:16:24.490641+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **19877**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-29T12:11:14.097561+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.10% price=59129.4
+- 更新: 2026-11-29T12:16:14.295214+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.09% price=59016.4
 - Funnel: target 1096 → liquid 108 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| TAG/USDT:USDT | +26.48% | $1,939,985.50 |
-| EVAA/USDT:USDT | +26.08% | $73,884,571.08 |
-| ICNT/USDT:USDT | +18.83% | $1,533,477.90 |
-| ELSA/USDT:USDT | +9.33% | $1,463,831.87 |
-| INIT/USDT:USDT | +9.07% | $1,211,622.26 |
+| EVAA/USDT:USDT | +29.37% | $74,448,036.12 |
+| TAG/USDT:USDT | +26.61% | $1,950,818.39 |
+| ICNT/USDT:USDT | +18.25% | $1,537,014.35 |
+| INIT/USDT:USDT | +11.51% | $1,248,429.57 |
+| ELSA/USDT:USDT | +9.11% | $1,475,683.17 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| SNXX/USDT:USDT | below_1h_threshold | +3.12% | +3.02% |
-| KORU/USDT:USDT | below_1h_threshold | +3.12% | +3.02% |
-| SOXL/USDT:USDT | below_1h_threshold | +2.48% | +2.38% |
-| MUU/USDT:USDT | below_1h_threshold | +2.41% | +2.31% |
-| INIT/USDT:USDT | below_1h_threshold | +2.32% | +2.23% |
+| INIT/USDT:USDT | below_1h_threshold | +4.51% | +4.61% |
+| SNXX/USDT:USDT | below_1h_threshold | +3.12% | +3.22% |
+| KORU/USDT:USDT | below_1h_threshold | +3.12% | +3.21% |
+| SOXL/USDT:USDT | below_1h_threshold | +2.48% | +2.57% |
+| MUU/USDT:USDT | below_1h_threshold | +2.41% | +2.51% |
 
 ## 7. 次に見るべき不足
 
