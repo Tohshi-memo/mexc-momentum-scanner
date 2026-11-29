@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-29T11:21:08.990448+00:00
+- generated_at: 2026-11-29T11:26:17.004919+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **19875**
 
@@ -70,30 +70,31 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-29T11:20:59.767631+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.45% price=58749.7
-- Funnel: target 1096 → liquid 105 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-11-29T11:26:04.840865+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.40% price=58719.0
+- Funnel: target 1096 → liquid 105 → pre 50 → checked 50 → surge 1 → strict 1
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| TAG/USDT:USDT | +20.82% | $1,787,706.81 |
-| EVAA/USDT:USDT | +19.25% | $74,212,843.09 |
-| ICNT/USDT:USDT | +15.91% | $1,491,794.22 |
-| ELSA/USDT:USDT | +7.49% | $1,341,476.19 |
-| ARIA/USDT:USDT | +6.46% | $1,778,875.88 |
+| EVAA/USDT:USDT | +22.32% | $74,697,328.65 |
+| TAG/USDT:USDT | +22.19% | $1,802,750.08 |
+| ICNT/USDT:USDT | +16.25% | $1,503,710.28 |
+| ELSA/USDT:USDT | +7.36% | $1,346,005.58 |
+| ARIA/USDT:USDT | +6.35% | $1,780,113.95 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| EVAA/USDT:USDT | below_1h_threshold | +4.19% | +3.74% |
-| ELSA/USDT:USDT | below_1h_threshold | +3.72% | +3.27% |
-| LDO/USDT:USDT | below_1h_threshold | +3.22% | +2.77% |
-| LIT/USDT:USDT | below_1h_threshold | +1.35% | +0.89% |
-| HYPE/USDT:USDT | below_1h_threshold | +1.07% | +0.62% |
+| ELSA/USDT:USDT | below_1h_threshold | +3.77% | +3.37% |
+| LDO/USDT:USDT | below_1h_threshold | +2.63% | +2.23% |
+| LIT/USDT:USDT | below_1h_threshold | +0.95% | +0.55% |
+| HYPE/USDT:USDT | below_1h_threshold | +0.83% | +0.43% |
+| ETH/USDT:USDT | below_1h_threshold | +0.59% | +0.19% |
 
 ## 7. 次に見るべき不足
 
