@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-29T03:21:19.580925+00:00
+- generated_at: 2026-11-29T03:26:22.086014+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **19866**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-29T03:21:09.377786+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.03% price=59338.0
+- 更新: 2026-11-29T03:26:08.085241+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.07% price=59281.3
 - Funnel: target 1101 → liquid 101 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| NIGHT/USDT:USDT | +8.06% | $2,974,157.01 |
-| VELVET/USDT:USDT | +7.86% | $2,971,790.06 |
-| CFG/USDT:USDT | +4.48% | $2,703,603.16 |
-| LISTA/USDT:USDT | +4.28% | $4,197,418.86 |
-| KORU/USDT:USDT | +3.99% | $1,585,482.96 |
+| VELVET/USDT:USDT | +7.75% | $2,976,995.71 |
+| NIGHT/USDT:USDT | +6.67% | $3,020,929.93 |
+| CFG/USDT:USDT | +5.19% | $2,703,947.04 |
+| KORU/USDT:USDT | +4.20% | $1,586,165.67 |
+| ONDO/USDT:USDT | +3.88% | $6,687,001.73 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| TIA/USDT:USDT | below_1h_threshold | +1.87% | +1.85% |
-| KORU/USDT:USDT | below_1h_threshold | +1.56% | +1.54% |
-| ONDO/USDT:USDT | below_1h_threshold | +1.39% | +1.36% |
-| TRUMPOFFICIAL/USDT:USDT | below_1h_threshold | +1.19% | +1.17% |
-| SOXL/USDT:USDT | below_1h_threshold | +1.10% | +1.08% |
+| TIA/USDT:USDT | below_1h_threshold | +1.60% | +1.67% |
+| KORU/USDT:USDT | below_1h_threshold | +1.56% | +1.63% |
+| ONDO/USDT:USDT | below_1h_threshold | +1.21% | +1.28% |
+| SOXL/USDT:USDT | below_1h_threshold | +1.10% | +1.17% |
+| MUU/USDT:USDT | below_1h_threshold | +1.02% | +1.09% |
 
 ## 7. 次に見るべき不足
 
