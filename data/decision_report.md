@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-29T05:51:23.503591+00:00
+- generated_at: 2026-11-29T05:56:19.316581+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **19869**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-29T05:51:09.542296+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.33% price=59496.5
+- 更新: 2026-11-29T05:56:05.303956+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.40% price=59537.4
 - Funnel: target 1101 → liquid 101 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| VELVET/USDT:USDT | +10.27% | $2,831,573.15 |
-| ARIA/USDT:USDT | +9.83% | $1,282,853.72 |
-| CFG/USDT:USDT | +7.97% | $2,666,539.81 |
-| IDOL/USDT:USDT | +6.97% | $1,935,796.89 |
-| NIGHT/USDT:USDT | +6.94% | $3,466,222.29 |
+| VELVET/USDT:USDT | +10.92% | $2,836,334.23 |
+| ARIA/USDT:USDT | +10.22% | $1,299,502.28 |
+| CFG/USDT:USDT | +7.76% | $2,667,608.16 |
+| NIGHT/USDT:USDT | +7.11% | $3,486,044.55 |
+| PORTAL/USDT:USDT | +6.80% | $2,413,811.37 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| ARIA/USDT:USDT | below_1h_threshold | +2.52% | +2.19% |
-| OP/USDT:USDT | below_1h_threshold | +1.62% | +1.29% |
-| VELVET/USDT:USDT | below_1h_threshold | +1.54% | +1.21% |
-| HYPE/USDT:USDT | below_1h_threshold | +1.25% | +0.92% |
-| IDOL/USDT:USDT | below_1h_threshold | +1.12% | +0.79% |
+| TAG/USDT:USDT | below_1h_threshold | +4.53% | +4.13% |
+| ARIA/USDT:USDT | below_1h_threshold | +2.85% | +2.45% |
+| VELVET/USDT:USDT | below_1h_threshold | +1.96% | +1.56% |
+| HYPE/USDT:USDT | below_1h_threshold | +1.64% | +1.24% |
+| OP/USDT:USDT | below_1h_threshold | +1.21% | +0.81% |
 
 ## 7. 次に見るべき不足
 
