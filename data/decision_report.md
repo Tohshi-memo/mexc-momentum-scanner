@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-29T10:31:30.184612+00:00
+- generated_at: 2026-11-29T10:36:14.526272+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **19873**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-29T10:31:13.948015+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.41% price=58375.0
+- 更新: 2026-11-29T10:36:02.908075+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.35% price=58412.0
 - Funnel: target 1096 → liquid 106 → pre 50 → checked 50 → surge 1 → strict 1
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
@@ -80,21 +80,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| TAG/USDT:USDT | +17.65% | $1,744,983.97 |
-| EVAA/USDT:USDT | +14.52% | $74,733,927.38 |
-| ICNT/USDT:USDT | +13.72% | $1,420,299.55 |
-| ARIA/USDT:USDT | +7.11% | $1,725,195.55 |
-| NIGHT/USDT:USDT | +5.40% | $4,326,694.87 |
+| TAG/USDT:USDT | +19.61% | $1,786,846.79 |
+| EVAA/USDT:USDT | +15.96% | $75,197,705.33 |
+| ICNT/USDT:USDT | +13.37% | $1,426,812.92 |
+| ARIA/USDT:USDT | +7.03% | $1,729,443.26 |
+| NIGHT/USDT:USDT | +5.75% | $4,327,040.44 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| INIT/USDT:USDT | below_1h_threshold | +3.12% | +3.53% |
-| TAG/USDT:USDT | below_1h_threshold | +1.32% | +1.73% |
-| VELVET/USDT:USDT | below_1h_threshold | +1.17% | +1.58% |
-| LDO/USDT:USDT | below_1h_threshold | +0.76% | +1.17% |
-| SOXS/USDT:USDT | below_1h_threshold | +0.32% | +0.73% |
+| INIT/USDT:USDT | below_1h_threshold | +4.45% | +4.80% |
+| TAG/USDT:USDT | below_1h_threshold | +3.01% | +3.35% |
+| VELVET/USDT:USDT | below_1h_threshold | +1.18% | +1.53% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +1.17% | +1.52% |
+| IDOL/USDT:USDT | below_1h_threshold | +0.73% | +1.07% |
 
 ## 7. 次に見るべき不足
 
