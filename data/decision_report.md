@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-29T07:51:18.601106+00:00
+- generated_at: 2026-11-29T07:56:32.210048+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **19870**
 
@@ -63,37 +63,39 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8030件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8031件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `MARKET` (selected_by_causal_log_growth) / causal_score +0.000167 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-29T07:51:06.989412+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.05% price=59410.8
-- Funnel: target 1096 → liquid 101 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-11-29T07:56:17.950065+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.09% price=59387.3
+- Funnel: target 1096 → liquid 101 → pre 50 → checked 50 → surge 1 → strict 0
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 67.3 >= 65=1
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ICNT/USDT:USDT | +19.90% | $1,151,078.12 |
-| CFG/USDT:USDT | +8.55% | $2,550,055.40 |
-| NIGHT/USDT:USDT | +8.38% | $3,740,299.53 |
-| ELSA/USDT:USDT | +8.12% | $1,022,024.26 |
-| TAG/USDT:USDT | +8.06% | $3,722,966.27 |
+| ICNT/USDT:USDT | +18.60% | $1,164,404.49 |
+| TAG/USDT:USDT | +10.60% | $3,737,258.64 |
+| NIGHT/USDT:USDT | +10.58% | $3,818,400.27 |
+| CFG/USDT:USDT | +8.71% | $2,551,490.67 |
+| ELSA/USDT:USDT | +7.89% | $1,023,290.73 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| ICNT/USDT:USDT | below_1h_threshold | +4.03% | +4.08% |
-| TAG/USDT:USDT | below_1h_threshold | +3.25% | +3.30% |
-| LISTA/USDT:USDT | below_1h_threshold | +2.78% | +2.83% |
-| WLFI/USDT:USDT | below_1h_threshold | +2.73% | +2.78% |
-| PIEVERSE/USDT:USDT | below_1h_threshold | +1.66% | +1.71% |
+| ICNT/USDT:USDT | below_1h_threshold | +2.90% | +2.99% |
+| NIGHT/USDT:USDT | below_1h_threshold | +2.50% | +2.59% |
+| LISTA/USDT:USDT | below_1h_threshold | +2.43% | +2.52% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +1.22% | +1.31% |
+| LINK/USDT:USDT | below_1h_threshold | +0.42% | +0.51% |
 
 ## 7. 次に見るべき不足
 
