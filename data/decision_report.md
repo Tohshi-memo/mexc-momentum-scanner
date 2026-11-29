@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-29T07:06:18.863948+00:00
+- generated_at: 2026-11-29T07:11:14.305785+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **19870**
 
@@ -63,37 +63,38 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8028件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8029件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `MARKET` (selected_by_causal_log_growth) / causal_score +0.000167 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-29T07:06:07.301863+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.04% price=59464.0
-- Funnel: target 1096 → liquid 98 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-11-29T07:11:03.113260+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.01% price=59444.5
+- Funnel: target 1096 → liquid 98 → pre 50 → checked 50 → surge 1 → strict 1
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ARIA/USDT:USDT | +10.44% | $1,413,405.32 |
-| CFG/USDT:USDT | +9.83% | $2,526,386.88 |
-| VELVET/USDT:USDT | +9.02% | $2,700,952.31 |
-| NIGHT/USDT:USDT | +6.65% | $3,609,342.18 |
-| IDOL/USDT:USDT | +6.57% | $1,887,600.45 |
+| ARIA/USDT:USDT | +10.34% | $1,415,015.55 |
+| CFG/USDT:USDT | +9.56% | $2,527,625.12 |
+| VELVET/USDT:USDT | +7.48% | $2,711,118.79 |
+| IDOL/USDT:USDT | +6.70% | $1,893,084.29 |
+| NIGHT/USDT:USDT | +6.52% | $3,638,822.41 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| PIEVERSE/USDT:USDT | below_1h_threshold | +0.84% | +0.80% |
-| VELVET/USDT:USDT | below_1h_threshold | +0.79% | +0.76% |
-| GOOGLSTOCK/USDT:USDT | below_1h_threshold | +0.28% | +0.24% |
-| LIT/USDT:USDT | below_1h_threshold | +0.15% | +0.11% |
-| LISTA/USDT:USDT | below_1h_threshold | +0.14% | +0.10% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +0.80% | +0.80% |
+| GOOGLSTOCK/USDT:USDT | below_1h_threshold | +0.28% | +0.27% |
+| SOXL/USDT:USDT | below_1h_threshold | +0.14% | +0.13% |
+| LNGSTOCK/USDT:USDT | below_1h_threshold | +0.12% | +0.11% |
+| QQQSTOCK/USDT:USDT | below_1h_threshold | +0.04% | +0.03% |
 
 ## 7. 次に見るべき不足
 
