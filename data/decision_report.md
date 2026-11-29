@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-29T18:56:28.444626+00:00
+- generated_at: 2026-11-29T19:01:25.643087+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **19920**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-29T18:56:13.724172+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.98% price=60630.1
-- Funnel: target 1096 → liquid 115 → pre 50 → checked 50 → surge 2 → strict 0
-- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 75.8 >= 65=1, 4h RSI 95.9 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-11-29T19:01:11.359861+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.02% price=60593.8
+- Funnel: target 1096 → liquid 112 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| FIGHT/USDT:USDT | +138.82% | $1,965,633.77 |
-| EVAA/USDT:USDT | +21.74% | $130,359,739.50 |
-| AKE/USDT:USDT | +8.91% | $4,289,767.16 |
-| BULLA/USDT:USDT | +8.72% | $1,745,866.00 |
-| PONS/USDT:USDT | +7.39% | $1,475,426.18 |
+| FIGHT/USDT:USDT | +129.05% | $1,988,764.29 |
+| EVAA/USDT:USDT | +24.21% | $127,617,090.09 |
+| BULLA/USDT:USDT | +10.22% | $1,718,665.91 |
+| AKE/USDT:USDT | +8.69% | $4,265,474.94 |
+| PONS/USDT:USDT | +7.39% | $1,454,532.92 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| AKE/USDT:USDT | below_1h_threshold | +4.73% | +3.74% |
-| PONS/USDT:USDT | below_1h_threshold | +3.94% | +2.95% |
-| ZRO/USDT:USDT | below_1h_threshold | +3.35% | +2.36% |
-| BLUR/USDT:USDT | below_1h_threshold | +2.08% | +1.09% |
-| BULLA/USDT:USDT | below_1h_threshold | +1.87% | +0.89% |
+| SI/USDT:USDT | below_1h_threshold | +1.06% | +1.07% |
+| BULLA/USDT:USDT | below_1h_threshold | +1.02% | +1.04% |
+| MSTRSTOCK/USDT:USDT | below_1h_threshold | +0.72% | +0.74% |
+| CRCLSTOCK/USDT:USDT | below_1h_threshold | +0.50% | +0.51% |
+| ELSA/USDT:USDT | below_1h_threshold | +0.41% | +0.43% |
 
 ## 7. 次に見るべき不足
 
