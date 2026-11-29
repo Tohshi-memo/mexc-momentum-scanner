@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-29T07:11:14.305785+00:00
+- generated_at: 2026-11-29T07:16:13.250374+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **19870**
 
@@ -70,9 +70,9 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-29T07:11:03.113260+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.01% price=59444.5
-- Funnel: target 1096 → liquid 98 → pre 50 → checked 50 → surge 1 → strict 1
+- 更新: 2026-11-29T07:16:01.540573+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.11% price=59503.4
+- Funnel: target 1096 → liquid 99 → pre 50 → checked 50 → surge 1 → strict 1
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
@@ -80,21 +80,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ARIA/USDT:USDT | +10.34% | $1,415,015.55 |
-| CFG/USDT:USDT | +9.56% | $2,527,625.12 |
-| VELVET/USDT:USDT | +7.48% | $2,711,118.79 |
-| IDOL/USDT:USDT | +6.70% | $1,893,084.29 |
-| NIGHT/USDT:USDT | +6.52% | $3,638,822.41 |
+| ARIA/USDT:USDT | +10.10% | $1,419,607.56 |
+| CFG/USDT:USDT | +9.03% | $2,528,106.40 |
+| IDOL/USDT:USDT | +6.79% | $1,894,194.62 |
+| NIGHT/USDT:USDT | +6.73% | $3,668,842.37 |
+| LISTA/USDT:USDT | +6.65% | $4,368,874.41 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| PIEVERSE/USDT:USDT | below_1h_threshold | +0.80% | +0.80% |
-| GOOGLSTOCK/USDT:USDT | below_1h_threshold | +0.28% | +0.27% |
-| SOXL/USDT:USDT | below_1h_threshold | +0.14% | +0.13% |
-| LNGSTOCK/USDT:USDT | below_1h_threshold | +0.12% | +0.11% |
-| QQQSTOCK/USDT:USDT | below_1h_threshold | +0.04% | +0.03% |
+| LISTA/USDT:USDT | below_1h_threshold | +1.87% | +1.77% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +1.69% | +1.58% |
+| LIT/USDT:USDT | below_1h_threshold | +0.50% | +0.40% |
+| GOOGLSTOCK/USDT:USDT | below_1h_threshold | +0.28% | +0.18% |
+| SOXL/USDT:USDT | below_1h_threshold | +0.14% | +0.03% |
 
 ## 7. 次に見るべき不足
 
