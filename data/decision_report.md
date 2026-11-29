@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-29T00:31:21.925256+00:00
+- generated_at: 2026-11-29T00:36:20.476384+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **19862**
 
@@ -70,30 +70,31 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-29T00:31:07.954804+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.27% price=59181.0
-- Funnel: target 1101 → liquid 103 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-11-29T00:36:06.990793+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.24% price=59198.1
+- Funnel: target 1101 → liquid 103 → pre 50 → checked 50 → surge 1 → strict 1
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| EVAA/USDT:USDT | +28.88% | $58,790,531.10 |
-| LISTA/USDT:USDT | +7.21% | $3,754,794.80 |
-| VELVET/USDT:USDT | +7.16% | $3,184,623.02 |
-| CFG/USDT:USDT | +5.90% | $2,668,148.89 |
-| IDOL/USDT:USDT | +4.67% | $1,893,683.85 |
+| EVAA/USDT:USDT | +28.61% | $58,933,986.75 |
+| LISTA/USDT:USDT | +7.58% | $3,760,389.82 |
+| CFG/USDT:USDT | +7.33% | $2,670,373.99 |
+| VELVET/USDT:USDT | +7.17% | $3,197,239.89 |
+| PONS/USDT:USDT | +5.01% | $1,220,207.92 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| CFG/USDT:USDT | below_1h_threshold | +3.98% | +4.25% |
-| PIEVERSE/USDT:USDT | below_1h_threshold | +0.66% | +0.93% |
-| LISTA/USDT:USDT | below_1h_threshold | +0.54% | +0.81% |
-| SOXL/USDT:USDT | below_1h_threshold | +0.39% | +0.66% |
-| MUU/USDT:USDT | below_1h_threshold | +0.37% | +0.64% |
+| LISTA/USDT:USDT | below_1h_threshold | +0.88% | +1.13% |
+| PORTAL/USDT:USDT | below_1h_threshold | +0.87% | +1.11% |
+| NIGHT/USDT:USDT | below_1h_threshold | +0.86% | +1.10% |
+| ONDO/USDT:USDT | below_1h_threshold | +0.77% | +1.01% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +0.67% | +0.91% |
 
 ## 7. 次に見るべき不足
 
