@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-29T08:51:19.736822+00:00
+- generated_at: 2026-11-29T08:56:23.802416+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **19870**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-29T08:51:06.385293+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -1.10% price=58693.2
+- 更新: 2026-11-29T08:56:11.838045+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -1.09% price=58701.9
 - Funnel: target 1096 → liquid 105 → pre 50 → checked 50 → surge 1 → strict 1
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
@@ -80,21 +80,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ICNT/USDT:USDT | +18.98% | $1,266,868.82 |
-| TAG/USDT:USDT | +9.96% | $3,793,763.70 |
-| NIGHT/USDT:USDT | +9.42% | $4,130,274.59 |
-| ELSA/USDT:USDT | +9.08% | $1,080,707.18 |
-| ARIA/USDT:USDT | +6.04% | $1,615,237.59 |
+| ICNT/USDT:USDT | +19.13% | $1,271,142.71 |
+| TAG/USDT:USDT | +12.43% | $3,819,373.51 |
+| NIGHT/USDT:USDT | +9.35% | $4,148,135.60 |
+| ELSA/USDT:USDT | +8.10% | $1,083,212.05 |
+| ARIA/USDT:USDT | +6.68% | $1,616,605.29 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| ARIA/USDT:USDT | below_1h_threshold | +2.36% | +3.46% |
-| PONS/USDT:USDT | below_1h_threshold | +1.98% | +3.08% |
-| TAG/USDT:USDT | below_1h_threshold | +1.29% | +2.39% |
-| ELSA/USDT:USDT | below_1h_threshold | +0.93% | +2.03% |
-| TRUMPOFFICIAL/USDT:USDT | below_1h_threshold | +0.68% | +1.78% |
+| TAG/USDT:USDT | below_1h_threshold | +3.47% | +4.56% |
+| ARIA/USDT:USDT | below_1h_threshold | +3.03% | +4.11% |
+| PONS/USDT:USDT | below_1h_threshold | +1.48% | +2.57% |
+| ICNT/USDT:USDT | below_1h_threshold | +0.55% | +1.64% |
+| TRUMPOFFICIAL/USDT:USDT | below_1h_threshold | +0.54% | +1.63% |
 
 ## 7. 次に見るべき不足
 
