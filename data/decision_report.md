@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-29T06:56:21.781104+00:00
+- generated_at: 2026-11-29T07:01:25.442767+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **19870**
 
@@ -70,31 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-29T06:56:05.406145+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.19% price=59440.4
-- Funnel: target 1101 → liquid 99 → pre 50 → checked 50 → surge 1 → strict 1
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-11-29T07:01:11.125258+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.10% price=59380.5
+- Funnel: target 1096 → liquid 98 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ARIA/USDT:USDT | +10.71% | $1,407,252.12 |
-| CFG/USDT:USDT | +9.79% | $2,574,422.26 |
-| VELVET/USDT:USDT | +8.18% | $2,788,266.67 |
-| NIGHT/USDT:USDT | +7.75% | $3,572,415.01 |
-| IDOL/USDT:USDT | +6.19% | $1,922,516.65 |
+| CFG/USDT:USDT | +9.92% | $2,523,935.35 |
+| ARIA/USDT:USDT | +9.71% | $1,390,932.38 |
+| VELVET/USDT:USDT | +7.79% | $2,694,482.63 |
+| NIGHT/USDT:USDT | +7.79% | $3,592,178.83 |
+| IDOL/USDT:USDT | +6.86% | $1,885,975.59 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| CFG/USDT:USDT | below_1h_threshold | +1.87% | +2.06% |
-| SNXX/USDT:USDT | below_1h_threshold | +1.53% | +1.71% |
-| LIT/USDT:USDT | below_1h_threshold | +1.32% | +1.51% |
-| KORU/USDT:USDT | below_1h_threshold | +1.16% | +1.34% |
-| IDOL/USDT:USDT | below_1h_threshold | +0.91% | +1.10% |
+| GOOGLSTOCK/USDT:USDT | below_1h_threshold | +0.28% | +0.38% |
+| CFG/USDT:USDT | below_1h_threshold | +0.16% | +0.26% |
+| SOXL/USDT:USDT | below_1h_threshold | +0.14% | +0.24% |
+| LNGSTOCK/USDT:USDT | below_1h_threshold | +0.12% | +0.22% |
+| QQQSTOCK/USDT:USDT | below_1h_threshold | +0.04% | +0.14% |
 
 ## 7. 次に見るべき不足
 
