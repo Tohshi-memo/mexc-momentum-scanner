@@ -1,13 +1,13 @@
 # Decision Report
 
-- generated_at: 2026-11-29T20:56:15.915901+00:00
+- generated_at: 2026-11-29T21:01:23.140703+00:00
 - source: `data/experiments.json` + archive=True
-- closed shadow trades: **19929**
+- closed shadow trades: **19930**
 
 ## 1. 今日の判断
 
 - 結論: **MARKET SHORTは実行候補。直近EV +1.40% / filled 20/20。**
-- 全期間 MARKET基準: n=19929, expectancy=+0.02%
+- 全期間 MARKET基準: n=19930, expectancy=+0.02%
 - 直近20件 MARKET基準: n=20, expectancy=+1.40%
 - live採用条件: `MARKET`のみ / EV >= +0.20% / filled >= 10
 
@@ -46,16 +46,16 @@
 
 ## 3. Safe Adaptive DryRun ($100)
 
-- 残高: **$2,035.65** / 初期 $100.00 (+1935.65%)
-- 確定: 7755件 (Win 2235 / Loss 2507 / Flat 3013) / skip 8735件
-- 成長率目線: 平均log +0.000389 / 幾何平均 +0.039% per trade / maxDD +9.04%
+- 残高: **$2,032.91** / 初期 $100.00 (+1932.91%)
+- 確定: 7756件 (Win 2235 / Loss 2508 / Flat 3013) / skip 8735件
+- 成長率目線: 平均log +0.000388 / 幾何平均 +0.039% per trade / maxDD +9.04%
 - 次の候補: `LIMIT_7PCT` (selected_by_recent_avg_log_return) / risk 0.50% / daily stop 2.0% / DD stop 10.0%
-- 最新: EVAA/USDT:USDT `LIMIT_7PCT` EXPIRED account +0.00% 残高後 $2,035.65
+- 最新: AKE/USDT:USDT `LIMIT_7PCT_LONG` EXPIRED account -0.13% 残高後 $2,032.91
 
 ## 4. Robust Adaptive DryRun ($100)
 
 - 残高: **$465.05** / 初期 $100.00 (+365.05%)
-- 確定: 5340件 (Win 1424 / Loss 1159 / Flat 2757) / skip 8000件
+- 確定: 5340件 (Win 1424 / Loss 1159 / Flat 2757) / skip 8001件
 - 成長率目線: 平均log +0.000288 / 幾何平均 +0.029% per trade / maxDD +4.29%
 - 次の候補: `LIMIT_7PCT` (selected_by_robust_growth_score) / robust_score +0.0846 / risk 0.35% / cost 0.15% / daily stop 1.5% / DD stop 8.0%
 - 最新: NIUBI/USDT:USDT `LIMIT_2PCT_LONG` SL_HIT account -0.35% 残高後 $465.05
@@ -70,30 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-29T20:56:03.635974+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.32% price=60236.4
-- Funnel: target 1096 → liquid 112 → pre 50 → checked 50 → surge 0 → strict 0
+- 更新: 2026-11-29T21:01:08.301330+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.31% price=60029.9
+- Funnel: target 1096 → liquid 111 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| FIGHT/USDT:USDT | +148.33% | $3,043,242.26 |
-| EVAA/USDT:USDT | +30.17% | $141,647,592.81 |
-| PONS/USDT:USDT | +10.07% | $1,573,556.11 |
-| NIUBI/USDT:USDT | +8.60% | $1,696,784.97 |
-| AKE/USDT:USDT | +7.13% | $4,846,197.20 |
+| FIGHT/USDT:USDT | +137.29% | $3,072,072.88 |
+| EVAA/USDT:USDT | +31.46% | $141,283,862.90 |
+| PONS/USDT:USDT | +8.04% | $1,581,743.75 |
+| NIUBI/USDT:USDT | +6.96% | $1,692,227.00 |
+| AKE/USDT:USDT | +6.13% | $4,758,796.80 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| PONS/USDT:USDT | below_1h_threshold | +2.85% | +3.17% |
-| SNXX/USDT:USDT | below_1h_threshold | +2.67% | +2.99% |
-| NIUBI/USDT:USDT | below_1h_threshold | +2.32% | +2.64% |
-| FIGHT/USDT:USDT | below_1h_threshold | +2.14% | +2.47% |
-| ELSA/USDT:USDT | below_1h_threshold | +1.84% | +2.16% |
+| NIUBI/USDT:USDT | below_1h_threshold | +0.00% | +0.31% |
+| SPCXSTOCK/USDT:USDT | below_1h_threshold | -0.02% | +0.28% |
+| SKHYNIXSTOCK/USDT:USDT | below_1h_threshold | -0.04% | +0.27% |
+| BLUR/USDT:USDT | below_1h_threshold | -0.08% | +0.23% |
+| SKHYSTOCK/USDT:USDT | below_1h_threshold | -0.08% | +0.23% |
 
 ## 7. 次に見るべき不足
 
