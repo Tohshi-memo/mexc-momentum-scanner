@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-29T01:01:17.689244+00:00
+- generated_at: 2026-11-29T01:06:18.174916+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **19863**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-29T01:01:06.171777+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.00% price=59216.7
+- 更新: 2026-11-29T01:06:04.598504+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.02% price=59203.0
 - Funnel: target 1101 → liquid 103 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| EVAA/USDT:USDT | +27.21% | $59,320,255.64 |
-| CFG/USDT:USDT | +9.44% | $2,694,150.98 |
-| LISTA/USDT:USDT | +7.50% | $3,849,517.01 |
-| VELVET/USDT:USDT | +6.24% | $3,044,083.93 |
-| PONS/USDT:USDT | +4.62% | $1,203,982.86 |
+| EVAA/USDT:USDT | +28.17% | $59,517,180.56 |
+| CFG/USDT:USDT | +10.63% | $2,699,095.49 |
+| LISTA/USDT:USDT | +7.69% | $3,854,167.91 |
+| VELVET/USDT:USDT | +6.86% | $3,048,097.91 |
+| PONS/USDT:USDT | +4.82% | $1,205,098.11 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| KORU/USDT:USDT | below_1h_threshold | +0.45% | +0.44% |
-| SOXL/USDT:USDT | below_1h_threshold | +0.33% | +0.33% |
-| BLUR/USDT:USDT | below_1h_threshold | +0.32% | +0.32% |
-| PORTAL/USDT:USDT | below_1h_threshold | +0.26% | +0.26% |
-| SKHYSTOCK/USDT:USDT | below_1h_threshold | +0.18% | +0.18% |
+| CFG/USDT:USDT | below_1h_threshold | +1.23% | +1.25% |
+| ONDO/USDT:USDT | below_1h_threshold | +0.66% | +0.68% |
+| TIA/USDT:USDT | below_1h_threshold | +0.58% | +0.60% |
+| STX/USDT:USDT | below_1h_threshold | +0.45% | +0.47% |
+| KORU/USDT:USDT | below_1h_threshold | +0.45% | +0.47% |
 
 ## 7. 次に見るべき不足
 
