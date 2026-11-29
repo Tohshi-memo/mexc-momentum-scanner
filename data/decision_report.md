@@ -1,13 +1,13 @@
 # Decision Report
 
-- generated_at: 2026-11-29T20:21:18.414257+00:00
+- generated_at: 2026-11-29T20:26:23.580383+00:00
 - source: `data/experiments.json` + archive=True
-- closed shadow trades: **19925**
+- closed shadow trades: **19926**
 
 ## 1. 今日の判断
 
 - 結論: **MARKET SHORTは実行候補。直近EV +0.80% / filled 20/20。**
-- 全期間 MARKET基準: n=19925, expectancy=+0.02%
+- 全期間 MARKET基準: n=19926, expectancy=+0.02%
 - 直近20件 MARKET基準: n=20, expectancy=+0.80%
 - live採用条件: `MARKET`のみ / EV >= +0.20% / filled >= 10
 
@@ -21,10 +21,10 @@
 
 | strategy | filled/total | fill率 | avg PnL | 実質EV |
 |---|---:|---:|---:|---:|
-| LIMIT_1PCT | 19/20 | 95.0% | +3.06% | **+2.90%** |
-| LIMIT_7PCT | 7/20 | 35.0% | +4.06% | **+1.42%** |
-| LIMIT_ATR | 11/20 | 55.0% | +2.51% | **+1.38%** |
-| LIMIT_8PCT | 4/20 | 20.0% | +5.85% | **+1.17%** |
+| LIMIT_1PCT | 19/20 | 95.0% | +3.11% | **+2.95%** |
+| LIMIT_ATR | 10/20 | 50.0% | +3.16% | **+1.58%** |
+| LIMIT_7PCT | 6/20 | 30.0% | +3.40% | **+1.02%** |
+| LIMIT_4PCT | 12/20 | 60.0% | +1.67% | **+1.00%** |
 | LIMIT_9PCT | 3/20 | 15.0% | +5.72% | **+0.86%** |
 
 ### シャドウ上位 LONG
@@ -47,15 +47,15 @@
 ## 3. Safe Adaptive DryRun ($100)
 
 - 残高: **$2,035.65** / 初期 $100.00 (+1935.65%)
-- 確定: 7751件 (Win 2235 / Loss 2507 / Flat 3009) / skip 8735件
+- 確定: 7752件 (Win 2235 / Loss 2507 / Flat 3010) / skip 8735件
 - 成長率目線: 平均log +0.000389 / 幾何平均 +0.039% per trade / maxDD +9.04%
-- 次の候補: `LIMIT_7PCT` (selected_by_recent_avg_log_return) / risk 0.50% / daily stop 2.0% / DD stop 10.0%
-- 最新: NIUBI/USDT:USDT `LIMIT_7PCT_LONG` EXPIRED account -0.13% 残高後 $2,035.65
+- 次の候補: `LIMIT_4PCT_LONG` (selected_by_recent_avg_log_return) / risk 0.50% / daily stop 2.0% / DD stop 10.0%
+- 最新: EVAA/USDT:USDT `LIMIT_7PCT_LONG` EXPIRED account +0.00% 残高後 $2,035.65
 
 ## 4. Robust Adaptive DryRun ($100)
 
 - 残高: **$465.05** / 初期 $100.00 (+365.05%)
-- 確定: 5340件 (Win 1424 / Loss 1159 / Flat 2757) / skip 7996件
+- 確定: 5340件 (Win 1424 / Loss 1159 / Flat 2757) / skip 7997件
 - 成長率目線: 平均log +0.000288 / 幾何平均 +0.029% per trade / maxDD +4.29%
 - 次の候補: `LIMIT_7PCT` (selected_by_robust_growth_score) / robust_score +0.0769 / risk 0.35% / cost 0.15% / daily stop 1.5% / DD stop 8.0%
 - 最新: NIUBI/USDT:USDT `LIMIT_2PCT_LONG` SL_HIT account -0.35% 残高後 $465.05
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-29T20:21:07.167438+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.38% price=60200.1
+- 更新: 2026-11-29T20:26:09.929111+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.23% price=60291.6
 - Funnel: target 1096 → liquid 112 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| FIGHT/USDT:USDT | +143.32% | $2,780,766.62 |
-| EVAA/USDT:USDT | +33.46% | $132,300,380.08 |
-| AKE/USDT:USDT | +9.25% | $4,706,856.65 |
-| PONS/USDT:USDT | +7.30% | $1,511,618.74 |
-| SNXX/USDT:USDT | +4.82% | $2,814,135.80 |
+| FIGHT/USDT:USDT | +143.89% | $2,806,453.14 |
+| EVAA/USDT:USDT | +33.58% | $133,411,386.98 |
+| PONS/USDT:USDT | +8.68% | $1,514,669.25 |
+| AKE/USDT:USDT | +8.58% | $4,711,298.37 |
+| SNXX/USDT:USDT | +5.11% | $2,919,376.15 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| SNXX/USDT:USDT | below_1h_threshold | +2.67% | +3.05% |
-| SOXL/USDT:USDT | below_1h_threshold | +1.61% | +1.99% |
-| SNDKSTOCK/USDT:USDT | below_1h_threshold | +1.27% | +1.66% |
-| MUU/USDT:USDT | below_1h_threshold | +1.22% | +1.60% |
-| KORU/USDT:USDT | below_1h_threshold | +1.14% | +1.52% |
+| SNXX/USDT:USDT | below_1h_threshold | +2.67% | +2.90% |
+| PONS/USDT:USDT | below_1h_threshold | +1.73% | +1.96% |
+| SOXL/USDT:USDT | below_1h_threshold | +1.61% | +1.84% |
+| SNDKSTOCK/USDT:USDT | below_1h_threshold | +1.27% | +1.51% |
+| MUU/USDT:USDT | below_1h_threshold | +1.22% | +1.45% |
 
 ## 7. 次に見るべき不足
 
