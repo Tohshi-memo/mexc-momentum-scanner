@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-29T04:26:18.009656+00:00
+- generated_at: 2026-11-29T04:31:26.341368+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **19868**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-29T04:26:08.866991+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.01% price=59271.2
-- Funnel: target 1101 → liquid 102 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 66.2 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-11-29T04:31:12.253705+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.05% price=59292.0
+- Funnel: target 1101 → liquid 102 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| NIGHT/USDT:USDT | +8.98% | $3,154,752.34 |
-| ARIA/USDT:USDT | +7.88% | $1,001,946.95 |
-| TAG/USDT:USDT | +7.76% | $3,459,903.98 |
-| VELVET/USDT:USDT | +7.71% | $2,853,073.53 |
-| CFG/USDT:USDT | +5.84% | $3,070,159.40 |
+| NIGHT/USDT:USDT | +9.73% | $3,162,455.55 |
+| VELVET/USDT:USDT | +8.43% | $2,866,022.05 |
+| ARIA/USDT:USDT | +7.75% | $1,015,240.15 |
+| CFG/USDT:USDT | +6.32% | $3,070,885.11 |
+| IDOL/USDT:USDT | +4.68% | $1,916,892.32 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| IDOL/USDT:USDT | below_1h_threshold | +2.19% | +2.18% |
-| LISTA/USDT:USDT | below_1h_threshold | +1.94% | +1.93% |
-| SNXX/USDT:USDT | below_1h_threshold | +1.55% | +1.54% |
-| ARIA/USDT:USDT | below_1h_threshold | +0.93% | +0.92% |
-| KORU/USDT:USDT | below_1h_threshold | +0.92% | +0.91% |
+| IDOL/USDT:USDT | below_1h_threshold | +1.61% | +1.56% |
+| SNXX/USDT:USDT | below_1h_threshold | +1.55% | +1.50% |
+| NIGHT/USDT:USDT | below_1h_threshold | +1.40% | +1.36% |
+| LISTA/USDT:USDT | below_1h_threshold | +1.38% | +1.33% |
+| VELVET/USDT:USDT | below_1h_threshold | +0.97% | +0.92% |
 
 ## 7. 次に見るべき不足
 
