@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-29T13:16:08.520866+00:00
+- generated_at: 2026-11-29T13:21:23.566366+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **19878**
 
@@ -63,37 +63,38 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8039件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8040件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `LIMIT_2PCT_LONG` (selected_by_causal_log_growth) / causal_score +0.000350 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-29T13:15:59.520413+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.12% price=58863.6
-- Funnel: target 1096 → liquid 109 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-11-29T13:21:09.581097+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.08% price=58985.2
+- Funnel: target 1096 → liquid 109 → pre 50 → checked 50 → surge 1 → strict 1
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| NIUBI/USDT:USDT | +45.90% | $1,048,888.50 |
-| TAG/USDT:USDT | +37.01% | $2,317,426.55 |
-| EVAA/USDT:USDT | +35.63% | $78,626,768.84 |
-| ICNT/USDT:USDT | +21.98% | $1,622,575.13 |
-| ELSA/USDT:USDT | +9.33% | $1,538,976.30 |
+| NIUBI/USDT:USDT | +42.91% | $1,055,628.79 |
+| EVAA/USDT:USDT | +41.52% | $79,573,006.46 |
+| TAG/USDT:USDT | +38.93% | $2,371,238.97 |
+| ICNT/USDT:USDT | +21.25% | $1,637,376.30 |
+| INIT/USDT:USDT | +10.08% | $1,251,596.60 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| EVAA/USDT:USDT | below_1h_threshold | +3.52% | +3.64% |
-| NIUBI/USDT:USDT | below_1h_threshold | +2.81% | +2.94% |
-| MUU/USDT:USDT | below_1h_threshold | +1.36% | +1.48% |
-| SNXX/USDT:USDT | below_1h_threshold | +1.26% | +1.38% |
-| SOXL/USDT:USDT | below_1h_threshold | +1.24% | +1.36% |
+| INIT/USDT:USDT | below_1h_threshold | +2.43% | +2.35% |
+| TAG/USDT:USDT | below_1h_threshold | +1.65% | +1.57% |
+| MUU/USDT:USDT | below_1h_threshold | +1.36% | +1.28% |
+| SNXX/USDT:USDT | below_1h_threshold | +1.26% | +1.18% |
+| SOXL/USDT:USDT | below_1h_threshold | +1.24% | +1.15% |
 
 ## 7. 次に見るべき不足
 
