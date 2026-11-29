@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-29T12:46:23.701771+00:00
+- generated_at: 2026-11-29T12:51:13.454321+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **19878**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-29T12:46:09.240816+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.45% price=58805.0
+- 更新: 2026-11-29T12:51:02.086012+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.38% price=58845.1
 - Funnel: target 1096 → liquid 109 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| NIUBI/USDT:USDT | +47.30% | $1,008,274.29 |
-| EVAA/USDT:USDT | +30.63% | $77,676,408.71 |
-| TAG/USDT:USDT | +30.27% | $2,173,550.01 |
-| ICNT/USDT:USDT | +20.90% | $1,574,973.23 |
-| ELSA/USDT:USDT | +13.21% | $1,516,710.25 |
+| NIUBI/USDT:USDT | +45.10% | $1,015,615.41 |
+| EVAA/USDT:USDT | +29.65% | $78,097,606.68 |
+| TAG/USDT:USDT | +29.37% | $2,218,466.10 |
+| ICNT/USDT:USDT | +21.13% | $1,581,188.67 |
+| ELSA/USDT:USDT | +14.38% | $1,546,018.71 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| NIUBI/USDT:USDT | below_1h_threshold | +4.38% | +4.83% |
-| EVAA/USDT:USDT | below_1h_threshold | +3.85% | +4.30% |
-| SNXX/USDT:USDT | below_1h_threshold | +3.12% | +3.57% |
-| KORU/USDT:USDT | below_1h_threshold | +3.12% | +3.57% |
-| ELSA/USDT:USDT | below_1h_threshold | +2.64% | +3.09% |
+| ELSA/USDT:USDT | below_1h_threshold | +3.17% | +3.55% |
+| SNXX/USDT:USDT | below_1h_threshold | +3.12% | +3.51% |
+| KORU/USDT:USDT | below_1h_threshold | +3.12% | +3.50% |
+| NIUBI/USDT:USDT | below_1h_threshold | +2.68% | +3.07% |
+| EVAA/USDT:USDT | below_1h_threshold | +2.53% | +2.91% |
 
 ## 7. 次に見るべき不足
 
