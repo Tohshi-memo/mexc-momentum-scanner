@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-29T05:06:24.118611+00:00
+- generated_at: 2026-11-29T05:11:24.728727+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **19869**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-29T05:06:14.130369+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.10% price=59359.9
+- 更新: 2026-11-29T05:11:11.604777+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.12% price=59373.0
 - Funnel: target 1101 → liquid 101 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| NIGHT/USDT:USDT | +9.31% | $3,279,109.07 |
-| VELVET/USDT:USDT | +8.66% | $2,752,660.55 |
-| PORTAL/USDT:USDT | +8.43% | $2,360,663.53 |
-| CFG/USDT:USDT | +7.49% | $2,635,840.93 |
-| ARIA/USDT:USDT | +7.04% | $1,039,756.63 |
+| VELVET/USDT:USDT | +10.87% | $2,766,190.03 |
+| PORTAL/USDT:USDT | +9.31% | $2,373,912.59 |
+| NIGHT/USDT:USDT | +8.88% | $3,300,671.78 |
+| ARIA/USDT:USDT | +7.52% | $1,045,892.67 |
+| CFG/USDT:USDT | +7.12% | $2,640,049.12 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| PORTAL/USDT:USDT | below_1h_threshold | +2.83% | +2.73% |
-| CFG/USDT:USDT | below_1h_threshold | +0.61% | +0.51% |
-| PUMPFUN/USDT:USDT | below_1h_threshold | +0.43% | +0.33% |
-| TRUMPOFFICIAL/USDT:USDT | below_1h_threshold | +0.40% | +0.30% |
-| ZEC/USDT:USDT | below_1h_threshold | +0.37% | +0.27% |
+| WLFI/USDT:USDT | below_1h_threshold | +3.71% | +3.59% |
+| PORTAL/USDT:USDT | below_1h_threshold | +3.28% | +3.15% |
+| VELVET/USDT:USDT | below_1h_threshold | +1.91% | +1.79% |
+| TRUMPOFFICIAL/USDT:USDT | below_1h_threshold | +0.93% | +0.81% |
+| PUMPFUN/USDT:USDT | below_1h_threshold | +0.55% | +0.43% |
 
 ## 7. 次に見るべき不足
 
