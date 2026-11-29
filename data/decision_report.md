@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-29T08:41:15.437530+00:00
+- generated_at: 2026-11-29T08:46:31.717520+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **19870**
 
@@ -63,37 +63,38 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8031件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8032件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `MARKET` (selected_by_causal_log_growth) / causal_score +0.000167 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-29T08:41:04.187810+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -1.02% price=58741.9
-- Funnel: target 1096 → liquid 105 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-11-29T08:46:14.993145+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -1.00% price=58755.5
+- Funnel: target 1096 → liquid 105 → pre 50 → checked 50 → surge 1 → strict 1
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ICNT/USDT:USDT | +18.21% | $1,249,910.10 |
-| NIGHT/USDT:USDT | +8.83% | $4,077,491.82 |
-| TAG/USDT:USDT | +8.54% | $3,781,916.44 |
-| ELSA/USDT:USDT | +8.52% | $1,072,494.83 |
-| ARIA/USDT:USDT | +7.00% | $1,605,195.15 |
+| ICNT/USDT:USDT | +18.17% | $1,259,135.42 |
+| NIGHT/USDT:USDT | +9.67% | $4,104,051.38 |
+| ELSA/USDT:USDT | +9.59% | $1,075,106.22 |
+| TAG/USDT:USDT | +9.21% | $3,784,929.97 |
+| ARIA/USDT:USDT | +6.22% | $1,613,072.67 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| ARIA/USDT:USDT | below_1h_threshold | +3.33% | +4.36% |
-| PONS/USDT:USDT | below_1h_threshold | +1.68% | +2.70% |
-| ELSA/USDT:USDT | below_1h_threshold | +0.38% | +1.40% |
-| LNGSTOCK/USDT:USDT | below_1h_threshold | +0.04% | +1.06% |
-| ICNT/USDT:USDT | below_1h_threshold | +0.00% | +1.02% |
+| ARIA/USDT:USDT | below_1h_threshold | +2.58% | +3.58% |
+| PONS/USDT:USDT | below_1h_threshold | +1.68% | +2.68% |
+| ELSA/USDT:USDT | below_1h_threshold | +1.39% | +2.39% |
+| TAG/USDT:USDT | below_1h_threshold | +0.52% | +1.51% |
+| LNGSTOCK/USDT:USDT | below_1h_threshold | +0.04% | +1.04% |
 
 ## 7. 次に見るべき不足
 
