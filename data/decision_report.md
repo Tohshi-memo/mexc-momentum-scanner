@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-29T15:56:42.344971+00:00
+- generated_at: 2026-11-29T16:01:12.005989+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **19899**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-29T15:56:22.291394+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.19% price=60022.0
-- Funnel: target 1096 → liquid 111 → pre 50 → checked 50 → surge 2 → strict 1
-- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 71.9 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-11-29T16:01:03.479868+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.02% price=59967.9
+- Funnel: target 1096 → liquid 110 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| EVAA/USDT:USDT | +134.69% | $115,082,826.30 |
-| NIUBI/USDT:USDT | +47.70% | $1,181,052.95 |
-| ICNT/USDT:USDT | +28.59% | $1,949,389.40 |
-| TAG/USDT:USDT | +28.12% | $3,084,407.27 |
-| KORU/USDT:USDT | +11.28% | $2,040,357.78 |
+| EVAA/USDT:USDT | +1.96% | $114,900,304.48 |
+| INIT/USDT:USDT | +1.08% | $1,330,930.22 |
+| ICNT/USDT:USDT | +0.50% | $1,857,874.94 |
+| SNXX/USDT:USDT | +0.43% | $2,585,924.69 |
+| KORU/USDT:USDT | +0.39% | $1,939,478.82 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| ARIA/USDT:USDT | below_1h_threshold | +3.98% | +3.78% |
-| PONS/USDT:USDT | below_1h_threshold | +3.02% | +2.83% |
-| ELSA/USDT:USDT | below_1h_threshold | +3.02% | +2.82% |
-| LIT/USDT:USDT | below_1h_threshold | +1.98% | +1.79% |
-| BTW/USDT:USDT | below_1h_threshold | +1.62% | +1.43% |
+| EVAA/USDT:USDT | below_1h_threshold | +1.39% | +1.37% |
+| INIT/USDT:USDT | below_1h_threshold | +1.09% | +1.07% |
+| ICNT/USDT:USDT | below_1h_threshold | +0.50% | +0.49% |
+| ELSA/USDT:USDT | below_1h_threshold | +0.39% | +0.38% |
+| MMT/USDT:USDT | below_1h_threshold | +0.36% | +0.34% |
 
 ## 7. 次に見るべき不足
 
