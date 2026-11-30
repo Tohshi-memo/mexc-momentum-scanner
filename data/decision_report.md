@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-30T08:16:20.629082+00:00
+- generated_at: 2026-11-30T08:21:29.239148+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20008**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-30T08:16:06.387268+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.04% price=59640.9
+- 更新: 2026-11-30T08:21:15.021458+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.23% price=59532.1
 - Funnel: target 1096 → liquid 126 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| FIGHT/USDT:USDT | +192.63% | $8,765,211.61 |
-| EVAA/USDT:USDT | +101.46% | $192,397,463.26 |
-| EUL/USDT:USDT | +57.56% | $1,253,587.96 |
-| NIUBI/USDT:USDT | +38.11% | $1,694,539.75 |
-| BTW/USDT:USDT | +16.77% | $11,037,862.90 |
+| FIGHT/USDT:USDT | +183.60% | $8,804,485.12 |
+| EVAA/USDT:USDT | +80.33% | $193,598,244.88 |
+| EUL/USDT:USDT | +60.63% | $1,265,588.23 |
+| NIUBI/USDT:USDT | +31.01% | $1,695,831.89 |
+| BTW/USDT:USDT | +18.01% | $11,065,815.23 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| NIUBI/USDT:USDT | below_1h_threshold | +2.54% | +2.58% |
-| ELSA/USDT:USDT | below_1h_threshold | +2.18% | +2.22% |
-| PUMPFUN/USDT:USDT | below_1h_threshold | +0.30% | +0.35% |
-| CRV/USDT:USDT | below_1h_threshold | +0.29% | +0.34% |
-| LISTA/USDT:USDT | below_1h_threshold | +0.27% | +0.32% |
+| ELSA/USDT:USDT | below_1h_threshold | +1.66% | +1.88% |
+| IDOL/USDT:USDT | below_1h_threshold | +0.37% | +0.59% |
+| SKHYSTOCK/USDT:USDT | below_1h_threshold | +0.21% | +0.44% |
+| BTW/USDT:USDT | below_1h_threshold | +0.20% | +0.42% |
+| KORU/USDT:USDT | below_1h_threshold | +0.14% | +0.37% |
 
 ## 7. 次に見るべき不足
 
