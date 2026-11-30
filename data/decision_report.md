@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-30T06:21:28.170131+00:00
+- generated_at: 2026-11-30T06:26:26.508824+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **19998**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-30T06:21:13.124361+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.09% price=60026.2
-- Funnel: target 1096 → liquid 126 → pre 50 → checked 50 → surge 2 → strict 0
-- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 70.3 >= 65=1, 4h RSI 88.8 >= 65=1
+- 更新: 2026-11-30T06:26:14.851981+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.01% price=60074.6
+- Funnel: target 1096 → liquid 126 → pre 50 → checked 50 → surge 1 → strict 0
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 89.0 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| FIGHT/USDT:USDT | +169.30% | $7,370,239.39 |
-| EVAA/USDT:USDT | +161.02% | $181,521,978.23 |
-| NIUBI/USDT:USDT | +42.07% | $1,836,422.68 |
-| BTW/USDT:USDT | +18.37% | $11,152,669.04 |
-| IDOL/USDT:USDT | +15.08% | $1,129,307.32 |
+| FIGHT/USDT:USDT | +164.75% | $7,412,535.31 |
+| EVAA/USDT:USDT | +163.54% | $181,952,898.34 |
+| NIUBI/USDT:USDT | +45.08% | $1,837,591.06 |
+| BTW/USDT:USDT | +18.71% | $11,170,781.75 |
+| IDOL/USDT:USDT | +15.30% | $1,130,464.64 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| SOXL/USDT:USDT | below_1h_threshold | +1.80% | +1.89% |
-| KORU/USDT:USDT | below_1h_threshold | +1.27% | +1.36% |
-| SNXX/USDT:USDT | below_1h_threshold | +0.98% | +1.07% |
-| PONS/USDT:USDT | below_1h_threshold | +0.94% | +1.03% |
-| TQQQ/USDT:USDT | below_1h_threshold | +0.82% | +0.91% |
+| FIGHT/USDT:USDT | below_1h_threshold | +4.66% | +4.67% |
+| SOXL/USDT:USDT | below_1h_threshold | +1.80% | +1.81% |
+| PONS/USDT:USDT | below_1h_threshold | +1.36% | +1.37% |
+| KORU/USDT:USDT | below_1h_threshold | +1.27% | +1.28% |
+| SNXX/USDT:USDT | below_1h_threshold | +0.98% | +0.99% |
 
 ## 7. 次に見るべき不足
 
