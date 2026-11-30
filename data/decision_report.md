@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-30T23:46:21.987208+00:00
+- generated_at: 2026-11-30T23:51:26.076281+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20099**
 
@@ -63,37 +63,39 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8258件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8259件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `LIMIT_2PCT_LONG` (selected_by_causal_log_growth) / causal_score +0.000503 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-30T23:46:07.983853+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.55% price=59634.0
-- Funnel: target 1096 → liquid 136 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-11-30T23:51:11.630128+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.67% price=59701.4
+- Funnel: target 1096 → liquid 137 → pre 50 → checked 50 → surge 1 → strict 0
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 88.1 >= 65=1
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +35.32% | $6,820,225.93 |
-| BTW/USDT:USDT | +15.29% | $10,060,182.48 |
-| LAB/USDT:USDT | +11.01% | $1,012,032.15 |
-| ZEC/USDT:USDT | +9.88% | $1,295,978,111.63 |
-| O/USDT:USDT | +9.70% | $1,338,390.86 |
+| RIVER/USDT:USDT | +45.23% | $6,931,892.80 |
+| BTW/USDT:USDT | +15.18% | $10,075,156.81 |
+| LAB/USDT:USDT | +12.47% | $1,013,429.61 |
+| ZEC/USDT:USDT | +10.12% | $1,300,052,568.83 |
+| O/USDT:USDT | +9.48% | $1,338,810.24 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| VVV/USDT:USDT | below_1h_threshold | +3.57% | +3.02% |
-| EVAA/USDT:USDT | below_1h_threshold | +3.29% | +2.74% |
-| FARTCOIN/USDT:USDT | below_1h_threshold | +3.24% | +2.69% |
-| PUMPFUN/USDT:USDT | below_1h_threshold | +2.59% | +2.04% |
-| ZEC/USDT:USDT | below_1h_threshold | +2.36% | +1.80% |
+| VVV/USDT:USDT | below_1h_threshold | +3.72% | +3.05% |
+| EVAA/USDT:USDT | below_1h_threshold | +3.57% | +2.91% |
+| FARTCOIN/USDT:USDT | below_1h_threshold | +3.19% | +2.52% |
+| PUMPFUN/USDT:USDT | below_1h_threshold | +2.70% | +2.03% |
+| USELESS/USDT:USDT | below_1h_threshold | +2.57% | +1.90% |
 
 ## 7. 次に見るべき不足
 
