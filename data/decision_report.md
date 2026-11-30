@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-30T12:51:39.944414+00:00
+- generated_at: 2026-11-30T12:56:31.047870+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20041**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-30T12:51:22.381756+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.14% price=59439.6
-- Funnel: target 1096 → liquid 121 → pre 50 → checked 50 → surge 3 → strict 1
+- 更新: 2026-11-30T12:56:16.629364+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.60% price=59712.7
+- Funnel: target 1096 → liquid 122 → pre 50 → checked 50 → surge 3 → strict 1
 - Surge前reject: below_1h_threshold=47, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 88.2 >= 65=1, 4h RSI 82.3 >= 65=1
+- Strict後reject: 4h RSI 88.3 >= 65=1, 4h RSI 82.2 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| FIGHT/USDT:USDT | +343.42% | $12,836,251.05 |
-| EVAA/USDT:USDT | +132.95% | $224,351,373.81 |
-| EUL/USDT:USDT | +67.32% | $3,974,530.96 |
-| NIUBI/USDT:USDT | +25.40% | $1,532,918.51 |
-| PONS/USDT:USDT | +13.49% | $2,225,739.34 |
+| FIGHT/USDT:USDT | +339.58% | $12,913,687.06 |
+| EVAA/USDT:USDT | +135.44% | $224,888,861.61 |
+| EUL/USDT:USDT | +69.00% | $4,012,919.64 |
+| NIUBI/USDT:USDT | +25.27% | $1,533,653.76 |
+| RE/USDT:USDT | +16.47% | $1,120,561.15 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| BTW/USDT:USDT | below_1h_threshold | +3.13% | +3.00% |
-| PONS/USDT:USDT | below_1h_threshold | +2.07% | +1.94% |
-| USELESS/USDT:USDT | below_1h_threshold | +1.16% | +1.02% |
-| LIT/USDT:USDT | below_1h_threshold | +0.98% | +0.84% |
-| NEAR/USDT:USDT | below_1h_threshold | +0.81% | +0.67% |
+| PONS/USDT:USDT | below_1h_threshold | +3.07% | +2.47% |
+| BTW/USDT:USDT | below_1h_threshold | +2.49% | +1.90% |
+| USELESS/USDT:USDT | below_1h_threshold | +1.79% | +1.19% |
+| NEAR/USDT:USDT | below_1h_threshold | +1.21% | +0.62% |
+| WIF/USDT:USDT | below_1h_threshold | +1.09% | +0.50% |
 
 ## 7. 次に見るべき不足
 
