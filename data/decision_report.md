@@ -1,13 +1,13 @@
 # Decision Report
 
-- generated_at: 2026-11-30T09:16:26.374277+00:00
+- generated_at: 2026-11-30T09:21:29.538093+00:00
 - source: `data/experiments.json` + archive=True
-- closed shadow trades: **20012**
+- closed shadow trades: **20013**
 
 ## 1. 今日の判断
 
 - 結論: **MARKET SHORTは実行候補。直近EV +0.22% / filled 20/20。**
-- 全期間 MARKET基準: n=20012, expectancy=+0.02%
+- 全期間 MARKET基準: n=20013, expectancy=+0.02%
 - 直近20件 MARKET基準: n=20, expectancy=+0.22%
 - live採用条件: `MARKET`のみ / EV >= +0.20% / filled >= 10
 
@@ -32,10 +32,10 @@
 | strategy | filled/total | fill率 | avg PnL | 実質EV |
 |---|---:|---:|---:|---:|
 | LIMIT_2PCT_LONG | 19/20 | 95.0% | +1.88% | **+1.79%** |
+| LIMIT_8PCT_LONG | 8/20 | 40.0% | +3.50% | **+1.40%** |
 | LIMIT_3PCT_LONG | 17/20 | 85.0% | +1.55% | **+1.32%** |
 | LIMIT_4PCT_LONG | 15/20 | 75.0% | +1.60% | **+1.20%** |
-| LIMIT_10PCT_LONG | 5/20 | 25.0% | +3.29% | **+0.82%** |
-| LIMIT_9PCT_LONG | 7/20 | 35.0% | +2.34% | **+0.82%** |
+| LIMIT_9PCT_LONG | 7/20 | 35.0% | +3.33% | **+1.16%** |
 
 ## 2. $100 Live Portfolio
 
@@ -46,18 +46,18 @@
 
 ## 3. Safe Adaptive DryRun ($100)
 
-- 残高: **$2,206.32** / 初期 $100.00 (+2106.32%)
-- 確定: 7838件 (Win 2264 / Loss 2537 / Flat 3037) / skip 8735件
-- 成長率目線: 平均log +0.000395 / 幾何平均 +0.039% per trade / maxDD +9.04%
+- 残高: **$2,195.28** / 初期 $100.00 (+2095.28%)
+- 確定: 7839件 (Win 2264 / Loss 2538 / Flat 3037) / skip 8735件
+- 成長率目線: 平均log +0.000394 / 幾何平均 +0.039% per trade / maxDD +9.04%
 - 次の候補: `LIMIT_2PCT_LONG` (selected_by_recent_avg_log_return) / risk 0.50% / daily stop 2.0% / DD stop 10.0%
-- 最新: EVAA/USDT:USDT `LIMIT_2PCT_LONG` EXPIRED account +0.00% 残高後 $2,206.32
+- 最新: EVAA/USDT:USDT `LIMIT_2PCT_LONG` SL_HIT account -0.50% 残高後 $2,195.28
 
 ## 4. Robust Adaptive DryRun ($100)
 
 - 残高: **$463.43** / 初期 $100.00 (+363.43%)
-- 確定: 5341件 (Win 1424 / Loss 1160 / Flat 2757) / skip 8082件
+- 確定: 5341件 (Win 1424 / Loss 1160 / Flat 2757) / skip 8083件
 - 成長率目線: 平均log +0.000287 / 幾何平均 +0.029% per trade / maxDD +4.29%
-- 次の候補: `LIMIT_2PCT_LONG` (selected_by_robust_growth_score) / robust_score +0.1601 / risk 0.35% / cost 0.15% / daily stop 1.5% / DD stop 8.0%
+- 次の候補: `LIMIT_2PCT_LONG` (selected_by_robust_growth_score) / robust_score +0.1541 / risk 0.35% / cost 0.15% / daily stop 1.5% / DD stop 8.0%
 - 最新: FIGHT/USDT:USDT `LIMIT_2PCT_LONG` SL_HIT account -0.35% 残高後 $463.43
 
 ## 5. Causal Adaptive DryRun ($100)
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-30T09:16:11.642182+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.40% price=59290.8
-- Funnel: target 1096 → liquid 124 → pre 50 → checked 50 → surge 3 → strict 0
-- Surge前reject: below_1h_threshold=47, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 83.4 >= 65=1, 4h RSI 71.7 >= 65=1, 4h RSI 65.0 >= 65=1
+- 更新: 2026-11-30T09:21:18.886775+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.22% price=59395.6
+- Funnel: target 1096 → liquid 125 → pre 50 → checked 50 → surge 1 → strict 0
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 83.1 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| FIGHT/USDT:USDT | +228.43% | $9,512,208.04 |
-| EVAA/USDT:USDT | +92.51% | $205,488,263.92 |
-| EUL/USDT:USDT | +67.84% | $1,732,372.78 |
-| NIUBI/USDT:USDT | +30.87% | $1,675,928.82 |
-| BTW/USDT:USDT | +18.70% | $10,890,666.90 |
+| FIGHT/USDT:USDT | +218.37% | $9,562,245.25 |
+| EVAA/USDT:USDT | +79.17% | $207,132,895.32 |
+| EUL/USDT:USDT | +72.52% | $1,742,346.42 |
+| NIUBI/USDT:USDT | +30.19% | $1,676,353.45 |
+| BTW/USDT:USDT | +20.12% | $10,964,648.52 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| PONS/USDT:USDT | below_1h_threshold | +1.26% | +1.66% |
-| VELVET/USDT:USDT | below_1h_threshold | +0.96% | +1.36% |
-| BTW/USDT:USDT | below_1h_threshold | +0.83% | +1.23% |
-| CFX/USDT:USDT | below_1h_threshold | +0.66% | +1.06% |
-| INIT/USDT:USDT | below_1h_threshold | +0.52% | +0.91% |
+| NIUBI/USDT:USDT | below_1h_threshold | +4.27% | +4.49% |
+| BTW/USDT:USDT | below_1h_threshold | +1.96% | +2.18% |
+| PONS/USDT:USDT | below_1h_threshold | +0.93% | +1.14% |
+| INIT/USDT:USDT | below_1h_threshold | +0.90% | +1.12% |
+| VELVET/USDT:USDT | below_1h_threshold | +0.83% | +1.05% |
 
 ## 7. 次に見るべき不足
 
