@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-30T12:21:29.427946+00:00
+- generated_at: 2026-11-30T12:26:27.865961+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20035**
 
@@ -63,39 +63,39 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8196件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8197件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `LIMIT_2PCT_LONG` (selected_by_causal_log_growth) / causal_score +0.000396 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-30T12:21:15.122261+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.16% price=59262.9
-- Funnel: target 1096 → liquid 117 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 87.6 >= 65=1
+- 更新: 2026-11-30T12:26:13.000232+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.07% price=59314.8
+- Funnel: target 1096 → liquid 118 → pre 50 → checked 50 → surge 2 → strict 0
+- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 87.7 >= 65=1, 4h RSI 66.8 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| FIGHT/USDT:USDT | +316.03% | $12,063,616.32 |
-| EVAA/USDT:USDT | +130.23% | $219,618,805.00 |
-| EUL/USDT:USDT | +76.24% | $3,763,010.64 |
-| NIUBI/USDT:USDT | +34.69% | $1,522,725.57 |
-| IDOL/USDT:USDT | +15.23% | $1,365,320.67 |
+| FIGHT/USDT:USDT | +322.14% | $12,175,272.15 |
+| EVAA/USDT:USDT | +130.98% | $220,065,320.73 |
+| EUL/USDT:USDT | +75.07% | $3,792,849.93 |
+| NIUBI/USDT:USDT | +36.88% | $1,523,429.27 |
+| IDOL/USDT:USDT | +16.13% | $1,374,193.82 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| BTW/USDT:USDT | below_1h_threshold | +4.77% | +4.93% |
-| EVAA/USDT:USDT | below_1h_threshold | +3.86% | +4.02% |
-| ELSA/USDT:USDT | below_1h_threshold | +1.98% | +2.14% |
-| ICP/USDT:USDT | below_1h_threshold | +0.62% | +0.78% |
-| WIF/USDT:USDT | below_1h_threshold | +0.51% | +0.67% |
+| EVAA/USDT:USDT | below_1h_threshold | +4.67% | +4.74% |
+| ELSA/USDT:USDT | below_1h_threshold | +2.31% | +2.39% |
+| PONS/USDT:USDT | below_1h_threshold | +1.33% | +1.40% |
+| ICNT/USDT:USDT | below_1h_threshold | +0.74% | +0.82% |
+| NIUBI/USDT:USDT | below_1h_threshold | +0.61% | +0.68% |
 
 ## 7. 次に見るべき不足
 
