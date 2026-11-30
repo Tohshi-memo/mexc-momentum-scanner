@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-30T11:36:25.990985+00:00
+- generated_at: 2026-11-30T11:41:14.974308+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20031**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-30T11:36:13.940247+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.06% price=59629.5
+- 更新: 2026-11-30T11:41:05.210372+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.09% price=59612.4
 - Funnel: target 1096 → liquid 122 → pre 50 → checked 50 → surge 2 → strict 0
 - Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 77.5 >= 65=1, 4h RSI 72.6 >= 65=1
+- Strict後reject: 4h RSI 77.8 >= 65=1, 4h RSI 72.8 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| FIGHT/USDT:USDT | +257.98% | $11,006,228.24 |
-| EVAA/USDT:USDT | +120.09% | $216,526,862.82 |
-| EUL/USDT:USDT | +107.03% | $3,193,603.15 |
-| NIUBI/USDT:USDT | +42.89% | $1,569,109.58 |
-| IDOL/USDT:USDT | +23.66% | $1,240,392.68 |
+| FIGHT/USDT:USDT | +262.89% | $11,039,597.24 |
+| EVAA/USDT:USDT | +121.04% | $216,808,380.95 |
+| EUL/USDT:USDT | +104.47% | $3,209,491.60 |
+| NIUBI/USDT:USDT | +41.66% | $1,569,608.25 |
+| IDOL/USDT:USDT | +23.99% | $1,251,719.90 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| ICNT/USDT:USDT | below_1h_threshold | +4.14% | +4.20% |
-| MUU/USDT:USDT | below_1h_threshold | +3.70% | +3.76% |
-| SOXL/USDT:USDT | below_1h_threshold | +3.04% | +3.10% |
-| ANTHROPIC/USDT:USDT | below_1h_threshold | +2.91% | +2.98% |
-| SNDKSTOCK/USDT:USDT | below_1h_threshold | +2.75% | +2.81% |
+| ICNT/USDT:USDT | below_1h_threshold | +3.95% | +4.04% |
+| MUU/USDT:USDT | below_1h_threshold | +3.70% | +3.79% |
+| SOXL/USDT:USDT | below_1h_threshold | +3.04% | +3.13% |
+| EVAA/USDT:USDT | below_1h_threshold | +2.95% | +3.04% |
+| ANTHROPIC/USDT:USDT | below_1h_threshold | +2.91% | +3.00% |
 
 ## 7. 次に見るべき不足
 
