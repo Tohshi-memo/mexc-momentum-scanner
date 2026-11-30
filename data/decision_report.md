@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-30T05:51:35.394647+00:00
+- generated_at: 2026-11-30T05:56:30.338361+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **19994**
 
@@ -63,39 +63,39 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8155件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8156件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `LIMIT_2PCT_LONG` (selected_by_causal_log_growth) / causal_score +0.000445 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-30T05:51:17.872223+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.28% price=60135.2
-- Funnel: target 1096 → liquid 125 → pre 50 → checked 50 → surge 3 → strict 1
-- Surge前reject: below_1h_threshold=47, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 72.9 >= 65=1, 4h RSI 88.6 >= 65=1
+- 更新: 2026-11-30T05:56:13.720234+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.33% price=60108.2
+- Funnel: target 1096 → liquid 126 → pre 50 → checked 50 → surge 4 → strict 2
+- Surge前reject: below_1h_threshold=46, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 73.0 >= 65=1, 4h RSI 88.5 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| FIGHT/USDT:USDT | +171.21% | $6,986,597.04 |
-| EVAA/USDT:USDT | +154.76% | $180,852,745.70 |
-| NIUBI/USDT:USDT | +46.99% | $1,884,792.53 |
-| BTW/USDT:USDT | +18.39% | $11,237,662.95 |
-| IDOL/USDT:USDT | +15.00% | $1,147,446.01 |
+| FIGHT/USDT:USDT | +162.15% | $7,067,684.06 |
+| EVAA/USDT:USDT | +154.43% | $181,138,148.40 |
+| NIUBI/USDT:USDT | +52.73% | $1,888,440.40 |
+| BTW/USDT:USDT | +18.93% | $11,264,312.92 |
+| IDOL/USDT:USDT | +14.87% | $1,150,354.58 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| PIEVERSE/USDT:USDT | below_1h_threshold | +4.23% | +4.51% |
-| ARIA/USDT:USDT | below_1h_threshold | +2.50% | +2.79% |
-| USELESS/USDT:USDT | below_1h_threshold | +1.44% | +1.72% |
-| BTW/USDT:USDT | below_1h_threshold | +1.27% | +1.56% |
-| PONS/USDT:USDT | below_1h_threshold | +0.93% | +1.22% |
+| BTW/USDT:USDT | below_1h_threshold | +1.61% | +1.93% |
+| ELSA/USDT:USDT | below_1h_threshold | +0.92% | +1.25% |
+| USELESS/USDT:USDT | below_1h_threshold | +0.91% | +1.24% |
+| WIF/USDT:USDT | below_1h_threshold | +0.73% | +1.06% |
+| SKHYNIXSTOCK/USDT:USDT | below_1h_threshold | +0.63% | +0.96% |
 
 ## 7. 次に見るべき不足
 
