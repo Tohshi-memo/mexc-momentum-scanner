@@ -4,7 +4,7 @@
   "initial_capital": 100.0,
   "balance": 117.6114169450822,
   "started_at": "2026-07-11T08:56:50.346675+00:00",
-  "updated_at": "2026-11-30T14:31:31.300968+00:00",
+  "updated_at": "2026-11-30T14:36:26.965901+00:00",
   "high_watermark": 128.08262302711162,
   "max_drawdown_pct": 8.205992703625467,
   "loss_streak": 0,
@@ -225175,91 +225175,6 @@
   ],
   "skipped": [
     {
-      "key": "KIMCHI/USDT:USDT|2026-11-24T04:16:11.522014+00:00",
-      "symbol": "KIMCHI/USDT:USDT",
-      "detected_at": "2026-11-24T04:16:11.522014+00:00",
-      "reason": "portfolio_drawdown_stop",
-      "decision": {
-        "strategy": "LIMIT_5PCT",
-        "direction": "short",
-        "reason": "selected_by_causal_log_growth",
-        "causal_score": 5.841332147681686e-05,
-        "robust_score": 5.841332147681686e-05,
-        "causal_history_count": 19550,
-        "fast": {
-          "strategy": "LIMIT_5PCT",
-          "direction": "short",
-          "total": 50,
-          "filled": 8,
-          "fill_rate": 0.16,
-          "avg_pnl_pct": 0.8023809523809553,
-          "effective_ev_pct": 0.12838095238095285,
-          "avg_log_return": 5.6156810553081796e-05,
-          "geometric_return_pct": 0.005615838737638157,
-          "avg_account_return_pct": 0.005616666666666684,
-          "max_drawdown_pct": 0.0,
-          "max_loss_streak": 0
-        },
-        "recent": {
-          "strategy": "LIMIT_5PCT",
-          "direction": "short",
-          "total": 50,
-          "filled": 8,
-          "fill_rate": 0.16,
-          "avg_pnl_pct": 0.8023809523809553,
-          "effective_ev_pct": 0.12838095238095285,
-          "avg_log_return": 5.6156810553081796e-05,
-          "geometric_return_pct": 0.005615838737638157,
-          "avg_account_return_pct": 0.005616666666666684,
-          "max_drawdown_pct": 0.0,
-          "max_loss_streak": 0
-        },
-        "mid": {
-          "strategy": "LIMIT_5PCT",
-          "direction": "short",
-          "total": 200,
-          "filled": 53,
-          "fill_rate": 0.265,
-          "avg_pnl_pct": 1.0520167683906896,
-          "effective_ev_pct": 0.2787844436235328,
-          "avg_log_return": 0.0001339810056925869,
-          "geometric_return_pct": 0.013398998154845465,
-          "avg_account_return_pct": 0.013417577238758313,
-          "max_drawdown_pct": 0.2447126771226887,
-          "max_loss_streak": 1
-        },
-        "long": {
-          "strategy": "LIMIT_5PCT",
-          "direction": "short",
-          "total": 1000,
-          "filled": 347,
-          "fill_rate": 0.347,
-          "avg_pnl_pct": 0.5081185728679234,
-          "effective_ev_pct": 0.1763171447851694,
-          "avg_log_return": 8.244703065178203e-05,
-          "geometric_return_pct": 0.008245042950161263,
-          "avg_account_return_pct": 0.008274555981981858,
-          "max_drawdown_pct": 1.2942678367144755,
-          "max_loss_streak": 5
-        },
-        "all": {
-          "strategy": "LIMIT_5PCT",
-          "direction": "short",
-          "total": 1000,
-          "filled": 347,
-          "fill_rate": 0.347,
-          "avg_pnl_pct": 0.5081185728679234,
-          "effective_ev_pct": 0.1763171447851694,
-          "avg_log_return": 8.244703065178203e-05,
-          "geometric_return_pct": 0.008245042950161263,
-          "avg_account_return_pct": 0.008274555981981858,
-          "max_drawdown_pct": 1.2942678367144755,
-          "max_loss_streak": 5
-        },
-        "alternatives": []
-      }
-    },
-    {
       "key": "KIMCHI/USDT:USDT|2026-11-24T04:26:12.570822+00:00",
       "symbol": "KIMCHI/USDT:USDT",
       "detected_at": "2026-11-24T04:26:12.570822+00:00",
@@ -274682,9 +274597,115 @@
           }
         ]
       }
+    },
+    {
+      "key": "NIUBI/USDT:USDT|2026-11-30T14:36:18.434255+00:00",
+      "symbol": "NIUBI/USDT:USDT",
+      "detected_at": "2026-11-30T14:36:18.434255+00:00",
+      "reason": "portfolio_drawdown_stop",
+      "decision": {
+        "strategy": "LIMIT_2PCT_LONG",
+        "direction": "long",
+        "reason": "selected_by_causal_log_growth",
+        "causal_score": 0.00043695234765832807,
+        "robust_score": 0.00043695234765832807,
+        "causal_history_count": 20045,
+        "fast": {
+          "strategy": "LIMIT_2PCT_LONG",
+          "direction": "long",
+          "total": 50,
+          "filled": 41,
+          "fill_rate": 0.82,
+          "avg_pnl_pct": 1.3845367281911338,
+          "effective_ev_pct": 1.1353201171167298,
+          "avg_log_return": 0.0005263046902205963,
+          "geometric_return_pct": 0.05264432128346819,
+          "avg_account_return_pct": 0.052874496171444074,
+          "max_drawdown_pct": 0.8719428546872129,
+          "max_loss_streak": 5
+        },
+        "recent": {
+          "strategy": "LIMIT_2PCT_LONG",
+          "direction": "long",
+          "total": 50,
+          "filled": 41,
+          "fill_rate": 0.82,
+          "avg_pnl_pct": 1.3845367281911338,
+          "effective_ev_pct": 1.1353201171167298,
+          "avg_log_return": 0.0005263046902205963,
+          "geometric_return_pct": 0.05264432128346819,
+          "avg_account_return_pct": 0.052874496171444074,
+          "max_drawdown_pct": 0.8719428546872129,
+          "max_loss_streak": 5
+        },
+        "mid": {
+          "strategy": "LIMIT_2PCT_LONG",
+          "direction": "long",
+          "total": 200,
+          "filled": 157,
+          "fill_rate": 0.785,
+          "avg_pnl_pct": 1.1320061201882108,
+          "effective_ev_pct": 0.8886248043477455,
+          "avg_log_return": 0.000413867674556676,
+          "geometric_return_pct": 0.041395332959881515,
+          "avg_account_return_pct": 0.04161433295211061,
+          "max_drawdown_pct": 1.0009161471388992,
+          "max_loss_streak": 5
+        },
+        "long": {
+          "strategy": "LIMIT_2PCT_LONG",
+          "direction": "long",
+          "total": 1000,
+          "filled": 715,
+          "fill_rate": 0.715,
+          "avg_pnl_pct": 0.41365952951958856,
+          "effective_ev_pct": 0.29576656360650583,
+          "avg_log_return": 0.0001554964377999823,
+          "geometric_return_pct": 0.01555085279976165,
+          "avg_account_return_pct": 0.015734128919211974,
+          "max_drawdown_pct": 3.7943700953300423,
+          "max_loss_streak": 14
+        },
+        "all": {
+          "strategy": "LIMIT_2PCT_LONG",
+          "direction": "long",
+          "total": 1000,
+          "filled": 715,
+          "fill_rate": 0.715,
+          "avg_pnl_pct": 0.41365952951958856,
+          "effective_ev_pct": 0.29576656360650583,
+          "avg_log_return": 0.0001554964377999823,
+          "geometric_return_pct": 0.01555085279976165,
+          "avg_account_return_pct": 0.015734128919211974,
+          "max_drawdown_pct": 3.7943700953300423,
+          "max_loss_streak": 14
+        },
+        "alternatives": [
+          {
+            "strategy": "LIMIT_7PCT",
+            "direction": "short",
+            "causal_score": 0.0001625676457623869
+          },
+          {
+            "strategy": "LIMIT_8PCT",
+            "direction": "short",
+            "causal_score": 0.00015450289516266114
+          },
+          {
+            "strategy": "LIMIT_9PCT_LONG",
+            "direction": "long",
+            "causal_score": 0.00011738529130348104
+          },
+          {
+            "strategy": "LIMIT_5PCT",
+            "direction": "short",
+            "causal_score": 0.00010772832266548725
+          }
+        ]
+      }
     }
   ],
-  "skipped_count": 8209,
+  "skipped_count": 8210,
   "applied_keys": [
     "0G/USDT:USDT|2026-07-15T11:56:14.447509+00:00",
     "0G/USDT:USDT|2026-07-15T12:06:12.763179+00:00",
@@ -282539,6 +282560,7 @@
     "NIUBI/USDT:USDT|2026-11-30T09:16:12.956883+00:00",
     "NIUBI/USDT:USDT|2026-11-30T10:56:17.879356+00:00",
     "NIUBI/USDT:USDT|2026-11-30T11:16:17.210764+00:00",
+    "NIUBI/USDT:USDT|2026-11-30T14:36:18.434255+00:00",
     "NIULAI/USDT:USDT|2026-08-17T08:26:17.910176+00:00",
     "NIULAI/USDT:USDT|2026-08-17T10:16:21.333145+00:00",
     "NIULAI/USDT:USDT|2026-08-17T10:26:16.362394+00:00",
