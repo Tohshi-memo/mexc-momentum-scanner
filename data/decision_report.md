@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-30T15:26:44.599223+00:00
+- generated_at: 2026-11-30T15:31:44.163525+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20053**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-30T15:26:28.322556+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.46% price=58806.0
-- Funnel: target 1096 → liquid 129 → pre 50 → checked 50 → surge 4 → strict 0
+- 更新: 2026-11-30T15:31:32.132381+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -0.92% price=58530.5
+- Funnel: target 1096 → liquid 131 → pre 50 → checked 50 → surge 4 → strict 0
 - Surge前reject: below_1h_threshold=46, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 68.8 >= 65=1, 4h RSI 90.3 >= 65=1, 4h RSI 68.5 >= 65=1, 4h RSI 71.1 >= 65=1
+- Strict後reject: 4h RSI 67.6 >= 65=1, 4h RSI 90.3 >= 65=1, 4h RSI 66.4 >= 65=1, 4h RSI 69.2 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| FIGHT/USDT:USDT | +421.92% | $17,449,181.63 |
-| EVAA/USDT:USDT | +175.87% | $219,739,498.45 |
-| EUL/USDT:USDT | +70.05% | $5,361,709.50 |
-| NIUBI/USDT:USDT | +29.09% | $1,316,337.01 |
-| IDOL/USDT:USDT | +19.66% | $1,566,556.79 |
+| FIGHT/USDT:USDT | +421.92% | $17,539,785.63 |
+| EVAA/USDT:USDT | +176.90% | $221,176,752.70 |
+| EUL/USDT:USDT | +69.00% | $5,369,120.61 |
+| NIUBI/USDT:USDT | +26.91% | $1,317,364.61 |
+| IDOL/USDT:USDT | +20.10% | $1,580,007.96 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| SPCXSTOCK/USDT:USDT | below_1h_threshold | +4.32% | +4.78% |
-| BLESS/USDT:USDT | below_1h_threshold | +3.15% | +3.61% |
-| EVAA/USDT:USDT | below_1h_threshold | +3.11% | +3.56% |
-| ANTHROPIC/USDT:USDT | below_1h_threshold | +2.97% | +3.42% |
-| SOXL/USDT:USDT | below_1h_threshold | +2.94% | +3.40% |
+| SPCXSTOCK/USDT:USDT | below_1h_threshold | +4.32% | +5.25% |
+| EVAA/USDT:USDT | below_1h_threshold | +4.24% | +5.16% |
+| BLESS/USDT:USDT | below_1h_threshold | +3.78% | +4.71% |
+| ANTHROPIC/USDT:USDT | below_1h_threshold | +2.97% | +3.89% |
+| SOXL/USDT:USDT | below_1h_threshold | +2.94% | +3.87% |
 
 ## 7. 次に見るべき不足
 
