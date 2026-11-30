@@ -1,13 +1,13 @@
 # Decision Report
 
-- generated_at: 2026-11-30T16:16:20.085570+00:00
+- generated_at: 2026-11-30T16:21:38.005893+00:00
 - source: `data/experiments.json` + archive=True
-- closed shadow trades: **20064**
+- closed shadow trades: **20065**
 
 ## 1. 今日の判断
 
 - 結論: **実行可能なMARKET SHORTは安全条件未達。LIMIT/LONGはシャドウで測り、実行側対応まではlive portfolioへ流さない。**
-- 全期間 MARKET基準: n=20064, expectancy=+0.02%
+- 全期間 MARKET基準: n=20065, expectancy=+0.02%
 - 直近20件 MARKET基準: n=20, expectancy=-2.18%
 - live採用条件: `MARKET`のみ / EV >= +0.20% / filled >= 10
 
@@ -21,21 +21,21 @@
 
 | strategy | filled/total | fill率 | avg PnL | 実質EV |
 |---|---:|---:|---:|---:|
-| LIMIT_6PCT | 12/20 | 60.0% | +2.45% | **+1.47%** |
-| LIMIT_7PCT | 10/20 | 50.0% | +2.84% | **+1.42%** |
-| LIMIT_9PCT | 5/20 | 25.0% | +5.60% | **+1.40%** |
-| LIMIT_BB3S | 4/20 | 20.0% | +5.77% | **+1.15%** |
+| LIMIT_9PCT | 6/20 | 30.0% | +6.00% | **+1.80%** |
+| LIMIT_6PCT | 12/20 | 60.0% | +2.96% | **+1.78%** |
+| LIMIT_7PCT | 10/20 | 50.0% | +3.36% | **+1.68%** |
 | LIMIT_10PCT | 4/20 | 20.0% | +5.00% | **+1.00%** |
+| LIMIT_BB3S | 5/20 | 25.0% | +3.82% | **+0.95%** |
 
 ### シャドウ上位 LONG
 
 | strategy | filled/total | fill率 | avg PnL | 実質EV |
 |---|---:|---:|---:|---:|
-| LIMIT_4PCT_LONG | 9/20 | 45.0% | +3.92% | **+1.77%** |
-| LIMIT_3PCT_LONG | 10/20 | 50.0% | +3.01% | **+1.50%** |
-| MARKET_LONG | 20/20 | 100.0% | +1.42% | **+1.42%** |
-| LIMIT_5PCT_LONG | 8/20 | 40.0% | +3.41% | **+1.37%** |
-| LIMIT_ATR_LONG | 8/20 | 40.0% | +2.43% | **+0.97%** |
+| LIMIT_4PCT_LONG | 10/20 | 50.0% | +4.33% | **+2.17%** |
+| LIMIT_3PCT_LONG | 11/20 | 55.0% | +3.46% | **+1.90%** |
+| LIMIT_5PCT_LONG | 9/20 | 45.0% | +3.92% | **+1.77%** |
+| LIMIT_ATR_LONG | 9/20 | 45.0% | +3.05% | **+1.37%** |
+| MARKET_LONG | 20/20 | 100.0% | +0.82% | **+0.82%** |
 
 ## 2. $100 Live Portfolio
 
@@ -47,55 +47,55 @@
 ## 3. Safe Adaptive DryRun ($100)
 
 - 残高: **$2,200.99** / 初期 $100.00 (+2100.99%)
-- 確定: 7862件 (Win 2270 / Loss 2548 / Flat 3044) / skip 8763件
+- 確定: 7862件 (Win 2270 / Loss 2548 / Flat 3044) / skip 8764件
 - 成長率目線: 平均log +0.000393 / 幾何平均 +0.039% per trade / maxDD +9.04%
-- 次の候補: `LIMIT_2PCT_LONG` (selected_by_recent_avg_log_return) / risk 0.50% / daily stop 2.0% / DD stop 10.0%
+- 次の候補: `LIMIT_4PCT_LONG` (selected_by_recent_avg_log_return) / risk 0.50% / daily stop 2.0% / DD stop 10.0%
 - 最新: IDOL/USDT:USDT `LIMIT_4PCT_LONG` SL_HIT account -0.50% 残高後 $2,200.99
 
 ## 4. Robust Adaptive DryRun ($100)
 
 - 残高: **$463.43** / 初期 $100.00 (+363.43%)
-- 確定: 5341件 (Win 1424 / Loss 1160 / Flat 2757) / skip 8134件
+- 確定: 5341件 (Win 1424 / Loss 1160 / Flat 2757) / skip 8135件
 - 成長率目線: 平均log +0.000287 / 幾何平均 +0.029% per trade / maxDD +4.29%
-- 次の候補: `LIMIT_7PCT` (selected_by_robust_growth_score) / robust_score +0.0968 / risk 0.35% / cost 0.15% / daily stop 1.5% / DD stop 8.0%
+- 次の候補: `LIMIT_7PCT` (selected_by_robust_growth_score) / robust_score +0.1135 / risk 0.35% / cost 0.15% / daily stop 1.5% / DD stop 8.0%
 - 最新: FIGHT/USDT:USDT `LIMIT_2PCT_LONG` SL_HIT account -0.35% 残高後 $463.43
 
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8231件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8232件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
-- 次の候補: `LIMIT_2PCT_LONG` (selected_by_causal_log_growth) / causal_score +0.000373 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
+- 次の候補: `LIMIT_2PCT_LONG` (selected_by_causal_log_growth) / causal_score +0.000319 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-30T16:16:09.111858+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.47% price=59157.3
+- 更新: 2026-11-30T16:21:20.693448+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.53% price=59190.3
 - Funnel: target 1096 → liquid 132 → pre 50 → checked 50 → surge 2 → strict 0
 - Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 70.0 >= 65=1, 4h RSI 88.0 >= 65=1
+- Strict後reject: 4h RSI 72.4 >= 65=1, 4h RSI 88.7 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| EVAA/USDT:USDT | +7.73% | $224,454,790.84 |
-| RIVER/USDT:USDT | +6.89% | $1,095,361.62 |
-| FIGHT/USDT:USDT | +4.99% | $18,670,847.69 |
-| O/USDT:USDT | +3.95% | $1,150,632.07 |
-| BTW/USDT:USDT | +2.54% | $10,614,760.02 |
+| RIVER/USDT:USDT | +9.60% | $1,186,564.45 |
+| EVAA/USDT:USDT | +7.26% | $227,160,314.47 |
+| EUL/USDT:USDT | +3.37% | $5,687,432.06 |
+| NIUBI/USDT:USDT | +3.19% | $1,315,918.51 |
+| BTW/USDT:USDT | +3.13% | $10,651,802.98 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| O/USDT:USDT | below_1h_threshold | +3.86% | +3.39% |
-| FIGHT/USDT:USDT | below_1h_threshold | +3.60% | +3.13% |
-| BTW/USDT:USDT | below_1h_threshold | +2.54% | +2.07% |
-| WLFI/USDT:USDT | below_1h_threshold | +2.20% | +1.72% |
-| BLESS/USDT:USDT | below_1h_threshold | +1.96% | +1.48% |
+| EUL/USDT:USDT | below_1h_threshold | +3.62% | +3.09% |
+| BTW/USDT:USDT | below_1h_threshold | +3.03% | +2.50% |
+| WLFI/USDT:USDT | below_1h_threshold | +3.01% | +2.48% |
+| O/USDT:USDT | below_1h_threshold | +2.72% | +2.19% |
+| NIUBI/USDT:USDT | below_1h_threshold | +2.60% | +2.07% |
 
 ## 7. 次に見るべき不足
 
