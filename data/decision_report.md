@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-30T17:31:33.899505+00:00
+- generated_at: 2026-11-30T17:36:24.640668+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20080**
 
@@ -63,39 +63,39 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8244件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8245件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `LIMIT_2PCT_LONG` (selected_by_causal_log_growth) / causal_score +0.000558 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-30T17:31:16.643099+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.06% price=58958.0
+- 更新: 2026-11-30T17:36:13.071581+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.08% price=58968.9
 - Funnel: target 1096 → liquid 133 → pre 50 → checked 50 → surge 1 → strict 0
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 88.8 >= 65=1
+- Strict後reject: 4h RSI 91.3 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +12.91% | $2,639,176.58 |
-| EVAA/USDT:USDT | +10.54% | $236,476,219.02 |
-| BLESS/USDT:USDT | +7.23% | $6,719,783.37 |
-| TRUMPOFFICIAL/USDT:USDT | +6.97% | $8,085,531.79 |
-| AKE/USDT:USDT | +6.69% | $4,184,272.40 |
+| RIVER/USDT:USDT | +19.11% | $2,678,950.67 |
+| TAG/USDT:USDT | +7.50% | $1,084,121.26 |
+| BLESS/USDT:USDT | +7.27% | $6,821,798.69 |
+| AKE/USDT:USDT | +7.05% | $4,239,177.43 |
+| TRUMPOFFICIAL/USDT:USDT | +6.83% | $8,153,801.44 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| FIGHT/USDT:USDT | below_1h_threshold | +4.55% | +4.49% |
-| BLESS/USDT:USDT | below_1h_threshold | +4.28% | +4.22% |
-| BLUR/USDT:USDT | below_1h_threshold | +3.55% | +3.49% |
-| TRUMPOFFICIAL/USDT:USDT | below_1h_threshold | +2.51% | +2.45% |
-| NVDL/USDT:USDT | below_1h_threshold | +2.50% | +2.45% |
+| BLESS/USDT:USDT | below_1h_threshold | +4.46% | +4.38% |
+| BLUR/USDT:USDT | below_1h_threshold | +3.50% | +3.42% |
+| O/USDT:USDT | below_1h_threshold | +3.30% | +3.23% |
+| TAG/USDT:USDT | below_1h_threshold | +3.28% | +3.21% |
+| NVDL/USDT:USDT | below_1h_threshold | +2.50% | +2.43% |
 
 ## 7. 次に見るべき不足
 
