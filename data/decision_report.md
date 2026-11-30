@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-30T10:06:23.097134+00:00
+- generated_at: 2026-11-30T10:11:31.734823+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20021**
 
@@ -63,37 +63,39 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8183件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8184件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `LIMIT_2PCT_LONG` (selected_by_causal_log_growth) / causal_score +0.000523 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-30T10:06:09.086116+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.16% price=59328.0
-- Funnel: target 1096 → liquid 123 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-11-30T10:11:16.902404+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.35% price=59441.2
+- Funnel: target 1096 → liquid 123 → pre 50 → checked 50 → surge 1 → strict 0
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 88.7 >= 65=1
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| FIGHT/USDT:USDT | +245.18% | $10,045,573.11 |
-| EVAA/USDT:USDT | +103.69% | $212,530,450.65 |
-| EUL/USDT:USDT | +74.94% | $2,196,798.92 |
-| NIUBI/USDT:USDT | +30.05% | $1,594,540.99 |
-| BTW/USDT:USDT | +19.68% | $10,875,825.69 |
+| FIGHT/USDT:USDT | +240.99% | $10,078,759.94 |
+| EVAA/USDT:USDT | +100.83% | $213,005,575.93 |
+| EUL/USDT:USDT | +82.65% | $2,220,878.20 |
+| NIUBI/USDT:USDT | +28.55% | $1,594,890.48 |
+| BTW/USDT:USDT | +19.11% | $10,896,969.41 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| EUL/USDT:USDT | below_1h_threshold | +1.98% | +1.82% |
-| ICNT/USDT:USDT | below_1h_threshold | +1.50% | +1.34% |
-| NIUBI/USDT:USDT | below_1h_threshold | +1.39% | +1.23% |
-| IDOL/USDT:USDT | below_1h_threshold | +1.12% | +0.96% |
-| ELSA/USDT:USDT | below_1h_threshold | +1.07% | +0.91% |
+| ELSA/USDT:USDT | below_1h_threshold | +1.74% | +1.38% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +0.81% | +0.46% |
+| ICNT/USDT:USDT | below_1h_threshold | +0.75% | +0.40% |
+| UKOIL/USDT:USDT | below_1h_threshold | +0.74% | +0.39% |
+| USOIL/USDT:USDT | below_1h_threshold | +0.74% | +0.39% |
 
 ## 7. 次に見るべき不足
 
