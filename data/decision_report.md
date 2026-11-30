@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-30T03:31:20.252176+00:00
+- generated_at: 2026-11-30T03:36:26.935288+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **19988**
 
@@ -70,9 +70,9 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-30T03:31:08.602367+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.16% price=60296.5
-- Funnel: target 1096 → liquid 125 → pre 50 → checked 50 → surge 1 → strict 0
+- 更新: 2026-11-30T03:36:12.515119+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.09% price=60341.3
+- Funnel: target 1096 → liquid 126 → pre 50 → checked 50 → surge 1 → strict 0
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
 - Strict後reject: 4h RSI 87.3 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
@@ -81,21 +81,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| FIGHT/USDT:USDT | +261.05% | $6,147,289.37 |
-| EVAA/USDT:USDT | +133.02% | $176,468,544.32 |
-| NIUBI/USDT:USDT | +69.26% | $1,895,672.56 |
-| BTW/USDT:USDT | +19.46% | $11,018,792.94 |
-| PONS/USDT:USDT | +10.99% | $2,046,595.65 |
+| FIGHT/USDT:USDT | +261.29% | $6,160,688.54 |
+| EVAA/USDT:USDT | +131.81% | $176,844,065.17 |
+| NIUBI/USDT:USDT | +83.33% | $1,904,103.11 |
+| BTW/USDT:USDT | +20.17% | $11,043,583.63 |
+| PONS/USDT:USDT | +11.09% | $2,050,843.41 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| KORU/USDT:USDT | below_1h_threshold | +2.61% | +2.77% |
-| HYPE/USDT:USDT | below_1h_threshold | +1.29% | +1.46% |
-| SKHYNIXSTOCK/USDT:USDT | below_1h_threshold | +1.15% | +1.32% |
-| MUU/USDT:USDT | below_1h_threshold | +1.13% | +1.30% |
-| MSTRSTOCK/USDT:USDT | below_1h_threshold | +1.08% | +1.24% |
+| NIUBI/USDT:USDT | below_1h_threshold | +4.69% | +4.78% |
+| KORU/USDT:USDT | below_1h_threshold | +2.61% | +2.70% |
+| ELSA/USDT:USDT | below_1h_threshold | +1.67% | +1.76% |
+| SKHYNIXSTOCK/USDT:USDT | below_1h_threshold | +1.15% | +1.24% |
+| MUU/USDT:USDT | below_1h_threshold | +1.13% | +1.22% |
 
 ## 7. 次に見るべき不足
 
