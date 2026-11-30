@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-30T17:41:37.739586+00:00
+- generated_at: 2026-11-30T17:46:25.523315+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20081**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-30T17:41:20.178600+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.24% price=59067.2
+- 更新: 2026-11-30T17:46:13.511181+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.15% price=59013.0
 - Funnel: target 1096 → liquid 134 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 91.5 >= 65=1
+- Surge前reject: below_1h_threshold=48, below_relative_strength=1, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 91.3 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +15.83% | $2,692,451.54 |
-| FIGHT/USDT:USDT | +8.82% | $19,184,352.84 |
-| EVAA/USDT:USDT | +8.76% | $238,262,883.59 |
-| TAG/USDT:USDT | +8.50% | $1,086,814.47 |
-| AKE/USDT:USDT | +7.66% | $4,260,361.72 |
+| RIVER/USDT:USDT | +13.64% | $2,754,388.66 |
+| TAG/USDT:USDT | +8.50% | $1,088,001.94 |
+| EVAA/USDT:USDT | +8.19% | $238,971,389.17 |
+| BLESS/USDT:USDT | +8.01% | $6,938,624.55 |
+| AKE/USDT:USDT | +7.78% | $4,265,520.74 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| BLUR/USDT:USDT | below_1h_threshold | +4.48% | +4.24% |
-| O/USDT:USDT | below_1h_threshold | +4.32% | +4.08% |
-| TAG/USDT:USDT | below_1h_threshold | +4.25% | +4.00% |
-| RE/USDT:USDT | below_1h_threshold | +4.02% | +3.78% |
-| EVAA/USDT:USDT | below_1h_threshold | +3.54% | +3.30% |
+| BLESS/USDT:USDT | below_relative_strength | +5.10% | +4.95% |
+| O/USDT:USDT | below_1h_threshold | +4.39% | +4.24% |
+| TAG/USDT:USDT | below_1h_threshold | +4.25% | +4.10% |
+| BLUR/USDT:USDT | below_1h_threshold | +3.55% | +3.40% |
+| RE/USDT:USDT | below_1h_threshold | +3.27% | +3.12% |
 
 ## 7. 次に見るべき不足
 
