@@ -1,13 +1,13 @@
 # Decision Report
 
-- generated_at: 2026-11-30T11:06:34.544113+00:00
+- generated_at: 2026-11-30T11:11:30.119707+00:00
 - source: `data/experiments.json` + archive=True
-- closed shadow trades: **20030**
+- closed shadow trades: **20031**
 
 ## 1. 今日の判断
 
 - 結論: **実行可能なMARKET SHORTは安全条件未達。LIMIT/LONGはシャドウで測り、実行側対応まではlive portfolioへ流さない。**
-- 全期間 MARKET基準: n=20030, expectancy=+0.02%
+- 全期間 MARKET基準: n=20031, expectancy=+0.02%
 - 直近20件 MARKET基準: n=20, expectancy=-1.00%
 - live採用条件: `MARKET`のみ / EV >= +0.20% / filled >= 10
 
@@ -34,8 +34,8 @@
 | LIMIT_4PCT_LONG | 11/20 | 55.0% | +2.55% | **+1.40%** |
 | LIMIT_3PCT_LONG | 12/20 | 60.0% | +1.87% | **+1.12%** |
 | LIMIT_6PCT_LONG | 8/20 | 40.0% | +2.70% | **+1.08%** |
-| LIMIT_2PCT_LONG | 15/20 | 75.0% | +1.22% | **+0.92%** |
 | LIMIT_5PCT_LONG | 9/20 | 45.0% | +1.43% | **+0.64%** |
+| LIMIT_2PCT_LONG | 14/20 | 70.0% | +0.74% | **+0.52%** |
 
 ## 2. $100 Live Portfolio
 
@@ -47,15 +47,15 @@
 ## 3. Safe Adaptive DryRun ($100)
 
 - 残高: **$2,234.34** / 初期 $100.00 (+2134.34%)
-- 確定: 7856件 (Win 2270 / Loss 2545 / Flat 3041) / skip 8735件
+- 確定: 7857件 (Win 2270 / Loss 2545 / Flat 3042) / skip 8735件
 - 成長率目線: 平均log +0.000395 / 幾何平均 +0.040% per trade / maxDD +9.04%
 - 次の候補: `LIMIT_4PCT_LONG` (selected_by_recent_avg_log_return) / risk 0.50% / daily stop 2.0% / DD stop 10.0%
-- 最新: EUL/USDT:USDT `LIMIT_2PCT_LONG` SL_HIT account -0.50% 残高後 $2,234.34
+- 最新: NIUBI/USDT:USDT `LIMIT_4PCT_LONG` EXPIRED account +0.00% 残高後 $2,234.34
 
 ## 4. Robust Adaptive DryRun ($100)
 
 - 残高: **$463.43** / 初期 $100.00 (+363.43%)
-- 確定: 5341件 (Win 1424 / Loss 1160 / Flat 2757) / skip 8100件
+- 確定: 5341件 (Win 1424 / Loss 1160 / Flat 2757) / skip 8101件
 - 成長率目線: 平均log +0.000287 / 幾何平均 +0.029% per trade / maxDD +4.29%
 - 次の候補: `LIMIT_7PCT` (selected_by_robust_growth_score) / robust_score +0.0747 / risk 0.35% / cost 0.15% / daily stop 1.5% / DD stop 8.0%
 - 最新: FIGHT/USDT:USDT `LIMIT_2PCT_LONG` SL_HIT account -0.35% 残高後 $463.43
@@ -65,13 +65,13 @@
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
 - 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8190件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
-- 次の候補: `LIMIT_2PCT_LONG` (selected_by_causal_log_growth) / causal_score +0.000448 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
+- 次の候補: `LIMIT_2PCT_LONG` (selected_by_causal_log_growth) / causal_score +0.000411 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-30T11:06:20.363369+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.08% price=59618.4
+- 更新: 2026-11-30T11:11:13.118826+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.11% price=59730.2
 - Funnel: target 1096 → liquid 119 → pre 50 → checked 50 → surge 1 → strict 0
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
 - Strict後reject: 4h RSI 72.8 >= 65=1
@@ -81,21 +81,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| FIGHT/USDT:USDT | +261.46% | $10,764,971.44 |
-| EVAA/USDT:USDT | +112.70% | $213,172,081.99 |
-| EUL/USDT:USDT | +102.45% | $3,071,869.50 |
-| NIUBI/USDT:USDT | +43.30% | $1,556,274.26 |
-| IDOL/USDT:USDT | +16.99% | $1,169,413.06 |
+| FIGHT/USDT:USDT | +257.53% | $10,804,395.80 |
+| EVAA/USDT:USDT | +115.05% | $213,635,380.33 |
+| EUL/USDT:USDT | +101.82% | $3,094,209.35 |
+| NIUBI/USDT:USDT | +45.62% | $1,558,957.28 |
+| IDOL/USDT:USDT | +18.29% | $1,179,572.97 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| MUU/USDT:USDT | below_1h_threshold | +3.70% | +3.78% |
-| SOXL/USDT:USDT | below_1h_threshold | +3.04% | +3.12% |
-| ANTHROPIC/USDT:USDT | below_1h_threshold | +2.91% | +2.99% |
-| SNDKSTOCK/USDT:USDT | below_1h_threshold | +2.75% | +2.83% |
-| KORU/USDT:USDT | below_1h_threshold | +2.44% | +2.52% |
+| MUU/USDT:USDT | below_1h_threshold | +3.70% | +3.59% |
+| SOXL/USDT:USDT | below_1h_threshold | +3.04% | +2.93% |
+| ANTHROPIC/USDT:USDT | below_1h_threshold | +2.91% | +2.81% |
+| SNDKSTOCK/USDT:USDT | below_1h_threshold | +2.75% | +2.64% |
+| ICNT/USDT:USDT | below_1h_threshold | +2.63% | +2.52% |
 
 ## 7. 次に見るべき不足
 
