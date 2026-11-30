@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-30T13:46:13.433936+00:00
+- generated_at: 2026-11-30T13:51:20.027276+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20043**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-30T13:46:04.302443+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -0.58% price=59239.1
-- Funnel: target 1096 → liquid 122 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 83.2 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-11-30T13:51:09.559942+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -0.58% price=59240.5
+- Funnel: target 1096 → liquid 123 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| FIGHT/USDT:USDT | +367.49% | $14,235,603.02 |
-| EVAA/USDT:USDT | +146.58% | $225,730,243.83 |
-| EUL/USDT:USDT | +64.36% | $4,497,247.93 |
-| NIUBI/USDT:USDT | +26.91% | $1,425,362.86 |
-| RE/USDT:USDT | +13.00% | $1,281,323.25 |
+| FIGHT/USDT:USDT | +377.95% | $14,359,245.72 |
+| EVAA/USDT:USDT | +144.18% | $226,366,673.68 |
+| EUL/USDT:USDT | +65.41% | $4,506,287.93 |
+| NIUBI/USDT:USDT | +27.45% | $1,426,554.68 |
+| RE/USDT:USDT | +13.86% | $1,289,257.38 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
+| EVAA/USDT:USDT | below_1h_threshold | +4.33% | +4.91% |
+| FIGHT/USDT:USDT | below_1h_threshold | +4.22% | +4.80% |
+| BTW/USDT:USDT | below_1h_threshold | +3.26% | +3.84% |
 | SNXX/USDT:USDT | below_1h_threshold | +2.62% | +3.20% |
-| ANTHROPIC/USDT:USDT | below_1h_threshold | +1.95% | +2.54% |
-| TESLA/USDT:USDT | below_1h_threshold | +1.83% | +2.42% |
-| MUU/USDT:USDT | below_1h_threshold | +1.44% | +2.03% |
-| SNDKSTOCK/USDT:USDT | below_1h_threshold | +1.27% | +1.85% |
+| NIUBI/USDT:USDT | below_1h_threshold | +2.19% | +2.77% |
 
 ## 7. 次に見るべき不足
 
