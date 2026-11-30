@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-30T21:01:21.632507+00:00
+- generated_at: 2026-11-30T21:06:12.315931+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20091**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-30T21:01:07.899742+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.03% price=58267.0
+- 更新: 2026-11-30T21:06:03.147025+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.40% price=58520.3
 - Funnel: target 1096 → liquid 135 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| EVAA/USDT:USDT | +19.18% | $245,524,031.32 |
-| RIVER/USDT:USDT | +16.94% | $4,472,964.37 |
-| O/USDT:USDT | +14.85% | $1,113,858.01 |
-| BLESS/USDT:USDT | +8.04% | $8,466,122.33 |
-| ANTHROPIC/USDT:USDT | +6.97% | $60,022,923.26 |
+| EVAA/USDT:USDT | +16.58% | $246,623,208.96 |
+| O/USDT:USDT | +16.05% | $1,121,222.20 |
+| RIVER/USDT:USDT | +13.57% | $4,543,518.31 |
+| TRUMPOFFICIAL/USDT:USDT | +7.41% | $8,415,073.61 |
+| WLFI/USDT:USDT | +6.84% | $12,459,006.31 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| ANTHROPIC/USDT:USDT | below_1h_threshold | +3.75% | +3.78% |
-| NVDL/USDT:USDT | below_1h_threshold | +2.17% | +2.20% |
-| CBRSSTOCK/USDT:USDT | below_1h_threshold | +1.72% | +1.75% |
-| NVIDIA/USDT:USDT | below_1h_threshold | +1.23% | +1.26% |
-| SPCXSTOCK/USDT:USDT | below_1h_threshold | +1.11% | +1.15% |
+| ANTHROPIC/USDT:USDT | below_1h_threshold | +3.75% | +3.35% |
+| NVDL/USDT:USDT | below_1h_threshold | +2.17% | +1.77% |
+| CBRSSTOCK/USDT:USDT | below_1h_threshold | +1.72% | +1.32% |
+| AKE/USDT:USDT | below_1h_threshold | +1.50% | +1.10% |
+| O/USDT:USDT | below_1h_threshold | +1.25% | +0.85% |
 
 ## 7. 次に見るべき不足
 
