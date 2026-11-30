@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-30T11:31:21.210727+00:00
+- generated_at: 2026-11-30T11:36:25.990985+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20031**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-30T11:31:09.105155+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.02% price=59653.9
-- Funnel: target 1096 → liquid 121 → pre 50 → checked 50 → surge 2 → strict 0
+- 更新: 2026-11-30T11:36:13.940247+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.06% price=59629.5
+- Funnel: target 1096 → liquid 122 → pre 50 → checked 50 → surge 2 → strict 0
 - Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 76.8 >= 65=1, 4h RSI 73.2 >= 65=1
+- Strict後reject: 4h RSI 77.5 >= 65=1, 4h RSI 72.6 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| FIGHT/USDT:USDT | +261.05% | $10,962,764.31 |
-| EVAA/USDT:USDT | +122.01% | $216,061,460.54 |
-| EUL/USDT:USDT | +103.92% | $3,163,755.02 |
-| NIUBI/USDT:USDT | +42.34% | $1,568,327.00 |
-| IDOL/USDT:USDT | +22.70% | $1,226,781.26 |
+| FIGHT/USDT:USDT | +257.98% | $11,006,228.24 |
+| EVAA/USDT:USDT | +120.09% | $216,526,862.82 |
+| EUL/USDT:USDT | +107.03% | $3,193,603.15 |
+| NIUBI/USDT:USDT | +42.89% | $1,569,109.58 |
+| IDOL/USDT:USDT | +23.66% | $1,240,392.68 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| MUU/USDT:USDT | below_1h_threshold | +3.70% | +3.72% |
-| EVAA/USDT:USDT | below_1h_threshold | +3.43% | +3.45% |
-| ICNT/USDT:USDT | below_1h_threshold | +3.08% | +3.10% |
-| SOXL/USDT:USDT | below_1h_threshold | +3.04% | +3.06% |
-| ANTHROPIC/USDT:USDT | below_1h_threshold | +2.91% | +2.94% |
+| ICNT/USDT:USDT | below_1h_threshold | +4.14% | +4.20% |
+| MUU/USDT:USDT | below_1h_threshold | +3.70% | +3.76% |
+| SOXL/USDT:USDT | below_1h_threshold | +3.04% | +3.10% |
+| ANTHROPIC/USDT:USDT | below_1h_threshold | +2.91% | +2.98% |
+| SNDKSTOCK/USDT:USDT | below_1h_threshold | +2.75% | +2.81% |
 
 ## 7. 次に見るべき不足
 
