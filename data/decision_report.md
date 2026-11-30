@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-30T23:51:26.076281+00:00
+- generated_at: 2026-11-30T23:56:25.069956+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20099**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-30T23:51:11.630128+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.67% price=59701.4
+- 更新: 2026-11-30T23:56:14.617212+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.60% price=59660.2
 - Funnel: target 1096 → liquid 137 → pre 50 → checked 50 → surge 1 → strict 0
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 88.1 >= 65=1
+- Strict後reject: 4h RSI 88.7 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +45.23% | $6,931,892.80 |
-| BTW/USDT:USDT | +15.18% | $10,075,156.81 |
-| LAB/USDT:USDT | +12.47% | $1,013,429.61 |
-| ZEC/USDT:USDT | +10.12% | $1,300,052,568.83 |
-| O/USDT:USDT | +9.48% | $1,338,810.24 |
+| RIVER/USDT:USDT | +46.28% | $7,004,015.97 |
+| BTW/USDT:USDT | +15.90% | $10,113,071.28 |
+| LAB/USDT:USDT | +11.67% | $1,016,002.81 |
+| ZEC/USDT:USDT | +10.40% | $1,305,617,430.22 |
+| O/USDT:USDT | +9.63% | $1,342,085.98 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| VVV/USDT:USDT | below_1h_threshold | +3.72% | +3.05% |
-| EVAA/USDT:USDT | below_1h_threshold | +3.57% | +2.91% |
-| FARTCOIN/USDT:USDT | below_1h_threshold | +3.19% | +2.52% |
-| PUMPFUN/USDT:USDT | below_1h_threshold | +2.70% | +2.03% |
-| USELESS/USDT:USDT | below_1h_threshold | +2.57% | +1.90% |
+| VVV/USDT:USDT | below_1h_threshold | +3.46% | +2.87% |
+| FARTCOIN/USDT:USDT | below_1h_threshold | +3.03% | +2.43% |
+| ZEC/USDT:USDT | below_1h_threshold | +2.74% | +2.14% |
+| USELESS/USDT:USDT | below_1h_threshold | +2.52% | +1.92% |
+| PUMPFUN/USDT:USDT | below_1h_threshold | +2.48% | +1.88% |
 
 ## 7. 次に見るべき不足
 
