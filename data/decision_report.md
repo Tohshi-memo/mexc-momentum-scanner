@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-30T13:51:20.027276+00:00
+- generated_at: 2026-11-30T13:56:23.968015+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20043**
 
@@ -70,30 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-30T13:51:09.559942+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -0.58% price=59240.5
-- Funnel: target 1096 → liquid 123 → pre 50 → checked 50 → surge 0 → strict 0
+- 更新: 2026-11-30T13:56:13.731641+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -0.62% price=59213.9
+- Funnel: target 1096 → liquid 124 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| FIGHT/USDT:USDT | +377.95% | $14,359,245.72 |
-| EVAA/USDT:USDT | +144.18% | $226,366,673.68 |
-| EUL/USDT:USDT | +65.41% | $4,506,287.93 |
-| NIUBI/USDT:USDT | +27.45% | $1,426,554.68 |
-| RE/USDT:USDT | +13.86% | $1,289,257.38 |
+| FIGHT/USDT:USDT | +381.95% | $14,517,654.42 |
+| EVAA/USDT:USDT | +143.30% | $226,710,306.72 |
+| EUL/USDT:USDT | +70.26% | $4,521,447.89 |
+| NIUBI/USDT:USDT | +27.04% | $1,427,508.12 |
+| RE/USDT:USDT | +14.51% | $1,293,712.28 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| EVAA/USDT:USDT | below_1h_threshold | +4.33% | +4.91% |
-| FIGHT/USDT:USDT | below_1h_threshold | +4.22% | +4.80% |
-| BTW/USDT:USDT | below_1h_threshold | +3.26% | +3.84% |
-| SNXX/USDT:USDT | below_1h_threshold | +2.62% | +3.20% |
-| NIUBI/USDT:USDT | below_1h_threshold | +2.19% | +2.77% |
+| FIGHT/USDT:USDT | below_1h_threshold | +4.77% | +5.40% |
+| EVAA/USDT:USDT | below_1h_threshold | +4.18% | +4.81% |
+| BTW/USDT:USDT | below_1h_threshold | +3.01% | +3.63% |
+| SNXX/USDT:USDT | below_1h_threshold | +2.62% | +3.24% |
+| ANTHROPIC/USDT:USDT | below_1h_threshold | +1.95% | +2.58% |
 
 ## 7. 次に見るべき不足
 
