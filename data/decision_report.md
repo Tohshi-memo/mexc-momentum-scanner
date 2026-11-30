@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-11-30T07:36:20.752897+00:00
+- generated_at: 2026-11-30T07:41:38.403838+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20006**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-11-30T07:36:08.833550+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -0.67% price=59648.0
+- 更新: 2026-11-30T07:41:24.212641+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -0.76% price=59596.0
 - Funnel: target 1096 → liquid 127 → pre 50 → checked 50 → surge 1 → strict 0
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 81.2 >= 65=1
+- Strict後reject: 4h RSI 80.9 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| FIGHT/USDT:USDT | +208.86% | $8,376,676.27 |
-| EVAA/USDT:USDT | +143.04% | $188,215,975.07 |
-| NIUBI/USDT:USDT | +38.79% | $1,779,905.30 |
-| BTW/USDT:USDT | +17.54% | $11,228,051.21 |
-| IDOL/USDT:USDT | +12.28% | $1,155,221.03 |
+| FIGHT/USDT:USDT | +211.89% | $8,404,941.85 |
+| EVAA/USDT:USDT | +146.57% | $188,783,402.02 |
+| NIUBI/USDT:USDT | +40.16% | $1,780,496.33 |
+| BTW/USDT:USDT | +17.40% | $11,239,688.34 |
+| IDOL/USDT:USDT | +12.13% | $1,155,646.02 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| KORU/USDT:USDT | below_1h_threshold | +2.43% | +3.10% |
-| SKHYNIXSTOCK/USDT:USDT | below_1h_threshold | +1.62% | +2.29% |
-| MUU/USDT:USDT | below_1h_threshold | +1.60% | +2.27% |
-| PONS/USDT:USDT | below_1h_threshold | +1.43% | +2.10% |
-| SAMSUNGSTOCK/USDT:USDT | below_1h_threshold | +1.42% | +2.09% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +2.80% | +3.56% |
+| KORU/USDT:USDT | below_1h_threshold | +2.43% | +3.19% |
+| SKHYNIXSTOCK/USDT:USDT | below_1h_threshold | +1.62% | +2.37% |
+| MUU/USDT:USDT | below_1h_threshold | +1.60% | +2.36% |
+| PONS/USDT:USDT | below_1h_threshold | +1.59% | +2.35% |
 
 ## 7. 次に見るべき不足
 
