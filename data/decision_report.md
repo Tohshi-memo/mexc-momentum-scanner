@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-01T01:56:44.685518+00:00
+- generated_at: 2026-12-01T02:01:23.293280+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20106**
 
@@ -63,39 +63,39 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8267件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8268件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `LIMIT_2PCT_LONG` (selected_by_causal_log_growth) / causal_score +0.000547 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-01T01:56:21.661396+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.21% price=59375.9
-- Funnel: target 1096 → liquid 136 → pre 50 → checked 50 → surge 3 → strict 2
-- Surge前reject: below_1h_threshold=47, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 93.6 >= 65=1
+- 更新: 2026-12-01T02:01:11.464229+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.06% price=59401.1
+- Funnel: target 1096 → liquid 134 → pre 50 → checked 50 → surge 1 → strict 0
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 67.0 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +94.12% | $9,542,426.30 |
-| BTW/USDT:USDT | +22.42% | $10,464,587.93 |
-| WLFI/USDT:USDT | +13.35% | $10,923,423.61 |
-| LAB/USDT:USDT | +13.01% | $1,029,314.09 |
-| TRUMPOFFICIAL/USDT:USDT | +8.72% | $7,665,197.13 |
+| RIVER/USDT:USDT | +95.26% | $9,797,917.40 |
+| BTW/USDT:USDT | +19.95% | $9,763,370.63 |
+| LAB/USDT:USDT | +12.31% | $1,012,174.17 |
+| WLFI/USDT:USDT | +12.13% | $10,143,370.41 |
+| ZHIPUSTOCK/USDT:USDT | +9.34% | $4,848,297.17 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| O/USDT:USDT | below_1h_threshold | +4.32% | +4.53% |
-| BTW/USDT:USDT | below_1h_threshold | +4.07% | +4.28% |
-| BLUR/USDT:USDT | below_1h_threshold | +2.08% | +2.29% |
-| LAB/USDT:USDT | below_1h_threshold | +1.94% | +2.15% |
-| ETHFI/USDT:USDT | below_1h_threshold | +1.79% | +2.00% |
+| KORU/USDT:USDT | below_1h_threshold | +1.19% | +1.13% |
+| RIVER/USDT:USDT | below_1h_threshold | +0.99% | +0.93% |
+| CSOPSKHYNIX2L/USDT:USDT | below_1h_threshold | +0.88% | +0.82% |
+| O/USDT:USDT | below_1h_threshold | +0.64% | +0.58% |
+| SKHYNIXSTOCK/USDT:USDT | below_1h_threshold | +0.56% | +0.50% |
 
 ## 7. 次に見るべき不足
 
