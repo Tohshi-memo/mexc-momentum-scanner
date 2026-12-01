@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-01T02:06:34.128669+00:00
+- generated_at: 2026-12-01T02:11:36.406933+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20107**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-01T02:06:21.531979+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.33% price=59560.6
+- 更新: 2026-12-01T02:11:21.560127+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.46% price=59639.0
 - Funnel: target 1096 → liquid 134 → pre 50 → checked 50 → surge 2 → strict 0
 - Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 69.4 >= 65=1, 4h RSI 94.3 >= 65=1
+- Strict後reject: 4h RSI 94.4 >= 65=1, 4h RSI 66.9 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +105.70% | $10,039,778.09 |
-| BTW/USDT:USDT | +18.96% | $9,796,675.60 |
-| WLFI/USDT:USDT | +14.82% | $10,212,247.72 |
-| LAB/USDT:USDT | +14.28% | $1,014,145.84 |
-| ZHIPUSTOCK/USDT:USDT | +11.35% | $4,909,940.64 |
+| RIVER/USDT:USDT | +109.15% | $10,203,527.66 |
+| BTW/USDT:USDT | +21.09% | $9,834,531.68 |
+| WLFI/USDT:USDT | +15.47% | $10,226,434.13 |
+| LAB/USDT:USDT | +14.05% | $1,018,845.76 |
+| ZHIPUSTOCK/USDT:USDT | +10.46% | $4,954,391.24 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| WLFI/USDT:USDT | below_1h_threshold | +2.17% | +1.85% |
-| ICNT/USDT:USDT | below_1h_threshold | +2.07% | +1.74% |
-| LAB/USDT:USDT | below_1h_threshold | +2.01% | +1.68% |
-| BLUR/USDT:USDT | below_1h_threshold | +1.30% | +0.98% |
-| KORU/USDT:USDT | below_1h_threshold | +1.19% | +0.86% |
+| WLFI/USDT:USDT | below_1h_threshold | +2.97% | +2.51% |
+| NEAR/USDT:USDT | below_1h_threshold | +2.17% | +1.71% |
+| LAB/USDT:USDT | below_1h_threshold | +1.81% | +1.35% |
+| PUMPFUN/USDT:USDT | below_1h_threshold | +1.71% | +1.25% |
+| O/USDT:USDT | below_1h_threshold | +1.64% | +1.18% |
 
 ## 7. 次に見るべき不足
 
