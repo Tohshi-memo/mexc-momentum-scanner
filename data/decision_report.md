@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-01T07:51:19.613125+00:00
+- generated_at: 2026-12-01T07:56:23.108336+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20126**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-01T07:51:07.517088+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.18% price=60673.0
+- 更新: 2026-12-01T07:56:11.487054+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.05% price=60593.1
 - Funnel: target 1096 → liquid 138 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +106.30% | $17,381,862.53 |
-| BTW/USDT:USDT | +35.27% | $10,669,644.63 |
-| LAB/USDT:USDT | +14.12% | $1,061,758.59 |
-| VVV/USDT:USDT | +12.95% | $3,686,107.77 |
-| TRUMPOFFICIAL/USDT:USDT | +12.79% | $7,043,233.51 |
+| RIVER/USDT:USDT | +107.01% | $17,423,018.35 |
+| BTW/USDT:USDT | +33.20% | $10,729,468.73 |
+| LAB/USDT:USDT | +13.55% | $1,064,909.58 |
+| TRUMPOFFICIAL/USDT:USDT | +12.64% | $7,052,341.76 |
+| PUMPFUN/USDT:USDT | +12.22% | $4,952,188.96 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| BTW/USDT:USDT | below_1h_threshold | +2.82% | +2.64% |
-| O/USDT:USDT | below_1h_threshold | +1.79% | +1.62% |
-| INJ/USDT:USDT | below_1h_threshold | +1.69% | +1.51% |
-| ENA/USDT:USDT | below_1h_threshold | +1.29% | +1.12% |
-| AERO/USDT:USDT | below_1h_threshold | +1.21% | +1.03% |
+| O/USDT:USDT | below_1h_threshold | +2.24% | +2.20% |
+| INJ/USDT:USDT | below_1h_threshold | +1.40% | +1.35% |
+| BTW/USDT:USDT | below_1h_threshold | +1.14% | +1.09% |
+| ENA/USDT:USDT | below_1h_threshold | +1.07% | +1.02% |
+| PUMPFUN/USDT:USDT | below_1h_threshold | +1.00% | +0.95% |
 
 ## 7. 次に見るべき不足
 
