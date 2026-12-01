@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-01T00:56:36.011013+00:00
+- generated_at: 2026-12-01T01:01:41.296007+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20102**
 
@@ -70,30 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-01T00:56:21.258707+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.29% price=59416.2
-- Funnel: target 1096 → liquid 134 → pre 50 → checked 50 → surge 0 → strict 0
+- 更新: 2026-12-01T01:01:30.031861+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.18% price=59393.9
+- Funnel: target 1096 → liquid 132 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +50.00% | $8,035,239.10 |
-| BTW/USDT:USDT | +17.99% | $10,391,590.44 |
-| AKE/USDT:USDT | +11.55% | $4,128,654.15 |
-| LAB/USDT:USDT | +11.48% | $1,041,271.84 |
-| TRUMPOFFICIAL/USDT:USDT | +8.57% | $7,784,680.88 |
+| RIVER/USDT:USDT | +47.46% | $8,050,515.58 |
+| BTW/USDT:USDT | +17.36% | $10,117,257.91 |
+| LAB/USDT:USDT | +10.25% | $1,001,804.02 |
+| AKE/USDT:USDT | +9.12% | $4,028,813.19 |
+| TRUMPOFFICIAL/USDT:USDT | +8.28% | $7,604,830.57 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| MUU/USDT:USDT | below_1h_threshold | +2.86% | +3.14% |
-| AKE/USDT:USDT | below_1h_threshold | +2.57% | +2.86% |
-| SKHYNIXSTOCK/USDT:USDT | below_1h_threshold | +2.46% | +2.74% |
-| MVLL/USDT:USDT | below_1h_threshold | +2.45% | +2.74% |
-| KORU/USDT:USDT | below_1h_threshold | +2.28% | +2.57% |
+| SKHYSTOCK/USDT:USDT | below_1h_threshold | +1.02% | +1.20% |
+| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +0.66% | +0.84% |
+| SKHYNIXSTOCK/USDT:USDT | below_1h_threshold | +0.39% | +0.57% |
+| O/USDT:USDT | below_1h_threshold | +0.27% | +0.45% |
+| KORU/USDT:USDT | below_1h_threshold | +0.19% | +0.37% |
 
 ## 7. 次に見るべき不足
 
