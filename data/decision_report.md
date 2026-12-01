@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-01T11:31:35.107375+00:00
+- generated_at: 2026-12-01T11:36:24.467741+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20134**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-01T11:31:17.794802+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.04% price=61295.0
-- Funnel: target 1099 → liquid 142 → pre 50 → checked 50 → surge 2 → strict 0
+- 更新: 2026-12-01T11:36:13.973772+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.01% price=61264.2
+- Funnel: target 1099 → liquid 143 → pre 50 → checked 50 → surge 2 → strict 0
 - Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 89.2 >= 65=1, 4h RSI 70.5 >= 65=1
+- Strict後reject: 4h RSI 89.8 >= 65=1, 4h RSI 72.3 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +73.95% | $21,850,264.12 |
-| BTW/USDT:USDT | +26.12% | $12,440,010.29 |
-| CBRSSTOCK/USDT:USDT | +24.59% | $1,796,308.24 |
-| JCT/USDT:USDT | +20.60% | $1,147,910.24 |
-| TRUMPOFFICIAL/USDT:USDT | +15.26% | $7,086,680.86 |
+| RIVER/USDT:USDT | +76.35% | $21,876,615.26 |
+| BTW/USDT:USDT | +26.36% | $12,511,541.32 |
+| CBRSSTOCK/USDT:USDT | +25.60% | $1,845,739.09 |
+| JCT/USDT:USDT | +21.30% | $1,157,138.61 |
+| TRUMPOFFICIAL/USDT:USDT | +15.55% | $7,106,096.38 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| NVDL/USDT:USDT | below_1h_threshold | +4.37% | +4.33% |
-| SOXL/USDT:USDT | below_1h_threshold | +3.79% | +3.75% |
-| MVLL/USDT:USDT | below_1h_threshold | +3.57% | +3.54% |
-| MUU/USDT:USDT | below_1h_threshold | +3.27% | +3.23% |
-| IRENSTOCK/USDT:USDT | below_1h_threshold | +2.63% | +2.59% |
+| NVDL/USDT:USDT | below_1h_threshold | +4.37% | +4.38% |
+| SOXL/USDT:USDT | below_1h_threshold | +3.79% | +3.80% |
+| MVLL/USDT:USDT | below_1h_threshold | +3.57% | +3.59% |
+| MUU/USDT:USDT | below_1h_threshold | +3.27% | +3.28% |
+| CRWVSTOCK/USDT:USDT | below_1h_threshold | +2.64% | +2.65% |
 
 ## 7. 次に見るべき不足
 
