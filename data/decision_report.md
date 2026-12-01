@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-01T09:51:14.590778+00:00
+- generated_at: 2026-12-01T09:56:19.522583+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20128**
 
@@ -70,31 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-01T09:51:03.099160+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.47% price=61160.6
-- Funnel: target 1096 → liquid 139 → pre 50 → checked 50 → surge 1 → strict 1
+- 更新: 2026-12-01T09:56:08.111609+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.22% price=61010.1
+- Funnel: target 1096 → liquid 139 → pre 50 → checked 50 → surge 1 → strict 0
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 66.5 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +51.27% | $19,836,588.67 |
-| TRUMPOFFICIAL/USDT:USDT | +13.51% | $6,827,625.59 |
-| PUMPFUN/USDT:USDT | +13.21% | $5,026,484.92 |
-| BTW/USDT:USDT | +13.07% | $12,260,053.39 |
-| NEAR/USDT:USDT | +12.47% | $30,811,363.23 |
+| RIVER/USDT:USDT | +56.74% | $19,985,623.96 |
+| BTW/USDT:USDT | +13.94% | $12,327,491.41 |
+| TRUMPOFFICIAL/USDT:USDT | +13.51% | $6,829,714.01 |
+| PUMPFUN/USDT:USDT | +12.75% | $5,031,694.38 |
+| LAB/USDT:USDT | +12.63% | $1,072,070.21 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| SYRUP/USDT:USDT | below_1h_threshold | +3.33% | +2.87% |
-| NEAR/USDT:USDT | below_1h_threshold | +1.97% | +1.51% |
-| PUMPFUN/USDT:USDT | below_1h_threshold | +1.76% | +1.29% |
-| ENA/USDT:USDT | below_1h_threshold | +1.54% | +1.08% |
-| FET/USDT:USDT | below_1h_threshold | +1.46% | +0.99% |
+| SYRUP/USDT:USDT | below_1h_threshold | +3.63% | +3.41% |
+| NEAR/USDT:USDT | below_1h_threshold | +1.45% | +1.23% |
+| TRUMPOFFICIAL/USDT:USDT | below_1h_threshold | +1.43% | +1.21% |
+| PUMPFUN/USDT:USDT | below_1h_threshold | +1.27% | +1.05% |
+| TIA/USDT:USDT | below_1h_threshold | +1.16% | +0.94% |
 
 ## 7. 次に見るべき不足
 
