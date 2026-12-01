@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-01T13:46:24.971727+00:00
+- generated_at: 2026-12-01T13:51:37.812099+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20141**
 
@@ -70,30 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-01T13:46:10.494714+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -0.81% price=60694.2
-- Funnel: target 1099 → liquid 140 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-01T13:51:23.894744+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -0.85% price=60672.9
+- Funnel: target 1099 → liquid 140 → pre 50 → checked 50 → surge 1 → strict 0
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 67.4 >= 65=1
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +56.06% | $23,922,327.59 |
-| BTW/USDT:USDT | +23.50% | $13,119,507.38 |
-| CBRSSTOCK/USDT:USDT | +23.36% | $2,671,031.12 |
-| TRUMPOFFICIAL/USDT:USDT | +20.93% | $7,789,379.85 |
-| JCT/USDT:USDT | +20.88% | $1,309,561.05 |
+| RIVER/USDT:USDT | +57.49% | $23,981,990.73 |
+| BTW/USDT:USDT | +24.65% | $13,157,024.96 |
+| JCT/USDT:USDT | +24.52% | $1,330,235.82 |
+| CBRSSTOCK/USDT:USDT | +22.55% | $2,674,372.35 |
+| TRUMPOFFICIAL/USDT:USDT | +20.34% | $7,845,702.16 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| JCT/USDT:USDT | below_1h_threshold | +3.48% | +4.29% |
-| TRUMPOFFICIAL/USDT:USDT | below_1h_threshold | +2.60% | +3.41% |
-| CBRSSTOCK/USDT:USDT | below_1h_threshold | +2.25% | +3.06% |
-| ANTHROPIC/USDT:USDT | below_1h_threshold | +1.09% | +1.90% |
-| BTW/USDT:USDT | below_1h_threshold | +0.71% | +1.52% |
+| TRUMPOFFICIAL/USDT:USDT | below_1h_threshold | +2.35% | +3.20% |
+| CBRSSTOCK/USDT:USDT | below_1h_threshold | +2.25% | +3.10% |
+| BTW/USDT:USDT | below_1h_threshold | +1.64% | +2.49% |
+| ANTHROPIC/USDT:USDT | below_1h_threshold | +1.09% | +1.94% |
+| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +0.42% | +1.27% |
 
 ## 7. 次に見るべき不足
 
