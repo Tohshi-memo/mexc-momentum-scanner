@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-01T19:16:25.082552+00:00
+- generated_at: 2026-12-01T19:21:36.567135+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20172**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-01T19:16:11.171233+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.07% price=60780.4
+- 更新: 2026-12-01T19:21:26.108024+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.15% price=60825.8
 - Funnel: target 1099 → liquid 139 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=48, below_relative_strength=1, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 84.6 >= 65=1
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 83.5 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| CLAUDIA/USDT:USDT | +139.49% | $1,143,709.04 |
-| FIGHT/USDT:USDT | +49.48% | $12,214,232.82 |
-| EVAA/USDT:USDT | +6.09% | $177,623,401.86 |
-| BTW/USDT:USDT | +5.68% | $16,059,088.32 |
-| SNXX/USDT:USDT | +5.06% | $32,875,585.12 |
+| CLAUDIA/USDT:USDT | +128.45% | $1,198,844.47 |
+| FIGHT/USDT:USDT | +47.35% | $12,389,983.51 |
+| EVAA/USDT:USDT | +6.86% | $177,794,130.31 |
+| BTW/USDT:USDT | +6.19% | $16,087,637.79 |
+| SNXX/USDT:USDT | +5.72% | $32,887,532.73 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| FIGHT/USDT:USDT | below_relative_strength | +5.04% | +4.96% |
-| SNXX/USDT:USDT | below_1h_threshold | +4.17% | +4.10% |
-| SNDKSTOCK/USDT:USDT | below_1h_threshold | +2.02% | +1.94% |
-| MUU/USDT:USDT | below_1h_threshold | +1.81% | +1.74% |
-| MVLL/USDT:USDT | below_1h_threshold | +1.56% | +1.48% |
+| SNXX/USDT:USDT | below_1h_threshold | +4.17% | +4.02% |
+| FIGHT/USDT:USDT | below_1h_threshold | +3.03% | +2.89% |
+| SNDKSTOCK/USDT:USDT | below_1h_threshold | +2.02% | +1.87% |
+| MUU/USDT:USDT | below_1h_threshold | +1.81% | +1.67% |
+| MVLL/USDT:USDT | below_1h_threshold | +1.56% | +1.41% |
 
 ## 7. 次に見るべき不足
 
