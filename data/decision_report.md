@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-01T17:46:29.954164+00:00
+- generated_at: 2026-12-01T17:51:32.217002+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20164**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-01T17:46:16.793410+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.06% price=60652.0
+- 更新: 2026-12-01T17:51:16.053265+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.14% price=60604.3
 - Funnel: target 1099 → liquid 139 → pre 50 → checked 50 → surge 1 → strict 1
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
@@ -80,21 +80,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| FIGHT/USDT:USDT | +20.63% | $12,222,124.62 |
-| USELESS/USDT:USDT | +3.19% | $3,217,102.21 |
-| BLUR/USDT:USDT | +2.89% | $1,114,309.27 |
-| MUU/USDT:USDT | +2.15% | $27,291,289.07 |
-| SOXL/USDT:USDT | +2.02% | $893,816,722.37 |
+| FIGHT/USDT:USDT | +22.09% | $12,316,705.80 |
+| BLUR/USDT:USDT | +3.07% | $1,115,634.79 |
+| EUL/USDT:USDT | +2.81% | $12,447,822.27 |
+| USELESS/USDT:USDT | +2.66% | $3,227,256.78 |
+| SOXL/USDT:USDT | +2.38% | $896,671,785.20 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| USELESS/USDT:USDT | below_1h_threshold | +2.55% | +2.61% |
-| MUU/USDT:USDT | below_1h_threshold | +2.08% | +2.14% |
-| INTCSTOCK/USDT:USDT | below_1h_threshold | +1.52% | +1.58% |
-| SOXL/USDT:USDT | below_1h_threshold | +1.46% | +1.51% |
-| NEAR/USDT:USDT | below_1h_threshold | +1.36% | +1.42% |
+| MUU/USDT:USDT | below_1h_threshold | +2.08% | +2.21% |
+| EUL/USDT:USDT | below_1h_threshold | +2.08% | +2.21% |
+| USELESS/USDT:USDT | below_1h_threshold | +2.02% | +2.16% |
+| BEAT/USDT:USDT | below_1h_threshold | +1.88% | +2.02% |
+| NEAR/USDT:USDT | below_1h_threshold | +1.64% | +1.77% |
 
 ## 7. 次に見るべき不足
 
