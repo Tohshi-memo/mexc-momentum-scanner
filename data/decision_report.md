@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-01T03:21:39.399222+00:00
+- generated_at: 2026-12-01T03:26:37.756190+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20115**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-01T03:21:27.321826+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.01% price=60199.6
-- Funnel: target 1096 → liquid 135 → pre 50 → checked 50 → surge 4 → strict 0
-- Surge前reject: below_1h_threshold=46, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 67.0 >= 65=1, 4h RSI 73.1 >= 65=1, 4h RSI 86.2 >= 65=1, 4h RSI 78.8 >= 65=1
+- 更新: 2026-12-01T03:26:22.366074+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.27% price=60368.0
+- Funnel: target 1096 → liquid 135 → pre 50 → checked 50 → surge 3 → strict 0
+- Surge前reject: below_1h_threshold=46, below_relative_strength=1, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 67.4 >= 65=1, 4h RSI 74.1 >= 65=1, 4h RSI 86.1 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +94.90% | $12,925,937.43 |
-| WLFI/USDT:USDT | +21.49% | $10,675,094.35 |
-| TRUMPOFFICIAL/USDT:USDT | +16.71% | $7,826,510.82 |
-| BTW/USDT:USDT | +14.77% | $9,574,597.65 |
-| LAB/USDT:USDT | +13.55% | $1,062,446.23 |
+| RIVER/USDT:USDT | +93.83% | $13,043,160.15 |
+| WLFI/USDT:USDT | +21.49% | $10,718,975.31 |
+| BTW/USDT:USDT | +16.09% | $9,597,508.45 |
+| TRUMPOFFICIAL/USDT:USDT | +15.55% | $7,849,841.86 |
+| PUMPFUN/USDT:USDT | +13.90% | $4,645,923.18 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| MVLL/USDT:USDT | below_1h_threshold | +4.47% | +4.48% |
-| KORU/USDT:USDT | below_1h_threshold | +4.17% | +4.18% |
-| NVDL/USDT:USDT | below_1h_threshold | +3.35% | +3.36% |
-| SKHYNIXSTOCK/USDT:USDT | below_1h_threshold | +3.12% | +3.13% |
-| SKHYSTOCK/USDT:USDT | below_1h_threshold | +2.69% | +2.70% |
+| MUU/USDT:USDT | below_relative_strength | +5.18% | +4.91% |
+| MVLL/USDT:USDT | below_1h_threshold | +4.47% | +4.20% |
+| KORU/USDT:USDT | below_1h_threshold | +4.17% | +3.90% |
+| NVDL/USDT:USDT | below_1h_threshold | +3.35% | +3.08% |
+| O/USDT:USDT | below_1h_threshold | +3.25% | +2.98% |
 
 ## 7. 次に見るべき不足
 
