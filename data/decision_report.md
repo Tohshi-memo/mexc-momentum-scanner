@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-01T02:46:28.579024+00:00
+- generated_at: 2026-12-01T02:51:28.174665+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20112**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-01T02:46:14.165406+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +1.58% price=60304.4
-- Funnel: target 1096 → liquid 136 → pre 50 → checked 50 → surge 3 → strict 1
-- Surge前reject: below_1h_threshold=45, below_relative_strength=2, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 94.7 >= 65=1, 4h RSI 66.7 >= 65=1
+- 更新: 2026-12-01T02:51:13.511189+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +1.68% price=60364.8
+- Funnel: target 1096 → liquid 136 → pre 50 → checked 50 → surge 4 → strict 2
+- Surge前reject: below_1h_threshold=43, below_relative_strength=3, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 94.6 >= 65=1, 4h RSI 68.1 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +109.65% | $12,028,771.41 |
-| BTW/USDT:USDT | +23.70% | $10,130,448.82 |
-| WLFI/USDT:USDT | +17.26% | $10,781,019.13 |
-| TRUMPOFFICIAL/USDT:USDT | +16.42% | $7,810,219.62 |
-| LAB/USDT:USDT | +13.51% | $1,051,981.01 |
+| RIVER/USDT:USDT | +114.66% | $12,099,009.05 |
+| BTW/USDT:USDT | +24.02% | $10,156,236.16 |
+| WLFI/USDT:USDT | +21.49% | $10,808,514.74 |
+| TRUMPOFFICIAL/USDT:USDT | +19.18% | $7,847,294.69 |
+| PUMPFUN/USDT:USDT | +14.25% | $4,539,154.09 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| NEAR/USDT:USDT | below_relative_strength | +5.57% | +3.99% |
-| PUMPFUN/USDT:USDT | below_relative_strength | +5.27% | +3.69% |
-| WLFI/USDT:USDT | below_1h_threshold | +4.35% | +2.77% |
-| VVV/USDT:USDT | below_1h_threshold | +3.98% | +2.40% |
-| USELESS/USDT:USDT | below_1h_threshold | +3.91% | +2.33% |
+| NEAR/USDT:USDT | below_relative_strength | +6.51% | +4.82% |
+| PUMPFUN/USDT:USDT | below_relative_strength | +6.12% | +4.44% |
+| USELESS/USDT:USDT | below_relative_strength | +5.43% | +3.74% |
+| ZEC/USDT:USDT | below_1h_threshold | +4.86% | +3.18% |
+| VVV/USDT:USDT | below_1h_threshold | +4.80% | +3.12% |
 
 ## 7. 次に見るべき不足
 
