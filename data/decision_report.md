@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-01T13:06:18.339017+00:00
+- generated_at: 2026-12-01T13:11:15.751866+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20141**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-01T13:06:06.622065+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.08% price=61144.6
+- 更新: 2026-12-01T13:11:04.106831+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.02% price=61179.8
 - Funnel: target 1099 → liquid 139 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +67.61% | $23,334,374.00 |
-| CBRSSTOCK/USDT:USDT | +24.89% | $2,369,621.76 |
-| USELESS/USDT:USDT | +23.41% | $2,614,765.25 |
-| BTW/USDT:USDT | +21.47% | $12,554,496.43 |
-| JCT/USDT:USDT | +18.78% | $1,226,752.78 |
+| RIVER/USDT:USDT | +66.04% | $23,412,004.97 |
+| CBRSSTOCK/USDT:USDT | +25.23% | $2,382,254.49 |
+| BTW/USDT:USDT | +22.89% | $12,578,282.64 |
+| USELESS/USDT:USDT | +22.86% | $2,647,041.28 |
+| JCT/USDT:USDT | +18.64% | $1,239,893.06 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| CBRSSTOCK/USDT:USDT | below_1h_threshold | +2.25% | +2.33% |
-| JCT/USDT:USDT | below_1h_threshold | +1.68% | +1.76% |
-| RIVER/USDT:USDT | below_1h_threshold | +1.64% | +1.72% |
-| USELESS/USDT:USDT | below_1h_threshold | +1.62% | +1.70% |
-| AKE/USDT:USDT | below_1h_threshold | +1.07% | +1.15% |
+| CBRSSTOCK/USDT:USDT | below_1h_threshold | +2.25% | +2.27% |
+| JCT/USDT:USDT | below_1h_threshold | +1.62% | +1.64% |
+| USELESS/USDT:USDT | below_1h_threshold | +1.32% | +1.34% |
+| RIVER/USDT:USDT | below_1h_threshold | +0.99% | +1.01% |
+| TRUMPOFFICIAL/USDT:USDT | below_1h_threshold | +0.74% | +0.76% |
 
 ## 7. 次に見るべき不足
 
