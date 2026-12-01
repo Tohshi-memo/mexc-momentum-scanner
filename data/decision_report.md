@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-01T15:56:40.869973+00:00
+- generated_at: 2026-12-01T16:01:31.256313+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20150**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-01T15:56:22.944961+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.05% price=61025.0
-- Funnel: target 1099 → liquid 143 → pre 50 → checked 50 → surge 5 → strict 1
-- Surge前reject: below_1h_threshold=45, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 77.5 >= 65=1, 4h RSI 80.1 >= 65=1, 4h RSI 91.4 >= 65=1, 4h RSI 82.2 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-01T16:01:20.780739+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.03% price=61010.0
+- Funnel: target 1099 → liquid 136 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +48.70% | $25,331,978.70 |
-| TRUMPOFFICIAL/USDT:USDT | +48.25% | $13,669,157.78 |
-| BTW/USDT:USDT | +34.13% | $13,925,583.08 |
-| CBRSSTOCK/USDT:USDT | +31.24% | $4,339,619.84 |
-| WLFI/USDT:USDT | +26.14% | $11,198,110.60 |
+| WLFI/USDT:USDT | +0.97% | $10,798,769.08 |
+| EVAA/USDT:USDT | +0.87% | $209,656,189.70 |
+| EUL/USDT:USDT | +0.71% | $12,761,028.62 |
+| TRUMPOFFICIAL/USDT:USDT | +0.58% | $14,755,668.19 |
+| IDOL/USDT:USDT | +0.38% | $1,001,242.68 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| CRWVSTOCK/USDT:USDT | below_1h_threshold | +4.36% | +4.41% |
-| AGT/USDT:USDT | below_1h_threshold | +4.15% | +4.20% |
-| BLESS/USDT:USDT | below_1h_threshold | +3.95% | +4.00% |
-| MUU/USDT:USDT | below_1h_threshold | +3.56% | +3.61% |
-| MVLL/USDT:USDT | below_1h_threshold | +3.22% | +3.27% |
+| WLFI/USDT:USDT | below_1h_threshold | +1.11% | +1.08% |
+| TRUMPOFFICIAL/USDT:USDT | below_1h_threshold | +1.08% | +1.05% |
+| EVAA/USDT:USDT | below_1h_threshold | +0.62% | +0.59% |
+| EUL/USDT:USDT | below_1h_threshold | +0.62% | +0.59% |
+| STRK/USDT:USDT | below_1h_threshold | +0.48% | +0.46% |
 
 ## 7. 次に見るべき不足
 
