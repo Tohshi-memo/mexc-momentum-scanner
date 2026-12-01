@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-01T11:56:27.494497+00:00
+- generated_at: 2026-12-01T12:01:13.918473+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20136**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-01T11:56:14.424373+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.06% price=61237.5
-- Funnel: target 1099 → liquid 144 → pre 50 → checked 50 → surge 3 → strict 0
-- Surge前reject: below_1h_threshold=47, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 74.8 >= 65=1, 4h RSI 88.9 >= 65=1, 4h RSI 73.9 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-01T12:01:04.406586+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.04% price=61224.2
+- Funnel: target 1099 → liquid 141 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +78.01% | $22,148,576.59 |
-| CBRSSTOCK/USDT:USDT | +23.80% | $2,134,538.94 |
-| BTW/USDT:USDT | +23.41% | $12,735,696.86 |
-| JCT/USDT:USDT | +20.53% | $1,191,832.66 |
-| USELESS/USDT:USDT | +17.47% | $2,794,715.37 |
+| RIVER/USDT:USDT | +80.15% | $22,203,194.78 |
+| BTW/USDT:USDT | +24.50% | $12,378,561.45 |
+| CBRSSTOCK/USDT:USDT | +23.08% | $2,137,830.63 |
+| JCT/USDT:USDT | +19.97% | $1,175,195.34 |
+| USELESS/USDT:USDT | +19.35% | $2,453,866.05 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| USELESS/USDT:USDT | below_1h_threshold | +4.80% | +4.86% |
-| SNXX/USDT:USDT | below_1h_threshold | +4.72% | +4.77% |
-| NVDL/USDT:USDT | below_1h_threshold | +4.37% | +4.43% |
-| SOXL/USDT:USDT | below_1h_threshold | +3.79% | +3.84% |
-| MVLL/USDT:USDT | below_1h_threshold | +3.57% | +3.63% |
+| MVLL/USDT:USDT | below_1h_threshold | +2.16% | +2.12% |
+| NVDL/USDT:USDT | below_1h_threshold | +1.66% | +1.62% |
+| SOXL/USDT:USDT | below_1h_threshold | +1.62% | +1.58% |
+| IRENSTOCK/USDT:USDT | below_1h_threshold | +1.22% | +1.17% |
+| CBRSSTOCK/USDT:USDT | below_1h_threshold | +1.17% | +1.12% |
 
 ## 7. 次に見るべき不足
 
