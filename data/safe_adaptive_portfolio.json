@@ -4,7 +4,7 @@
   "initial_capital": 100.0,
   "balance": 2137.7213278298827,
   "started_at": "2026-05-06T08:22:19.867267+00:00",
-  "updated_at": "2026-12-01T17:56:13.212148+00:00",
+  "updated_at": "2026-12-01T18:01:16.929233+00:00",
   "high_watermark": 2268.1941411397083,
   "max_drawdown_pct": 9.039405567254098,
   "loss_streak": 5,
@@ -378944,113 +378944,6 @@
   ],
   "skipped": [
     {
-      "key": "USELESS/USDT:USDT|2026-11-17T23:36:28.366937+00:00",
-      "symbol": "USELESS/USDT:USDT",
-      "detected_at": "2026-11-17T23:36:28.366937+00:00",
-      "reason": "loss_streak_cooldown",
-      "decision": {
-        "strategy": "LIMIT_8PCT_LONG",
-        "direction": "long",
-        "reason": "selected_by_recent_avg_log_return",
-        "history_count": 19098,
-        "recent_count": 50,
-        "recent": {
-          "strategy": "LIMIT_8PCT_LONG",
-          "direction": "long",
-          "total": 50,
-          "filled": 12,
-          "fill_rate": 0.24,
-          "avg_pnl_pct": 1.333333333333335,
-          "effective_ev_pct": 0.3200000000000004,
-          "avg_log_return": 0.00039801323412672366,
-          "geometric_return_pct": 0.039809245190358666,
-          "avg_account_return_pct": 0.04000000000000004,
-          "max_drawdown_pct": 0.0,
-          "max_loss_streak": 0
-        },
-        "all": {
-          "strategy": "LIMIT_8PCT_LONG",
-          "direction": "long",
-          "total": 18900,
-          "filled": 5797,
-          "fill_rate": 0.3067195767195767,
-          "avg_pnl_pct": 0.5218382853665937,
-          "effective_ev_pct": 0.1600580180037113,
-          "avg_log_return": 0.0001980205811951051,
-          "geometric_return_pct": 0.01980401885646188,
-          "avg_account_return_pct": 0.02008041664686482,
-          "max_drawdown_pct": 20.01191910161748,
-          "max_loss_streak": 14
-        },
-        "alternatives": [
-          {
-            "strategy": "MARKET_LONG",
-            "direction": "long",
-            "recent": {
-              "strategy": "MARKET_LONG",
-              "direction": "long",
-              "total": 50,
-              "filled": 50,
-              "fill_rate": 1.0,
-              "avg_pnl_pct": 0.3268199725216319,
-              "effective_ev_pct": 0.3268199725216319,
-              "avg_log_return": 0.00038601308412417523,
-              "geometric_return_pct": 0.03860875967620636,
-              "avg_account_return_pct": 0.03999999999999984,
-              "max_drawdown_pct": 2.5141031339272017,
-              "max_loss_streak": 4
-            },
-            "all": {
-              "strategy": "MARKET_LONG",
-              "direction": "long",
-              "total": 18906,
-              "filled": 18906,
-              "fill_rate": 1.0,
-              "avg_pnl_pct": 0.11812792128823545,
-              "effective_ev_pct": 0.11812792128823545,
-              "avg_log_return": 0.0001323886031289624,
-              "geometric_return_pct": 0.013239736688674952,
-              "avg_account_return_pct": 0.014759604983759715,
-              "max_drawdown_pct": 47.13623036744482,
-              "max_loss_streak": 21
-            }
-          },
-          {
-            "strategy": "LIMIT_4PCT_LONG",
-            "direction": "long",
-            "recent": {
-              "strategy": "LIMIT_4PCT_LONG",
-              "direction": "long",
-              "total": 50,
-              "filled": 24,
-              "fill_rate": 0.48,
-              "avg_pnl_pct": 0.5248029748161837,
-              "effective_ev_pct": 0.2519054279117681,
-              "avg_log_return": 0.0002461351483015347,
-              "geometric_return_pct": 0.02461654420424786,
-              "avg_account_return_pct": 0.025754974075168836,
-              "max_drawdown_pct": 3.0582558265624447,
-              "max_loss_streak": 5
-            },
-            "all": {
-              "strategy": "LIMIT_4PCT_LONG",
-              "direction": "long",
-              "total": 18906,
-              "filled": 9645,
-              "fill_rate": 0.5101555061885116,
-              "avg_pnl_pct": 0.0621923664827889,
-              "effective_ev_pct": 0.03172777820408859,
-              "avg_log_return": 2.6783392586455255e-05,
-              "geometric_return_pct": 0.002678375126463628,
-              "avg_account_return_pct": 0.0038687492697682354,
-              "max_drawdown_pct": 65.26066087264614,
-              "max_loss_streak": 22
-            }
-          }
-        ]
-      }
-    },
-    {
       "key": "BLESS/USDT:USDT|2026-11-18T07:16:09.500658+00:00",
       "symbol": "BLESS/USDT:USDT",
       "detected_at": "2026-11-18T07:16:09.500658+00:00",
@@ -445551,9 +445444,51 @@
         },
         "alternatives": []
       }
+    },
+    {
+      "key": "AKE/USDT:USDT|2026-12-01T16:46:30.358137+00:00",
+      "symbol": "AKE/USDT:USDT",
+      "detected_at": "2026-12-01T16:46:30.358137+00:00",
+      "reason": "daily_loss_stop",
+      "decision": {
+        "strategy": "LIMIT_BB3S",
+        "direction": "short",
+        "reason": "selected_by_recent_avg_log_return",
+        "history_count": 20156,
+        "recent_count": 50,
+        "recent": {
+          "strategy": "LIMIT_BB3S",
+          "direction": "short",
+          "total": 38,
+          "filled": 14,
+          "fill_rate": 0.3684210526315789,
+          "avg_pnl_pct": 1.808006438415283,
+          "effective_ev_pct": 0.6661076352056305,
+          "avg_log_return": 0.0008420673725947658,
+          "geometric_return_pct": 0.08424220108609326,
+          "avg_account_return_pct": 0.0849418344092583,
+          "max_drawdown_pct": 1.0080785674793342,
+          "max_loss_streak": 3
+        },
+        "all": {
+          "strategy": "LIMIT_BB3S",
+          "direction": "short",
+          "total": 15866,
+          "filled": 4550,
+          "fill_rate": 0.286776755325854,
+          "avg_pnl_pct": 0.01784364805861819,
+          "effective_ev_pct": 0.005117143493426998,
+          "avg_log_return": 1.74423116305179e-06,
+          "geometric_return_pct": 0.0001744232684286473,
+          "avg_account_return_pct": 0.0005797135276321447,
+          "max_drawdown_pct": 52.795782793558274,
+          "max_loss_streak": 26
+        },
+        "alternatives": []
+      }
     }
   ],
-  "skipped_count": 8835,
+  "skipped_count": 8836,
   "applied_keys": [
     "0G/USDT:USDT|2026-07-15T11:56:14.447509+00:00",
     "0G/USDT:USDT|2026-07-15T12:06:12.763179+00:00",
@@ -446774,6 +446709,7 @@
     "AKE/USDT:USDT|2026-11-29T19:31:12.890738+00:00",
     "AKE/USDT:USDT|2026-11-30T16:46:35.140075+00:00",
     "AKE/USDT:USDT|2026-11-30T17:56:30.316962+00:00",
+    "AKE/USDT:USDT|2026-12-01T16:46:30.358137+00:00",
     "AKT/USDT:USDT|2026-05-09T00:37:31.226823+00:00",
     "AKT/USDT:USDT|2026-05-25T19:34:07.958672+00:00",
     "AKT/USDT:USDT|2026-10-05T03:26:12.329539+00:00",
@@ -462285,7 +462221,7 @@
     "strategy": "LIMIT_BB3S",
     "direction": "short",
     "reason": "selected_by_recent_avg_log_return",
-    "history_count": 20162,
+    "history_count": 20163,
     "recent_count": 50,
     "recent": {
       "strategy": "LIMIT_BB3S",
@@ -462293,25 +462229,25 @@
       "total": 38,
       "filled": 12,
       "fill_rate": 0.3157894736842105,
-      "avg_pnl_pct": 2.4894360085014653,
-      "effective_ev_pct": 0.7861376868951995,
-      "avg_log_return": 0.0009472980433888369,
+      "avg_pnl_pct": 2.4894360085014657,
+      "effective_ev_pct": 0.7861376868951997,
+      "avg_log_return": 0.0009472980433888366,
       "geometric_return_pct": 0.09477468718939175,
       "avg_account_return_pct": 0.09543054394007189,
-      "max_drawdown_pct": 1.0080785674793302,
+      "max_drawdown_pct": 1.0080785674793469,
       "max_loss_streak": 3
     },
     "all": {
       "strategy": "LIMIT_BB3S",
       "direction": "short",
-      "total": 15871,
-      "filled": 4551,
-      "fill_rate": 0.28674941717598135,
-      "avg_pnl_pct": 0.019597582655836658,
-      "effective_ev_pct": 0.005619595404619282,
-      "avg_log_return": 2.370632126907427e-06,
-      "geometric_return_pct": 0.00023706349367991209,
-      "avg_account_return_pct": 0.0006425388966928093,
+      "total": 15872,
+      "filled": 4552,
+      "fill_rate": 0.2867943548387097,
+      "avg_pnl_pct": 0.02135074663152738,
+      "effective_ev_pct": 0.006123273605513649,
+      "avg_log_return": 2.9973937335758485e-06,
+      "geometric_return_pct": 0.0002997398225845771,
+      "avg_account_return_pct": 0.0007055024464094995,
       "max_drawdown_pct": 52.89114879470961,
       "max_loss_streak": 21
     },
