@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-01T19:41:35.963764+00:00
+- generated_at: 2026-12-01T19:46:35.927138+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20174**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-01T19:41:21.477373+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.01% price=60731.0
+- 更新: 2026-12-01T19:46:21.145308+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.04% price=60711.0
 - Funnel: target 1099 → liquid 139 → pre 50 → checked 50 → surge 1 → strict 0
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
 - Strict後reject: 4h RSI 83.4 >= 65=1
@@ -81,21 +81,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| CLAUDIA/USDT:USDT | +130.39% | $1,330,370.25 |
-| FIGHT/USDT:USDT | +40.18% | $12,800,830.25 |
-| BTW/USDT:USDT | +7.19% | $16,190,290.13 |
-| SNXX/USDT:USDT | +6.00% | $33,432,417.38 |
-| MUU/USDT:USDT | +5.92% | $28,515,048.06 |
+| CLAUDIA/USDT:USDT | +129.91% | $1,353,179.11 |
+| FIGHT/USDT:USDT | +46.60% | $12,936,273.11 |
+| MUU/USDT:USDT | +6.31% | $28,515,712.94 |
+| SNXX/USDT:USDT | +6.14% | $33,433,829.37 |
+| BTW/USDT:USDT | +6.11% | $16,216,766.07 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| SNXX/USDT:USDT | below_1h_threshold | +4.17% | +4.18% |
-| SNDKSTOCK/USDT:USDT | below_1h_threshold | +2.02% | +2.03% |
-| MUU/USDT:USDT | below_1h_threshold | +1.81% | +1.82% |
-| MVLL/USDT:USDT | below_1h_threshold | +1.56% | +1.57% |
-| BESTOCK/USDT:USDT | below_1h_threshold | +1.39% | +1.40% |
+| SNXX/USDT:USDT | below_1h_threshold | +4.17% | +4.21% |
+| FIGHT/USDT:USDT | below_1h_threshold | +2.29% | +2.34% |
+| SNDKSTOCK/USDT:USDT | below_1h_threshold | +2.02% | +2.06% |
+| MUU/USDT:USDT | below_1h_threshold | +1.81% | +1.85% |
+| MVLL/USDT:USDT | below_1h_threshold | +1.56% | +1.60% |
 
 ## 7. 次に見るべき不足
 
