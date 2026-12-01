@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-01T08:11:27.776130+00:00
+- generated_at: 2026-12-01T08:16:29.932563+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20126**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-01T08:11:13.348910+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.06% price=60635.9
-- Funnel: target 1096 → liquid 136 → pre 50 → checked 50 → surge 1 → strict 0
+- 更新: 2026-12-01T08:16:16.037120+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.10% price=60607.1
+- Funnel: target 1096 → liquid 137 → pre 50 → checked 50 → surge 1 → strict 0
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 69.7 >= 65=1
+- Strict後reject: 4h RSI 71.4 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +108.67% | $17,553,336.47 |
-| BTW/USDT:USDT | +31.13% | $10,711,391.91 |
-| EUL/USDT:USDT | +14.58% | $11,048,923.47 |
-| TRUMPOFFICIAL/USDT:USDT | +12.79% | $6,827,908.66 |
-| LAB/USDT:USDT | +12.44% | $1,035,808.55 |
+| RIVER/USDT:USDT | +98.82% | $17,696,761.33 |
+| BTW/USDT:USDT | +22.93% | $10,801,860.11 |
+| EUL/USDT:USDT | +20.08% | $11,060,732.94 |
+| TRUMPOFFICIAL/USDT:USDT | +13.08% | $6,830,570.76 |
+| LAB/USDT:USDT | +12.69% | $1,041,107.47 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| BTW/USDT:USDT | below_1h_threshold | +2.29% | +2.35% |
-| O/USDT:USDT | below_1h_threshold | +1.87% | +1.93% |
-| MVLL/USDT:USDT | below_1h_threshold | +1.25% | +1.31% |
-| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +1.15% | +1.21% |
-| NVDL/USDT:USDT | below_1h_threshold | +1.14% | +1.19% |
+| O/USDT:USDT | below_1h_threshold | +2.65% | +2.75% |
+| MVLL/USDT:USDT | below_1h_threshold | +1.25% | +1.36% |
+| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +1.15% | +1.26% |
+| NVDL/USDT:USDT | below_1h_threshold | +1.14% | +1.24% |
+| KORU/USDT:USDT | below_1h_threshold | +0.69% | +0.80% |
 
 ## 7. 次に見るべき不足
 
