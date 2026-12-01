@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-01T02:21:23.278833+00:00
+- generated_at: 2026-12-01T02:26:27.838371+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20110**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-01T02:21:12.160188+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +1.60% price=60315.0
+- 更新: 2026-12-01T02:26:15.852144+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +1.54% price=60280.0
 - Funnel: target 1096 → liquid 134 → pre 50 → checked 50 → surge 2 → strict 0
 - Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 95.5 >= 65=1, 4h RSI 66.1 >= 65=1
+- Strict後reject: 4h RSI 95.1 >= 65=1, 4h RSI 67.1 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +133.74% | $10,697,574.51 |
-| BTW/USDT:USDT | +21.48% | $9,908,777.45 |
-| WLFI/USDT:USDT | +15.14% | $10,325,429.30 |
-| LAB/USDT:USDT | +14.66% | $1,027,330.76 |
-| TRUMPOFFICIAL/USDT:USDT | +13.08% | $7,613,364.07 |
+| RIVER/USDT:USDT | +128.75% | $11,087,644.46 |
+| BTW/USDT:USDT | +20.40% | $9,946,607.23 |
+| WLFI/USDT:USDT | +16.04% | $10,472,297.51 |
+| LAB/USDT:USDT | +14.91% | $1,030,487.16 |
+| TRUMPOFFICIAL/USDT:USDT | +12.79% | $7,681,709.33 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| TRUMPOFFICIAL/USDT:USDT | below_1h_threshold | +4.28% | +2.68% |
-| NEAR/USDT:USDT | below_1h_threshold | +3.98% | +2.38% |
-| PUMPFUN/USDT:USDT | below_1h_threshold | +3.10% | +1.50% |
-| ENA/USDT:USDT | below_1h_threshold | +2.88% | +1.28% |
-| WLFI/USDT:USDT | below_1h_threshold | +2.68% | +1.08% |
+| NEAR/USDT:USDT | below_1h_threshold | +4.82% | +3.28% |
+| TRUMPOFFICIAL/USDT:USDT | below_1h_threshold | +3.75% | +2.21% |
+| WLFI/USDT:USDT | below_1h_threshold | +3.26% | +1.72% |
+| PUMPFUN/USDT:USDT | below_1h_threshold | +3.13% | +1.59% |
+| VVV/USDT:USDT | below_1h_threshold | +2.84% | +1.30% |
 
 ## 7. 次に見るべき不足
 
