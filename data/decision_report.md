@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-01T07:36:24.992724+00:00
+- generated_at: 2026-12-01T07:41:21.433812+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20126**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-01T07:36:10.780073+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.14% price=60650.0
+- 更新: 2026-12-01T07:41:09.875027+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.09% price=60622.2
 - Funnel: target 1096 → liquid 137 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +112.00% | $17,154,173.98 |
-| BTW/USDT:USDT | +35.53% | $10,511,164.95 |
-| LAB/USDT:USDT | +13.80% | $1,043,028.94 |
-| USELESS/USDT:USDT | +13.65% | $2,873,304.98 |
-| VVV/USDT:USDT | +13.18% | $3,632,011.16 |
+| RIVER/USDT:USDT | +108.92% | $17,195,098.82 |
+| BTW/USDT:USDT | +35.13% | $10,564,495.04 |
+| LAB/USDT:USDT | +13.45% | $1,047,483.29 |
+| USELESS/USDT:USDT | +13.37% | $2,878,124.81 |
+| VVV/USDT:USDT | +12.93% | $3,653,362.54 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| BTW/USDT:USDT | below_1h_threshold | +3.13% | +2.99% |
-| SYRUP/USDT:USDT | below_1h_threshold | +1.32% | +1.18% |
-| ENA/USDT:USDT | below_1h_threshold | +1.28% | +1.14% |
-| INJ/USDT:USDT | below_1h_threshold | +1.25% | +1.11% |
-| LIT/USDT:USDT | below_1h_threshold | +1.05% | +0.91% |
+| BTW/USDT:USDT | below_1h_threshold | +2.71% | +2.62% |
+| SYRUP/USDT:USDT | below_1h_threshold | +1.80% | +1.71% |
+| INJ/USDT:USDT | below_1h_threshold | +1.25% | +1.16% |
+| LIT/USDT:USDT | below_1h_threshold | +0.88% | +0.78% |
+| ENA/USDT:USDT | below_1h_threshold | +0.88% | +0.78% |
 
 ## 7. 次に見るべき不足
 
