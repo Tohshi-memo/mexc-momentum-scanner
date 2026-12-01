@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-01T15:21:24.527926+00:00
+- generated_at: 2026-12-01T15:26:41.450846+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20145**
 
@@ -63,39 +63,39 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8308件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8309件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `LIMIT_7PCT` (selected_by_causal_log_growth) / causal_score +0.000180 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-01T15:21:11.870289+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -0.69% price=60636.1
-- Funnel: target 1099 → liquid 138 → pre 50 → checked 50 → surge 3 → strict 0
-- Surge前reject: below_1h_threshold=47, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 75.3 >= 65=1, 4h RSI 90.8 >= 65=1, 4h RSI 79.5 >= 65=1
+- 更新: 2026-12-01T15:26:23.359530+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.46% price=60775.1
+- Funnel: target 1099 → liquid 139 → pre 50 → checked 50 → surge 4 → strict 1
+- Surge前reject: below_1h_threshold=46, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 76.5 >= 65=1, 4h RSI 91.1 >= 65=1, 4h RSI 80.6 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +42.79% | $24,991,692.77 |
-| BTW/USDT:USDT | +32.38% | $13,510,102.51 |
-| CBRSSTOCK/USDT:USDT | +29.20% | $4,081,630.31 |
-| TRUMPOFFICIAL/USDT:USDT | +25.58% | $10,584,246.90 |
-| JCT/USDT:USDT | +25.15% | $1,530,601.30 |
+| RIVER/USDT:USDT | +43.54% | $25,060,221.51 |
+| AGT/USDT:USDT | +34.53% | $1,614,278.91 |
+| BTW/USDT:USDT | +33.38% | $13,580,356.64 |
+| CBRSSTOCK/USDT:USDT | +29.99% | $4,152,819.16 |
+| TRUMPOFFICIAL/USDT:USDT | +27.90% | $10,707,961.79 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| CRWVSTOCK/USDT:USDT | below_1h_threshold | +4.36% | +5.05% |
-| AGT/USDT:USDT | below_1h_threshold | +3.44% | +4.12% |
-| JCT/USDT:USDT | below_1h_threshold | +3.24% | +3.92% |
-| MVLL/USDT:USDT | below_1h_threshold | +3.22% | +3.91% |
-| SOXL/USDT:USDT | below_1h_threshold | +3.22% | +3.91% |
+| CRWVSTOCK/USDT:USDT | below_1h_threshold | +4.36% | +4.82% |
+| BLESS/USDT:USDT | below_1h_threshold | +3.24% | +3.70% |
+| MVLL/USDT:USDT | below_1h_threshold | +3.22% | +3.68% |
+| SOXL/USDT:USDT | below_1h_threshold | +3.22% | +3.68% |
+| WLFI/USDT:USDT | below_1h_threshold | +3.19% | +3.65% |
 
 ## 7. 次に見るべき不足
 
