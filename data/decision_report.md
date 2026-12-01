@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-01T23:51:17.972164+00:00
+- generated_at: 2026-12-01T23:56:20.506092+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20186**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-01T23:51:06.023806+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.45% price=59570.7
-- Funnel: target 1099 → liquid 142 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 75.1 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-01T23:56:07.622911+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.28% price=59673.6
+- Funnel: target 1099 → liquid 142 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| FIGHT/USDT:USDT | +84.93% | $20,314,792.02 |
-| CLAUDIA/USDT:USDT | +82.82% | $2,111,808.78 |
-| BULLA/USDT:USDT | +21.33% | $1,022,298.07 |
-| H/USDT:USDT | +17.59% | $1,148,194.00 |
-| BTW/USDT:USDT | +3.00% | $16,138,715.33 |
+| CLAUDIA/USDT:USDT | +88.74% | $2,120,094.26 |
+| FIGHT/USDT:USDT | +84.08% | $20,405,179.70 |
+| BULLA/USDT:USDT | +21.38% | $1,023,241.20 |
+| H/USDT:USDT | +16.95% | $1,149,137.72 |
+| EUL/USDT:USDT | +3.52% | $11,702,671.33 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| SQQQ/USDT:USDT | below_1h_threshold | +1.05% | +1.50% |
-| BULLA/USDT:USDT | below_1h_threshold | +0.98% | +1.43% |
-| BLUR/USDT:USDT | below_1h_threshold | +0.55% | +1.01% |
-| AAPLSTOCK/USDT:USDT | below_1h_threshold | +0.27% | +0.72% |
-| MSCISTOCK/USDT:USDT | below_1h_threshold | +0.21% | +0.66% |
+| FIGHT/USDT:USDT | below_1h_threshold | +4.08% | +4.36% |
+| CLAUDIA/USDT:USDT | below_1h_threshold | +2.29% | +2.57% |
+| EUL/USDT:USDT | below_1h_threshold | +1.71% | +1.99% |
+| VVV/USDT:USDT | below_1h_threshold | +1.42% | +1.70% |
+| SQQQ/USDT:USDT | below_1h_threshold | +1.05% | +1.33% |
 
 ## 7. 次に見るべき不足
 
