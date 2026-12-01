@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-01T01:31:16.051173+00:00
+- generated_at: 2026-12-01T01:36:19.924549+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20102**
 
@@ -70,30 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-01T01:31:04.527823+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.35% price=59290.5
-- Funnel: target 1096 → liquid 134 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-01T01:36:08.421266+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.15% price=59409.9
+- Funnel: target 1096 → liquid 135 → pre 50 → checked 50 → surge 1 → strict 0
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 90.7 >= 65=1
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +52.94% | $8,448,657.49 |
-| BTW/USDT:USDT | +22.79% | $10,319,387.41 |
-| LAB/USDT:USDT | +10.69% | $1,011,827.67 |
-| AKE/USDT:USDT | +9.12% | $4,062,269.94 |
-| ZHIPUSTOCK/USDT:USDT | +8.35% | $4,356,917.66 |
+| RIVER/USDT:USDT | +57.81% | $8,516,156.00 |
+| BTW/USDT:USDT | +21.15% | $10,339,485.90 |
+| ZHIPUSTOCK/USDT:USDT | +12.63% | $5,457,131.36 |
+| LAB/USDT:USDT | +10.82% | $1,012,210.46 |
+| AKE/USDT:USDT | +8.75% | $4,092,523.90 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| BTW/USDT:USDT | below_1h_threshold | +4.39% | +4.74% |
-| ICNT/USDT:USDT | below_1h_threshold | +3.52% | +3.88% |
-| RIVER/USDT:USDT | below_1h_threshold | +2.95% | +3.30% |
-| WLFI/USDT:USDT | below_1h_threshold | +2.57% | +2.92% |
-| SKHYSTOCK/USDT:USDT | below_1h_threshold | +1.02% | +1.37% |
+| ICNT/USDT:USDT | below_1h_threshold | +4.90% | +5.05% |
+| WLFI/USDT:USDT | below_1h_threshold | +3.50% | +3.65% |
+| BTW/USDT:USDT | below_1h_threshold | +3.16% | +3.31% |
+| BLUR/USDT:USDT | below_1h_threshold | +1.93% | +2.08% |
+| VVV/USDT:USDT | below_1h_threshold | +1.45% | +1.60% |
 
 ## 7. 次に見るべき不足
 
