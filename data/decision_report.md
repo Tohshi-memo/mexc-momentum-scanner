@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-01T04:56:31.881081+00:00
+- generated_at: 2026-12-01T05:01:27.896903+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20115**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-01T04:56:17.508276+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.12% price=60479.7
+- 更新: 2026-12-01T05:01:17.761472+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.09% price=60470.0
 - Funnel: target 1096 → liquid 134 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +109.72% | $14,694,439.83 |
-| BTW/USDT:USDT | +22.24% | $9,808,310.05 |
-| USELESS/USDT:USDT | +15.81% | $2,933,235.28 |
-| WLFI/USDT:USDT | +15.22% | $11,240,122.40 |
-| TRUMPOFFICIAL/USDT:USDT | +14.09% | $7,989,456.31 |
+| RIVER/USDT:USDT | +105.45% | $14,719,402.41 |
+| BTW/USDT:USDT | +22.89% | $9,575,375.93 |
+| USELESS/USDT:USDT | +15.08% | $2,868,762.09 |
+| WLFI/USDT:USDT | +14.25% | $11,038,457.10 |
+| LAB/USDT:USDT | +13.83% | $1,019,184.32 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| RIVER/USDT:USDT | below_1h_threshold | +3.28% | +3.40% |
-| BTW/USDT:USDT | below_1h_threshold | +2.03% | +2.15% |
-| VVV/USDT:USDT | below_1h_threshold | +1.89% | +2.01% |
-| USELESS/USDT:USDT | below_1h_threshold | +1.33% | +1.45% |
-| LUNC/USDT:USDT | below_1h_threshold | +1.22% | +1.34% |
+| BTW/USDT:USDT | below_1h_threshold | +0.70% | +0.79% |
+| CRCLSTOCK/USDT:USDT | below_1h_threshold | +0.42% | +0.50% |
+| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +0.34% | +0.43% |
+| AKE/USDT:USDT | below_1h_threshold | +0.23% | +0.32% |
+| MSTRSTOCK/USDT:USDT | below_1h_threshold | +0.16% | +0.25% |
 
 ## 7. 次に見るべき不足
 
