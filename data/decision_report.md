@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-01T20:26:36.202492+00:00
+- generated_at: 2026-12-01T20:31:37.904910+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20176**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-01T20:26:21.454382+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.02% price=60616.7
-- Funnel: target 1099 → liquid 139 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 70.5 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-01T20:31:27.538151+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.21% price=60502.8
+- Funnel: target 1099 → liquid 139 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| CLAUDIA/USDT:USDT | +109.43% | $1,517,247.98 |
-| FIGHT/USDT:USDT | +60.01% | $13,882,849.84 |
-| H/USDT:USDT | +17.27% | $1,006,748.19 |
-| MUU/USDT:USDT | +6.92% | $28,895,817.34 |
-| SNXX/USDT:USDT | +6.48% | $33,524,629.05 |
+| CLAUDIA/USDT:USDT | +109.05% | $1,528,362.29 |
+| FIGHT/USDT:USDT | +60.78% | $13,959,595.48 |
+| H/USDT:USDT | +18.38% | $1,008,317.75 |
+| MUU/USDT:USDT | +7.23% | $29,067,358.88 |
+| SNXX/USDT:USDT | +7.04% | $33,531,269.23 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| MUU/USDT:USDT | below_1h_threshold | +2.37% | +2.40% |
-| SNXX/USDT:USDT | below_1h_threshold | +2.25% | +2.28% |
-| FIGHT/USDT:USDT | below_1h_threshold | +2.22% | +2.24% |
-| SOXL/USDT:USDT | below_1h_threshold | +1.81% | +1.83% |
-| BLUR/USDT:USDT | below_1h_threshold | +1.76% | +1.79% |
+| EVAA/USDT:USDT | below_1h_threshold | +4.86% | +5.07% |
+| BLUR/USDT:USDT | below_1h_threshold | +2.42% | +2.63% |
+| MUU/USDT:USDT | below_1h_threshold | +2.37% | +2.58% |
+| SNXX/USDT:USDT | below_1h_threshold | +2.25% | +2.46% |
+| BTW/USDT:USDT | below_1h_threshold | +1.87% | +2.08% |
 
 ## 7. 次に見るべき不足
 
