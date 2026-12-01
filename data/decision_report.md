@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-01T03:01:37.980086+00:00
+- generated_at: 2026-12-01T03:06:29.834684+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20114**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-01T03:01:25.937408+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.06% price=60241.7
-- Funnel: target 1096 → liquid 134 → pre 50 → checked 50 → surge 4 → strict 0
-- Surge前reject: below_1h_threshold=46, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 69.0 >= 65=1, 4h RSI 74.4 >= 65=1, 4h RSI 86.5 >= 65=1, 4h RSI 79.8 >= 65=1
+- 更新: 2026-12-01T03:06:16.979154+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.27% price=60367.9
+- Funnel: target 1096 → liquid 134 → pre 50 → checked 50 → surge 3 → strict 0
+- Surge前reject: below_1h_threshold=46, below_relative_strength=1, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 70.0 >= 65=1, 4h RSI 75.2 >= 65=1, 4h RSI 86.8 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +114.28% | $12,334,035.48 |
-| BTW/USDT:USDT | +24.44% | $9,311,550.02 |
-| WLFI/USDT:USDT | +21.82% | $10,570,104.84 |
-| TRUMPOFFICIAL/USDT:USDT | +17.87% | $7,755,572.98 |
-| CSOPSKHYNIX2L/USDT:USDT | +14.34% | $1,035,979.62 |
+| RIVER/USDT:USDT | +108.44% | $12,407,136.38 |
+| WLFI/USDT:USDT | +21.66% | $10,603,044.53 |
+| BTW/USDT:USDT | +17.02% | $9,353,473.79 |
+| TRUMPOFFICIAL/USDT:USDT | +16.42% | $7,789,104.39 |
+| CSOPSKHYNIX2L/USDT:USDT | +15.13% | $1,038,461.43 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| MVLL/USDT:USDT | below_1h_threshold | +4.47% | +4.41% |
-| KORU/USDT:USDT | below_1h_threshold | +4.17% | +4.11% |
-| NVDL/USDT:USDT | below_1h_threshold | +3.35% | +3.29% |
-| SKHYNIXSTOCK/USDT:USDT | below_1h_threshold | +3.12% | +3.06% |
-| DRAM/USDT:USDT | below_1h_threshold | +2.72% | +2.66% |
+| MUU/USDT:USDT | below_relative_strength | +5.18% | +4.91% |
+| MVLL/USDT:USDT | below_1h_threshold | +4.47% | +4.20% |
+| KORU/USDT:USDT | below_1h_threshold | +4.17% | +3.90% |
+| NVDL/USDT:USDT | below_1h_threshold | +3.35% | +3.08% |
+| SKHYNIXSTOCK/USDT:USDT | below_1h_threshold | +3.12% | +2.85% |
 
 ## 7. 次に見るべき不足
 
