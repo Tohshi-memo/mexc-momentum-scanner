@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-01T13:51:37.812099+00:00
+- generated_at: 2026-12-01T13:56:24.222153+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20141**
 
@@ -70,22 +70,22 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-01T13:51:23.894744+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -0.85% price=60672.9
+- 更新: 2026-12-01T13:56:09.798558+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -0.85% price=60672.0
 - Funnel: target 1099 → liquid 140 → pre 50 → checked 50 → surge 1 → strict 0
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 67.4 >= 65=1
+- Strict後reject: 4h RSI 67.5 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +57.49% | $23,981,990.73 |
-| BTW/USDT:USDT | +24.65% | $13,157,024.96 |
-| JCT/USDT:USDT | +24.52% | $1,330,235.82 |
-| CBRSSTOCK/USDT:USDT | +22.55% | $2,674,372.35 |
-| TRUMPOFFICIAL/USDT:USDT | +20.34% | $7,845,702.16 |
+| RIVER/USDT:USDT | +57.49% | $24,005,281.57 |
+| JCT/USDT:USDT | +24.66% | $1,337,901.58 |
+| BTW/USDT:USDT | +23.52% | $13,175,808.94 |
+| CBRSSTOCK/USDT:USDT | +21.90% | $2,682,159.31 |
+| TRUMPOFFICIAL/USDT:USDT | +20.34% | $7,879,681.62 |
 
 ### Near Miss
 
@@ -93,8 +93,8 @@
 |---|---|---:|---:|
 | TRUMPOFFICIAL/USDT:USDT | below_1h_threshold | +2.35% | +3.20% |
 | CBRSSTOCK/USDT:USDT | below_1h_threshold | +2.25% | +3.10% |
-| BTW/USDT:USDT | below_1h_threshold | +1.64% | +2.49% |
 | ANTHROPIC/USDT:USDT | below_1h_threshold | +1.09% | +1.94% |
+| BTW/USDT:USDT | below_1h_threshold | +0.62% | +1.47% |
 | ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +0.42% | +1.27% |
 
 ## 7. 次に見るべき不足
