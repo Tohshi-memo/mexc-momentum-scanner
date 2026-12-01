@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-01T03:06:29.834684+00:00
+- generated_at: 2026-12-01T03:11:31.537951+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20114**
 
@@ -70,22 +70,22 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-01T03:06:16.979154+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.27% price=60367.9
-- Funnel: target 1096 → liquid 134 → pre 50 → checked 50 → surge 3 → strict 0
+- 更新: 2026-12-01T03:11:18.482321+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.27% price=60369.1
+- Funnel: target 1096 → liquid 135 → pre 50 → checked 50 → surge 3 → strict 0
 - Surge前reject: below_1h_threshold=46, below_relative_strength=1, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 70.0 >= 65=1, 4h RSI 75.2 >= 65=1, 4h RSI 86.8 >= 65=1
+- Strict後reject: 4h RSI 68.9 >= 65=1, 4h RSI 74.9 >= 65=1, 4h RSI 86.2 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +108.44% | $12,407,136.38 |
-| WLFI/USDT:USDT | +21.66% | $10,603,044.53 |
-| BTW/USDT:USDT | +17.02% | $9,353,473.79 |
-| TRUMPOFFICIAL/USDT:USDT | +16.42% | $7,789,104.39 |
-| CSOPSKHYNIX2L/USDT:USDT | +15.13% | $1,038,461.43 |
+| RIVER/USDT:USDT | +112.72% | $12,500,422.32 |
+| WLFI/USDT:USDT | +19.86% | $10,615,323.31 |
+| TRUMPOFFICIAL/USDT:USDT | +16.56% | $7,800,481.59 |
+| CSOPSKHYNIX2L/USDT:USDT | +14.29% | $1,046,170.24 |
+| BTW/USDT:USDT | +14.27% | $9,490,842.53 |
 
 ### Near Miss
 
