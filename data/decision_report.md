@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-01T09:31:25.815922+00:00
+- generated_at: 2026-12-01T09:36:18.797711+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20127**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-01T09:31:11.422509+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.30% price=61060.0
+- 更新: 2026-12-01T09:36:09.791675+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.53% price=61199.1
 - Funnel: target 1096 → liquid 137 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +59.98% | $19,276,593.20 |
-| PUMPFUN/USDT:USDT | +12.91% | $4,962,244.03 |
-| USELESS/USDT:USDT | +12.71% | $2,749,160.82 |
-| TRUMPOFFICIAL/USDT:USDT | +12.64% | $6,793,545.41 |
-| NEAR/USDT:USDT | +12.17% | $30,415,688.79 |
+| RIVER/USDT:USDT | +59.27% | $19,399,039.36 |
+| PUMPFUN/USDT:USDT | +13.37% | $4,976,846.66 |
+| TRUMPOFFICIAL/USDT:USDT | +13.22% | $6,809,795.48 |
+| USELESS/USDT:USDT | +12.56% | $2,759,633.34 |
+| NEAR/USDT:USDT | +12.37% | $30,561,859.55 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| BLESS/USDT:USDT | below_1h_threshold | +2.51% | +2.21% |
-| USELESS/USDT:USDT | below_1h_threshold | +2.42% | +2.12% |
-| ENA/USDT:USDT | below_1h_threshold | +1.84% | +1.54% |
-| NEAR/USDT:USDT | below_1h_threshold | +1.70% | +1.39% |
-| FET/USDT:USDT | below_1h_threshold | +1.54% | +1.24% |
+| USELESS/USDT:USDT | below_1h_threshold | +2.28% | +1.75% |
+| NEAR/USDT:USDT | below_1h_threshold | +2.00% | +1.47% |
+| ENA/USDT:USDT | below_1h_threshold | +1.98% | +1.44% |
+| PUMPFUN/USDT:USDT | below_1h_threshold | +1.96% | +1.43% |
+| ZRO/USDT:USDT | below_1h_threshold | +1.90% | +1.37% |
 
 ## 7. 次に見るべき不足
 
