@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-01T01:26:25.766082+00:00
+- generated_at: 2026-12-01T01:31:16.051173+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20102**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-01T01:26:13.740340+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.26% price=59345.2
-- Funnel: target 1096 → liquid 134 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 90.2 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-01T01:31:04.527823+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.35% price=59290.5
+- Funnel: target 1096 → liquid 134 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +56.29% | $8,360,171.19 |
-| BTW/USDT:USDT | +19.67% | $10,269,107.93 |
-| LAB/USDT:USDT | +10.50% | $1,011,029.28 |
-| AKE/USDT:USDT | +9.85% | $4,061,422.73 |
-| WLFI/USDT:USDT | +8.55% | $10,739,493.75 |
+| RIVER/USDT:USDT | +52.94% | $8,448,657.49 |
+| BTW/USDT:USDT | +22.79% | $10,319,387.41 |
+| LAB/USDT:USDT | +10.69% | $1,011,827.67 |
+| AKE/USDT:USDT | +9.12% | $4,062,269.94 |
+| ZHIPUSTOCK/USDT:USDT | +8.35% | $4,356,917.66 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| ICNT/USDT:USDT | below_1h_threshold | +4.84% | +5.10% |
-| WLFI/USDT:USDT | below_1h_threshold | +3.65% | +3.92% |
-| BTW/USDT:USDT | below_1h_threshold | +1.74% | +2.00% |
-| ALGO/USDT:USDT | below_1h_threshold | +1.07% | +1.33% |
-| SKHYSTOCK/USDT:USDT | below_1h_threshold | +1.02% | +1.28% |
+| BTW/USDT:USDT | below_1h_threshold | +4.39% | +4.74% |
+| ICNT/USDT:USDT | below_1h_threshold | +3.52% | +3.88% |
+| RIVER/USDT:USDT | below_1h_threshold | +2.95% | +3.30% |
+| WLFI/USDT:USDT | below_1h_threshold | +2.57% | +2.92% |
+| SKHYSTOCK/USDT:USDT | below_1h_threshold | +1.02% | +1.37% |
 
 ## 7. 次に見るべき不足
 
