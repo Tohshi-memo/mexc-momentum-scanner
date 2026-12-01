@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-01T09:46:18.513184+00:00
+- generated_at: 2026-12-01T09:51:14.590778+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20128**
 
@@ -63,37 +63,38 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8286件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8287件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `見送り` (no_strategy_passed_causal_filters) / causal_score n/a / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-01T09:46:04.902448+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.44% price=61142.7
-- Funnel: target 1096 → liquid 139 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-01T09:51:03.099160+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.47% price=61160.6
+- Funnel: target 1096 → liquid 139 → pre 50 → checked 50 → surge 1 → strict 1
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +51.07% | $19,769,348.08 |
-| TRUMPOFFICIAL/USDT:USDT | +13.51% | $6,826,071.76 |
-| PUMPFUN/USDT:USDT | +13.21% | $4,998,966.00 |
-| NEAR/USDT:USDT | +12.30% | $30,705,196.93 |
-| VVV/USDT:USDT | +12.07% | $3,908,143.48 |
+| RIVER/USDT:USDT | +51.27% | $19,836,588.67 |
+| TRUMPOFFICIAL/USDT:USDT | +13.51% | $6,827,625.59 |
+| PUMPFUN/USDT:USDT | +13.21% | $5,026,484.92 |
+| BTW/USDT:USDT | +13.07% | $12,260,053.39 |
+| NEAR/USDT:USDT | +12.47% | $30,811,363.23 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| SYRUP/USDT:USDT | below_1h_threshold | +3.06% | +2.63% |
-| ENA/USDT:USDT | below_1h_threshold | +1.86% | +1.42% |
-| NEAR/USDT:USDT | below_1h_threshold | +1.85% | +1.41% |
-| PUMPFUN/USDT:USDT | below_1h_threshold | +1.72% | +1.28% |
-| TIA/USDT:USDT | below_1h_threshold | +1.61% | +1.17% |
+| SYRUP/USDT:USDT | below_1h_threshold | +3.33% | +2.87% |
+| NEAR/USDT:USDT | below_1h_threshold | +1.97% | +1.51% |
+| PUMPFUN/USDT:USDT | below_1h_threshold | +1.76% | +1.29% |
+| ENA/USDT:USDT | below_1h_threshold | +1.54% | +1.08% |
+| FET/USDT:USDT | below_1h_threshold | +1.46% | +0.99% |
 
 ## 7. 次に見るべき不足
 
