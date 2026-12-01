@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-01T13:16:12.764167+00:00
+- generated_at: 2026-12-01T13:21:18.122655+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20141**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-01T13:16:02.906478+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.22% price=61057.5
+- 更新: 2026-12-01T13:21:06.625155+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.36% price=60972.6
 - Funnel: target 1099 → liquid 139 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +68.18% | $23,462,314.60 |
-| CBRSSTOCK/USDT:USDT | +23.83% | $2,392,090.01 |
-| BTW/USDT:USDT | +22.65% | $12,602,753.29 |
-| USELESS/USDT:USDT | +21.12% | $2,701,151.58 |
-| JCT/USDT:USDT | +19.90% | $1,242,736.71 |
+| RIVER/USDT:USDT | +56.77% | $23,606,504.17 |
+| CBRSSTOCK/USDT:USDT | +23.07% | $2,403,767.22 |
+| USELESS/USDT:USDT | +22.70% | $2,756,559.57 |
+| BTW/USDT:USDT | +20.85% | $12,664,862.46 |
+| VANA/USDT:USDT | +19.56% | $1,190,946.24 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| JCT/USDT:USDT | below_1h_threshold | +2.64% | +2.86% |
-| CBRSSTOCK/USDT:USDT | below_1h_threshold | +2.25% | +2.47% |
-| RIVER/USDT:USDT | below_1h_threshold | +1.86% | +2.08% |
-| TRUMPOFFICIAL/USDT:USDT | below_1h_threshold | +0.62% | +0.84% |
-| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +0.42% | +0.64% |
+| BLESS/USDT:USDT | below_1h_threshold | +2.65% | +3.01% |
+| CBRSSTOCK/USDT:USDT | below_1h_threshold | +2.25% | +2.61% |
+| JCT/USDT:USDT | below_1h_threshold | +1.32% | +1.68% |
+| VANA/USDT:USDT | below_1h_threshold | +1.30% | +1.66% |
+| ANTHROPIC/USDT:USDT | below_1h_threshold | +1.09% | +1.45% |
 
 ## 7. 次に見るべき不足
 
