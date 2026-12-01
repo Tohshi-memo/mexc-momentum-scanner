@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-01T14:51:31.319807+00:00
+- generated_at: 2026-12-01T14:56:32.446427+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20144**
 
@@ -63,39 +63,39 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8303件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8305件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `LIMIT_7PCT` (selected_by_causal_log_growth) / causal_score +0.000159 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-01T14:51:17.013945+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.67% price=61038.0
-- Funnel: target 1099 → liquid 143 → pre 50 → checked 49 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=1
-- Strict後reject: 4h RSI 77.9 >= 65=1
+- 更新: 2026-12-01T14:56:17.415431+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.64% price=61017.7
+- Funnel: target 1099 → liquid 143 → pre 50 → checked 50 → surge 3 → strict 1
+- Surge前reject: below_1h_threshold=47, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 78.2 >= 65=1, 4h RSI 67.5 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +48.56% | $24,723,368.23 |
-| BTW/USDT:USDT | +32.07% | $13,640,799.37 |
-| CBRSSTOCK/USDT:USDT | +27.61% | $3,824,862.01 |
-| JCT/USDT:USDT | +26.48% | $1,476,676.59 |
-| TRUMPOFFICIAL/USDT:USDT | +25.00% | $9,152,780.97 |
+| RIVER/USDT:USDT | +48.93% | $24,742,706.15 |
+| BTW/USDT:USDT | +32.37% | $13,695,446.36 |
+| CBRSSTOCK/USDT:USDT | +29.02% | $3,910,689.67 |
+| TRUMPOFFICIAL/USDT:USDT | +27.61% | $10,278,368.74 |
+| JCT/USDT:USDT | +24.52% | $1,485,598.08 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| TRUMPOFFICIAL/USDT:USDT | below_1h_threshold | +3.74% | +3.07% |
-| WLFI/USDT:USDT | below_1h_threshold | +2.93% | +2.26% |
-| AKE/USDT:USDT | below_1h_threshold | +2.10% | +1.43% |
-| O/USDT:USDT | below_1h_threshold | +2.03% | +1.36% |
-| LIT/USDT:USDT | below_1h_threshold | +1.58% | +0.91% |
+| AKE/USDT:USDT | below_1h_threshold | +3.65% | +3.01% |
+| WLFI/USDT:USDT | below_1h_threshold | +3.23% | +2.59% |
+| SYRUP/USDT:USDT | below_1h_threshold | +1.93% | +1.29% |
+| LIT/USDT:USDT | below_1h_threshold | +1.70% | +1.06% |
+| XPL/USDT:USDT | below_1h_threshold | +1.56% | +0.92% |
 
 ## 7. 次に見るべき不足
 
