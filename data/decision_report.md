@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-01T12:31:14.931762+00:00
+- generated_at: 2026-12-01T12:36:10.140743+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20141**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-01T12:31:04.878757+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.00% price=61198.3
-- Funnel: target 1099 → liquid 141 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 78.3 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-01T12:36:01.178113+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.05% price=61170.0
+- Funnel: target 1099 → liquid 142 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +65.68% | $23,050,371.74 |
-| CBRSSTOCK/USDT:USDT | +23.67% | $2,263,923.48 |
-| BTW/USDT:USDT | +22.69% | $12,605,297.73 |
-| VANA/USDT:USDT | +21.87% | $1,192,071.27 |
-| JCT/USDT:USDT | +20.81% | $1,241,078.19 |
+| RIVER/USDT:USDT | +64.42% | $23,136,619.94 |
+| CBRSSTOCK/USDT:USDT | +25.41% | $2,279,048.81 |
+| BTW/USDT:USDT | +22.89% | $12,717,333.31 |
+| JCT/USDT:USDT | +22.49% | $1,249,777.69 |
+| USELESS/USDT:USDT | +20.32% | $2,591,524.04 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| WLFI/USDT:USDT | below_1h_threshold | +2.45% | +2.45% |
-| AKE/USDT:USDT | below_1h_threshold | +2.35% | +2.35% |
-| MVLL/USDT:USDT | below_1h_threshold | +2.16% | +2.16% |
-| NVDL/USDT:USDT | below_1h_threshold | +1.66% | +1.66% |
-| SOXL/USDT:USDT | below_1h_threshold | +1.62% | +1.62% |
+| VANA/USDT:USDT | below_1h_threshold | +4.06% | +4.11% |
+| AKE/USDT:USDT | below_1h_threshold | +2.91% | +2.95% |
+| WLFI/USDT:USDT | below_1h_threshold | +2.37% | +2.42% |
+| MVLL/USDT:USDT | below_1h_threshold | +2.16% | +2.21% |
+| JCT/USDT:USDT | below_1h_threshold | +2.10% | +2.15% |
 
 ## 7. 次に見るべき不足
 
