@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-01T23:21:26.701315+00:00
+- generated_at: 2026-12-01T23:26:36.114596+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20185**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-01T23:21:13.219797+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.35% price=59632.5
-- Funnel: target 1099 → liquid 139 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 75.4 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-01T23:26:21.796262+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.38% price=59613.7
+- Funnel: target 1099 → liquid 140 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| FIGHT/USDT:USDT | +88.42% | $18,873,358.92 |
-| CLAUDIA/USDT:USDT | +83.37% | $2,078,660.64 |
-| H/USDT:USDT | +17.43% | $1,129,622.05 |
-| BTW/USDT:USDT | +5.19% | $15,950,575.94 |
-| ACE/USDT:USDT | +2.84% | $1,012,878.67 |
+| CLAUDIA/USDT:USDT | +80.83% | $2,083,184.01 |
+| FIGHT/USDT:USDT | +74.01% | $18,994,124.12 |
+| H/USDT:USDT | +17.43% | $1,133,751.25 |
+| BTW/USDT:USDT | +3.88% | $15,982,229.43 |
+| SNXX/USDT:USDT | +2.88% | $33,515,430.68 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| SOXS/USDT:USDT | below_1h_threshold | +2.98% | +3.33% |
-| SQQQ/USDT:USDT | below_1h_threshold | +1.05% | +1.40% |
-| BTW/USDT:USDT | below_1h_threshold | +0.51% | +0.86% |
-| AAPLSTOCK/USDT:USDT | below_1h_threshold | +0.27% | +0.62% |
-| ASTER/USDT:USDT | below_1h_threshold | +0.23% | +0.58% |
+| SQQQ/USDT:USDT | below_1h_threshold | +1.05% | +1.43% |
+| BLUR/USDT:USDT | below_1h_threshold | +0.38% | +0.76% |
+| AAPLSTOCK/USDT:USDT | below_1h_threshold | +0.27% | +0.65% |
+| ASTER/USDT:USDT | below_1h_threshold | +0.23% | +0.61% |
+| MSCISTOCK/USDT:USDT | below_1h_threshold | +0.21% | +0.59% |
 
 ## 7. 次に見るべき不足
 
