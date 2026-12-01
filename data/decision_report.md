@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-01T10:41:30.991733+00:00
+- generated_at: 2026-12-01T10:46:30.966416+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20130**
 
@@ -63,37 +63,39 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8287件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8288件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `見送り` (no_strategy_passed_causal_filters) / causal_score n/a / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-01T10:41:14.455335+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.51% price=61239.7
-- Funnel: target 1096 → liquid 141 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-01T10:46:20.529750+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.49% price=61229.3
+- Funnel: target 1096 → liquid 142 → pre 50 → checked 50 → surge 1 → strict 0
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 66.4 >= 65=1
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +59.45% | $20,711,420.47 |
-| BTW/USDT:USDT | +22.17% | $12,526,015.99 |
-| CBRSSTOCK/USDT:USDT | +16.18% | $1,352,448.74 |
-| BERA/USDT:USDT | +15.06% | $1,067,976.26 |
-| TRUMPOFFICIAL/USDT:USDT | +13.22% | $7,147,642.71 |
+| RIVER/USDT:USDT | +58.63% | $20,748,959.62 |
+| JCT/USDT:USDT | +22.21% | $1,004,865.17 |
+| BTW/USDT:USDT | +20.27% | $12,578,174.01 |
+| CBRSSTOCK/USDT:USDT | +18.59% | $1,420,894.81 |
+| BERA/USDT:USDT | +14.26% | $1,073,190.71 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| BTW/USDT:USDT | below_1h_threshold | +4.42% | +3.92% |
-| WLFI/USDT:USDT | below_1h_threshold | +2.96% | +2.45% |
-| RIVER/USDT:USDT | below_1h_threshold | +2.34% | +1.83% |
-| NVDL/USDT:USDT | below_1h_threshold | +2.05% | +1.54% |
-| AERO/USDT:USDT | below_1h_threshold | +1.92% | +1.41% |
+| WLFI/USDT:USDT | below_1h_threshold | +3.34% | +2.85% |
+| BTW/USDT:USDT | below_1h_threshold | +2.80% | +2.31% |
+| NVDL/USDT:USDT | below_1h_threshold | +2.05% | +1.56% |
+| SOXL/USDT:USDT | below_1h_threshold | +1.82% | +1.32% |
+| AERO/USDT:USDT | below_1h_threshold | +1.64% | +1.15% |
 
 ## 7. 次に見るべき不足
 
