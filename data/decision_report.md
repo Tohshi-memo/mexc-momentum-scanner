@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-01T22:41:37.917391+00:00
+- generated_at: 2026-12-01T22:46:31.160718+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20180**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-01T22:41:24.108768+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -1.04% price=59747.0
+- 更新: 2026-12-01T22:46:17.016088+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -1.23% price=59631.6
 - Funnel: target 1099 → liquid 139 → pre 50 → checked 50 → surge 1 → strict 0
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 76.0 >= 65=1
+- Strict後reject: 4h RSI 75.9 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| FIGHT/USDT:USDT | +94.93% | $17,486,086.14 |
-| CLAUDIA/USDT:USDT | +84.55% | $2,008,486.97 |
-| H/USDT:USDT | +17.90% | $1,106,970.64 |
-| BTW/USDT:USDT | +6.29% | $16,206,886.93 |
-| EVAA/USDT:USDT | +2.91% | $154,050,407.45 |
+| FIGHT/USDT:USDT | +93.15% | $17,611,185.84 |
+| CLAUDIA/USDT:USDT | +79.70% | $2,022,129.76 |
+| H/USDT:USDT | +17.74% | $1,107,469.08 |
+| BTW/USDT:USDT | +5.70% | $16,237,839.01 |
+| EVAA/USDT:USDT | +2.48% | $154,353,684.12 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| EVAA/USDT:USDT | below_1h_threshold | +4.19% | +5.22% |
-| SOXS/USDT:USDT | below_1h_threshold | +2.03% | +3.06% |
-| BTW/USDT:USDT | below_1h_threshold | +1.74% | +2.78% |
-| BESTOCK/USDT:USDT | below_1h_threshold | +0.52% | +1.56% |
-| BPSTOCK/USDT:USDT | below_1h_threshold | +0.49% | +1.52% |
+| EVAA/USDT:USDT | below_1h_threshold | +3.72% | +4.95% |
+| SOXS/USDT:USDT | below_1h_threshold | +2.03% | +3.25% |
+| ARIA/USDT:USDT | below_1h_threshold | +1.36% | +2.59% |
+| BTW/USDT:USDT | below_1h_threshold | +1.26% | +2.48% |
+| BESTOCK/USDT:USDT | below_1h_threshold | +0.52% | +1.75% |
 
 ## 7. 次に見るべき不足
 
