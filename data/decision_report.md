@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-01T00:41:18.073256+00:00
+- generated_at: 2026-12-01T00:46:31.060353+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20102**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-01T00:41:06.828038+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.26% price=59434.8
+- 更新: 2026-12-01T00:46:16.782314+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.30% price=59410.5
 - Funnel: target 1096 → liquid 134 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +45.02% | $7,746,665.06 |
-| BTW/USDT:USDT | +17.70% | $10,273,777.53 |
-| LAB/USDT:USDT | +10.50% | $1,031,604.80 |
-| AKE/USDT:USDT | +9.36% | $4,070,189.64 |
-| ZEC/USDT:USDT | +8.67% | $1,276,705,918.32 |
+| RIVER/USDT:USDT | +49.29% | $7,868,568.68 |
+| BTW/USDT:USDT | +19.61% | $10,319,119.20 |
+| LAB/USDT:USDT | +11.32% | $1,034,535.33 |
+| AKE/USDT:USDT | +10.34% | $4,075,118.85 |
+| ZEC/USDT:USDT | +8.65% | $1,278,891,959.17 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| SKHYNIXSTOCK/USDT:USDT | below_1h_threshold | +2.46% | +2.71% |
-| MVLL/USDT:USDT | below_1h_threshold | +2.45% | +2.71% |
-| KORU/USDT:USDT | below_1h_threshold | +2.28% | +2.54% |
-| BTW/USDT:USDT | below_1h_threshold | +1.40% | +1.65% |
-| NVDL/USDT:USDT | below_1h_threshold | +1.22% | +1.47% |
+| BTW/USDT:USDT | below_1h_threshold | +3.21% | +3.51% |
+| SKHYNIXSTOCK/USDT:USDT | below_1h_threshold | +2.46% | +2.75% |
+| MVLL/USDT:USDT | below_1h_threshold | +2.45% | +2.75% |
+| KORU/USDT:USDT | below_1h_threshold | +2.28% | +2.58% |
+| RIVER/USDT:USDT | below_1h_threshold | +1.76% | +2.06% |
 
 ## 7. 次に見るべき不足
 
