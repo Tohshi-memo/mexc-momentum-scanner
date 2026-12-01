@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-01T02:36:37.298293+00:00
+- generated_at: 2026-12-01T02:41:46.343868+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20112**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-01T02:36:18.712590+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +1.71% price=60381.1
-- Funnel: target 1096 → liquid 135 → pre 50 → checked 50 → surge 4 → strict 2
-- Surge前reject: below_1h_threshold=46, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 95.2 >= 65=1, 4h RSI 66.4 >= 65=1
+- 更新: 2026-12-01T02:41:27.133657+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +1.67% price=60355.1
+- Funnel: target 1096 → liquid 136 → pre 50 → checked 50 → surge 4 → strict 2
+- Surge前reject: below_1h_threshold=45, below_relative_strength=1, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 94.6 >= 65=1, 4h RSI 65.2 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +121.25% | $11,747,622.22 |
-| WLFI/USDT:USDT | +21.49% | $10,687,684.98 |
-| BTW/USDT:USDT | +21.47% | $9,996,275.40 |
-| TRUMPOFFICIAL/USDT:USDT | +15.84% | $7,747,957.97 |
-| LAB/USDT:USDT | +13.77% | $1,037,883.07 |
+| RIVER/USDT:USDT | +112.00% | $11,934,180.86 |
+| BTW/USDT:USDT | +22.70% | $10,105,874.53 |
+| WLFI/USDT:USDT | +21.33% | $10,726,970.21 |
+| TRUMPOFFICIAL/USDT:USDT | +17.00% | $7,766,731.27 |
+| CSOPSKHYNIX2L/USDT:USDT | +13.44% | $1,059,987.75 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| NEAR/USDT:USDT | below_1h_threshold | +4.82% | +3.11% |
-| PUMPFUN/USDT:USDT | below_1h_threshold | +4.38% | +2.67% |
-| ZRO/USDT:USDT | below_1h_threshold | +3.90% | +2.19% |
-| USELESS/USDT:USDT | below_1h_threshold | +3.53% | +1.82% |
-| FARTCOIN/USDT:USDT | below_1h_threshold | +3.33% | +1.62% |
+| NEAR/USDT:USDT | below_relative_strength | +5.34% | +3.68% |
+| PUMPFUN/USDT:USDT | below_1h_threshold | +4.77% | +3.10% |
+| FARTCOIN/USDT:USDT | below_1h_threshold | +3.84% | +2.18% |
+| USELESS/USDT:USDT | below_1h_threshold | +3.68% | +2.01% |
+| VVV/USDT:USDT | below_1h_threshold | +3.25% | +1.59% |
 
 ## 7. 次に見るべき不足
 
