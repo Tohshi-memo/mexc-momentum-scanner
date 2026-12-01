@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-01T18:21:24.803137+00:00
+- generated_at: 2026-12-01T18:26:32.409923+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20167**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-01T18:21:14.689924+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.09% price=60424.6
+- 更新: 2026-12-01T18:26:18.138280+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.09% price=60426.6
 - Funnel: target 1099 → liquid 138 → pre 50 → checked 50 → surge 1 → strict 0
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
 - Strict後reject: 4h RSI 80.8 >= 65=1
@@ -81,19 +81,19 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| FIGHT/USDT:USDT | +18.40% | $12,184,988.50 |
-| BTW/USDT:USDT | +5.50% | $15,714,297.33 |
-| EVAA/USDT:USDT | +4.20% | $185,487,244.54 |
-| MUU/USDT:USDT | +3.00% | $27,423,385.51 |
-| SOXL/USDT:USDT | +2.31% | $871,052,721.20 |
+| FIGHT/USDT:USDT | +21.40% | $12,221,958.37 |
+| BTW/USDT:USDT | +5.83% | $15,791,238.07 |
+| EVAA/USDT:USDT | +4.47% | $185,732,354.11 |
+| MUU/USDT:USDT | +2.84% | $27,423,724.33 |
+| BESTOCK/USDT:USDT | +2.15% | $1,096,002.06 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| EVAA/USDT:USDT | below_1h_threshold | +2.23% | +2.32% |
-| AAOISTOCK/USDT:USDT | below_1h_threshold | +1.30% | +1.39% |
-| ZEC/USDT:USDT | below_1h_threshold | +0.80% | +0.89% |
+| EVAA/USDT:USDT | below_1h_threshold | +2.65% | +2.73% |
+| AAOISTOCK/USDT:USDT | below_1h_threshold | +1.30% | +1.38% |
+| ZEC/USDT:USDT | below_1h_threshold | +1.10% | +1.19% |
 | SNXX/USDT:USDT | below_1h_threshold | +0.77% | +0.86% |
 | MVLL/USDT:USDT | below_1h_threshold | +0.71% | +0.80% |
 
