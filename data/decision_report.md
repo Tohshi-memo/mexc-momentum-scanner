@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-01T16:56:47.226888+00:00
+- generated_at: 2026-12-01T17:01:32.654428+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20160**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-01T16:56:29.320747+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.43% price=60730.0
-- Funnel: target 1099 → liquid 142 → pre 50 → checked 50 → surge 5 → strict 3
-- Surge前reject: below_1h_threshold=45, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 81.6 >= 65=1, 4h RSI 70.9 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-01T17:01:18.896335+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.07% price=60642.6
+- Funnel: target 1099 → liquid 138 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ARIA/USDT:USDT | +8.96% | $1,844,668.21 |
-| BTW/USDT:USDT | +7.90% | $14,464,573.69 |
-| BLUR/USDT:USDT | +6.52% | $1,058,099.11 |
-| EVAA/USDT:USDT | +6.44% | $214,812,531.84 |
-| FIGHT/USDT:USDT | +5.17% | $12,396,028.54 |
+| FIGHT/USDT:USDT | +8.58% | $11,539,624.23 |
+| ARIA/USDT:USDT | +7.99% | $1,813,695.21 |
+| BTW/USDT:USDT | +7.62% | $14,064,515.04 |
+| BLUR/USDT:USDT | +6.47% | $1,056,232.98 |
+| EVAA/USDT:USDT | +6.34% | $190,237,257.00 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| AKE/USDT:USDT | below_1h_threshold | +3.52% | +3.95% |
-| PIEVERSE/USDT:USDT | below_1h_threshold | +2.50% | +2.94% |
-| AMDSTOCK/USDT:USDT | below_1h_threshold | +2.16% | +2.59% |
-| IDOL/USDT:USDT | below_1h_threshold | +1.99% | +2.42% |
-| CRWVSTOCK/USDT:USDT | below_1h_threshold | +1.63% | +2.06% |
+| MUU/USDT:USDT | below_1h_threshold | +2.08% | +2.15% |
+| INTCSTOCK/USDT:USDT | below_1h_threshold | +1.52% | +1.59% |
+| SOXL/USDT:USDT | below_1h_threshold | +1.46% | +1.53% |
+| BESTOCK/USDT:USDT | below_1h_threshold | +1.14% | +1.21% |
+| MUSTOCK/USDT:USDT | below_1h_threshold | +1.08% | +1.16% |
 
 ## 7. 次に見るべき不足
 
