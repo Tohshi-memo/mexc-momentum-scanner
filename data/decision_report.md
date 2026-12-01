@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-01T19:46:35.927138+00:00
+- generated_at: 2026-12-01T19:51:32.117555+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20174**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-01T19:46:21.145308+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.04% price=60711.0
-- Funnel: target 1099 → liquid 139 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 83.4 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-01T19:51:21.682545+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.14% price=60652.9
+- Funnel: target 1099 → liquid 139 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| CLAUDIA/USDT:USDT | +129.91% | $1,353,179.11 |
-| FIGHT/USDT:USDT | +46.60% | $12,936,273.11 |
-| MUU/USDT:USDT | +6.31% | $28,515,712.94 |
-| SNXX/USDT:USDT | +6.14% | $33,433,829.37 |
-| BTW/USDT:USDT | +6.11% | $16,216,766.07 |
+| CLAUDIA/USDT:USDT | +122.10% | $1,378,258.79 |
+| FIGHT/USDT:USDT | +41.08% | $13,087,319.28 |
+| BTW/USDT:USDT | +6.64% | $16,244,282.40 |
+| MUU/USDT:USDT | +6.15% | $28,516,446.91 |
+| ARIA/USDT:USDT | +5.96% | $1,918,361.84 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| SNXX/USDT:USDT | below_1h_threshold | +4.17% | +4.21% |
-| FIGHT/USDT:USDT | below_1h_threshold | +2.29% | +2.34% |
-| SNDKSTOCK/USDT:USDT | below_1h_threshold | +2.02% | +2.06% |
-| MUU/USDT:USDT | below_1h_threshold | +1.81% | +1.85% |
-| MVLL/USDT:USDT | below_1h_threshold | +1.56% | +1.60% |
+| ARIA/USDT:USDT | below_1h_threshold | +4.86% | +4.99% |
+| SNXX/USDT:USDT | below_1h_threshold | +4.17% | +4.31% |
+| CLAUDIA/USDT:USDT | below_1h_threshold | +3.45% | +3.58% |
+| SNDKSTOCK/USDT:USDT | below_1h_threshold | +2.02% | +2.15% |
+| MUU/USDT:USDT | below_1h_threshold | +1.81% | +1.95% |
 
 ## 7. 次に見るべき不足
 
