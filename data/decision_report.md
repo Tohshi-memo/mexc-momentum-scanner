@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-01T16:26:51.205788+00:00
+- generated_at: 2026-12-01T16:31:38.162230+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20155**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-01T16:26:31.185614+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.48% price=60699.5
+- 更新: 2026-12-01T16:31:21.972810+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -0.53% price=60672.3
 - Funnel: target 1099 → liquid 138 → pre 50 → checked 50 → surge 3 → strict 3
 - Surge前reject: below_1h_threshold=47, below_relative_strength=0, invalid_ohlcv=0, errors=0
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
@@ -80,21 +80,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ARIA/USDT:USDT | +8.42% | $1,745,397.93 |
-| FIGHT/USDT:USDT | +6.61% | $11,925,623.55 |
-| WLFI/USDT:USDT | +5.98% | $12,092,326.68 |
-| TRUMPOFFICIAL/USDT:USDT | +3.33% | $18,234,165.16 |
-| EVAA/USDT:USDT | +2.64% | $212,185,271.24 |
+| FIGHT/USDT:USDT | +9.33% | $12,036,213.70 |
+| ARIA/USDT:USDT | +8.86% | $1,753,003.14 |
+| WLFI/USDT:USDT | +7.03% | $12,310,700.59 |
+| TRUMPOFFICIAL/USDT:USDT | +4.79% | $18,836,181.77 |
+| EVAA/USDT:USDT | +3.80% | $212,445,091.59 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| TRUMPOFFICIAL/USDT:USDT | below_1h_threshold | +3.13% | +3.62% |
-| EVAA/USDT:USDT | below_1h_threshold | +2.65% | +3.13% |
-| PIEVERSE/USDT:USDT | below_1h_threshold | +1.74% | +2.22% |
-| MRNASTOCK/USDT:USDT | below_1h_threshold | +1.58% | +2.06% |
-| IDOL/USDT:USDT | below_1h_threshold | +1.41% | +1.90% |
+| TRUMPOFFICIAL/USDT:USDT | below_1h_threshold | +4.60% | +5.13% |
+| EVAA/USDT:USDT | below_1h_threshold | +3.59% | +4.11% |
+| RIVER/USDT:USDT | below_1h_threshold | +3.35% | +3.87% |
+| IDOL/USDT:USDT | below_1h_threshold | +2.42% | +2.95% |
+| MRNASTOCK/USDT:USDT | below_1h_threshold | +1.58% | +2.11% |
 
 ## 7. 次に見るべき不足
 
