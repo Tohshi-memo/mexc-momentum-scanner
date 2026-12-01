@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-01T08:06:21.091666+00:00
+- generated_at: 2026-12-01T08:11:27.776130+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20126**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-01T08:06:09.166785+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.06% price=60705.7
+- 更新: 2026-12-01T08:11:13.348910+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.06% price=60635.9
 - Funnel: target 1096 → liquid 136 → pre 50 → checked 50 → surge 1 → strict 0
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 71.2 >= 65=1
+- Strict後reject: 4h RSI 69.7 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +108.44% | $17,517,277.16 |
-| BTW/USDT:USDT | +30.05% | $10,653,428.82 |
-| EUL/USDT:USDT | +19.02% | $11,024,850.46 |
-| TRUMPOFFICIAL/USDT:USDT | +13.37% | $6,827,231.05 |
-| LAB/USDT:USDT | +13.36% | $1,019,759.26 |
+| RIVER/USDT:USDT | +108.67% | $17,553,336.47 |
+| BTW/USDT:USDT | +31.13% | $10,711,391.91 |
+| EUL/USDT:USDT | +14.58% | $11,048,923.47 |
+| TRUMPOFFICIAL/USDT:USDT | +12.79% | $6,827,908.66 |
+| LAB/USDT:USDT | +12.44% | $1,035,808.55 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| BTW/USDT:USDT | below_1h_threshold | +1.55% | +1.50% |
-| O/USDT:USDT | below_1h_threshold | +1.50% | +1.44% |
-| MVLL/USDT:USDT | below_1h_threshold | +1.25% | +1.19% |
-| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +1.15% | +1.09% |
-| NVDL/USDT:USDT | below_1h_threshold | +1.14% | +1.08% |
+| BTW/USDT:USDT | below_1h_threshold | +2.29% | +2.35% |
+| O/USDT:USDT | below_1h_threshold | +1.87% | +1.93% |
+| MVLL/USDT:USDT | below_1h_threshold | +1.25% | +1.31% |
+| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +1.15% | +1.21% |
+| NVDL/USDT:USDT | below_1h_threshold | +1.14% | +1.19% |
 
 ## 7. 次に見るべき不足
 
