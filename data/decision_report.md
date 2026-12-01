@@ -1,31 +1,31 @@
 # Decision Report
 
-- generated_at: 2026-12-01T10:36:29.695703+00:00
+- generated_at: 2026-12-01T10:41:30.991733+00:00
 - source: `data/experiments.json` + archive=True
-- closed shadow trades: **20129**
+- closed shadow trades: **20130**
 
 ## 1. 今日の判断
 
-- 結論: **MARKET SHORTは実行候補。直近EV +4.22% / filled 20/20。**
-- 全期間 MARKET基準: n=20129, expectancy=+0.02%
-- 直近20件 MARKET基準: n=20, expectancy=+4.22%
+- 結論: **MARKET SHORTは実行候補。直近EV +4.53% / filled 20/20。**
+- 全期間 MARKET基準: n=20130, expectancy=+0.02%
+- 直近20件 MARKET基準: n=20, expectancy=+4.53%
 - live採用条件: `MARKET`のみ / EV >= +0.20% / filled >= 10
 
 ### 実行可能ランキング (現executorで正確に測れるもの)
 
 | strategy | filled/total | fill率 | avg PnL | 実質EV |
 |---|---:|---:|---:|---:|
-| MARKET | 20/20 | 100.0% | +4.22% | **+4.22%** |
+| MARKET | 20/20 | 100.0% | +4.53% | **+4.53%** |
 
 ### シャドウ上位 SHORT (まだ実行に直結しない候補を含む)
 
 | strategy | filled/total | fill率 | avg PnL | 実質EV |
 |---|---:|---:|---:|---:|
-| MARKET | 20/20 | 100.0% | +4.22% | **+4.22%** |
-| LIMIT_1PCT | 16/20 | 80.0% | +3.74% | **+2.99%** |
-| LIMIT_2PCT | 13/20 | 65.0% | +3.14% | **+2.04%** |
-| LIMIT_BB3S | 5/18 | 27.8% | +3.22% | **+0.89%** |
-| LIMIT_ATR | 6/20 | 30.0% | +2.81% | **+0.84%** |
+| MARKET | 20/20 | 100.0% | +4.53% | **+4.53%** |
+| LIMIT_1PCT | 16/20 | 80.0% | +4.19% | **+3.35%** |
+| LIMIT_2PCT | 13/20 | 65.0% | +3.77% | **+2.45%** |
+| LIMIT_BB3S | 5/18 | 27.8% | +4.66% | **+1.29%** |
+| LIMIT_ATR | 6/20 | 30.0% | +4.07% | **+1.22%** |
 
 ### シャドウ上位 LONG
 
@@ -47,7 +47,7 @@
 ## 3. Safe Adaptive DryRun ($100)
 
 - 残高: **$2,203.81** / 初期 $100.00 (+2103.81%)
-- 確定: 7869件 (Win 2271 / Loss 2549 / Flat 3049) / skip 8821件
+- 確定: 7869件 (Win 2271 / Loss 2549 / Flat 3049) / skip 8822件
 - 成長率目線: 平均log +0.000393 / 幾何平均 +0.039% per trade / maxDD +9.04%
 - 次の候補: `LIMIT_8PCT_LONG` (selected_by_recent_avg_log_return) / risk 0.50% / daily stop 2.0% / DD stop 10.0%
 - 最新: BTW/USDT:USDT `LIMIT_BB3S` EXPIRED account +0.00% 残高後 $2,203.81
@@ -55,7 +55,7 @@
 ## 4. Robust Adaptive DryRun ($100)
 
 - 残高: **$463.43** / 初期 $100.00 (+363.43%)
-- 確定: 5343件 (Win 1424 / Loss 1160 / Flat 2759) / skip 8197件
+- 確定: 5343件 (Win 1424 / Loss 1160 / Flat 2759) / skip 8198件
 - 成長率目線: 平均log +0.000287 / 幾何平均 +0.029% per trade / maxDD +4.29%
 - 次の候補: `見送り` (no_strategy_passed_robust_filters) / robust_score n/a / risk 0.35% / cost 0.15% / daily stop 1.5% / DD stop 8.0%
 - 最新: EUL/USDT:USDT `LIMIT_6PCT` EXPIRED account +0.00% 残高後 $463.43
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-01T10:36:13.804740+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.37% price=61156.6
+- 更新: 2026-12-01T10:41:14.455335+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.51% price=61239.7
 - Funnel: target 1096 → liquid 141 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +61.57% | $20,645,828.03 |
-| BTW/USDT:USDT | +21.10% | $12,458,178.64 |
-| CBRSSTOCK/USDT:USDT | +15.72% | $1,335,885.96 |
-| BERA/USDT:USDT | +14.80% | $1,057,899.09 |
-| TRUMPOFFICIAL/USDT:USDT | +14.68% | $7,139,738.19 |
+| RIVER/USDT:USDT | +59.45% | $20,711,420.47 |
+| BTW/USDT:USDT | +22.17% | $12,526,015.99 |
+| CBRSSTOCK/USDT:USDT | +16.18% | $1,352,448.74 |
+| BERA/USDT:USDT | +15.06% | $1,067,976.26 |
+| TRUMPOFFICIAL/USDT:USDT | +13.22% | $7,147,642.71 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| BTW/USDT:USDT | below_1h_threshold | +3.51% | +3.14% |
-| RIVER/USDT:USDT | below_1h_threshold | +2.91% | +2.54% |
-| WLFI/USDT:USDT | below_1h_threshold | +2.81% | +2.44% |
-| NVDL/USDT:USDT | below_1h_threshold | +2.05% | +1.68% |
-| SOXL/USDT:USDT | below_1h_threshold | +1.82% | +1.44% |
+| BTW/USDT:USDT | below_1h_threshold | +4.42% | +3.92% |
+| WLFI/USDT:USDT | below_1h_threshold | +2.96% | +2.45% |
+| RIVER/USDT:USDT | below_1h_threshold | +2.34% | +1.83% |
+| NVDL/USDT:USDT | below_1h_threshold | +2.05% | +1.54% |
+| AERO/USDT:USDT | below_1h_threshold | +1.92% | +1.41% |
 
 ## 7. 次に見るべき不足
 
