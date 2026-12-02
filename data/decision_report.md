@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-02T00:56:18.725122+00:00
+- generated_at: 2026-12-02T01:01:28.033793+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20188**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-02T00:56:09.001681+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.13% price=59747.4
-- Funnel: target 1099 → liquid 140 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 75.5 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-02T01:01:13.614461+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.13% price=59756.1
+- Funnel: target 1099 → liquid 137 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| FIGHT/USDT:USDT | +88.88% | $21,626,778.29 |
-| CLAUDIA/USDT:USDT | +84.25% | $2,191,660.18 |
-| BULLA/USDT:USDT | +21.66% | $1,058,009.92 |
-| H/USDT:USDT | +19.01% | $1,195,285.84 |
-| CSOPSKHYNIX2L/USDT:USDT | +7.35% | $1,187,640.75 |
+| FIGHT/USDT:USDT | +94.67% | $21,372,949.18 |
+| CLAUDIA/USDT:USDT | +83.10% | $2,187,085.01 |
+| BULLA/USDT:USDT | +21.86% | $1,047,878.32 |
+| H/USDT:USDT | +17.27% | $1,177,314.65 |
+| CSOPSKHYNIX2L/USDT:USDT | +6.47% | $1,100,909.17 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| CSOPSKHYNIX2L/USDT:USDT | below_1h_threshold | +3.81% | +3.67% |
-| SNXX/USDT:USDT | below_1h_threshold | +2.07% | +1.94% |
-| H/USDT:USDT | below_1h_threshold | +2.04% | +1.91% |
-| SKHYNIXSTOCK/USDT:USDT | below_1h_threshold | +1.76% | +1.63% |
-| KORU/USDT:USDT | below_1h_threshold | +1.45% | +1.32% |
+| KORU/USDT:USDT | below_1h_threshold | +3.37% | +3.51% |
+| CSOPSKHYNIX2L/USDT:USDT | below_1h_threshold | +2.91% | +3.04% |
+| FIGHT/USDT:USDT | below_1h_threshold | +2.44% | +2.58% |
+| MUU/USDT:USDT | below_1h_threshold | +2.40% | +2.54% |
+| SOXL/USDT:USDT | below_1h_threshold | +2.10% | +2.23% |
 
 ## 7. 次に見るべき不足
 
