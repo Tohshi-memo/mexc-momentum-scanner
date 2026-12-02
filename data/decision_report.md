@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-02T18:01:21.458911+00:00
+- generated_at: 2026-12-02T18:06:27.497663+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20254**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-02T18:01:09.473088+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.07% price=59504.0
+- 更新: 2026-12-02T18:06:14.023011+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.14% price=59463.3
 - Funnel: target 1103 → liquid 136 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| PIEVERSE/USDT:USDT | +8.83% | $2,539,485.33 |
-| BTW/USDT:USDT | +8.72% | $9,761,739.45 |
-| USELESS/USDT:USDT | +6.54% | $2,852,369.59 |
-| FIGHT/USDT:USDT | +5.64% | $29,866,820.09 |
-| BULLA/USDT:USDT | +5.17% | $2,108,367.74 |
+| BTW/USDT:USDT | +9.14% | $9,847,764.46 |
+| PIEVERSE/USDT:USDT | +8.64% | $2,554,353.60 |
+| USELESS/USDT:USDT | +6.54% | $2,856,960.31 |
+| BULLA/USDT:USDT | +6.02% | $2,126,457.76 |
+| RIVER/USDT:USDT | +4.71% | $5,843,985.91 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| MVLL/USDT:USDT | below_1h_threshold | +4.62% | +4.68% |
-| SOXL/USDT:USDT | below_1h_threshold | +3.54% | +3.61% |
-| SNXX/USDT:USDT | below_1h_threshold | +3.53% | +3.59% |
-| KORU/USDT:USDT | below_1h_threshold | +2.80% | +2.87% |
-| LITESTOCK/USDT:USDT | below_1h_threshold | +2.66% | +2.72% |
+| MVLL/USDT:USDT | below_1h_threshold | +4.62% | +4.75% |
+| SOXL/USDT:USDT | below_1h_threshold | +3.54% | +3.68% |
+| SNXX/USDT:USDT | below_1h_threshold | +3.53% | +3.66% |
+| KORU/USDT:USDT | below_1h_threshold | +2.80% | +2.94% |
+| LITESTOCK/USDT:USDT | below_1h_threshold | +2.66% | +2.79% |
 
 ## 7. 次に見るべき不足
 
