@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-02T06:46:25.378110+00:00
+- generated_at: 2026-12-02T06:51:33.622139+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20206**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-02T06:46:10.890026+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.01% price=59884.0
-- Funnel: target 1099 → liquid 139 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 80.5 >= 65=1
+- 更新: 2026-12-02T06:51:16.741201+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.04% price=59866.0
+- Funnel: target 1099 → liquid 140 → pre 50 → checked 50 → surge 2 → strict 1
+- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 80.2 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| CLAUDIA/USDT:USDT | +110.67% | $2,862,666.95 |
-| FIGHT/USDT:USDT | +90.48% | $24,874,548.68 |
-| SI/USDT:USDT | +42.33% | $1,107,162.33 |
-| BULLA/USDT:USDT | +29.77% | $1,325,721.05 |
-| AGT/USDT:USDT | +9.86% | $1,921,252.88 |
+| CLAUDIA/USDT:USDT | +108.90% | $2,866,500.40 |
+| FIGHT/USDT:USDT | +88.69% | $24,955,334.68 |
+| SI/USDT:USDT | +41.74% | $1,109,767.99 |
+| BULLA/USDT:USDT | +30.23% | $1,329,158.29 |
+| AGT/USDT:USDT | +10.16% | $1,929,067.16 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| AGT/USDT:USDT | below_1h_threshold | +4.82% | +4.83% |
-| PIEVERSE/USDT:USDT | below_1h_threshold | +4.79% | +4.80% |
-| FIGHT/USDT:USDT | below_1h_threshold | +4.09% | +4.10% |
-| QNT/USDT:USDT | below_1h_threshold | +0.99% | +1.00% |
-| SILVER/USDT:USDT | below_1h_threshold | +0.83% | +0.84% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +4.00% | +4.04% |
+| FIGHT/USDT:USDT | below_1h_threshold | +3.11% | +3.15% |
+| EVAA/USDT:USDT | below_1h_threshold | +1.10% | +1.14% |
+| QNT/USDT:USDT | below_1h_threshold | +1.02% | +1.06% |
+| ACE/USDT:USDT | below_1h_threshold | +0.99% | +1.03% |
 
 ## 7. 次に見るべき不足
 
