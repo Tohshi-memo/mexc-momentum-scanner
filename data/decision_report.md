@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-02T07:31:18.804889+00:00
+- generated_at: 2026-12-02T07:36:25.960255+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20210**
 
@@ -63,37 +63,39 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8370件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8371件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `MARKET` (selected_by_causal_log_growth) / causal_score +0.000440 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-02T07:31:07.167021+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.10% price=59803.0
-- Funnel: target 1099 → liquid 141 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-02T07:36:15.378720+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.09% price=59808.0
+- Funnel: target 1099 → liquid 141 → pre 50 → checked 50 → surge 1 → strict 0
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 69.7 >= 65=1
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| CLAUDIA/USDT:USDT | +114.45% | $2,912,249.65 |
-| FIGHT/USDT:USDT | +79.47% | $24,812,515.86 |
-| SI/USDT:USDT | +36.10% | $1,117,413.13 |
-| BULLA/USDT:USDT | +20.29% | $1,397,572.49 |
-| EVAA/USDT:USDT | +14.94% | $124,339,212.19 |
+| CLAUDIA/USDT:USDT | +109.89% | $2,920,952.67 |
+| FIGHT/USDT:USDT | +78.54% | $24,915,476.81 |
+| SI/USDT:USDT | +38.72% | $1,118,819.88 |
+| EVAA/USDT:USDT | +20.98% | $125,827,066.36 |
+| BULLA/USDT:USDT | +20.51% | $1,401,859.61 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| BERA/USDT:USDT | below_1h_threshold | +1.50% | +1.60% |
-| EUL/USDT:USDT | below_1h_threshold | +0.87% | +0.97% |
-| PIEVERSE/USDT:USDT | below_1h_threshold | +0.85% | +0.95% |
-| CSOPSKHYNIX2L/USDT:USDT | below_1h_threshold | +0.83% | +0.93% |
-| ALUMINUM/USDT:USDT | below_1h_threshold | +0.42% | +0.51% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +1.92% | +2.01% |
+| BERA/USDT:USDT | below_1h_threshold | +1.25% | +1.34% |
+| CSOPSKHYNIX2L/USDT:USDT | below_1h_threshold | +0.83% | +0.92% |
+| QNT/USDT:USDT | below_1h_threshold | +0.62% | +0.70% |
+| EUL/USDT:USDT | below_1h_threshold | +0.58% | +0.67% |
 
 ## 7. 次に見るべき不足
 
