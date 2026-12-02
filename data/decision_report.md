@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-02T13:56:13.187840+00:00
+- generated_at: 2026-12-02T14:01:20.821013+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20239**
 
@@ -70,30 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-02T13:56:03.190794+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.33% price=59806.8
-- Funnel: target 1103 → liquid 147 → pre 50 → checked 50 → surge 0 → strict 0
+- 更新: 2026-12-02T14:01:09.117423+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.02% price=59838.0
+- Funnel: target 1103 → liquid 142 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| MEME/USDT:USDT | +125.17% | $5,337,925.58 |
-| CLAUDIA/USDT:USDT | +120.29% | $3,619,358.70 |
-| FIGHT/USDT:USDT | +56.13% | $28,653,218.68 |
-| SI/USDT:USDT | +34.66% | $1,253,743.13 |
-| EVAA/USDT:USDT | +16.05% | $171,820,398.86 |
+| MEME/USDT:USDT | +122.49% | $6,376,429.46 |
+| CLAUDIA/USDT:USDT | +118.11% | $3,622,014.81 |
+| FIGHT/USDT:USDT | +55.29% | $28,416,744.02 |
+| SI/USDT:USDT | +33.85% | $1,218,426.77 |
+| BULLA/USDT:USDT | +15.56% | $1,676,324.75 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| XPD/USDT:USDT | below_1h_threshold | +4.08% | +4.42% |
-| ARIA/USDT:USDT | below_1h_threshold | +3.90% | +4.23% |
-| FILECOIN/USDT:USDT | below_1h_threshold | +2.80% | +3.14% |
-| SI/USDT:USDT | below_1h_threshold | +2.49% | +2.82% |
-| SILVER/USDT:USDT | below_1h_threshold | +1.73% | +2.06% |
+| TQQQ/USDT:USDT | below_1h_threshold | +0.65% | +0.63% |
+| H/USDT:USDT | below_1h_threshold | +0.57% | +0.55% |
+| MUU/USDT:USDT | below_1h_threshold | +0.54% | +0.51% |
+| MSCISTOCK/USDT:USDT | below_1h_threshold | +0.54% | +0.51% |
+| PLTRSTOCK/USDT:USDT | below_1h_threshold | +0.42% | +0.40% |
 
 ## 7. 次に見るべき不足
 
