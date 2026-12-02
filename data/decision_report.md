@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-02T12:56:31.252158+00:00
+- generated_at: 2026-12-02T13:01:29.129963+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20235**
 
@@ -70,31 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-02T12:56:17.175803+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.00% price=60007.6
-- Funnel: target 1103 → liquid 148 → pre 50 → checked 50 → surge 1 → strict 1
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-02T13:01:14.730194+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.27% price=59843.0
+- Funnel: target 1103 → liquid 144 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| CLAUDIA/USDT:USDT | +129.94% | $3,415,996.34 |
-| MEME/USDT:USDT | +123.57% | $3,564,891.20 |
-| FIGHT/USDT:USDT | +65.97% | $28,132,157.71 |
-| SI/USDT:USDT | +33.17% | $1,282,294.82 |
-| EVAA/USDT:USDT | +24.50% | $161,166,435.47 |
+| CLAUDIA/USDT:USDT | +126.30% | $3,418,501.71 |
+| MEME/USDT:USDT | +121.60% | $4,458,845.93 |
+| FIGHT/USDT:USDT | +57.55% | $27,774,975.53 |
+| SI/USDT:USDT | +31.44% | $1,220,770.48 |
+| EVAA/USDT:USDT | +22.92% | $158,986,576.26 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| CLAUDIA/USDT:USDT | below_1h_threshold | +4.03% | +4.03% |
-| RARE/USDT:USDT | below_1h_threshold | +3.44% | +3.44% |
-| MEME/USDT:USDT | below_1h_threshold | +2.65% | +2.65% |
-| QTUM/USDT:USDT | below_1h_threshold | +2.49% | +2.50% |
-| MUU/USDT:USDT | below_1h_threshold | +1.57% | +1.57% |
+| CSOPSKHYNIX2L/USDT:USDT | below_1h_threshold | +1.11% | +1.38% |
+| METASTOCK/USDT:USDT | below_1h_threshold | +0.86% | +1.13% |
+| MUU/USDT:USDT | below_1h_threshold | +0.62% | +0.89% |
+| LNGSTOCK/USDT:USDT | below_1h_threshold | +0.57% | +0.85% |
+| SKHYNIXSTOCK/USDT:USDT | below_1h_threshold | +0.42% | +0.70% |
 
 ## 7. 次に見るべき不足
 
