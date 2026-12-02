@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-02T19:26:26.300742+00:00
+- generated_at: 2026-12-02T19:31:28.477349+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20260**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-02T19:26:16.679880+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.62% price=59754.9
+- 更新: 2026-12-02T19:31:16.562507+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.55% price=59714.5
 - Funnel: target 1103 → liquid 137 → pre 50 → checked 50 → surge 1 → strict 0
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 80.4 >= 65=1
+- Strict後reject: 4h RSI 80.2 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| MARSCOIN/USDT:USDT | +33.90% | $1,253,869.96 |
-| BTW/USDT:USDT | +11.81% | $10,059,679.45 |
-| PIEVERSE/USDT:USDT | +10.80% | $2,697,803.34 |
-| FIGHT/USDT:USDT | +10.44% | $30,063,290.90 |
-| USELESS/USDT:USDT | +9.83% | $3,218,597.90 |
+| MARSCOIN/USDT:USDT | +32.35% | $1,270,881.24 |
+| BTW/USDT:USDT | +10.96% | $10,116,262.81 |
+| PIEVERSE/USDT:USDT | +10.91% | $2,700,567.95 |
+| FIGHT/USDT:USDT | +9.97% | $30,132,634.21 |
+| USELESS/USDT:USDT | +8.89% | $3,221,020.89 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| EVAA/USDT:USDT | below_1h_threshold | +3.80% | +3.18% |
-| USELESS/USDT:USDT | below_1h_threshold | +2.50% | +1.88% |
-| PONS/USDT:USDT | below_1h_threshold | +1.08% | +0.46% |
-| SNXX/USDT:USDT | below_1h_threshold | +1.01% | +0.39% |
-| ENA/USDT:USDT | below_1h_threshold | +0.88% | +0.26% |
+| EVAA/USDT:USDT | below_1h_threshold | +3.57% | +3.02% |
+| USELESS/USDT:USDT | below_1h_threshold | +1.47% | +0.92% |
+| SNXX/USDT:USDT | below_1h_threshold | +1.01% | +0.45% |
+| PONS/USDT:USDT | below_1h_threshold | +1.00% | +0.45% |
+| ETHFI/USDT:USDT | below_1h_threshold | +0.96% | +0.41% |
 
 ## 7. 次に見るべき不足
 
