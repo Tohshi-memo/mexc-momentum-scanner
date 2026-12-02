@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-02T02:26:27.829580+00:00
+- generated_at: 2026-12-02T02:31:28.965272+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20189**
 
@@ -70,30 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-02T02:26:13.582040+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.09% price=59735.6
-- Funnel: target 1099 → liquid 137 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-02T02:31:17.115892+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.06% price=59718.2
+- Funnel: target 1099 → liquid 137 → pre 50 → checked 50 → surge 1 → strict 0
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 68.6 >= 65=1
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| CLAUDIA/USDT:USDT | +92.03% | $2,260,550.63 |
-| FIGHT/USDT:USDT | +81.24% | $22,554,839.32 |
-| BULLA/USDT:USDT | +22.84% | $1,089,985.39 |
-| H/USDT:USDT | +14.58% | $1,186,018.76 |
-| ACE/USDT:USDT | +4.93% | $1,060,808.66 |
+| CLAUDIA/USDT:USDT | +96.04% | $2,265,559.67 |
+| FIGHT/USDT:USDT | +85.88% | $22,644,023.94 |
+| BULLA/USDT:USDT | +24.08% | $1,091,901.68 |
+| H/USDT:USDT | +13.62% | $1,191,653.21 |
+| EUL/USDT:USDT | +4.55% | $12,283,332.39 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| CLAUDIA/USDT:USDT | below_1h_threshold | +4.22% | +4.13% |
-| SOXS/USDT:USDT | below_1h_threshold | +3.09% | +3.00% |
-| EUL/USDT:USDT | below_1h_threshold | +1.52% | +1.43% |
-| NIGHT/USDT:USDT | below_1h_threshold | +1.26% | +1.17% |
-| SQQQ/USDT:USDT | below_1h_threshold | +0.74% | +0.64% |
+| SOXS/USDT:USDT | below_1h_threshold | +3.09% | +3.03% |
+| EUL/USDT:USDT | below_1h_threshold | +2.44% | +2.38% |
+| SQQQ/USDT:USDT | below_1h_threshold | +0.74% | +0.67% |
+| NIGHT/USDT:USDT | below_1h_threshold | +0.64% | +0.58% |
+| DOGE/USDT:USDT | below_1h_threshold | +0.56% | +0.50% |
 
 ## 7. 次に見るべき不足
 
