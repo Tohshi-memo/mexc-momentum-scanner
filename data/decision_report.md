@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-02T20:11:27.135627+00:00
+- generated_at: 2026-12-02T20:16:34.838602+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20260**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-02T20:11:12.933484+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.07% price=59742.0
+- 更新: 2026-12-02T20:16:20.267887+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.01% price=59775.0
 - Funnel: target 1103 → liquid 135 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| MARSCOIN/USDT:USDT | +34.10% | $1,507,123.89 |
-| FIGHT/USDT:USDT | +14.83% | $28,884,484.98 |
-| EVAA/USDT:USDT | +12.15% | $198,810,474.76 |
-| USELESS/USDT:USDT | +9.43% | $3,073,144.30 |
-| BTW/USDT:USDT | +9.38% | $10,049,448.15 |
+| MARSCOIN/USDT:USDT | +31.43% | $1,534,833.87 |
+| FIGHT/USDT:USDT | +14.45% | $28,963,382.63 |
+| USELESS/USDT:USDT | +9.78% | $3,078,187.41 |
+| EVAA/USDT:USDT | +9.58% | $200,257,846.97 |
+| BTW/USDT:USDT | +8.71% | $10,081,107.69 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| MARSCOIN/USDT:USDT | below_1h_threshold | +3.31% | +3.38% |
-| MVLL/USDT:USDT | below_1h_threshold | +2.66% | +2.73% |
-| CRDOSTOCK/USDT:USDT | below_1h_threshold | +2.50% | +2.57% |
-| SNXX/USDT:USDT | below_1h_threshold | +2.47% | +2.54% |
-| ANTHROPIC/USDT:USDT | below_1h_threshold | +2.05% | +2.12% |
+| MVLL/USDT:USDT | below_1h_threshold | +2.66% | +2.67% |
+| CRDOSTOCK/USDT:USDT | below_1h_threshold | +2.50% | +2.52% |
+| SNXX/USDT:USDT | below_1h_threshold | +2.47% | +2.48% |
+| ANTHROPIC/USDT:USDT | below_1h_threshold | +2.05% | +2.06% |
+| SOXL/USDT:USDT | below_1h_threshold | +1.62% | +1.64% |
 
 ## 7. 次に見るべき不足
 
