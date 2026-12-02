@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-02T04:16:28.065925+00:00
+- generated_at: 2026-12-02T04:21:18.930649+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20197**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-02T04:16:13.777245+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.29% price=60013.9
+- 更新: 2026-12-02T04:21:07.669240+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.39% price=60068.6
 - Funnel: target 1099 → liquid 138 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| CLAUDIA/USDT:USDT | +118.96% | $2,545,174.08 |
-| FIGHT/USDT:USDT | +77.69% | $23,054,642.79 |
-| BULLA/USDT:USDT | +26.79% | $1,137,142.87 |
-| H/USDT:USDT | +15.05% | $1,204,096.01 |
-| AGT/USDT:USDT | +13.83% | $1,981,287.01 |
+| CLAUDIA/USDT:USDT | +121.54% | $2,568,277.78 |
+| FIGHT/USDT:USDT | +78.25% | $23,091,278.95 |
+| BULLA/USDT:USDT | +26.55% | $1,139,063.39 |
+| H/USDT:USDT | +16.64% | $1,209,930.09 |
+| AGT/USDT:USDT | +12.51% | $1,984,940.30 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| H/USDT:USDT | below_1h_threshold | +1.96% | +1.67% |
-| ARB/USDT:USDT | below_1h_threshold | +1.04% | +0.74% |
-| CSOPSKHYNIX2L/USDT:USDT | below_1h_threshold | +1.00% | +0.71% |
-| SNXX/USDT:USDT | below_1h_threshold | +0.91% | +0.61% |
-| ALGO/USDT:USDT | below_1h_threshold | +0.90% | +0.61% |
+| H/USDT:USDT | below_1h_threshold | +3.23% | +2.84% |
+| ALGO/USDT:USDT | below_1h_threshold | +1.15% | +0.77% |
+| ETHFI/USDT:USDT | below_1h_threshold | +1.01% | +0.63% |
+| CSOPSKHYNIX2L/USDT:USDT | below_1h_threshold | +1.00% | +0.61% |
+| SNXX/USDT:USDT | below_1h_threshold | +0.91% | +0.52% |
 
 ## 7. 次に見るべき不足
 
