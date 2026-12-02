@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-02T16:26:30.423829+00:00
+- generated_at: 2026-12-02T16:31:27.560907+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20252**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-02T16:26:15.814167+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.26% price=59514.8
+- 更新: 2026-12-02T16:31:13.125007+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.21% price=59540.0
 - Funnel: target 1103 → liquid 139 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| MEME/USDT:USDT | +2.46% | $9,857,626.22 |
-| USELESS/USDT:USDT | +1.63% | $2,501,085.12 |
-| SOXS/USDT:USDT | +1.57% | $96,847,263.28 |
-| MONAD/USDT:USDT | +1.37% | $1,412,892.29 |
-| SYRUP/USDT:USDT | +1.08% | $1,979,548.38 |
+| MEME/USDT:USDT | +2.48% | $9,881,263.76 |
+| PIEVERSE/USDT:USDT | +2.07% | $2,690,663.41 |
+| MONAD/USDT:USDT | +1.37% | $1,413,325.72 |
+| PONS/USDT:USDT | +1.29% | $1,159,867.58 |
+| SOXS/USDT:USDT | +1.23% | $99,579,553.57 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| MEME/USDT:USDT | below_1h_threshold | +1.95% | +2.20% |
-| USELESS/USDT:USDT | below_1h_threshold | +1.63% | +1.89% |
-| SOXS/USDT:USDT | below_1h_threshold | +1.55% | +1.81% |
-| MONAD/USDT:USDT | below_1h_threshold | +1.37% | +1.63% |
-| MSCISTOCK/USDT:USDT | below_1h_threshold | +1.20% | +1.45% |
+| MEME/USDT:USDT | below_1h_threshold | +2.49% | +2.70% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +2.07% | +2.29% |
+| SOXS/USDT:USDT | below_1h_threshold | +1.55% | +1.76% |
+| MONAD/USDT:USDT | below_1h_threshold | +1.37% | +1.59% |
+| PONS/USDT:USDT | below_1h_threshold | +1.29% | +1.50% |
 
 ## 7. 次に見るべき不足
 
