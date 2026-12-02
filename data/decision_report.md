@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-02T00:51:30.583673+00:00
+- generated_at: 2026-12-02T00:56:18.725122+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20188**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-02T00:51:14.622526+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.05% price=59637.5
+- 更新: 2026-12-02T00:56:09.001681+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.13% price=59747.4
 - Funnel: target 1099 → liquid 140 → pre 50 → checked 50 → surge 1 → strict 0
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 75.2 >= 65=1
+- Strict後reject: 4h RSI 75.5 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| FIGHT/USDT:USDT | +87.32% | $21,564,254.03 |
-| CLAUDIA/USDT:USDT | +78.57% | $2,187,663.59 |
-| BULLA/USDT:USDT | +20.49% | $1,056,105.08 |
-| H/USDT:USDT | +19.01% | $1,189,669.43 |
-| CSOPSKHYNIX2L/USDT:USDT | +7.21% | $1,187,208.67 |
+| FIGHT/USDT:USDT | +88.88% | $21,626,778.29 |
+| CLAUDIA/USDT:USDT | +84.25% | $2,191,660.18 |
+| BULLA/USDT:USDT | +21.66% | $1,058,009.92 |
+| H/USDT:USDT | +19.01% | $1,195,285.84 |
+| CSOPSKHYNIX2L/USDT:USDT | +7.35% | $1,187,640.75 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| CSOPSKHYNIX2L/USDT:USDT | below_1h_threshold | +3.81% | +3.86% |
-| H/USDT:USDT | below_1h_threshold | +2.18% | +2.23% |
-| SNXX/USDT:USDT | below_1h_threshold | +2.07% | +2.12% |
-| SKHYNIXSTOCK/USDT:USDT | below_1h_threshold | +1.76% | +1.81% |
-| KORU/USDT:USDT | below_1h_threshold | +1.45% | +1.50% |
+| CSOPSKHYNIX2L/USDT:USDT | below_1h_threshold | +3.81% | +3.67% |
+| SNXX/USDT:USDT | below_1h_threshold | +2.07% | +1.94% |
+| H/USDT:USDT | below_1h_threshold | +2.04% | +1.91% |
+| SKHYNIXSTOCK/USDT:USDT | below_1h_threshold | +1.76% | +1.63% |
+| KORU/USDT:USDT | below_1h_threshold | +1.45% | +1.32% |
 
 ## 7. 次に見るべき不足
 
