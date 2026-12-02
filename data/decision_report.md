@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-02T17:41:18.797983+00:00
+- generated_at: 2026-12-02T17:46:27.379524+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20254**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-02T17:41:05.078869+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.36% price=59514.0
+- 更新: 2026-12-02T17:46:11.513343+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.39% price=59497.3
 - Funnel: target 1103 → liquid 139 → pre 50 → checked 50 → surge 2 → strict 2
 - Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
@@ -80,21 +80,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BTW/USDT:USDT | +9.98% | $10,866,662.57 |
-| USELESS/USDT:USDT | +7.64% | $2,868,651.02 |
-| PIEVERSE/USDT:USDT | +6.68% | $2,664,654.57 |
-| BULLA/USDT:USDT | +6.06% | $2,089,352.53 |
-| NBISSTOCK/USDT:USDT | +4.46% | $13,779,504.52 |
+| BTW/USDT:USDT | +9.54% | $10,945,543.53 |
+| USELESS/USDT:USDT | +6.61% | $2,922,270.08 |
+| PIEVERSE/USDT:USDT | +6.60% | $2,669,690.68 |
+| BULLA/USDT:USDT | +6.23% | $2,100,726.18 |
+| FIGHT/USDT:USDT | +5.32% | $30,611,003.61 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| BTW/USDT:USDT | below_1h_threshold | +4.66% | +5.03% |
-| USELESS/USDT:USDT | below_1h_threshold | +4.31% | +4.67% |
-| NBISSTOCK/USDT:USDT | below_1h_threshold | +2.06% | +2.42% |
-| PONS/USDT:USDT | below_1h_threshold | +2.03% | +2.39% |
-| BLESS/USDT:USDT | below_1h_threshold | +1.86% | +2.22% |
+| BTW/USDT:USDT | below_1h_threshold | +4.54% | +4.93% |
+| USELESS/USDT:USDT | below_1h_threshold | +3.34% | +3.73% |
+| PONS/USDT:USDT | below_1h_threshold | +2.87% | +3.26% |
+| BLESS/USDT:USDT | below_1h_threshold | +2.39% | +2.78% |
+| NBISSTOCK/USDT:USDT | below_1h_threshold | +2.06% | +2.44% |
 
 ## 7. 次に見るべき不足
 
