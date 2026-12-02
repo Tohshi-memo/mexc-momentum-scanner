@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-02T08:36:24.131325+00:00
+- generated_at: 2026-12-02T08:41:31.228816+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20213**
 
@@ -63,38 +63,39 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8372件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8373件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `MARKET` (selected_by_causal_log_growth) / causal_score +0.000441 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-02T08:36:10.003775+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.24% price=60301.8
-- Funnel: target 1099 → liquid 145 → pre 50 → checked 50 → surge 1 → strict 1
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-02T08:41:14.269455+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.13% price=60232.6
+- Funnel: target 1099 → liquid 145 → pre 50 → checked 50 → surge 2 → strict 1
+- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 83.0 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| CLAUDIA/USDT:USDT | +117.74% | $3,020,099.56 |
-| FIGHT/USDT:USDT | +83.57% | $25,316,776.29 |
-| SI/USDT:USDT | +50.29% | $1,137,051.93 |
-| EVAA/USDT:USDT | +25.20% | $133,646,828.13 |
-| RARE/USDT:USDT | +15.26% | $1,213,235.28 |
+| CLAUDIA/USDT:USDT | +120.89% | $3,027,988.15 |
+| FIGHT/USDT:USDT | +85.95% | $25,359,955.38 |
+| SI/USDT:USDT | +55.35% | $1,148,531.21 |
+| EVAA/USDT:USDT | +24.00% | $134,653,367.46 |
+| RARE/USDT:USDT | +16.71% | $1,234,805.30 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| SI/USDT:USDT | below_1h_threshold | +3.14% | +2.90% |
-| PONS/USDT:USDT | below_1h_threshold | +2.22% | +1.98% |
-| USELESS/USDT:USDT | below_1h_threshold | +2.13% | +1.89% |
-| EVAA/USDT:USDT | below_1h_threshold | +1.92% | +1.68% |
-| ETHFI/USDT:USDT | below_1h_threshold | +1.75% | +1.51% |
+| PONS/USDT:USDT | below_1h_threshold | +2.56% | +2.43% |
+| QNT/USDT:USDT | below_1h_threshold | +2.27% | +2.14% |
+| CLAUDIA/USDT:USDT | below_1h_threshold | +2.21% | +2.08% |
+| PUMPFUN/USDT:USDT | below_1h_threshold | +1.55% | +1.43% |
+| ETHFI/USDT:USDT | below_1h_threshold | +1.52% | +1.39% |
 
 ## 7. 次に見るべき不足
 
