@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-02T17:16:27.226369+00:00
+- generated_at: 2026-12-02T17:21:23.577866+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20253**
 
@@ -70,30 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-02T17:16:12.842966+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -0.53% price=59415.4
-- Funnel: target 1103 → liquid 136 → pre 50 → checked 50 → surge 0 → strict 0
+- 更新: 2026-12-02T17:21:11.841657+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.49% price=59437.8
+- Funnel: target 1103 → liquid 138 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| FIGHT/USDT:USDT | +9.15% | $30,149,600.74 |
-| BTW/USDT:USDT | +5.93% | $10,473,685.89 |
-| USELESS/USDT:USDT | +4.00% | $2,792,380.84 |
-| PIEVERSE/USDT:USDT | +3.84% | $2,608,439.04 |
-| CLAUDIA/USDT:USDT | +3.73% | $3,834,574.77 |
+| BTW/USDT:USDT | +5.86% | $10,512,715.13 |
+| PIEVERSE/USDT:USDT | +5.79% | $2,621,608.74 |
+| FIGHT/USDT:USDT | +4.51% | $30,221,743.74 |
+| USELESS/USDT:USDT | +4.39% | $2,793,332.96 |
+| RIVER/USDT:USDT | +3.20% | $5,596,673.55 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| BLESS/USDT:USDT | below_1h_threshold | +3.86% | +4.38% |
-| PIEVERSE/USDT:USDT | below_1h_threshold | +2.48% | +3.00% |
-| FIGHT/USDT:USDT | below_1h_threshold | +2.34% | +2.87% |
-| NBISSTOCK/USDT:USDT | below_1h_threshold | +2.06% | +2.58% |
-| BULLA/USDT:USDT | below_1h_threshold | +1.92% | +2.44% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +4.41% | +4.90% |
+| BLESS/USDT:USDT | below_1h_threshold | +3.21% | +3.70% |
+| BULLA/USDT:USDT | below_1h_threshold | +2.82% | +3.31% |
+| NBISSTOCK/USDT:USDT | below_1h_threshold | +2.06% | +2.54% |
+| CBRSSTOCK/USDT:USDT | below_1h_threshold | +1.52% | +2.01% |
 
 ## 7. 次に見るべき不足
 
