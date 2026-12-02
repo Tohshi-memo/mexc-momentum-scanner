@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-02T22:41:25.541148+00:00
+- generated_at: 2026-12-02T22:46:34.530835+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20267**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-02T22:41:13.662956+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.18% price=59246.1
-- Funnel: target 1103 → liquid 141 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 75.9 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-02T22:46:24.269241+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.12% price=59212.7
+- Funnel: target 1103 → liquid 141 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| SI/USDT:USDT | +34.92% | $1,352,834.56 |
-| MARSCOIN/USDT:USDT | +32.68% | $1,902,517.13 |
-| FIGHT/USDT:USDT | +14.90% | $26,804,478.77 |
-| EVAA/USDT:USDT | +14.58% | $217,741,350.09 |
-| RIVER/USDT:USDT | +12.16% | $8,665,356.92 |
+| MARSCOIN/USDT:USDT | +31.73% | $1,912,986.86 |
+| SI/USDT:USDT | +28.94% | $1,387,495.22 |
+| FIGHT/USDT:USDT | +16.84% | $26,839,475.27 |
+| EVAA/USDT:USDT | +15.48% | $218,225,532.75 |
+| RIVER/USDT:USDT | +14.12% | $8,736,379.23 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| WLFI/USDT:USDT | below_1h_threshold | +1.91% | +1.73% |
-| PONS/USDT:USDT | below_1h_threshold | +1.87% | +1.69% |
-| FIGHT/USDT:USDT | below_1h_threshold | +1.87% | +1.69% |
-| RIVER/USDT:USDT | below_1h_threshold | +1.57% | +1.39% |
-| MMT/USDT:USDT | below_1h_threshold | +1.46% | +1.28% |
+| SI/USDT:USDT | below_1h_threshold | +4.67% | +4.55% |
+| MEME/USDT:USDT | below_1h_threshold | +3.93% | +3.81% |
+| FIGHT/USDT:USDT | below_1h_threshold | +3.52% | +3.39% |
+| RIVER/USDT:USDT | below_1h_threshold | +3.31% | +3.19% |
+| MONAD/USDT:USDT | below_1h_threshold | +1.21% | +1.09% |
 
 ## 7. 次に見るべき不足
 
