@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-02T07:36:25.960255+00:00
+- generated_at: 2026-12-02T07:41:27.940351+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20210**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-02T07:36:15.378720+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.09% price=59808.0
-- Funnel: target 1099 → liquid 141 → pre 50 → checked 50 → surge 1 → strict 0
+- 更新: 2026-12-02T07:41:14.462673+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.00% price=59860.6
+- Funnel: target 1099 → liquid 142 → pre 50 → checked 50 → surge 1 → strict 0
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 69.7 >= 65=1
+- Strict後reject: 4h RSI 70.0 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| CLAUDIA/USDT:USDT | +109.89% | $2,920,952.67 |
-| FIGHT/USDT:USDT | +78.54% | $24,915,476.81 |
-| SI/USDT:USDT | +38.72% | $1,118,819.88 |
-| EVAA/USDT:USDT | +20.98% | $125,827,066.36 |
-| BULLA/USDT:USDT | +20.51% | $1,401,859.61 |
+| CLAUDIA/USDT:USDT | +115.81% | $2,939,213.02 |
+| FIGHT/USDT:USDT | +78.77% | $24,954,424.75 |
+| SI/USDT:USDT | +41.03% | $1,122,430.90 |
+| EVAA/USDT:USDT | +21.80% | $127,031,946.64 |
+| BULLA/USDT:USDT | +18.78% | $1,406,656.12 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| PIEVERSE/USDT:USDT | below_1h_threshold | +1.92% | +2.01% |
-| BERA/USDT:USDT | below_1h_threshold | +1.25% | +1.34% |
-| CSOPSKHYNIX2L/USDT:USDT | below_1h_threshold | +0.83% | +0.92% |
-| QNT/USDT:USDT | below_1h_threshold | +0.62% | +0.70% |
-| EUL/USDT:USDT | below_1h_threshold | +0.58% | +0.67% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +2.00% | +2.00% |
+| BERA/USDT:USDT | below_1h_threshold | +1.13% | +1.13% |
+| CSOPSKHYNIX2L/USDT:USDT | below_1h_threshold | +0.83% | +0.83% |
+| QNT/USDT:USDT | below_1h_threshold | +0.69% | +0.69% |
+| ACE/USDT:USDT | below_1h_threshold | +0.66% | +0.66% |
 
 ## 7. 次に見るべき不足
 
