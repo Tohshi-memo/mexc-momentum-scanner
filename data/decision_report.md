@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-02T12:41:31.759564+00:00
+- generated_at: 2026-12-02T12:46:20.654304+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20235**
 
@@ -63,39 +63,39 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8397件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8398件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `LIMIT_5PCT` (selected_by_causal_log_growth) / causal_score +0.000174 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-02T12:41:18.747070+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.03% price=59993.0
+- 更新: 2026-12-02T12:46:08.393597+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.03% price=59989.5
 - Funnel: target 1103 → liquid 148 → pre 50 → checked 50 → surge 2 → strict 1
 - Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 96.1 >= 65=1
+- Strict後reject: 4h RSI 73.0 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| MEME/USDT:USDT | +127.42% | $3,344,754.90 |
-| CLAUDIA/USDT:USDT | +125.05% | $3,377,353.39 |
-| FIGHT/USDT:USDT | +75.18% | $27,906,043.55 |
-| SI/USDT:USDT | +30.35% | $1,273,733.92 |
-| EVAA/USDT:USDT | +29.33% | $156,445,729.29 |
+| CLAUDIA/USDT:USDT | +133.84% | $3,393,373.59 |
+| MEME/USDT:USDT | +114.15% | $3,410,635.25 |
+| FIGHT/USDT:USDT | +74.46% | $27,939,041.98 |
+| SI/USDT:USDT | +30.35% | $1,276,276.31 |
+| EVAA/USDT:USDT | +24.79% | $157,983,487.93 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| RARE/USDT:USDT | below_1h_threshold | +3.34% | +3.37% |
-| QTUM/USDT:USDT | below_1h_threshold | +2.27% | +2.29% |
-| CLAUDIA/USDT:USDT | below_1h_threshold | +1.82% | +1.85% |
-| ETHFI/USDT:USDT | below_1h_threshold | +1.72% | +1.75% |
-| MUU/USDT:USDT | below_1h_threshold | +1.57% | +1.59% |
+| RARE/USDT:USDT | below_1h_threshold | +2.69% | +2.72% |
+| QTUM/USDT:USDT | below_1h_threshold | +2.36% | +2.39% |
+| MUU/USDT:USDT | below_1h_threshold | +1.57% | +1.60% |
+| CSOPSKHYNIX2L/USDT:USDT | below_1h_threshold | +1.41% | +1.44% |
+| ETHFI/USDT:USDT | below_1h_threshold | +1.36% | +1.39% |
 
 ## 7. 次に見るべき不足
 
