@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-02T16:46:36.195925+00:00
+- generated_at: 2026-12-02T16:51:30.240100+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20253**
 
@@ -63,37 +63,38 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8415件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8416件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `LIMIT_7PCT` (selected_by_causal_log_growth) / causal_score +0.000164 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-02T16:46:24.450821+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.17% price=59769.8
-- Funnel: target 1103 → liquid 139 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-02T16:51:17.765677+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.54% price=59987.2
+- Funnel: target 1103 → liquid 140 → pre 50 → checked 50 → surge 1 → strict 1
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| MEME/USDT:USDT | +3.87% | $9,961,142.41 |
-| FIGHT/USDT:USDT | +2.44% | $30,310,153.86 |
-| BTW/USDT:USDT | +2.07% | $11,086,346.56 |
-| RIVER/USDT:USDT | +2.00% | $5,503,453.37 |
-| PONS/USDT:USDT | +1.98% | $1,176,295.20 |
+| RIVER/USDT:USDT | +5.39% | $5,584,598.77 |
+| CLAUDIA/USDT:USDT | +4.45% | $3,821,370.72 |
+| BTW/USDT:USDT | +3.76% | $11,127,796.46 |
+| PONS/USDT:USDT | +3.27% | $1,179,241.12 |
+| FIGHT/USDT:USDT | +2.51% | $30,443,296.10 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| MEME/USDT:USDT | below_1h_threshold | +4.68% | +4.51% |
-| FIGHT/USDT:USDT | below_1h_threshold | +2.45% | +2.28% |
-| BTW/USDT:USDT | below_1h_threshold | +2.08% | +1.91% |
-| PONS/USDT:USDT | below_1h_threshold | +1.98% | +1.81% |
-| ETHFI/USDT:USDT | below_1h_threshold | +1.74% | +1.57% |
+| CLAUDIA/USDT:USDT | below_1h_threshold | +4.51% | +3.97% |
+| BTW/USDT:USDT | below_1h_threshold | +3.77% | +3.24% |
+| PONS/USDT:USDT | below_1h_threshold | +3.27% | +2.74% |
+| FIGHT/USDT:USDT | below_1h_threshold | +2.70% | +2.16% |
+| USELESS/USDT:USDT | below_1h_threshold | +2.61% | +2.07% |
 
 ## 7. 次に見るべき不足
 
