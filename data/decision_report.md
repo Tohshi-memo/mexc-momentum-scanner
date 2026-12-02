@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-02T13:11:30.363537+00:00
+- generated_at: 2026-12-02T13:16:30.372280+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20236**
 
@@ -63,39 +63,39 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8399件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8400件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `LIMIT_5PCT` (selected_by_causal_log_growth) / causal_score +0.000217 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-02T13:11:18.543263+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.28% price=59838.3
-- Funnel: target 1103 → liquid 144 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 74.0 >= 65=1
+- 更新: 2026-12-02T13:16:15.310663+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.07% price=59967.4
+- Funnel: target 1103 → liquid 145 → pre 50 → checked 50 → surge 2 → strict 0
+- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 74.3 >= 65=1, 4h RSI 75.7 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| CLAUDIA/USDT:USDT | +141.56% | $3,495,706.86 |
-| MEME/USDT:USDT | +122.55% | $4,610,931.37 |
-| FIGHT/USDT:USDT | +60.34% | $28,047,455.02 |
-| SI/USDT:USDT | +36.87% | $1,229,554.18 |
-| EVAA/USDT:USDT | +19.49% | $161,249,116.38 |
+| CLAUDIA/USDT:USDT | +141.31% | $3,507,074.70 |
+| MEME/USDT:USDT | +119.76% | $4,644,692.15 |
+| FIGHT/USDT:USDT | +63.72% | $28,139,098.04 |
+| SI/USDT:USDT | +39.07% | $1,233,268.30 |
+| EVAA/USDT:USDT | +21.05% | $162,674,906.20 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| SI/USDT:USDT | below_1h_threshold | +4.13% | +4.41% |
-| CSOPSKHYNIX2L/USDT:USDT | below_1h_threshold | +1.11% | +1.39% |
-| METASTOCK/USDT:USDT | below_1h_threshold | +0.86% | +1.14% |
-| ARIA/USDT:USDT | below_1h_threshold | +0.69% | +0.97% |
-| MUU/USDT:USDT | below_1h_threshold | +0.62% | +0.90% |
+| FIGHT/USDT:USDT | below_1h_threshold | +1.72% | +1.79% |
+| ARIA/USDT:USDT | below_1h_threshold | +1.37% | +1.44% |
+| CSOPSKHYNIX2L/USDT:USDT | below_1h_threshold | +1.11% | +1.18% |
+| BTW/USDT:USDT | below_1h_threshold | +0.93% | +1.00% |
+| METASTOCK/USDT:USDT | below_1h_threshold | +0.86% | +0.92% |
 
 ## 7. 次に見るべき不足
 
