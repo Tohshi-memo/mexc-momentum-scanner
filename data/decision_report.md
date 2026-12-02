@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-02T16:11:28.743738+00:00
+- generated_at: 2026-12-02T16:16:25.320788+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20252**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-02T16:11:13.983782+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.17% price=59768.0
+- 更新: 2026-12-02T16:16:10.809300+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.10% price=59725.0
 - Funnel: target 1103 → liquid 138 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| H/USDT:USDT | +1.79% | $1,770,571.69 |
-| CRCLSTOCK/USDT:USDT | +1.54% | $31,834,681.10 |
-| PONS/USDT:USDT | +1.46% | $1,143,893.82 |
-| IRENSTOCK/USDT:USDT | +1.38% | $2,436,344.88 |
-| NVDL/USDT:USDT | +1.22% | $1,493,191.22 |
+| USELESS/USDT:USDT | +2.43% | $2,449,259.87 |
+| BULLA/USDT:USDT | +1.76% | $1,867,705.74 |
+| NVDL/USDT:USDT | +1.72% | $1,493,884.40 |
+| CBRSSTOCK/USDT:USDT | +1.39% | $4,235,228.59 |
+| NBISSTOCK/USDT:USDT | +1.32% | $13,887,374.72 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| PONS/USDT:USDT | below_1h_threshold | +1.38% | +1.21% |
-| H/USDT:USDT | below_1h_threshold | +1.24% | +1.07% |
-| MSCISTOCK/USDT:USDT | below_1h_threshold | +1.20% | +1.03% |
-| USELESS/USDT:USDT | below_1h_threshold | +1.01% | +0.84% |
-| ETHFI/USDT:USDT | below_1h_threshold | +0.99% | +0.82% |
+| USELESS/USDT:USDT | below_1h_threshold | +2.44% | +2.34% |
+| H/USDT:USDT | below_1h_threshold | +1.66% | +1.56% |
+| BULLA/USDT:USDT | below_1h_threshold | +1.49% | +1.39% |
+| SYRUP/USDT:USDT | below_1h_threshold | +1.21% | +1.11% |
+| MSCISTOCK/USDT:USDT | below_1h_threshold | +1.20% | +1.10% |
 
 ## 7. 次に見るべき不足
 
