@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-02T15:46:44.316027+00:00
+- generated_at: 2026-12-02T15:51:59.251622+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20251**
 
@@ -63,39 +63,39 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8414件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8415件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `MARKET` (selected_by_causal_log_growth) / causal_score +0.000215 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-02T15:46:24.067804+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.30% price=59402.0
-- Funnel: target 1103 → liquid 142 → pre 50 → checked 50 → surge 4 → strict 2
-- Surge前reject: below_1h_threshold=46, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 69.9 >= 65=1, 4h RSI 75.6 >= 65=1
+- 更新: 2026-12-02T15:51:37.534621+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.18% price=59472.1
+- Funnel: target 1103 → liquid 142 → pre 50 → checked 50 → surge 5 → strict 3
+- Surge前reject: below_1h_threshold=45, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 70.7 >= 65=1, 4h RSI 75.3 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| MEME/USDT:USDT | +102.27% | $8,751,565.47 |
-| CLAUDIA/USDT:USDT | +101.26% | $3,777,531.24 |
-| FIGHT/USDT:USDT | +58.83% | $30,212,465.80 |
-| SI/USDT:USDT | +28.45% | $1,227,446.85 |
-| AGT/USDT:USDT | +27.07% | $2,243,139.77 |
+| MEME/USDT:USDT | +102.41% | $8,787,651.04 |
+| CLAUDIA/USDT:USDT | +97.95% | $3,784,642.21 |
+| FIGHT/USDT:USDT | +57.43% | $30,271,191.33 |
+| AGT/USDT:USDT | +30.62% | $2,261,620.24 |
+| BULLA/USDT:USDT | +27.66% | $1,802,187.97 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| MUSTOCK/USDT:USDT | below_1h_threshold | +4.56% | +4.86% |
-| LITESTOCK/USDT:USDT | below_1h_threshold | +4.43% | +4.72% |
-| ARIA/USDT:USDT | below_1h_threshold | +4.38% | +4.67% |
-| KORU/USDT:USDT | below_1h_threshold | +3.30% | +3.60% |
-| SI/USDT:USDT | below_1h_threshold | +3.16% | +3.46% |
+| MUSTOCK/USDT:USDT | below_1h_threshold | +4.56% | +4.74% |
+| LITESTOCK/USDT:USDT | below_1h_threshold | +4.43% | +4.60% |
+| AGT/USDT:USDT | below_1h_threshold | +4.21% | +4.39% |
+| MRVLSTOCK/USDT:USDT | below_1h_threshold | +3.74% | +3.92% |
+| KORU/USDT:USDT | below_1h_threshold | +3.30% | +3.48% |
 
 ## 7. 次に見るべき不足
 
