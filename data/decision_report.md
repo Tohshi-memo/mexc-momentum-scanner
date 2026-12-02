@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-02T08:11:13.302007+00:00
+- generated_at: 2026-12-02T08:16:25.735315+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20213**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-02T08:11:02.431917+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.38% price=60386.8
+- 更新: 2026-12-02T08:16:11.681309+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.38% price=60384.2
 - Funnel: target 1099 → liquid 143 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| CLAUDIA/USDT:USDT | +121.32% | $2,988,053.86 |
-| FIGHT/USDT:USDT | +80.81% | $24,962,214.03 |
-| SI/USDT:USDT | +48.08% | $1,117,007.92 |
-| EVAA/USDT:USDT | +24.01% | $127,794,637.25 |
-| RARE/USDT:USDT | +19.61% | $1,151,916.19 |
+| CLAUDIA/USDT:USDT | +118.36% | $2,996,771.86 |
+| FIGHT/USDT:USDT | +78.82% | $25,038,398.01 |
+| SI/USDT:USDT | +48.85% | $1,121,652.87 |
+| EVAA/USDT:USDT | +23.84% | $128,743,846.68 |
+| RARE/USDT:USDT | +20.28% | $1,166,686.95 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| CLAUDIA/USDT:USDT | below_1h_threshold | +2.41% | +2.03% |
-| SI/USDT:USDT | below_1h_threshold | +1.63% | +1.24% |
-| QNT/USDT:USDT | below_1h_threshold | +1.29% | +0.90% |
-| ETHFI/USDT:USDT | below_1h_threshold | +1.21% | +0.83% |
-| EVAA/USDT:USDT | below_1h_threshold | +0.93% | +0.55% |
+| ARIA/USDT:USDT | below_1h_threshold | +3.54% | +3.16% |
+| SI/USDT:USDT | below_1h_threshold | +2.15% | +1.78% |
+| PUMPFUN/USDT:USDT | below_1h_threshold | +1.86% | +1.49% |
+| QNT/USDT:USDT | below_1h_threshold | +1.43% | +1.05% |
+| ETHFI/USDT:USDT | below_1h_threshold | +1.39% | +1.01% |
 
 ## 7. 次に見るべき不足
 
