@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-02T16:36:36.570163+00:00
+- generated_at: 2026-12-02T16:41:32.783015+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20253**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-02T16:36:24.686479+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.11% price=59604.0
+- 更新: 2026-12-02T16:41:22.449943+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.17% price=59567.8
 - Funnel: target 1103 → liquid 139 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| FIGHT/USDT:USDT | +3.59% | $30,071,673.87 |
-| BTW/USDT:USDT | +2.66% | $11,005,339.50 |
-| MEME/USDT:USDT | +2.44% | $9,913,959.52 |
-| PONS/USDT:USDT | +2.23% | $1,172,313.42 |
-| IRENSTOCK/USDT:USDT | +1.82% | $2,498,817.23 |
+| MEME/USDT:USDT | +1.85% | $9,944,517.75 |
+| BTW/USDT:USDT | +1.76% | $11,040,792.83 |
+| PONS/USDT:USDT | +1.55% | $1,174,970.77 |
+| IRENSTOCK/USDT:USDT | +1.50% | $2,500,149.48 |
+| FIGHT/USDT:USDT | +1.30% | $30,161,125.78 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| FIGHT/USDT:USDT | below_1h_threshold | +3.60% | +3.70% |
-| BTW/USDT:USDT | below_1h_threshold | +2.67% | +2.77% |
-| MEME/USDT:USDT | below_1h_threshold | +2.58% | +2.68% |
-| PONS/USDT:USDT | below_1h_threshold | +2.24% | +2.35% |
-| SOXS/USDT:USDT | below_1h_threshold | +1.55% | +1.66% |
+| MEME/USDT:USDT | below_1h_threshold | +1.95% | +2.11% |
+| BTW/USDT:USDT | below_1h_threshold | +1.88% | +2.05% |
+| SOXS/USDT:USDT | below_1h_threshold | +1.55% | +1.72% |
+| PONS/USDT:USDT | below_1h_threshold | +1.55% | +1.72% |
+| FIGHT/USDT:USDT | below_1h_threshold | +1.37% | +1.54% |
 
 ## 7. 次に見るべき不足
 
