@@ -1,13 +1,13 @@
 # Decision Report
 
-- generated_at: 2026-12-02T13:16:30.372280+00:00
+- generated_at: 2026-12-02T13:21:28.890055+00:00
 - source: `data/experiments.json` + archive=True
-- closed shadow trades: **20236**
+- closed shadow trades: **20237**
 
 ## 1. 今日の判断
 
 - 結論: **実行可能なMARKET SHORTは安全条件未達。LIMIT/LONGはシャドウで測り、実行側対応まではlive portfolioへ流さない。**
-- 全期間 MARKET基準: n=20236, expectancy=+0.02%
+- 全期間 MARKET基準: n=20237, expectancy=+0.02%
 - 直近20件 MARKET基準: n=20, expectancy=-0.45%
 - live採用条件: `MARKET`のみ / EV >= +0.20% / filled >= 10
 
@@ -32,9 +32,9 @@
 | strategy | filled/total | fill率 | avg PnL | 実質EV |
 |---|---:|---:|---:|---:|
 | LIMIT_1PCT_LONG | 19/20 | 95.0% | +1.08% | **+1.03%** |
-| LIMIT_FIB1272_LONG | 8/20 | 40.0% | +1.70% | **+0.68%** |
-| LIMIT_10PCT_LONG | 3/20 | 15.0% | +4.00% | **+0.60%** |
+| LIMIT_FIB1272_LONG | 7/20 | 35.0% | +2.43% | **+0.85%** |
 | LIMIT_BB3S_LONG | 6/12 | 50.0% | +1.04% | **+0.52%** |
+| LIMIT_10PCT_LONG | 4/20 | 20.0% | +2.00% | **+0.40%** |
 | LIMIT_2PCT_LONG | 15/20 | 75.0% | +0.31% | **+0.23%** |
 
 ## 2. $100 Live Portfolio
@@ -47,18 +47,18 @@
 ## 3. Safe Adaptive DryRun ($100)
 
 - 残高: **$2,179.43** / 初期 $100.00 (+2079.43%)
-- 確定: 7939件 (Win 2283 / Loss 2567 / Flat 3089) / skip 8858件
+- 確定: 7940件 (Win 2283 / Loss 2567 / Flat 3090) / skip 8858件
 - 成長率目線: 平均log +0.000388 / 幾何平均 +0.039% per trade / maxDD +9.04%
 - 次の候補: `LIMIT_1PCT_LONG` (selected_by_recent_avg_log_return) / risk 0.50% / daily stop 2.0% / DD stop 10.0%
-- 最新: CLAUDIA/USDT:USDT `LIMIT_5PCT` TP_HIT account +1.00% 残高後 $2,179.43
+- 最新: MEME/USDT:USDT `LIMIT_5PCT` EXPIRED account +0.00% 残高後 $2,179.43
 
 ## 4. Robust Adaptive DryRun ($100)
 
 - 残高: **$472.77** / 初期 $100.00 (+372.77%)
-- 確定: 5368件 (Win 1435 / Loss 1162 / Flat 2771) / skip 8279件
+- 確定: 5369件 (Win 1435 / Loss 1162 / Flat 2772) / skip 8279件
 - 成長率目線: 平均log +0.000289 / 幾何平均 +0.029% per trade / maxDD +4.29%
 - 次の候補: `LIMIT_6PCT` (selected_by_robust_growth_score) / robust_score +0.0894 / risk 0.35% / cost 0.15% / daily stop 1.5% / DD stop 8.0%
-- 最新: CLAUDIA/USDT:USDT `LIMIT_6PCT` TP_HIT account +0.69% 残高後 $472.77
+- 最新: MEME/USDT:USDT `LIMIT_6PCT` EXPIRED account +0.00% 残高後 $472.77
 
 ## 5. Causal Adaptive DryRun ($100)
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-02T13:16:15.310663+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.07% price=59967.4
-- Funnel: target 1103 → liquid 145 → pre 50 → checked 50 → surge 2 → strict 0
-- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 74.3 >= 65=1, 4h RSI 75.7 >= 65=1
+- 更新: 2026-12-02T13:21:15.033571+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.07% price=59964.2
+- Funnel: target 1103 → liquid 145 → pre 50 → checked 50 → surge 1 → strict 0
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 77.9 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| CLAUDIA/USDT:USDT | +141.31% | $3,507,074.70 |
-| MEME/USDT:USDT | +119.76% | $4,644,692.15 |
-| FIGHT/USDT:USDT | +63.72% | $28,139,098.04 |
-| SI/USDT:USDT | +39.07% | $1,233,268.30 |
-| EVAA/USDT:USDT | +21.05% | $162,674,906.20 |
+| CLAUDIA/USDT:USDT | +132.19% | $3,549,944.00 |
+| MEME/USDT:USDT | +104.89% | $4,849,814.38 |
+| FIGHT/USDT:USDT | +58.56% | $28,201,804.60 |
+| SI/USDT:USDT | +41.62% | $1,237,964.98 |
+| EVAA/USDT:USDT | +23.04% | $164,418,793.46 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| FIGHT/USDT:USDT | below_1h_threshold | +1.72% | +1.79% |
-| ARIA/USDT:USDT | below_1h_threshold | +1.37% | +1.44% |
+| FILECOIN/USDT:USDT | below_1h_threshold | +2.59% | +2.66% |
+| CLAUDIA/USDT:USDT | below_1h_threshold | +2.32% | +2.40% |
+| AGT/USDT:USDT | below_1h_threshold | +1.45% | +1.52% |
+| XPD/USDT:USDT | below_1h_threshold | +1.42% | +1.49% |
 | CSOPSKHYNIX2L/USDT:USDT | below_1h_threshold | +1.11% | +1.18% |
-| BTW/USDT:USDT | below_1h_threshold | +0.93% | +1.00% |
-| METASTOCK/USDT:USDT | below_1h_threshold | +0.86% | +0.92% |
 
 ## 7. 次に見るべき不足
 
