@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-02T12:01:13.942108+00:00
+- generated_at: 2026-12-02T12:06:19.367807+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20234**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-02T12:01:04.669667+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.01% price=60004.6
+- 更新: 2026-12-02T12:06:05.197912+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.03% price=59989.1
 - Funnel: target 1103 → liquid 145 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| CLAUDIA/USDT:USDT | +120.26% | $3,331,452.22 |
-| MEME/USDT:USDT | +112.11% | $2,951,106.42 |
-| FIGHT/USDT:USDT | +82.75% | $27,401,931.43 |
-| SI/USDT:USDT | +46.45% | $1,230,999.07 |
-| EVAA/USDT:USDT | +35.73% | $147,577,901.26 |
+| MEME/USDT:USDT | +119.42% | $3,054,081.10 |
+| CLAUDIA/USDT:USDT | +118.39% | $3,337,845.92 |
+| FIGHT/USDT:USDT | +85.21% | $27,513,223.50 |
+| SI/USDT:USDT | +46.52% | $1,231,951.09 |
+| EVAA/USDT:USDT | +35.43% | $148,804,585.67 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| MUU/USDT:USDT | below_1h_threshold | +1.57% | +1.57% |
-| CSOPSKHYNIX2L/USDT:USDT | below_1h_threshold | +1.41% | +1.41% |
-| SKHYNIXSTOCK/USDT:USDT | below_1h_threshold | +0.85% | +0.85% |
-| MUSTOCK/USDT:USDT | below_1h_threshold | +0.76% | +0.77% |
-| GOOGLSTOCK/USDT:USDT | below_1h_threshold | +0.51% | +0.51% |
+| MUU/USDT:USDT | below_1h_threshold | +1.57% | +1.60% |
+| FIGHT/USDT:USDT | below_1h_threshold | +1.54% | +1.57% |
+| RARE/USDT:USDT | below_1h_threshold | +1.49% | +1.52% |
+| MEME/USDT:USDT | below_1h_threshold | +1.46% | +1.49% |
+| CSOPSKHYNIX2L/USDT:USDT | below_1h_threshold | +1.41% | +1.44% |
 
 ## 7. 次に見るべき不足
 
