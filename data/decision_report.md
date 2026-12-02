@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-02T10:11:15.957657+00:00
+- generated_at: 2026-12-02T10:16:28.224584+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20224**
 
@@ -63,15 +63,15 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8383件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8384件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `MARKET` (selected_by_causal_log_growth) / causal_score +0.000461 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-02T10:11:04.958249+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.12% price=59616.2
+- 更新: 2026-12-02T10:16:11.984159+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.06% price=59650.4
 - Funnel: target 1099 → liquid 143 → pre 50 → checked 50 → surge 1 → strict 1
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
@@ -80,21 +80,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| CLAUDIA/USDT:USDT | +112.04% | $3,205,122.58 |
-| FIGHT/USDT:USDT | +93.73% | $26,245,907.96 |
-| SI/USDT:USDT | +46.67% | $1,229,993.68 |
-| EVAA/USDT:USDT | +25.75% | $138,223,009.40 |
-| RARE/USDT:USDT | +13.52% | $1,466,137.79 |
+| CLAUDIA/USDT:USDT | +112.30% | $3,209,627.55 |
+| FIGHT/USDT:USDT | +92.00% | $26,286,021.06 |
+| SI/USDT:USDT | +45.73% | $1,232,741.80 |
+| EVAA/USDT:USDT | +25.70% | $138,664,786.57 |
+| BULLA/USDT:USDT | +11.74% | $1,524,782.95 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| BULLA/USDT:USDT | below_1h_threshold | +2.39% | +2.50% |
-| SI/USDT:USDT | below_1h_threshold | +2.27% | +2.39% |
-| BLESS/USDT:USDT | below_1h_threshold | +1.61% | +1.73% |
-| SOXS/USDT:USDT | below_1h_threshold | +1.28% | +1.40% |
-| MONAD/USDT:USDT | below_1h_threshold | +1.26% | +1.37% |
+| ARIA/USDT:USDT | below_1h_threshold | +4.76% | +4.82% |
+| CLAUDIA/USDT:USDT | below_1h_threshold | +1.56% | +1.62% |
+| SOXS/USDT:USDT | below_1h_threshold | +1.28% | +1.34% |
+| SI/USDT:USDT | below_1h_threshold | +0.97% | +1.03% |
+| VVV/USDT:USDT | below_1h_threshold | +0.53% | +0.59% |
 
 ## 7. 次に見るべき不足
 
