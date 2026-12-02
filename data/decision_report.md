@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-02T19:46:25.014287+00:00
+- generated_at: 2026-12-02T19:51:24.773333+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20260**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-02T19:46:15.232287+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.59% price=59738.7
-- Funnel: target 1103 → liquid 138 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=48, below_relative_strength=1, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 79.7 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-02T19:51:10.011831+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.69% price=59795.2
+- Funnel: target 1103 → liquid 138 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=49, below_relative_strength=1, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| MARSCOIN/USDT:USDT | +32.10% | $1,348,164.73 |
-| FIGHT/USDT:USDT | +13.32% | $30,320,854.98 |
-| BTW/USDT:USDT | +10.30% | $10,254,383.63 |
-| USELESS/USDT:USDT | +9.43% | $3,243,399.08 |
-| PIEVERSE/USDT:USDT | +8.88% | $2,760,422.75 |
+| MARSCOIN/USDT:USDT | +29.07% | $1,404,154.70 |
+| FIGHT/USDT:USDT | +13.41% | $30,362,272.11 |
+| BTW/USDT:USDT | +10.20% | $10,320,468.96 |
+| EVAA/USDT:USDT | +9.22% | $198,920,242.56 |
+| PIEVERSE/USDT:USDT | +8.78% | $2,772,436.27 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| EVAA/USDT:USDT | below_relative_strength | +5.13% | +4.54% |
-| USELESS/USDT:USDT | below_1h_threshold | +1.93% | +1.33% |
-| HYPE/USDT:USDT | below_1h_threshold | +1.86% | +1.26% |
-| ETHFI/USDT:USDT | below_1h_threshold | +1.31% | +0.71% |
-| SNXX/USDT:USDT | below_1h_threshold | +1.01% | +0.41% |
+| EVAA/USDT:USDT | below_relative_strength | +5.49% | +4.80% |
+| MARSCOIN/USDT:USDT | below_1h_threshold | +3.32% | +2.63% |
+| HYPE/USDT:USDT | below_1h_threshold | +1.96% | +1.27% |
+| USELESS/USDT:USDT | below_1h_threshold | +1.29% | +0.60% |
+| ETHFI/USDT:USDT | below_1h_threshold | +1.26% | +0.58% |
 
 ## 7. 次に見るべき不足
 
