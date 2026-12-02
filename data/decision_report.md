@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-02T05:21:23.508696+00:00
+- generated_at: 2026-12-02T05:26:19.127228+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20201**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-02T05:21:11.677748+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.06% price=60090.7
-- Funnel: target 1099 → liquid 141 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 65.2 >= 65=1
+- 更新: 2026-12-02T05:26:07.999181+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.11% price=60056.1
+- Funnel: target 1099 → liquid 141 → pre 50 → checked 50 → surge 2 → strict 0
+- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 65.6 >= 65=1, 4h RSI 76.0 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| CLAUDIA/USDT:USDT | +119.95% | $2,719,942.83 |
-| FIGHT/USDT:USDT | +88.90% | $23,869,661.98 |
-| BULLA/USDT:USDT | +30.63% | $1,164,224.64 |
-| SI/USDT:USDT | +21.46% | $1,010,648.30 |
-| H/USDT:USDT | +12.67% | $1,247,791.46 |
+| CLAUDIA/USDT:USDT | +118.96% | $2,726,694.16 |
+| FIGHT/USDT:USDT | +91.12% | $23,999,807.95 |
+| BULLA/USDT:USDT | +30.15% | $1,172,952.08 |
+| SI/USDT:USDT | +21.57% | $1,012,281.32 |
+| H/USDT:USDT | +11.25% | $1,263,738.39 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| FIGHT/USDT:USDT | below_1h_threshold | +3.89% | +3.95% |
-| CLAUDIA/USDT:USDT | below_1h_threshold | +3.59% | +3.65% |
-| BTW/USDT:USDT | below_1h_threshold | +2.00% | +2.05% |
-| BULLA/USDT:USDT | below_1h_threshold | +1.85% | +1.91% |
-| AGT/USDT:USDT | below_1h_threshold | +1.41% | +1.46% |
+| CLAUDIA/USDT:USDT | below_1h_threshold | +3.61% | +3.72% |
+| BTW/USDT:USDT | below_1h_threshold | +2.02% | +2.13% |
+| BULLA/USDT:USDT | below_1h_threshold | +1.47% | +1.59% |
+| SI/USDT:USDT | below_1h_threshold | +1.41% | +1.53% |
+| SOXS/USDT:USDT | below_1h_threshold | +1.12% | +1.24% |
 
 ## 7. 次に見るべき不足
 
