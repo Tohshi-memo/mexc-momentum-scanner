@@ -1,13 +1,13 @@
 # Decision Report
 
-- generated_at: 2026-12-02T16:05:35.044593+00:00
+- generated_at: 2026-12-02T16:08:24.142422+00:00
 - source: `data/experiments.json` + archive=True
-- closed shadow trades: **20251**
+- closed shadow trades: **20252**
 
 ## 1. 今日の判断
 
 - 結論: **MARKET SHORTは実行候補。直近EV +1.40% / filled 20/20。**
-- 全期間 MARKET基準: n=20251, expectancy=+0.02%
+- 全期間 MARKET基準: n=20252, expectancy=+0.02%
 - 直近20件 MARKET基準: n=20, expectancy=+1.40%
 - live採用条件: `MARKET`のみ / EV >= +0.20% / filled >= 10
 
@@ -22,10 +22,10 @@
 | strategy | filled/total | fill率 | avg PnL | 実質EV |
 |---|---:|---:|---:|---:|
 | MARKET | 20/20 | 100.0% | +1.40% | **+1.40%** |
-| LIMIT_BB3S | 4/17 | 23.5% | +4.43% | **+1.04%** |
-| LIMIT_7PCT | 3/20 | 15.0% | +6.27% | **+0.94%** |
-| LIMIT_8PCT | 2/20 | 10.0% | +5.85% | **+0.59%** |
-| LIMIT_6PCT | 6/20 | 30.0% | +1.92% | **+0.58%** |
+| LIMIT_BB3S | 4/18 | 22.2% | +4.43% | **+0.99%** |
+| LIMIT_7PCT | 2/20 | 10.0% | +8.00% | **+0.80%** |
+| LIMIT_5PCT | 8/20 | 40.0% | +1.21% | **+0.49%** |
+| LIMIT_6PCT | 5/20 | 25.0% | +1.93% | **+0.48%** |
 
 ### シャドウ上位 LONG
 
@@ -47,31 +47,31 @@
 ## 3. Safe Adaptive DryRun ($100)
 
 - 残高: **$2,159.66** / 初期 $100.00 (+2059.66%)
-- 確定: 7954件 (Win 2287 / Loss 2570 / Flat 3097) / skip 8858件
+- 確定: 7955件 (Win 2287 / Loss 2570 / Flat 3098) / skip 8858件
 - 成長率目線: 平均log +0.000386 / 幾何平均 +0.039% per trade / maxDD +9.04%
 - 次の候補: `LIMIT_1PCT_LONG` (selected_by_recent_avg_log_return) / risk 0.50% / daily stop 2.0% / DD stop 10.0%
-- 最新: ARIA/USDT:USDT `LIMIT_5PCT` EXPIRED account +0.00% 残高後 $2,159.66
+- 最新: BULLA/USDT:USDT `LIMIT_1PCT_LONG` EXPIRED account +0.00% 残高後 $2,159.66
 
 ## 4. Robust Adaptive DryRun ($100)
 
 - 残高: **$473.60** / 初期 $100.00 (+373.60%)
-- 確定: 5383件 (Win 1439 / Loss 1163 / Flat 2781) / skip 8279件
+- 確定: 5384件 (Win 1439 / Loss 1163 / Flat 2782) / skip 8279件
 - 成長率目線: 平均log +0.000289 / 幾何平均 +0.029% per trade / maxDD +4.29%
 - 次の候補: `LIMIT_6PCT` (selected_by_robust_growth_score) / robust_score +0.0524 / risk 0.35% / cost 0.15% / daily stop 1.5% / DD stop 8.0%
-- 最新: ARIA/USDT:USDT `LIMIT_5PCT` EXPIRED account +0.00% 残高後 $473.60
+- 最新: BULLA/USDT:USDT `LIMIT_6PCT` EXPIRED account +0.00% 残高後 $473.60
 
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
 - 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8415件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
-- 次の候補: `MARKET` (selected_by_causal_log_growth) / causal_score +0.000215 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
+- 次の候補: `MARKET` (selected_by_causal_log_growth) / causal_score +0.000158 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-02T16:05:04.250761+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.15% price=59575.9
+- 更新: 2026-12-02T16:08:12.415483+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.01% price=59671.5
 - Funnel: target 1103 → liquid 138 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| AGT/USDT:USDT | +1.06% | $1,881,046.80 |
-| MSCISTOCK/USDT:USDT | +0.98% | $3,142,943.26 |
-| H/USDT:USDT | +0.96% | $1,744,245.87 |
-| USELESS/USDT:USDT | +0.74% | $2,436,553.67 |
-| SOXS/USDT:USDT | +0.71% | $94,444,838.91 |
+| H/USDT:USDT | +4.00% | $1,760,575.03 |
+| MEME/USDT:USDT | +3.29% | $9,650,251.76 |
+| BULLA/USDT:USDT | +2.02% | $1,825,851.52 |
+| CRDOSTOCK/USDT:USDT | +1.30% | $1,266,186.64 |
+| MSCISTOCK/USDT:USDT | +0.99% | $3,143,219.60 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| SOXS/USDT:USDT | below_1h_threshold | +1.55% | +1.70% |
-| MEME/USDT:USDT | below_1h_threshold | +1.22% | +1.38% |
-| MSCISTOCK/USDT:USDT | below_1h_threshold | +1.20% | +1.35% |
-| AGT/USDT:USDT | below_1h_threshold | +1.07% | +1.22% |
-| H/USDT:USDT | below_1h_threshold | +0.97% | +1.12% |
+| H/USDT:USDT | below_1h_threshold | +4.14% | +4.13% |
+| MEME/USDT:USDT | below_1h_threshold | +3.12% | +3.11% |
+| BULLA/USDT:USDT | below_1h_threshold | +2.13% | +2.12% |
+| SOXS/USDT:USDT | below_1h_threshold | +1.55% | +1.54% |
+| MSCISTOCK/USDT:USDT | below_1h_threshold | +1.20% | +1.19% |
 
 ## 7. 次に見るべき不足
 
