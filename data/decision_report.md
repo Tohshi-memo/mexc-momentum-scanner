@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-02T12:46:20.654304+00:00
+- generated_at: 2026-12-02T12:51:34.815443+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20235**
 
@@ -70,32 +70,31 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-02T12:46:08.393597+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.03% price=59989.5
-- Funnel: target 1103 → liquid 148 → pre 50 → checked 50 → surge 2 → strict 1
-- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 73.0 >= 65=1
+- 更新: 2026-12-02T12:51:22.843454+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.02% price=60020.7
+- Funnel: target 1103 → liquid 148 → pre 50 → checked 50 → surge 1 → strict 1
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| CLAUDIA/USDT:USDT | +133.84% | $3,393,373.59 |
-| MEME/USDT:USDT | +114.15% | $3,410,635.25 |
-| FIGHT/USDT:USDT | +74.46% | $27,939,041.98 |
-| SI/USDT:USDT | +30.35% | $1,276,276.31 |
-| EVAA/USDT:USDT | +24.79% | $157,983,487.93 |
+| CLAUDIA/USDT:USDT | +129.59% | $3,405,634.71 |
+| MEME/USDT:USDT | +115.17% | $3,504,214.44 |
+| FIGHT/USDT:USDT | +72.45% | $27,994,743.52 |
+| SI/USDT:USDT | +31.07% | $1,280,173.25 |
+| EVAA/USDT:USDT | +28.96% | $159,472,252.23 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| RARE/USDT:USDT | below_1h_threshold | +2.69% | +2.72% |
-| QTUM/USDT:USDT | below_1h_threshold | +2.36% | +2.39% |
-| MUU/USDT:USDT | below_1h_threshold | +1.57% | +1.60% |
-| CSOPSKHYNIX2L/USDT:USDT | below_1h_threshold | +1.41% | +1.44% |
-| ETHFI/USDT:USDT | below_1h_threshold | +1.36% | +1.39% |
+| CLAUDIA/USDT:USDT | below_1h_threshold | +3.87% | +3.85% |
+| RARE/USDT:USDT | below_1h_threshold | +2.79% | +2.76% |
+| QTUM/USDT:USDT | below_1h_threshold | +2.48% | +2.46% |
+| MUU/USDT:USDT | below_1h_threshold | +1.57% | +1.54% |
+| CSOPSKHYNIX2L/USDT:USDT | below_1h_threshold | +1.41% | +1.39% |
 
 ## 7. 次に見るべき不足
 
