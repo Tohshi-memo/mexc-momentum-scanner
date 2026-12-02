@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-02T13:06:39.704580+00:00
+- generated_at: 2026-12-02T13:11:30.363537+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20236**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-02T13:06:22.171861+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.35% price=59794.2
-- Funnel: target 1103 → liquid 144 → pre 50 → checked 50 → surge 2 → strict 0
-- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 74.7 >= 65=1, 4h RSI 96.2 >= 65=1
+- 更新: 2026-12-02T13:11:18.543263+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.28% price=59838.3
+- Funnel: target 1103 → liquid 144 → pre 50 → checked 50 → surge 1 → strict 0
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 74.0 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| CLAUDIA/USDT:USDT | +144.45% | $3,455,860.83 |
-| MEME/USDT:USDT | +129.94% | $4,520,673.28 |
-| FIGHT/USDT:USDT | +65.22% | $27,930,434.78 |
-| SI/USDT:USDT | +35.54% | $1,227,964.98 |
-| EVAA/USDT:USDT | +22.81% | $160,051,484.08 |
+| CLAUDIA/USDT:USDT | +141.56% | $3,495,706.86 |
+| MEME/USDT:USDT | +122.55% | $4,610,931.37 |
+| FIGHT/USDT:USDT | +60.34% | $28,047,455.02 |
+| SI/USDT:USDT | +36.87% | $1,229,554.18 |
+| EVAA/USDT:USDT | +19.49% | $161,249,116.38 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| FIGHT/USDT:USDT | below_1h_threshold | +2.83% | +3.18% |
-| SI/USDT:USDT | below_1h_threshold | +2.52% | +2.88% |
-| CSOPSKHYNIX2L/USDT:USDT | below_1h_threshold | +1.11% | +1.47% |
-| BTW/USDT:USDT | below_1h_threshold | +1.10% | +1.45% |
-| RARE/USDT:USDT | below_1h_threshold | +1.09% | +1.44% |
+| SI/USDT:USDT | below_1h_threshold | +4.13% | +4.41% |
+| CSOPSKHYNIX2L/USDT:USDT | below_1h_threshold | +1.11% | +1.39% |
+| METASTOCK/USDT:USDT | below_1h_threshold | +0.86% | +1.14% |
+| ARIA/USDT:USDT | below_1h_threshold | +0.69% | +0.97% |
+| MUU/USDT:USDT | below_1h_threshold | +0.62% | +0.90% |
 
 ## 7. 次に見るべき不足
 
