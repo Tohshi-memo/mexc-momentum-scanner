@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-02T11:56:17.377890+00:00
+- generated_at: 2026-12-02T12:01:13.942108+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20234**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-02T11:56:06.434316+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.70% price=60040.5
-- Funnel: target 1103 → liquid 148 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 95.7 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-02T12:01:04.669667+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.01% price=60004.6
+- Funnel: target 1103 → liquid 145 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| MEME/USDT:USDT | +114.76% | $2,267,523.38 |
-| CLAUDIA/USDT:USDT | +109.58% | $3,315,491.19 |
-| FIGHT/USDT:USDT | +83.67% | $27,611,851.06 |
-| SI/USDT:USDT | +46.85% | $1,286,524.64 |
-| EVAA/USDT:USDT | +36.29% | $150,737,883.88 |
+| CLAUDIA/USDT:USDT | +120.26% | $3,331,452.22 |
+| MEME/USDT:USDT | +112.11% | $2,951,106.42 |
+| FIGHT/USDT:USDT | +82.75% | $27,401,931.43 |
+| SI/USDT:USDT | +46.45% | $1,230,999.07 |
+| EVAA/USDT:USDT | +35.73% | $147,577,901.26 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| EVAA/USDT:USDT | below_1h_threshold | +4.54% | +3.84% |
-| ARIA/USDT:USDT | below_1h_threshold | +3.32% | +2.62% |
-| VVV/USDT:USDT | below_1h_threshold | +2.14% | +1.44% |
-| WIF/USDT:USDT | below_1h_threshold | +1.99% | +1.29% |
-| QNT/USDT:USDT | below_1h_threshold | +1.48% | +0.78% |
+| MUU/USDT:USDT | below_1h_threshold | +1.57% | +1.57% |
+| CSOPSKHYNIX2L/USDT:USDT | below_1h_threshold | +1.41% | +1.41% |
+| SKHYNIXSTOCK/USDT:USDT | below_1h_threshold | +0.85% | +0.85% |
+| MUSTOCK/USDT:USDT | below_1h_threshold | +0.76% | +0.77% |
+| GOOGLSTOCK/USDT:USDT | below_1h_threshold | +0.51% | +0.51% |
 
 ## 7. 次に見るべき不足
 
