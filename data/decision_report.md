@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-02T22:31:34.465083+00:00
+- generated_at: 2026-12-02T22:36:32.854065+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20267**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-02T22:31:21.034127+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.28% price=59304.0
-- Funnel: target 1103 → liquid 140 → pre 50 → checked 50 → surge 1 → strict 0
+- 更新: 2026-12-02T22:36:18.502222+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.29% price=59307.9
+- Funnel: target 1103 → liquid 141 → pre 50 → checked 50 → surge 1 → strict 0
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 75.8 >= 65=1
+- Strict後reject: 4h RSI 75.9 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| SI/USDT:USDT | +36.46% | $1,339,075.96 |
-| MARSCOIN/USDT:USDT | +33.82% | $1,893,414.35 |
-| EVAA/USDT:USDT | +15.28% | $217,036,990.19 |
-| FIGHT/USDT:USDT | +14.62% | $26,760,300.46 |
-| RIVER/USDT:USDT | +13.75% | $8,464,760.45 |
+| MARSCOIN/USDT:USDT | +34.43% | $1,897,646.29 |
+| SI/USDT:USDT | +32.60% | $1,347,411.02 |
+| FIGHT/USDT:USDT | +15.03% | $26,788,830.79 |
+| EVAA/USDT:USDT | +14.97% | $217,335,981.51 |
+| RIVER/USDT:USDT | +13.21% | $8,563,463.91 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| RIVER/USDT:USDT | below_1h_threshold | +2.82% | +2.54% |
-| FIGHT/USDT:USDT | below_1h_threshold | +1.59% | +1.31% |
-| PONS/USDT:USDT | below_1h_threshold | +1.14% | +0.86% |
-| MARSCOIN/USDT:USDT | below_1h_threshold | +1.11% | +0.83% |
-| RARE/USDT:USDT | below_1h_threshold | +1.07% | +0.79% |
+| RIVER/USDT:USDT | below_1h_threshold | +2.45% | +2.17% |
+| FIGHT/USDT:USDT | below_1h_threshold | +2.00% | +1.72% |
+| PONS/USDT:USDT | below_1h_threshold | +1.63% | +1.34% |
+| MMT/USDT:USDT | below_1h_threshold | +1.63% | +1.34% |
+| MARSCOIN/USDT:USDT | below_1h_threshold | +1.57% | +1.29% |
 
 ## 7. 次に見るべき不足
 
