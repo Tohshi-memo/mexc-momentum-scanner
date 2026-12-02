@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-02T17:36:35.857676+00:00
+- generated_at: 2026-12-02T17:41:18.797983+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20254**
 
@@ -70,31 +70,31 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-02T17:36:17.269719+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.30% price=59547.5
-- Funnel: target 1103 → liquid 139 → pre 50 → checked 50 → surge 1 → strict 1
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-02T17:41:05.078869+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.36% price=59514.0
+- Funnel: target 1103 → liquid 139 → pre 50 → checked 50 → surge 2 → strict 2
+- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BTW/USDT:USDT | +8.98% | $10,825,910.80 |
-| BULLA/USDT:USDT | +8.86% | $2,061,414.45 |
-| USELESS/USDT:USDT | +7.56% | $2,830,309.43 |
-| PIEVERSE/USDT:USDT | +6.33% | $2,657,084.70 |
-| NBISSTOCK/USDT:USDT | +4.81% | $13,717,234.91 |
+| BTW/USDT:USDT | +9.98% | $10,866,662.57 |
+| USELESS/USDT:USDT | +7.64% | $2,868,651.02 |
+| PIEVERSE/USDT:USDT | +6.68% | $2,664,654.57 |
+| BULLA/USDT:USDT | +6.06% | $2,089,352.53 |
+| NBISSTOCK/USDT:USDT | +4.46% | $13,779,504.52 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| PIEVERSE/USDT:USDT | below_1h_threshold | +4.73% | +5.04% |
-| USELESS/USDT:USDT | below_1h_threshold | +4.25% | +4.55% |
-| BTW/USDT:USDT | below_1h_threshold | +4.01% | +4.32% |
-| NBISSTOCK/USDT:USDT | below_1h_threshold | +2.06% | +2.36% |
-| BLESS/USDT:USDT | below_1h_threshold | +1.86% | +2.16% |
+| BTW/USDT:USDT | below_1h_threshold | +4.66% | +5.03% |
+| USELESS/USDT:USDT | below_1h_threshold | +4.31% | +4.67% |
+| NBISSTOCK/USDT:USDT | below_1h_threshold | +2.06% | +2.42% |
+| PONS/USDT:USDT | below_1h_threshold | +2.03% | +2.39% |
+| BLESS/USDT:USDT | below_1h_threshold | +1.86% | +2.22% |
 
 ## 7. 次に見るべき不足
 
