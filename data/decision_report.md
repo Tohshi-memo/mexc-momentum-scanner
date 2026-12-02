@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-02T15:21:34.056272+00:00
+- generated_at: 2026-12-02T15:26:33.714902+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20250**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-02T15:21:16.456587+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -0.59% price=59227.6
-- Funnel: target 1103 → liquid 140 → pre 50 → checked 50 → surge 2 → strict 0
+- 更新: 2026-12-02T15:26:22.547586+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.25% price=59429.7
+- Funnel: target 1103 → liquid 142 → pre 50 → checked 50 → surge 2 → strict 0
 - Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 71.5 >= 65=1, 4h RSI 75.9 >= 65=1
+- Strict後reject: 4h RSI 69.3 >= 65=1, 4h RSI 75.3 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| MEME/USDT:USDT | +107.41% | $8,417,752.79 |
-| CLAUDIA/USDT:USDT | +92.74% | $3,741,046.17 |
-| FIGHT/USDT:USDT | +49.42% | $29,859,813.94 |
-| AGT/USDT:USDT | +31.88% | $1,946,197.66 |
-| SI/USDT:USDT | +25.80% | $1,223,705.82 |
+| MEME/USDT:USDT | +101.08% | $8,513,767.25 |
+| CLAUDIA/USDT:USDT | +97.98% | $3,748,072.52 |
+| FIGHT/USDT:USDT | +47.25% | $29,898,168.59 |
+| SI/USDT:USDT | +26.60% | $1,224,967.28 |
+| H/USDT:USDT | +24.24% | $1,717,324.27 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| AGT/USDT:USDT | below_1h_threshold | +4.83% | +5.42% |
-| MUSTOCK/USDT:USDT | below_1h_threshold | +4.56% | +5.15% |
-| LITESTOCK/USDT:USDT | below_1h_threshold | +4.43% | +5.02% |
-| ANTHROPIC/USDT:USDT | below_1h_threshold | +4.02% | +4.61% |
-| KORU/USDT:USDT | below_1h_threshold | +3.30% | +3.89% |
+| MUSTOCK/USDT:USDT | below_1h_threshold | +4.56% | +4.81% |
+| ANTHROPIC/USDT:USDT | below_1h_threshold | +4.02% | +4.27% |
+| CSOPSKHYNIX2L/USDT:USDT | below_1h_threshold | +2.69% | +2.94% |
+| DRAM/USDT:USDT | below_1h_threshold | +2.53% | +2.78% |
+| FIGHT/USDT:USDT | below_1h_threshold | +1.93% | +2.18% |
 
 ## 7. 次に見るべき不足
 
