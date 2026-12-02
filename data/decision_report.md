@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-02T13:21:28.890055+00:00
+- generated_at: 2026-12-02T13:26:24.399207+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20237**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-02T13:21:15.033571+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.07% price=59964.2
-- Funnel: target 1103 → liquid 145 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 77.9 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-02T13:26:10.020403+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.12% price=59933.2
+- Funnel: target 1103 → liquid 146 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| CLAUDIA/USDT:USDT | +132.19% | $3,549,944.00 |
-| MEME/USDT:USDT | +104.89% | $4,849,814.38 |
-| FIGHT/USDT:USDT | +58.56% | $28,201,804.60 |
-| SI/USDT:USDT | +41.62% | $1,237,964.98 |
-| EVAA/USDT:USDT | +23.04% | $164,418,793.46 |
+| CLAUDIA/USDT:USDT | +134.12% | $3,560,626.50 |
+| MEME/USDT:USDT | +105.37% | $4,933,421.34 |
+| FIGHT/USDT:USDT | +62.64% | $28,267,596.62 |
+| SI/USDT:USDT | +37.61% | $1,246,149.03 |
+| EVAA/USDT:USDT | +21.97% | $166,058,054.58 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| FILECOIN/USDT:USDT | below_1h_threshold | +2.59% | +2.66% |
-| CLAUDIA/USDT:USDT | below_1h_threshold | +2.32% | +2.40% |
-| AGT/USDT:USDT | below_1h_threshold | +1.45% | +1.52% |
-| XPD/USDT:USDT | below_1h_threshold | +1.42% | +1.49% |
-| CSOPSKHYNIX2L/USDT:USDT | below_1h_threshold | +1.11% | +1.18% |
+| SI/USDT:USDT | below_1h_threshold | +4.71% | +4.84% |
+| CLAUDIA/USDT:USDT | below_1h_threshold | +3.05% | +3.17% |
+| AGT/USDT:USDT | below_1h_threshold | +2.18% | +2.30% |
+| XPD/USDT:USDT | below_1h_threshold | +1.94% | +2.07% |
+| ARIA/USDT:USDT | below_1h_threshold | +1.76% | +1.88% |
 
 ## 7. 次に見るべき不足
 
