@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-02T03:11:23.505057+00:00
+- generated_at: 2026-12-02T03:16:26.945666+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20192**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-02T03:11:11.362363+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.08% price=59814.1
+- 更新: 2026-12-02T03:16:12.620102+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.22% price=59633.9
 - Funnel: target 1099 → liquid 138 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| CLAUDIA/USDT:USDT | +92.17% | $2,333,792.02 |
-| FIGHT/USDT:USDT | +74.84% | $22,680,505.45 |
-| BULLA/USDT:USDT | +24.62% | $1,114,008.58 |
-| H/USDT:USDT | +15.21% | $1,188,283.44 |
-| EUL/USDT:USDT | +15.13% | $12,320,097.84 |
+| CLAUDIA/USDT:USDT | +96.28% | $2,338,065.34 |
+| FIGHT/USDT:USDT | +78.86% | $22,723,369.20 |
+| BULLA/USDT:USDT | +25.35% | $1,115,946.39 |
+| H/USDT:USDT | +15.37% | $1,188,810.58 |
+| EUL/USDT:USDT | +14.85% | $12,331,843.67 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| SOXS/USDT:USDT | below_1h_threshold | +2.36% | +2.28% |
-| SQQQ/USDT:USDT | below_1h_threshold | +1.13% | +1.05% |
-| EUL/USDT:USDT | below_1h_threshold | +1.11% | +1.03% |
-| ACE/USDT:USDT | below_1h_threshold | +1.01% | +0.93% |
-| ETHFI/USDT:USDT | below_1h_threshold | +0.40% | +0.32% |
+| SOXS/USDT:USDT | below_1h_threshold | +2.36% | +2.58% |
+| CLAUDIA/USDT:USDT | below_1h_threshold | +1.99% | +2.21% |
+| FIGHT/USDT:USDT | below_1h_threshold | +1.44% | +1.66% |
+| ACE/USDT:USDT | below_1h_threshold | +1.40% | +1.62% |
+| SQQQ/USDT:USDT | below_1h_threshold | +1.13% | +1.35% |
 
 ## 7. 次に見るべき不足
 
