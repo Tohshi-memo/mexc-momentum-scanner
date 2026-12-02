@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-02T10:46:29.900573+00:00
+- generated_at: 2026-12-02T10:51:36.551682+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20227**
 
@@ -63,39 +63,39 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8388件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8389件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `MARKET` (selected_by_causal_log_growth) / causal_score +0.000281 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-02T10:46:13.985570+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.17% price=59583.1
-- Funnel: target 1099 → liquid 144 → pre 50 → checked 50 → surge 3 → strict 1
-- Surge前reject: below_1h_threshold=47, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 82.7 >= 65=1, 4h RSI 77.3 >= 65=1
+- 更新: 2026-12-02T10:51:18.737931+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.10% price=59623.9
+- Funnel: target 1099 → liquid 145 → pre 50 → checked 50 → surge 4 → strict 1
+- Surge前reject: below_1h_threshold=46, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 92.4 >= 65=1, 4h RSI 76.9 >= 65=1, 4h RSI 82.5 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| CLAUDIA/USDT:USDT | +103.85% | $3,255,533.82 |
-| FIGHT/USDT:USDT | +92.29% | $26,758,493.91 |
-| SI/USDT:USDT | +53.34% | $1,259,486.63 |
-| EVAA/USDT:USDT | +27.12% | $141,246,854.86 |
-| BULLA/USDT:USDT | +23.29% | $1,570,511.79 |
+| CLAUDIA/USDT:USDT | +105.21% | $3,260,940.33 |
+| FIGHT/USDT:USDT | +93.76% | $26,812,281.15 |
+| MEME/USDT:USDT | +61.31% | $1,093,900.18 |
+| SI/USDT:USDT | +50.72% | $1,266,309.43 |
+| EVAA/USDT:USDT | +27.95% | $142,024,587.66 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| ARIA/USDT:USDT | below_1h_threshold | +3.73% | +3.91% |
-| EVAA/USDT:USDT | below_1h_threshold | +1.52% | +1.70% |
-| PIEVERSE/USDT:USDT | below_1h_threshold | +1.52% | +1.69% |
-| SOXS/USDT:USDT | below_1h_threshold | +1.28% | +1.46% |
-| BPSTOCK/USDT:USDT | below_1h_threshold | +0.34% | +0.51% |
+| BLESS/USDT:USDT | below_1h_threshold | +4.56% | +4.66% |
+| ARIA/USDT:USDT | below_1h_threshold | +3.49% | +3.59% |
+| EVAA/USDT:USDT | below_1h_threshold | +2.23% | +2.34% |
+| SOXS/USDT:USDT | below_1h_threshold | +1.28% | +1.39% |
+| QTUM/USDT:USDT | below_1h_threshold | +0.68% | +0.79% |
 
 ## 7. 次に見るべき不足
 
