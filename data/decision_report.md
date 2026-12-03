@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-03T15:21:46.040199+00:00
+- generated_at: 2026-12-03T15:27:08.241187+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20335**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-03T15:21:30.310043+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +1.68% price=53678.0
-- Funnel: target 1108 → liquid 156 → pre 50 → checked 50 → surge 3 → strict 0
-- Surge前reject: below_1h_threshold=44, below_relative_strength=3, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 67.8 >= 65=1, 4h RSI 65.1 >= 65=1, 4h RSI 66.2 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-03T15:26:54.575480+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +1.28% price=53466.3
+- Funnel: target 1108 → liquid 156 → pre 50 → checked 50 → surge 4 → strict 1
+- Surge前reject: below_1h_threshold=44, below_relative_strength=2, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 67.4 >= 65=1, 4h RSI 65.8 >= 65=1, 4h RSI 67.7 >= 65=1
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%, rsi_15m 75%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| STRK/USDT:USDT | +48.49% | $10,608,797.57 |
-| ALGO/USDT:USDT | +32.96% | $10,697,345.33 |
-| STONK/USDT:USDT | +29.03% | $1,294,495.06 |
-| SI/USDT:USDT | +24.64% | $1,579,931.74 |
-| SNXX/USDT:USDT | +24.28% | $54,449,138.87 |
+| STRK/USDT:USDT | +49.67% | $10,706,673.30 |
+| ALGO/USDT:USDT | +31.20% | $10,926,452.27 |
+| STONK/USDT:USDT | +26.05% | $1,296,627.35 |
+| SI/USDT:USDT | +24.90% | $1,583,124.05 |
+| AGT/USDT:USDT | +22.80% | $3,361,856.61 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| SNDKSTOCK/USDT:USDT | below_relative_strength | +6.45% | +4.77% |
-| SOXL/USDT:USDT | below_relative_strength | +5.62% | +3.94% |
-| MRVLSTOCK/USDT:USDT | below_relative_strength | +5.02% | +3.35% |
-| ALGO/USDT:USDT | below_1h_threshold | +4.22% | +2.54% |
-| AMDSTOCK/USDT:USDT | below_1h_threshold | +3.67% | +1.99% |
+| SOXL/USDT:USDT | below_relative_strength | +5.62% | +4.34% |
+| MRVLSTOCK/USDT:USDT | below_relative_strength | +5.02% | +3.75% |
+| AMDSTOCK/USDT:USDT | below_1h_threshold | +3.67% | +2.39% |
+| MUU/USDT:USDT | below_1h_threshold | +3.25% | +1.98% |
+| STRK/USDT:USDT | below_1h_threshold | +3.12% | +1.84% |
 
 ## 7. 次に見るべき不足
 
