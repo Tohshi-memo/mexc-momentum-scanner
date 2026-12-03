@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-03T15:36:43.988985+00:00
+- generated_at: 2026-12-03T15:41:26.323447+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20336**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-03T15:36:31.135280+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +2.75% price=54246.4
-- Funnel: target 1108 → liquid 159 → pre 50 → checked 50 → surge 2 → strict 1
-- Surge前reject: below_1h_threshold=43, below_relative_strength=5, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 66.0 >= 65=1
+- 更新: 2026-12-03T15:41:13.395462+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +2.53% price=54126.0
+- Funnel: target 1108 → liquid 159 → pre 50 → checked 50 → surge 3 → strict 1
+- Surge前reject: below_1h_threshold=44, below_relative_strength=3, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 65.5 >= 65=1, 4h RSI 66.5 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| STRK/USDT:USDT | +49.52% | $11,036,922.10 |
-| ALGO/USDT:USDT | +33.30% | $11,093,371.02 |
-| SI/USDT:USDT | +30.97% | $1,616,029.81 |
-| STONK/USDT:USDT | +25.95% | $1,297,582.02 |
-| AGT/USDT:USDT | +21.60% | $3,374,663.92 |
+| STRK/USDT:USDT | +47.15% | $11,078,997.99 |
+| ALGO/USDT:USDT | +32.16% | $11,156,028.84 |
+| SI/USDT:USDT | +28.20% | $1,631,149.53 |
+| STONK/USDT:USDT | +26.45% | $1,297,810.91 |
+| AGT/USDT:USDT | +22.06% | $3,376,528.77 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| NBISSTOCK/USDT:USDT | below_relative_strength | +7.71% | +4.95% |
-| SNDKSTOCK/USDT:USDT | below_relative_strength | +6.45% | +3.70% |
-| SI/USDT:USDT | below_relative_strength | +5.94% | +3.19% |
-| SOXL/USDT:USDT | below_relative_strength | +5.62% | +2.87% |
-| MRVLSTOCK/USDT:USDT | below_relative_strength | +5.02% | +2.27% |
+| SNDKSTOCK/USDT:USDT | below_relative_strength | +6.45% | +3.92% |
+| SOXL/USDT:USDT | below_relative_strength | +5.62% | +3.09% |
+| MRVLSTOCK/USDT:USDT | below_relative_strength | +5.02% | +2.50% |
+| ALGO/USDT:USDT | below_1h_threshold | +3.79% | +1.26% |
+| SI/USDT:USDT | below_1h_threshold | +3.73% | +1.21% |
 
 ## 7. 次に見るべき不足
 
