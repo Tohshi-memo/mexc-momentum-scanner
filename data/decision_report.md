@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-03T17:11:24.583551+00:00
+- generated_at: 2026-12-03T17:16:37.361606+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20347**
 
@@ -63,37 +63,38 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8512件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8514件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `LIMIT_2PCT_LONG` (selected_by_causal_log_growth) / causal_score +0.000278 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-03T17:11:11.901714+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.19% price=53934.4
-- Funnel: target 1108 → liquid 155 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-03T17:16:18.342454+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.46% price=53787.8
+- Funnel: target 1108 → liquid 155 → pre 50 → checked 50 → surge 2 → strict 2
+- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| EVAA/USDT:USDT | +16.55% | $209,392,098.15 |
-| SNXX/USDT:USDT | +3.99% | $55,014,751.56 |
-| CRWVSTOCK/USDT:USDT | +3.07% | $2,225,749.55 |
-| NBISSTOCK/USDT:USDT | +3.06% | $16,170,086.34 |
-| SNDKSTOCK/USDT:USDT | +2.16% | $143,329,312.03 |
+| EVAA/USDT:USDT | +22.71% | $210,165,698.52 |
+| FIGHT/USDT:USDT | +6.84% | $13,875,414.85 |
+| SNXX/USDT:USDT | +3.95% | $55,135,364.77 |
+| CRWVSTOCK/USDT:USDT | +2.76% | $2,227,977.48 |
+| NBISSTOCK/USDT:USDT | +2.75% | $16,220,284.77 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| EVAA/USDT:USDT | below_1h_threshold | +4.74% | +4.93% |
-| SNXX/USDT:USDT | below_1h_threshold | +3.16% | +3.35% |
-| NBISSTOCK/USDT:USDT | below_1h_threshold | +3.15% | +3.34% |
-| CRWVSTOCK/USDT:USDT | below_1h_threshold | +3.15% | +3.34% |
-| MUU/USDT:USDT | below_1h_threshold | +1.89% | +2.08% |
+| SNXX/USDT:USDT | below_1h_threshold | +3.16% | +3.63% |
+| NBISSTOCK/USDT:USDT | below_1h_threshold | +3.15% | +3.61% |
+| CRWVSTOCK/USDT:USDT | below_1h_threshold | +3.15% | +3.61% |
+| MUU/USDT:USDT | below_1h_threshold | +1.89% | +2.35% |
+| CBRSSTOCK/USDT:USDT | below_1h_threshold | +1.71% | +2.17% |
 
 ## 7. 次に見るべき不足
 
