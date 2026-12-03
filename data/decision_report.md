@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-03T03:31:32.140255+00:00
+- generated_at: 2026-12-03T03:36:26.194838+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20285**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-03T03:31:21.316546+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.08% price=59341.1
+- 更新: 2026-12-03T03:36:11.922760+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.04% price=59313.0
 - Funnel: target 1103 → liquid 139 → pre 50 → checked 50 → surge 1 → strict 0
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 69.5 >= 65=1
+- Strict後reject: 4h RSI 68.6 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +58.99% | $21,723,634.44 |
-| MARSCOIN/USDT:USDT | +28.68% | $2,391,875.54 |
-| BILL/USDT:USDT | +27.15% | $1,005,845.94 |
-| 1000RATS/USDT:USDT | +20.90% | $1,109,814.04 |
-| FIGHT/USDT:USDT | +18.88% | $20,008,832.17 |
+| RIVER/USDT:USDT | +57.81% | $21,975,887.76 |
+| BILL/USDT:USDT | +30.81% | $1,009,054.92 |
+| MARSCOIN/USDT:USDT | +26.98% | $2,393,657.13 |
+| SI/USDT:USDT | +19.66% | $1,587,361.15 |
+| FIGHT/USDT:USDT | +17.47% | $20,028,614.21 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| RIVER/USDT:USDT | below_1h_threshold | +4.85% | +4.77% |
-| 1000RATS/USDT:USDT | below_1h_threshold | +3.58% | +3.50% |
-| USELESS/USDT:USDT | below_1h_threshold | +2.12% | +2.03% |
-| PONS/USDT:USDT | below_1h_threshold | +1.32% | +1.24% |
-| KORU/USDT:USDT | below_1h_threshold | +1.30% | +1.22% |
+| RIVER/USDT:USDT | below_1h_threshold | +4.68% | +4.65% |
+| USELESS/USDT:USDT | below_1h_threshold | +2.39% | +2.35% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +2.31% | +2.27% |
+| SI/USDT:USDT | below_1h_threshold | +2.24% | +2.21% |
+| BILL/USDT:USDT | below_1h_threshold | +1.82% | +1.78% |
 
 ## 7. 次に見るべき不足
 
