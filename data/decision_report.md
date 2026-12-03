@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-03T16:21:49.292851+00:00
+- generated_at: 2026-12-03T16:26:34.661317+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20342**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-03T16:21:32.958658+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -0.81% price=54200.9
+- 更新: 2026-12-03T16:26:16.197525+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -0.64% price=54295.7
 - Funnel: target 1108 → liquid 159 → pre 50 → checked 50 → surge 2 → strict 2
 - Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
@@ -80,21 +80,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| EVAA/USDT:USDT | +6.73% | $212,846,650.31 |
-| PIEVERSE/USDT:USDT | +2.59% | $1,783,698.00 |
-| MUU/USDT:USDT | +2.02% | $32,428,149.27 |
-| AGT/USDT:USDT | +2.01% | $2,890,474.11 |
-| SNXX/USDT:USDT | +1.06% | $55,199,573.11 |
+| EVAA/USDT:USDT | +5.68% | $213,456,959.96 |
+| PIEVERSE/USDT:USDT | +2.14% | $1,799,210.66 |
+| AGT/USDT:USDT | +2.01% | $2,893,582.77 |
+| MUU/USDT:USDT | +1.95% | $32,470,768.01 |
+| SNXX/USDT:USDT | +1.73% | $55,587,253.28 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| CBRSSTOCK/USDT:USDT | below_1h_threshold | +4.18% | +4.99% |
-| CRWVSTOCK/USDT:USDT | below_1h_threshold | +4.09% | +4.90% |
-| ANTHROPIC/USDT:USDT | below_1h_threshold | +3.99% | +4.81% |
-| MUU/USDT:USDT | below_1h_threshold | +3.99% | +4.80% |
-| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +3.28% | +4.09% |
+| CBRSSTOCK/USDT:USDT | below_1h_threshold | +4.18% | +4.82% |
+| CRWVSTOCK/USDT:USDT | below_1h_threshold | +4.09% | +4.73% |
+| ANTHROPIC/USDT:USDT | below_1h_threshold | +3.99% | +4.63% |
+| MUU/USDT:USDT | below_1h_threshold | +3.99% | +4.63% |
+| IRENSTOCK/USDT:USDT | below_1h_threshold | +3.90% | +4.54% |
 
 ## 7. 次に見るべき不足
 
