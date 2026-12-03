@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-03T06:27:32.302711+00:00
+- generated_at: 2026-12-03T06:31:52.476824+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20291**
 
@@ -70,31 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-03T06:26:20.661787+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.58% price=57125.2
-- Funnel: target 1103 → liquid 148 → pre 50 → checked 50 → surge 1 → strict 1
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-03T06:31:43.114352+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.74% price=57216.6
+- Funnel: target 1103 → liquid 148 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=48, below_relative_strength=2, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +31.52% | $30,665,000.28 |
-| STONK/USDT:USDT | +30.80% | $1,185,105.11 |
-| MARSCOIN/USDT:USDT | +18.67% | $2,663,622.04 |
-| BILL/USDT:USDT | +15.89% | $1,291,181.53 |
-| FIGHT/USDT:USDT | +15.10% | $18,761,002.99 |
+| STONK/USDT:USDT | +31.24% | $1,190,866.66 |
+| RIVER/USDT:USDT | +28.82% | $30,789,594.20 |
+| MARSCOIN/USDT:USDT | +18.59% | $2,673,784.37 |
+| BILL/USDT:USDT | +15.76% | $1,297,709.62 |
+| FIGHT/USDT:USDT | +15.36% | $18,807,251.63 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| STONK/USDT:USDT | below_1h_threshold | +4.95% | +4.37% |
-| FIGHT/USDT:USDT | below_1h_threshold | +4.58% | +4.00% |
-| MARSCOIN/USDT:USDT | below_1h_threshold | +2.40% | +1.82% |
-| SILVER/USDT:USDT | below_1h_threshold | +0.99% | +0.41% |
-| XPT/USDT:USDT | below_1h_threshold | +0.71% | +0.13% |
+| BILL/USDT:USDT | below_relative_strength | +5.67% | +4.93% |
+| STONK/USDT:USDT | below_relative_strength | +5.34% | +4.60% |
+| FIGHT/USDT:USDT | below_1h_threshold | +4.94% | +4.20% |
+| TRUMPOFFICIAL/USDT:USDT | below_1h_threshold | +2.59% | +1.85% |
+| MARSCOIN/USDT:USDT | below_1h_threshold | +2.35% | +1.61% |
 
 ## 7. 次に見るべき不足
 
