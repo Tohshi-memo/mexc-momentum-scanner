@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-03T10:16:21.992066+00:00
+- generated_at: 2026-12-03T10:21:28.838311+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20313**
 
@@ -70,30 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-03T10:16:07.688701+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +1.22% price=53651.7
-- Funnel: target 1103 → liquid 148 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=1, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-03T10:21:14.276290+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +1.34% price=53715.8
+- Funnel: target 1103 → liquid 148 → pre 50 → checked 50 → surge 1 → strict 0
+- Surge前reject: below_1h_threshold=47, below_relative_strength=2, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 73.8 >= 65=1
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| AGT/USDT:USDT | +33.14% | $2,403,846.19 |
-| RIVER/USDT:USDT | +27.65% | $37,073,170.77 |
-| STRK/USDT:USDT | +16.83% | $2,950,934.31 |
-| ALGO/USDT:USDT | +16.74% | $3,876,153.10 |
-| STONK/USDT:USDT | +16.61% | $1,280,333.20 |
+| AGT/USDT:USDT | +34.72% | $2,433,463.96 |
+| RIVER/USDT:USDT | +24.72% | $37,186,779.10 |
+| STRK/USDT:USDT | +18.36% | $3,044,311.14 |
+| ALGO/USDT:USDT | +18.05% | $3,939,713.56 |
+| STONK/USDT:USDT | +15.96% | $1,281,429.99 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| STONK/USDT:USDT | below_relative_strength | +5.82% | +4.60% |
-| AGT/USDT:USDT | below_1h_threshold | +4.98% | +3.75% |
-| ALGO/USDT:USDT | below_1h_threshold | +3.90% | +2.68% |
-| SOXS/USDT:USDT | below_1h_threshold | +3.60% | +2.37% |
-| STRK/USDT:USDT | below_1h_threshold | +2.55% | +1.32% |
+| STONK/USDT:USDT | below_relative_strength | +5.46% | +4.12% |
+| ALGO/USDT:USDT | below_relative_strength | +5.02% | +3.68% |
+| STRK/USDT:USDT | below_1h_threshold | +3.89% | +2.54% |
+| SOXS/USDT:USDT | below_1h_threshold | +3.60% | +2.25% |
+| SI/USDT:USDT | below_1h_threshold | +3.23% | +1.88% |
 
 ## 7. 次に見るべき不足
 
