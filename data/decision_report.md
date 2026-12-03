@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-03T17:01:34.592026+00:00
+- generated_at: 2026-12-03T17:06:14.694723+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20345**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-03T17:01:22.660485+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.00% price=54036.6
+- 更新: 2026-12-03T17:06:05.767828+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.15% price=54118.4
 - Funnel: target 1108 → liquid 155 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| EVAA/USDT:USDT | +13.76% | $208,041,919.18 |
-| NBISSTOCK/USDT:USDT | +3.39% | $15,963,200.98 |
-| CRWVSTOCK/USDT:USDT | +3.32% | $2,212,432.77 |
-| SNXX/USDT:USDT | +3.16% | $54,638,065.26 |
-| BLESS/USDT:USDT | +2.14% | $7,439,106.36 |
+| EVAA/USDT:USDT | +14.88% | $208,715,794.91 |
+| SNXX/USDT:USDT | +3.75% | $54,672,564.18 |
+| NBISSTOCK/USDT:USDT | +3.46% | $15,978,596.53 |
+| CRWVSTOCK/USDT:USDT | +3.09% | $2,224,403.76 |
+| BLESS/USDT:USDT | +2.67% | $7,446,621.49 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| SNXX/USDT:USDT | below_1h_threshold | +3.16% | +3.17% |
-| NBISSTOCK/USDT:USDT | below_1h_threshold | +3.15% | +3.15% |
-| CRWVSTOCK/USDT:USDT | below_1h_threshold | +3.15% | +3.15% |
-| MUU/USDT:USDT | below_1h_threshold | +1.89% | +1.89% |
-| CBRSSTOCK/USDT:USDT | below_1h_threshold | +1.71% | +1.71% |
+| SNXX/USDT:USDT | below_1h_threshold | +3.16% | +3.01% |
+| NBISSTOCK/USDT:USDT | below_1h_threshold | +3.15% | +3.00% |
+| CRWVSTOCK/USDT:USDT | below_1h_threshold | +3.15% | +3.00% |
+| APE/USDT:USDT | below_1h_threshold | +2.41% | +2.26% |
+| EVAA/USDT:USDT | below_1h_threshold | +2.18% | +2.04% |
 
 ## 7. 次に見るべき不足
 
