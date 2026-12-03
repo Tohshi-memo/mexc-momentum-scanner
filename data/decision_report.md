@@ -1,13 +1,13 @@
 # Decision Report
 
-- generated_at: 2026-12-03T19:21:21.776357+00:00
+- generated_at: 2026-12-03T19:26:34.656743+00:00
 - source: `data/experiments.json` + archive=True
-- closed shadow trades: **20372**
+- closed shadow trades: **20373**
 
 ## 1. 今日の判断
 
 - 結論: **MARKET SHORTは実行候補。直近EV +0.80% / filled 20/20。**
-- 全期間 MARKET基準: n=20372, expectancy=+0.02%
+- 全期間 MARKET基準: n=20373, expectancy=+0.02%
 - 直近20件 MARKET基準: n=20, expectancy=+0.80%
 - live採用条件: `MARKET`のみ / EV >= +0.20% / filled >= 10
 
@@ -34,8 +34,8 @@
 | LIMIT_7PCT_LONG | 10/20 | 50.0% | +1.06% | **+0.53%** |
 | LIMIT_ATR_LONG | 10/20 | 50.0% | +0.98% | **+0.49%** |
 | LIMIT_9PCT_LONG | 5/20 | 25.0% | +1.82% | **+0.45%** |
+| LIMIT_1PCT_LONG | 19/20 | 95.0% | +0.43% | **+0.41%** |
 | LIMIT_8PCT_LONG | 9/20 | 45.0% | +0.89% | **+0.40%** |
-| LIMIT_10PCT_LONG | 2/20 | 10.0% | +2.00% | **+0.20%** |
 
 ## 2. $100 Live Portfolio
 
@@ -47,31 +47,31 @@
 ## 3. Safe Adaptive DryRun ($100)
 
 - 残高: **$2,484.58** / 初期 $100.00 (+2384.58%)
-- 確定: 8075件 (Win 2318 / Loss 2593 / Flat 3164) / skip 8858件
+- 確定: 8076件 (Win 2318 / Loss 2593 / Flat 3165) / skip 8858件
 - 成長率目線: 平均log +0.000398 / 幾何平均 +0.040% per trade / maxDD +9.04%
 - 次の候補: `LIMIT_ATR_LONG` (selected_by_recent_avg_log_return) / risk 0.50% / daily stop 2.0% / DD stop 10.0%
 - 最新: EVAA/USDT:USDT `LIMIT_ATR_LONG` EXPIRED account +0.00% 残高後 $2,484.58
 
 ## 4. Robust Adaptive DryRun ($100)
 
-- 残高: **$483.77** / 初期 $100.00 (+383.77%)
-- 確定: 5490件 (Win 1462 / Loss 1169 / Flat 2859) / skip 8293件
-- 成長率目線: 平均log +0.000287 / 幾何平均 +0.029% per trade / maxDD +4.29%
-- 次の候補: `LIMIT_6PCT` (selected_by_robust_growth_score) / robust_score +0.0603 / risk 0.35% / cost 0.15% / daily stop 1.5% / DD stop 8.0%
-- 最新: EVAA/USDT:USDT `LIMIT_6PCT` EXPIRED account +0.00% 残高後 $483.77
+- 残高: **$482.07** / 初期 $100.00 (+382.07%)
+- 確定: 5491件 (Win 1462 / Loss 1170 / Flat 2859) / skip 8293件
+- 成長率目線: 平均log +0.000286 / 幾何平均 +0.029% per trade / maxDD +4.29%
+- 次の候補: `LIMIT_1PCT_LONG` (selected_by_robust_growth_score) / robust_score +0.0575 / risk 0.35% / cost 0.15% / daily stop 1.5% / DD stop 8.0%
+- 最新: EVAA/USDT:USDT `LIMIT_6PCT` SL_HIT account -0.35% 残高後 $482.07
 
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8535件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8536件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
-- 次の候補: `LIMIT_7PCT` (selected_by_causal_log_growth) / causal_score +0.000215 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
+- 次の候補: `LIMIT_7PCT` (selected_by_causal_log_growth) / causal_score +0.000206 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-03T19:21:10.037185+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -0.52% price=51563.4
+- 更新: 2026-12-03T19:26:17.872458+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.14% price=51764.8
 - Funnel: target 1108 → liquid 161 → pre 50 → checked 50 → surge 1 → strict 1
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
@@ -80,21 +80,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| EVAA/USDT:USDT | +38.11% | $225,698,662.44 |
-| FIGHT/USDT:USDT | +9.93% | $12,789,410.70 |
-| ZEC/USDT:USDT | +4.89% | $1,359,192,651.79 |
-| AGT/USDT:USDT | +4.39% | $2,939,654.75 |
-| SNXX/USDT:USDT | +3.47% | $56,006,213.25 |
+| EVAA/USDT:USDT | +51.63% | $227,398,512.16 |
+| FIGHT/USDT:USDT | +12.41% | $12,801,816.88 |
+| AGT/USDT:USDT | +5.21% | $2,953,769.00 |
+| ZEC/USDT:USDT | +4.21% | $1,366,842,353.55 |
+| SNXX/USDT:USDT | +3.16% | $56,671,745.71 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| SOXS/USDT:USDT | below_1h_threshold | +4.27% | +4.79% |
-| BTW/USDT:USDT | below_1h_threshold | +2.09% | +2.62% |
-| MRNASTOCK/USDT:USDT | below_1h_threshold | +1.53% | +2.06% |
-| SQQQ/USDT:USDT | below_1h_threshold | +1.36% | +1.88% |
-| BLESS/USDT:USDT | below_1h_threshold | +0.84% | +1.36% |
+| SOXS/USDT:USDT | below_1h_threshold | +4.27% | +4.41% |
+| BTW/USDT:USDT | below_1h_threshold | +2.71% | +2.85% |
+| BLESS/USDT:USDT | below_1h_threshold | +2.42% | +2.56% |
+| STRK/USDT:USDT | below_1h_threshold | +1.64% | +1.78% |
+| MRNASTOCK/USDT:USDT | below_1h_threshold | +1.53% | +1.67% |
 
 ## 7. 次に見るべき不足
 
