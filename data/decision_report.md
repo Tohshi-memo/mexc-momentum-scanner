@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-03T18:56:20.283433+00:00
+- generated_at: 2026-12-03T19:01:22.574154+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20371**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-03T18:56:10.743774+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -1.68% price=51901.6
-- Funnel: target 1108 → liquid 163 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 67.7 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-03T19:01:13.091026+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.02% price=51847.1
+- Funnel: target 1108 → liquid 161 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| EVAA/USDT:USDT | +21.41% | $229,815,619.41 |
-| FIGHT/USDT:USDT | +10.23% | $13,701,589.61 |
-| SNXX/USDT:USDT | +5.13% | $56,127,028.76 |
-| ZEC/USDT:USDT | +4.78% | $1,359,867,423.77 |
-| AGT/USDT:USDT | +4.47% | $2,921,160.38 |
+| EVAA/USDT:USDT | +21.24% | $222,197,349.41 |
+| FIGHT/USDT:USDT | +10.77% | $12,730,702.89 |
+| AGT/USDT:USDT | +4.58% | $2,898,779.46 |
+| ZEC/USDT:USDT | +4.47% | $1,326,769,436.61 |
+| SNXX/USDT:USDT | +3.16% | $55,332,803.71 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| FIGHT/USDT:USDT | below_1h_threshold | +3.68% | +5.36% |
-| SNXX/USDT:USDT | below_1h_threshold | +3.33% | +5.01% |
-| AGT/USDT:USDT | below_1h_threshold | +2.19% | +3.87% |
-| SNDKSTOCK/USDT:USDT | below_1h_threshold | +1.88% | +3.56% |
-| APE/USDT:USDT | below_1h_threshold | +1.10% | +2.78% |
+| SOXS/USDT:USDT | below_1h_threshold | +4.27% | +4.25% |
+| MRNASTOCK/USDT:USDT | below_1h_threshold | +1.53% | +1.51% |
+| SQQQ/USDT:USDT | below_1h_threshold | +1.36% | +1.34% |
+| BTW/USDT:USDT | below_1h_threshold | +1.06% | +1.04% |
+| EVAA/USDT:USDT | below_1h_threshold | +0.86% | +0.84% |
 
 ## 7. 次に見るべき不足
 
