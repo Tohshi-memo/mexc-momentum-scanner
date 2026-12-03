@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-03T11:51:42.041072+00:00
+- generated_at: 2026-12-03T11:56:39.250112+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20321**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-03T11:51:23.292807+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.19% price=52797.0
-- Funnel: target 1105 → liquid 149 → pre 50 → checked 50 → surge 2 → strict 1
-- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 87.3 >= 65=1
+- 更新: 2026-12-03T11:56:23.514948+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -0.54% price=52612.3
+- Funnel: target 1105 → liquid 149 → pre 50 → checked 50 → surge 3 → strict 1
+- Surge前reject: below_1h_threshold=47, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 69.5 >= 65=1, 4h RSI 87.5 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +36.08% | $39,109,970.95 |
-| ALGO/USDT:USDT | +24.15% | $5,317,209.80 |
-| STRK/USDT:USDT | +22.60% | $4,635,324.29 |
-| AGT/USDT:USDT | +19.79% | $2,921,183.43 |
-| STONK/USDT:USDT | +16.86% | $1,280,870.06 |
+| RIVER/USDT:USDT | +35.38% | $39,283,981.96 |
+| STRK/USDT:USDT | +26.57% | $4,698,561.38 |
+| ALGO/USDT:USDT | +25.81% | $5,475,419.39 |
+| STONK/USDT:USDT | +18.02% | $1,281,172.36 |
+| BTW/USDT:USDT | +10.24% | $10,161,128.92 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| STRK/USDT:USDT | below_1h_threshold | +4.72% | +4.90% |
-| MUU/USDT:USDT | below_1h_threshold | +3.87% | +4.06% |
-| SNXX/USDT:USDT | below_1h_threshold | +3.81% | +4.00% |
-| XPL/USDT:USDT | below_1h_threshold | +2.80% | +2.99% |
-| RIVER/USDT:USDT | below_1h_threshold | +2.18% | +2.37% |
+| MUU/USDT:USDT | below_1h_threshold | +3.87% | +4.41% |
+| SNXX/USDT:USDT | below_1h_threshold | +3.81% | +4.34% |
+| XPL/USDT:USDT | below_1h_threshold | +2.38% | +2.91% |
+| MVLL/USDT:USDT | below_1h_threshold | +2.17% | +2.71% |
+| MUSTOCK/USDT:USDT | below_1h_threshold | +1.90% | +2.44% |
 
 ## 7. 次に見るべき不足
 
