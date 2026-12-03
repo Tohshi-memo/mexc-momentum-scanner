@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-03T04:36:25.726574+00:00
+- generated_at: 2026-12-03T04:41:25.330442+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20289**
 
@@ -70,30 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-03T04:36:15.151588+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -0.57% price=59018.9
-- Funnel: target 1103 → liquid 140 → pre 50 → checked 50 → surge 0 → strict 0
+- 更新: 2026-12-03T04:41:15.092450+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -0.80% price=58879.4
+- Funnel: target 1103 → liquid 141 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +46.59% | $25,681,173.25 |
-| STONK/USDT:USDT | +38.41% | $1,066,603.60 |
-| BILL/USDT:USDT | +28.87% | $1,104,719.92 |
-| MARSCOIN/USDT:USDT | +27.68% | $2,419,659.71 |
-| 1000RATS/USDT:USDT | +18.81% | $1,283,892.35 |
+| RIVER/USDT:USDT | +40.77% | $26,161,109.29 |
+| STONK/USDT:USDT | +36.88% | $1,069,348.43 |
+| MARSCOIN/USDT:USDT | +28.01% | $2,425,389.96 |
+| BILL/USDT:USDT | +25.44% | $1,110,751.67 |
+| 1000RATS/USDT:USDT | +20.03% | $1,292,217.88 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| AGT/USDT:USDT | below_1h_threshold | +4.73% | +5.30% |
-| SNXX/USDT:USDT | below_1h_threshold | +2.64% | +3.21% |
-| MUU/USDT:USDT | below_1h_threshold | +2.42% | +2.99% |
-| SOXL/USDT:USDT | below_1h_threshold | +2.35% | +2.92% |
-| KORU/USDT:USDT | below_1h_threshold | +2.12% | +2.68% |
+| AGT/USDT:USDT | below_1h_threshold | +4.32% | +5.13% |
+| SNXX/USDT:USDT | below_1h_threshold | +2.64% | +3.44% |
+| MUU/USDT:USDT | below_1h_threshold | +2.42% | +3.22% |
+| SOXL/USDT:USDT | below_1h_threshold | +2.35% | +3.15% |
+| KORU/USDT:USDT | below_1h_threshold | +2.12% | +2.92% |
 
 ## 7. 次に見るべき不足
 
