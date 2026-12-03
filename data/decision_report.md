@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-03T02:41:22.405278+00:00
+- generated_at: 2026-12-03T02:46:47.259381+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20281**
 
@@ -63,39 +63,39 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8440件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8441件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `MARKET` (selected_by_causal_log_growth) / causal_score +0.000250 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-03T02:41:11.000812+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.31% price=59320.4
+- 更新: 2026-12-03T02:46:29.994512+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.26% price=59351.9
 - Funnel: target 1103 → liquid 140 → pre 50 → checked 50 → surge 2 → strict 1
 - Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 70.9 >= 65=1
+- Strict後reject: 4h RSI 76.5 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +40.72% | $18,898,479.44 |
-| MARSCOIN/USDT:USDT | +29.76% | $2,341,480.43 |
-| SI/USDT:USDT | +17.74% | $1,592,329.90 |
-| 1000RATS/USDT:USDT | +13.50% | $1,028,717.15 |
-| FIGHT/USDT:USDT | +9.35% | $20,044,650.13 |
+| RIVER/USDT:USDT | +47.71% | $19,169,153.01 |
+| MARSCOIN/USDT:USDT | +31.18% | $2,351,496.54 |
+| 1000RATS/USDT:USDT | +15.85% | $1,033,333.19 |
+| SI/USDT:USDT | +15.46% | $1,595,341.58 |
+| BTW/USDT:USDT | +10.60% | $9,530,937.18 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| SNXX/USDT:USDT | below_1h_threshold | +4.73% | +5.04% |
-| SOXL/USDT:USDT | below_1h_threshold | +4.71% | +5.02% |
-| MEME/USDT:USDT | below_1h_threshold | +4.60% | +4.91% |
-| FIGHT/USDT:USDT | below_1h_threshold | +3.51% | +3.82% |
-| KORU/USDT:USDT | below_1h_threshold | +3.43% | +3.74% |
+| SNXX/USDT:USDT | below_1h_threshold | +4.73% | +4.99% |
+| SOXL/USDT:USDT | below_1h_threshold | +4.71% | +4.97% |
+| SI/USDT:USDT | below_1h_threshold | +4.10% | +4.36% |
+| KORU/USDT:USDT | below_1h_threshold | +3.43% | +3.68% |
+| AKE/USDT:USDT | below_1h_threshold | +2.95% | +3.20% |
 
 ## 7. 次に見るべき不足
 
