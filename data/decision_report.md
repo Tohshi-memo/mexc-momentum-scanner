@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-03T06:01:21.683869+00:00
+- generated_at: 2026-12-03T06:06:20.371728+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20291**
 
@@ -70,30 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-03T06:01:07.270960+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.18% price=56899.8
-- Funnel: target 1103 → liquid 146 → pre 50 → checked 50 → surge 0 → strict 0
+- 更新: 2026-12-03T06:06:08.934007+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.00% price=56793.8
+- Funnel: target 1103 → liquid 147 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +44.99% | $29,099,966.20 |
-| STONK/USDT:USDT | +22.55% | $1,131,393.66 |
-| MARSCOIN/USDT:USDT | +15.67% | $2,586,155.82 |
-| FIGHT/USDT:USDT | +10.32% | $18,533,551.80 |
-| BILL/USDT:USDT | +8.97% | $1,267,553.08 |
+| RIVER/USDT:USDT | +45.39% | $29,290,199.37 |
+| STONK/USDT:USDT | +24.33% | $1,143,460.00 |
+| MARSCOIN/USDT:USDT | +15.98% | $2,590,138.55 |
+| FIGHT/USDT:USDT | +14.24% | $18,585,900.59 |
+| BILL/USDT:USDT | +11.46% | $1,272,649.44 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| RIVER/USDT:USDT | below_1h_threshold | +0.81% | +0.62% |
-| AGT/USDT:USDT | below_1h_threshold | +0.42% | +0.23% |
-| FIGHT/USDT:USDT | below_1h_threshold | +0.38% | +0.20% |
-| TOYOTASTOCK/USDT:USDT | below_1h_threshold | +0.30% | +0.12% |
-| BTW/USDT:USDT | below_1h_threshold | +0.28% | +0.09% |
+| FIGHT/USDT:USDT | below_1h_threshold | +3.95% | +3.96% |
+| BILL/USDT:USDT | below_1h_threshold | +1.75% | +1.75% |
+| AGT/USDT:USDT | below_1h_threshold | +1.11% | +1.11% |
+| RIVER/USDT:USDT | below_1h_threshold | +0.97% | +0.98% |
+| TOYOTASTOCK/USDT:USDT | below_1h_threshold | +0.30% | +0.30% |
 
 ## 7. 次に見るべき不足
 
