@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-03T09:06:28.441069+00:00
+- generated_at: 2026-12-03T09:11:29.932899+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20308**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-03T09:06:13.893491+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.30% price=55709.0
+- 更新: 2026-12-03T09:11:15.368022+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.03% price=55895.8
 - Funnel: target 1103 → liquid 144 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +34.84% | $35,054,837.48 |
-| AGT/USDT:USDT | +24.66% | $2,185,659.52 |
-| SI/USDT:USDT | +21.36% | $1,501,717.71 |
-| MARSCOIN/USDT:USDT | +18.92% | $2,815,552.32 |
-| FIGHT/USDT:USDT | +18.00% | $17,107,929.57 |
+| RIVER/USDT:USDT | +32.67% | $35,236,247.36 |
+| SI/USDT:USDT | +29.71% | $1,511,012.54 |
+| AGT/USDT:USDT | +25.86% | $2,207,431.32 |
+| STONK/USDT:USDT | +19.05% | $1,288,074.88 |
+| FIGHT/USDT:USDT | +18.51% | $17,144,749.09 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| FIGHT/USDT:USDT | below_1h_threshold | +3.13% | +3.44% |
-| AGT/USDT:USDT | below_1h_threshold | +1.93% | +2.24% |
-| SQQQ/USDT:USDT | below_1h_threshold | +1.30% | +1.60% |
-| ALGO/USDT:USDT | below_1h_threshold | +0.84% | +1.15% |
-| 1000RATS/USDT:USDT | below_1h_threshold | +0.68% | +0.99% |
+| FIGHT/USDT:USDT | below_1h_threshold | +3.56% | +3.53% |
+| SI/USDT:USDT | below_1h_threshold | +2.98% | +2.95% |
+| AGT/USDT:USDT | below_1h_threshold | +2.92% | +2.89% |
+| STONK/USDT:USDT | below_1h_threshold | +2.72% | +2.68% |
+| 1000RATS/USDT:USDT | below_1h_threshold | +1.54% | +1.51% |
 
 ## 7. 次に見るべき不足
 
