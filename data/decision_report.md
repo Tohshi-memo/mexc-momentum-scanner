@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-03T13:51:27.098669+00:00
+- generated_at: 2026-12-03T13:56:31.131750+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20328**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-03T13:51:14.715920+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +2.39% price=52641.6
+- 更新: 2026-12-03T13:56:16.957108+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +2.11% price=52497.0
 - Funnel: target 1105 → liquid 156 → pre 50 → checked 50 → surge 2 → strict 0
-- Surge前reject: below_1h_threshold=45, below_relative_strength=3, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 66.6 >= 65=1, 4h RSI 78.4 >= 65=1
+- Surge前reject: below_1h_threshold=47, below_relative_strength=1, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 66.2 >= 65=1, 4h RSI 66.0 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| STRK/USDT:USDT | +43.94% | $7,295,002.13 |
-| AGT/USDT:USDT | +29.11% | $3,367,160.49 |
-| ALGO/USDT:USDT | +28.75% | $8,531,902.21 |
-| STONK/USDT:USDT | +28.36% | $1,276,975.35 |
-| MARSCOIN/USDT:USDT | +16.42% | $3,170,924.17 |
+| STRK/USDT:USDT | +39.09% | $7,467,913.28 |
+| STONK/USDT:USDT | +28.32% | $1,278,909.89 |
+| AGT/USDT:USDT | +28.23% | $3,391,800.13 |
+| ALGO/USDT:USDT | +23.49% | $8,779,884.33 |
+| MARSCOIN/USDT:USDT | +15.34% | $3,189,037.27 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| NEAR/USDT:USDT | below_relative_strength | +7.20% | +4.81% |
-| SI/USDT:USDT | below_relative_strength | +7.00% | +4.61% |
-| MARSCOIN/USDT:USDT | below_relative_strength | +5.44% | +3.05% |
-| ZKSYNC/USDT:USDT | below_1h_threshold | +4.86% | +2.47% |
-| TRUMPOFFICIAL/USDT:USDT | below_1h_threshold | +4.22% | +1.83% |
+| NEAR/USDT:USDT | below_relative_strength | +6.04% | +3.93% |
+| TRUMPOFFICIAL/USDT:USDT | below_1h_threshold | +4.87% | +2.77% |
+| STRK/USDT:USDT | below_1h_threshold | +4.74% | +2.64% |
+| MARSCOIN/USDT:USDT | below_1h_threshold | +4.46% | +2.35% |
+| ZKSYNC/USDT:USDT | below_1h_threshold | +3.40% | +1.30% |
 
 ## 7. 次に見るべき不足
 
