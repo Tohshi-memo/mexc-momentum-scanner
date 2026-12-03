@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-03T20:01:30.405540+00:00
+- generated_at: 2026-12-03T20:06:20.342620+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20379**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-03T20:01:18.319029+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.02% price=51342.1
+- 更新: 2026-12-03T20:06:08.426698+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.17% price=51244.7
 - Funnel: target 1108 → liquid 161 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| EVAA/USDT:USDT | +74.77% | $233,535,214.29 |
-| FIGHT/USDT:USDT | +18.36% | $12,351,829.59 |
-| BLESS/USDT:USDT | +5.14% | $6,523,046.49 |
-| AGT/USDT:USDT | +4.58% | $2,956,433.50 |
-| SNXX/USDT:USDT | +2.52% | $56,033,235.01 |
+| EVAA/USDT:USDT | +78.61% | $234,910,058.46 |
+| FIGHT/USDT:USDT | +12.75% | $12,394,004.13 |
+| AGT/USDT:USDT | +4.77% | $2,961,488.36 |
+| BLESS/USDT:USDT | +4.74% | $6,546,051.80 |
+| SNXX/USDT:USDT | +3.95% | $56,139,112.18 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| AMDSTOCK/USDT:USDT | below_1h_threshold | +0.58% | +0.57% |
-| AVGOSTOCK/USDT:USDT | below_1h_threshold | +0.37% | +0.35% |
-| APE/USDT:USDT | below_1h_threshold | +0.37% | +0.35% |
-| ZEC/USDT:USDT | below_1h_threshold | +0.36% | +0.34% |
-| BLESS/USDT:USDT | below_1h_threshold | +0.31% | +0.29% |
+| AMDSTOCK/USDT:USDT | below_1h_threshold | +0.58% | +0.76% |
+| AGT/USDT:USDT | below_1h_threshold | +0.43% | +0.60% |
+| AVGOSTOCK/USDT:USDT | below_1h_threshold | +0.37% | +0.54% |
+| MRNASTOCK/USDT:USDT | below_1h_threshold | +0.29% | +0.46% |
+| SQQQ/USDT:USDT | below_1h_threshold | +0.26% | +0.43% |
 
 ## 7. 次に見るべき不足
 
