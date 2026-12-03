@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-03T02:36:26.911594+00:00
+- generated_at: 2026-12-03T02:41:22.405278+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20281**
 
@@ -70,22 +70,22 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-03T02:36:11.573684+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.31% price=59322.1
+- 更新: 2026-12-03T02:41:11.000812+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.31% price=59320.4
 - Funnel: target 1103 → liquid 140 → pre 50 → checked 50 → surge 2 → strict 1
 - Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 70.3 >= 65=1
+- Strict後reject: 4h RSI 70.9 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +48.66% | $18,220,864.09 |
-| MARSCOIN/USDT:USDT | +29.21% | $2,341,062.29 |
-| SI/USDT:USDT | +17.23% | $1,591,164.86 |
-| 1000RATS/USDT:USDT | +11.93% | $1,014,476.34 |
-| BTW/USDT:USDT | +9.36% | $9,451,163.02 |
+| RIVER/USDT:USDT | +40.72% | $18,898,479.44 |
+| MARSCOIN/USDT:USDT | +29.76% | $2,341,480.43 |
+| SI/USDT:USDT | +17.74% | $1,592,329.90 |
+| 1000RATS/USDT:USDT | +13.50% | $1,028,717.15 |
+| FIGHT/USDT:USDT | +9.35% | $20,044,650.13 |
 
 ### Near Miss
 
@@ -93,9 +93,9 @@
 |---|---|---:|---:|
 | SNXX/USDT:USDT | below_1h_threshold | +4.73% | +5.04% |
 | SOXL/USDT:USDT | below_1h_threshold | +4.71% | +5.02% |
-| MEME/USDT:USDT | below_1h_threshold | +4.41% | +4.72% |
-| KORU/USDT:USDT | below_1h_threshold | +3.43% | +3.73% |
-| CRDOSTOCK/USDT:USDT | below_1h_threshold | +2.76% | +3.06% |
+| MEME/USDT:USDT | below_1h_threshold | +4.60% | +4.91% |
+| FIGHT/USDT:USDT | below_1h_threshold | +3.51% | +3.82% |
+| KORU/USDT:USDT | below_1h_threshold | +3.43% | +3.74% |
 
 ## 7. 次に見るべき不足
 
