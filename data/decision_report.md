@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-03T00:21:25.843220+00:00
+- generated_at: 2026-12-03T00:26:22.074881+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20272**
 
@@ -70,32 +70,31 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-03T00:21:09.359816+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.39% price=59128.0
-- Funnel: target 1103 → liquid 141 → pre 50 → checked 50 → surge 2 → strict 1
-- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 74.8 >= 65=1
+- 更新: 2026-12-03T00:26:08.162231+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.46% price=59169.6
+- Funnel: target 1103 → liquid 141 → pre 50 → checked 50 → surge 1 → strict 1
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| MARSCOIN/USDT:USDT | +32.35% | $2,102,624.29 |
-| SI/USDT:USDT | +31.70% | $1,472,493.65 |
-| RIVER/USDT:USDT | +21.92% | $10,615,070.68 |
-| FIGHT/USDT:USDT | +18.79% | $22,055,462.94 |
-| EVAA/USDT:USDT | +13.14% | $218,693,198.36 |
+| MARSCOIN/USDT:USDT | +32.68% | $2,107,983.12 |
+| SI/USDT:USDT | +25.40% | $1,488,065.61 |
+| RIVER/USDT:USDT | +23.41% | $10,720,406.14 |
+| FIGHT/USDT:USDT | +18.14% | $22,080,508.92 |
+| EVAA/USDT:USDT | +11.90% | $219,381,706.88 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| MEME/USDT:USDT | below_1h_threshold | +3.81% | +3.42% |
-| SOXS/USDT:USDT | below_1h_threshold | +3.00% | +2.61% |
-| MARSCOIN/USDT:USDT | below_1h_threshold | +1.62% | +1.23% |
-| SQQQ/USDT:USDT | below_1h_threshold | +1.56% | +1.17% |
-| PONS/USDT:USDT | below_1h_threshold | +1.23% | +0.84% |
+| SI/USDT:USDT | below_1h_threshold | +4.78% | +4.32% |
+| SOXS/USDT:USDT | below_1h_threshold | +3.00% | +2.54% |
+| PONS/USDT:USDT | below_1h_threshold | +1.97% | +1.51% |
+| MARSCOIN/USDT:USDT | below_1h_threshold | +1.88% | +1.42% |
+| MEME/USDT:USDT | below_1h_threshold | +1.78% | +1.32% |
 
 ## 7. 次に見るべき不足
 
