@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-03T23:36:24.108249+00:00
+- generated_at: 2026-12-03T23:41:10.368373+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20390**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-03T23:36:12.222797+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -1.20% price=53054.6
+- 更新: 2026-12-03T23:41:00.920625+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -1.41% price=52937.2
 - Funnel: target 1108 → liquid 163 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| EVAA/USDT:USDT | +94.40% | $245,004,487.25 |
-| SNXX/USDT:USDT | +14.70% | $61,165,064.38 |
-| BLESS/USDT:USDT | +12.15% | $7,110,006.14 |
-| ARIA/USDT:USDT | +8.24% | $1,033,233.37 |
-| SNDKSTOCK/USDT:USDT | +7.37% | $156,977,985.14 |
+| EVAA/USDT:USDT | +94.83% | $245,332,196.14 |
+| SNXX/USDT:USDT | +14.74% | $61,166,911.99 |
+| BLESS/USDT:USDT | +12.23% | $7,113,872.21 |
+| ARIA/USDT:USDT | +8.53% | $1,034,525.42 |
+| SNDKSTOCK/USDT:USDT | +7.51% | $156,990,664.16 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| SNXX/USDT:USDT | below_1h_threshold | +2.44% | +3.64% |
-| KORU/USDT:USDT | below_1h_threshold | +2.33% | +3.52% |
-| MUU/USDT:USDT | below_1h_threshold | +1.53% | +2.73% |
-| SNDKSTOCK/USDT:USDT | below_1h_threshold | +1.44% | +2.64% |
-| CSOPSKHYNIX2L/USDT:USDT | below_1h_threshold | +1.35% | +2.55% |
+| SNXX/USDT:USDT | below_1h_threshold | +2.44% | +3.86% |
+| KORU/USDT:USDT | below_1h_threshold | +2.33% | +3.74% |
+| MUU/USDT:USDT | below_1h_threshold | +1.53% | +2.94% |
+| SNDKSTOCK/USDT:USDT | below_1h_threshold | +1.44% | +2.85% |
+| CSOPSKHYNIX2L/USDT:USDT | below_1h_threshold | +1.35% | +2.76% |
 
 ## 7. 次に見るべき不足
 
