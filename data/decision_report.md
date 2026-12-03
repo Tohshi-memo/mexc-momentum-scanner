@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-03T00:31:32.830227+00:00
+- generated_at: 2026-12-03T00:36:29.491520+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20272**
 
@@ -70,32 +70,31 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-03T00:31:16.091078+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.50% price=59195.8
-- Funnel: target 1103 → liquid 141 → pre 50 → checked 50 → surge 2 → strict 1
-- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 74.5 >= 65=1
+- 更新: 2026-12-03T00:36:17.612754+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.52% price=59205.4
+- Funnel: target 1103 → liquid 141 → pre 50 → checked 50 → surge 1 → strict 1
+- Surge前reject: below_1h_threshold=48, below_relative_strength=1, invalid_ohlcv=0, errors=0
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| MARSCOIN/USDT:USDT | +34.51% | $2,133,419.88 |
-| SI/USDT:USDT | +27.53% | $1,492,754.41 |
-| RIVER/USDT:USDT | +23.80% | $10,831,574.87 |
-| FIGHT/USDT:USDT | +17.61% | $22,101,206.78 |
-| EVAA/USDT:USDT | +10.42% | $219,816,492.49 |
+| MARSCOIN/USDT:USDT | +36.63% | $2,146,970.60 |
+| SI/USDT:USDT | +25.95% | $1,498,627.63 |
+| RIVER/USDT:USDT | +22.60% | $10,981,590.18 |
+| FIGHT/USDT:USDT | +17.75% | $22,162,148.74 |
+| PIEVERSE/USDT:USDT | +9.73% | $2,644,990.87 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| MARSCOIN/USDT:USDT | below_1h_threshold | +3.29% | +2.78% |
-| SOXS/USDT:USDT | below_1h_threshold | +3.00% | +2.50% |
-| MEME/USDT:USDT | below_1h_threshold | +2.51% | +2.01% |
-| PONS/USDT:USDT | below_1h_threshold | +1.80% | +1.30% |
-| SQQQ/USDT:USDT | below_1h_threshold | +1.56% | +1.06% |
+| SI/USDT:USDT | below_relative_strength | +5.24% | +4.72% |
+| MARSCOIN/USDT:USDT | below_1h_threshold | +4.91% | +4.39% |
+| SOXS/USDT:USDT | below_1h_threshold | +3.00% | +2.48% |
+| PONS/USDT:USDT | below_1h_threshold | +2.30% | +1.78% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +1.69% | +1.17% |
 
 ## 7. 次に見るべき不足
 
