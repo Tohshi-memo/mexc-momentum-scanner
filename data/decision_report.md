@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-03T22:01:26.994226+00:00
+- generated_at: 2026-12-03T22:06:30.144296+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20383**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-03T22:01:15.851149+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.11% price=53788.9
+- 更新: 2026-12-03T22:06:19.256053+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.07% price=53693.4
 - Funnel: target 1108 → liquid 162 → pre 50 → checked 50 → surge 1 → strict 0
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 75.6 >= 65=1
+- Strict後reject: 4h RSI 75.5 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| EVAA/USDT:USDT | +108.35% | $239,308,341.11 |
-| BLESS/USDT:USDT | +13.72% | $6,925,161.70 |
-| SNXX/USDT:USDT | +12.52% | $60,163,554.27 |
-| FIGHT/USDT:USDT | +11.99% | $12,169,351.75 |
-| ARIA/USDT:USDT | +9.21% | $1,031,931.13 |
+| EVAA/USDT:USDT | +102.60% | $240,329,902.38 |
+| SNXX/USDT:USDT | +13.08% | $60,353,626.26 |
+| BLESS/USDT:USDT | +12.56% | $6,973,350.49 |
+| FIGHT/USDT:USDT | +10.79% | $12,180,588.90 |
+| ARIA/USDT:USDT | +8.80% | $1,033,451.14 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| SNDKSTOCK/USDT:USDT | below_1h_threshold | +3.91% | +3.80% |
-| KORU/USDT:USDT | below_1h_threshold | +2.35% | +2.24% |
-| SKHYNIXSTOCK/USDT:USDT | below_1h_threshold | +1.28% | +1.17% |
-| SAMSUNGSTOCK/USDT:USDT | below_1h_threshold | +1.19% | +1.08% |
-| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +0.96% | +0.85% |
+| SNDKSTOCK/USDT:USDT | below_1h_threshold | +3.91% | +3.98% |
+| KORU/USDT:USDT | below_1h_threshold | +2.35% | +2.42% |
+| AKE/USDT:USDT | below_1h_threshold | +2.03% | +2.10% |
+| SKHYNIXSTOCK/USDT:USDT | below_1h_threshold | +1.28% | +1.35% |
+| SAMSUNGSTOCK/USDT:USDT | below_1h_threshold | +1.19% | +1.26% |
 
 ## 7. 次に見るべき不足
 
