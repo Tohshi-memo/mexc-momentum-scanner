@@ -1,13 +1,13 @@
 # Decision Report
 
-- generated_at: 2026-12-03T18:31:41.131523+00:00
+- generated_at: 2026-12-03T18:36:29.022989+00:00
 - source: `data/experiments.json` + archive=True
-- closed shadow trades: **20370**
+- closed shadow trades: **20371**
 
 ## 1. 今日の判断
 
 - 結論: **MARKET SHORTは実行候補。直近EV +0.80% / filled 20/20。**
-- 全期間 MARKET基準: n=20370, expectancy=+0.02%
+- 全期間 MARKET基準: n=20371, expectancy=+0.02%
 - 直近20件 MARKET基準: n=20, expectancy=+0.80%
 - live採用条件: `MARKET`のみ / EV >= +0.20% / filled >= 10
 
@@ -23,8 +23,8 @@
 |---|---:|---:|---:|---:|
 | LIMIT_7PCT | 6/20 | 30.0% | +5.13% | **+1.54%** |
 | LIMIT_6PCT | 7/20 | 35.0% | +3.67% | **+1.28%** |
-| LIMIT_5PCT | 11/20 | 55.0% | +1.78% | **+0.98%** |
-| LIMIT_ATR | 8/20 | 40.0% | +2.33% | **+0.93%** |
+| LIMIT_ATR | 7/20 | 35.0% | +2.87% | **+1.00%** |
+| LIMIT_5PCT | 10/20 | 50.0% | +1.87% | **+0.93%** |
 | MARKET | 20/20 | 100.0% | +0.80% | **+0.80%** |
 
 ### シャドウ上位 LONG
@@ -32,10 +32,10 @@
 | strategy | filled/total | fill率 | avg PnL | 実質EV |
 |---|---:|---:|---:|---:|
 | LIMIT_ATR_LONG | 11/20 | 55.0% | +1.55% | **+0.85%** |
+| LIMIT_7PCT_LONG | 10/20 | 50.0% | +1.06% | **+0.53%** |
 | LIMIT_9PCT_LONG | 5/20 | 25.0% | +1.82% | **+0.45%** |
 | LIMIT_8PCT_LONG | 9/20 | 45.0% | +0.89% | **+0.40%** |
 | LIMIT_10PCT_LONG | 2/20 | 10.0% | +2.00% | **+0.20%** |
-| MARKET_LONG | 20/20 | 100.0% | +0.20% | **+0.20%** |
 
 ## 2. $100 Live Portfolio
 
@@ -47,7 +47,7 @@
 ## 3. Safe Adaptive DryRun ($100)
 
 - 残高: **$2,484.58** / 初期 $100.00 (+2384.58%)
-- 確定: 8073件 (Win 2318 / Loss 2593 / Flat 3162) / skip 8858件
+- 確定: 8074件 (Win 2318 / Loss 2593 / Flat 3163) / skip 8858件
 - 成長率目線: 平均log +0.000398 / 幾何平均 +0.040% per trade / maxDD +9.04%
 - 次の候補: `LIMIT_ATR_LONG` (selected_by_recent_avg_log_return) / risk 0.50% / daily stop 2.0% / DD stop 10.0%
 - 最新: EVAA/USDT:USDT `LIMIT_ATR_LONG` EXPIRED account +0.00% 残高後 $2,484.58
@@ -55,10 +55,10 @@
 ## 4. Robust Adaptive DryRun ($100)
 
 - 残高: **$483.77** / 初期 $100.00 (+383.77%)
-- 確定: 5488件 (Win 1462 / Loss 1169 / Flat 2857) / skip 8293件
+- 確定: 5489件 (Win 1462 / Loss 1169 / Flat 2858) / skip 8293件
 - 成長率目線: 平均log +0.000287 / 幾何平均 +0.029% per trade / maxDD +4.29%
 - 次の候補: `LIMIT_6PCT` (selected_by_robust_growth_score) / robust_score +0.0648 / risk 0.35% / cost 0.15% / daily stop 1.5% / DD stop 8.0%
-- 最新: EVAA/USDT:USDT `LIMIT_5PCT` SL_HIT account +0.07% 残高後 $483.77
+- 最新: EVAA/USDT:USDT `LIMIT_6PCT` EXPIRED account +0.00% 残高後 $483.77
 
 ## 5. Causal Adaptive DryRun ($100)
 
@@ -70,31 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-03T18:31:17.932022+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -1.83% price=51818.9
-- Funnel: target 1108 → liquid 161 → pre 50 → checked 50 → surge 1 → strict 1
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-03T18:36:12.707116+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -1.62% price=51931.0
+- Funnel: target 1108 → liquid 161 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| EVAA/USDT:USDT | +33.02% | $224,052,483.86 |
-| FIGHT/USDT:USDT | +11.20% | $13,611,043.64 |
-| SNXX/USDT:USDT | +6.36% | $55,334,051.51 |
-| STRK/USDT:USDT | +4.77% | $19,110,952.88 |
-| SNDKSTOCK/USDT:USDT | +3.46% | $149,250,574.70 |
+| EVAA/USDT:USDT | +25.75% | $225,417,650.11 |
+| FIGHT/USDT:USDT | +10.37% | $13,653,144.27 |
+| SNXX/USDT:USDT | +5.05% | $55,542,621.11 |
+| STRK/USDT:USDT | +3.12% | $19,243,021.98 |
+| AGT/USDT:USDT | +2.87% | $2,876,412.14 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| FIGHT/USDT:USDT | below_1h_threshold | +4.35% | +6.19% |
-| SNXX/USDT:USDT | below_1h_threshold | +3.33% | +5.17% |
-| SNDKSTOCK/USDT:USDT | below_1h_threshold | +1.88% | +3.71% |
-| CBRSSTOCK/USDT:USDT | below_1h_threshold | +0.55% | +2.38% |
-| MRNASTOCK/USDT:USDT | below_1h_threshold | +0.46% | +2.30% |
+| FIGHT/USDT:USDT | below_1h_threshold | +3.93% | +5.56% |
+| EVAA/USDT:USDT | below_1h_threshold | +3.73% | +5.36% |
+| SNXX/USDT:USDT | below_1h_threshold | +3.33% | +4.96% |
+| SNDKSTOCK/USDT:USDT | below_1h_threshold | +1.88% | +3.50% |
+| ZKSYNC/USDT:USDT | below_1h_threshold | +1.70% | +3.32% |
 
 ## 7. 次に見るべき不足
 
