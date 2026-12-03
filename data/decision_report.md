@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-03T18:36:29.022989+00:00
+- generated_at: 2026-12-03T18:41:26.829412+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20371**
 
@@ -70,30 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-03T18:36:12.707116+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -1.62% price=51931.0
-- Funnel: target 1108 → liquid 161 → pre 50 → checked 50 → surge 0 → strict 0
+- 更新: 2026-12-03T18:41:13.229569+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -1.69% price=51895.6
+- Funnel: target 1108 → liquid 162 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| EVAA/USDT:USDT | +25.75% | $225,417,650.11 |
-| FIGHT/USDT:USDT | +10.37% | $13,653,144.27 |
-| SNXX/USDT:USDT | +5.05% | $55,542,621.11 |
-| STRK/USDT:USDT | +3.12% | $19,243,021.98 |
-| AGT/USDT:USDT | +2.87% | $2,876,412.14 |
+| EVAA/USDT:USDT | +15.92% | $226,801,422.78 |
+| FIGHT/USDT:USDT | +9.60% | $13,672,099.32 |
+| SNXX/USDT:USDT | +3.99% | $55,829,393.65 |
+| STRK/USDT:USDT | +3.12% | $19,454,617.26 |
+| AGT/USDT:USDT | +2.49% | $2,891,881.96 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| FIGHT/USDT:USDT | below_1h_threshold | +3.93% | +5.56% |
-| EVAA/USDT:USDT | below_1h_threshold | +3.73% | +5.36% |
-| SNXX/USDT:USDT | below_1h_threshold | +3.33% | +4.96% |
-| SNDKSTOCK/USDT:USDT | below_1h_threshold | +1.88% | +3.50% |
-| ZKSYNC/USDT:USDT | below_1h_threshold | +1.70% | +3.32% |
+| ZEC/USDT:USDT | below_1h_threshold | +3.48% | +5.17% |
+| SNXX/USDT:USDT | below_1h_threshold | +3.33% | +5.02% |
+| FIGHT/USDT:USDT | below_1h_threshold | +3.22% | +4.90% |
+| ZKSYNC/USDT:USDT | below_1h_threshold | +2.03% | +3.72% |
+| SNDKSTOCK/USDT:USDT | below_1h_threshold | +1.88% | +3.57% |
 
 ## 7. 次に見るべき不足
 
