@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-03T00:16:25.903756+00:00
+- generated_at: 2026-12-03T00:21:25.843220+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20272**
 
@@ -63,37 +63,39 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8430件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8432件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `LIMIT_7PCT` (selected_by_causal_log_growth) / causal_score +0.000218 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-03T00:16:10.527902+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.26% price=59054.1
-- Funnel: target 1103 → liquid 141 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-03T00:21:09.359816+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.39% price=59128.0
+- Funnel: target 1103 → liquid 141 → pre 50 → checked 50 → surge 2 → strict 1
+- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 74.8 >= 65=1
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| MARSCOIN/USDT:USDT | +31.71% | $2,096,938.28 |
-| SI/USDT:USDT | +22.11% | $1,450,165.22 |
-| FIGHT/USDT:USDT | +20.42% | $22,040,484.28 |
-| RIVER/USDT:USDT | +20.26% | $10,449,589.27 |
-| EVAA/USDT:USDT | +14.97% | $218,192,410.13 |
+| MARSCOIN/USDT:USDT | +32.35% | $2,102,624.29 |
+| SI/USDT:USDT | +31.70% | $1,472,493.65 |
+| RIVER/USDT:USDT | +21.92% | $10,615,070.68 |
+| FIGHT/USDT:USDT | +18.79% | $22,055,462.94 |
+| EVAA/USDT:USDT | +13.14% | $218,693,198.36 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| RIVER/USDT:USDT | below_1h_threshold | +4.14% | +3.88% |
-| MEME/USDT:USDT | below_1h_threshold | +3.88% | +3.61% |
-| SOXS/USDT:USDT | below_1h_threshold | +3.00% | +2.74% |
-| SI/USDT:USDT | below_1h_threshold | +2.03% | +1.77% |
-| SQQQ/USDT:USDT | below_1h_threshold | +1.56% | +1.30% |
+| MEME/USDT:USDT | below_1h_threshold | +3.81% | +3.42% |
+| SOXS/USDT:USDT | below_1h_threshold | +3.00% | +2.61% |
+| MARSCOIN/USDT:USDT | below_1h_threshold | +1.62% | +1.23% |
+| SQQQ/USDT:USDT | below_1h_threshold | +1.56% | +1.17% |
+| PONS/USDT:USDT | below_1h_threshold | +1.23% | +0.84% |
 
 ## 7. 次に見るべき不足
 
