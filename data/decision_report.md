@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-03T15:06:48.802247+00:00
+- generated_at: 2026-12-03T15:11:53.809618+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20335**
 
@@ -63,39 +63,39 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8506件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8507件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `LIMIT_7PCT` (selected_by_causal_log_growth) / causal_score +0.000208 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-03T15:06:28.777244+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.03% price=52809.6
-- Funnel: target 1108 → liquid 154 → pre 50 → checked 50 → surge 5 → strict 2
-- Surge前reject: below_1h_threshold=44, below_relative_strength=1, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 66.1 >= 65=1, 4h RSI 65.4 >= 65=1, 4h RSI 66.9 >= 65=1
+- 更新: 2026-12-03T15:11:34.116688+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.08% price=52749.6
+- Funnel: target 1108 → liquid 156 → pre 50 → checked 50 → surge 6 → strict 3
+- Surge前reject: below_1h_threshold=44, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 67.1 >= 65=1, 4h RSI 65.5 >= 65=1, 4h RSI 67.5 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| STRK/USDT:USDT | +44.78% | $9,947,753.94 |
-| ALGO/USDT:USDT | +31.05% | $10,314,770.48 |
-| STONK/USDT:USDT | +25.24% | $1,288,576.52 |
-| AGT/USDT:USDT | +21.83% | $3,350,860.92 |
-| SNXX/USDT:USDT | +21.61% | $52,010,504.63 |
+| STRK/USDT:USDT | +43.45% | $10,276,940.29 |
+| ALGO/USDT:USDT | +30.70% | $10,427,645.01 |
+| STONK/USDT:USDT | +26.41% | $1,290,060.39 |
+| SI/USDT:USDT | +24.38% | $1,568,305.80 |
+| SNXX/USDT:USDT | +22.45% | $53,081,303.72 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| MRVLSTOCK/USDT:USDT | below_relative_strength | +5.02% | +4.99% |
-| AMDSTOCK/USDT:USDT | below_1h_threshold | +3.67% | +3.63% |
-| MUU/USDT:USDT | below_1h_threshold | +3.25% | +3.22% |
-| ALGO/USDT:USDT | below_1h_threshold | +3.02% | +2.99% |
-| AAOISTOCK/USDT:USDT | below_1h_threshold | +2.98% | +2.94% |
+| AMDSTOCK/USDT:USDT | below_1h_threshold | +3.67% | +3.75% |
+| MUU/USDT:USDT | below_1h_threshold | +3.25% | +3.34% |
+| AAOISTOCK/USDT:USDT | below_1h_threshold | +2.98% | +3.06% |
+| KORU/USDT:USDT | below_1h_threshold | +2.67% | +2.75% |
+| TQQQ/USDT:USDT | below_1h_threshold | +2.53% | +2.61% |
 
 ## 7. 次に見るべき不足
 
