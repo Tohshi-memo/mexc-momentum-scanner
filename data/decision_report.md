@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-03T13:31:25.637720+00:00
+- generated_at: 2026-12-03T13:36:32.579954+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20327**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-03T13:31:13.170213+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.96% price=51906.7
+- 更新: 2026-12-03T13:36:21.537810+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.59% price=51715.0
 - Funnel: target 1105 → liquid 156 → pre 50 → checked 50 → surge 2 → strict 0
-- Surge前reject: below_1h_threshold=47, below_relative_strength=1, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 77.8 >= 65=1, 4h RSI 66.1 >= 65=1
+- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 66.0 >= 65=1, 4h RSI 78.2 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| STRK/USDT:USDT | +40.96% | $6,522,678.83 |
-| ALGO/USDT:USDT | +31.71% | $8,118,146.91 |
-| AGT/USDT:USDT | +26.14% | $3,321,977.40 |
-| STONK/USDT:USDT | +21.71% | $1,265,468.42 |
-| MARSCOIN/USDT:USDT | +15.95% | $3,133,557.52 |
+| STRK/USDT:USDT | +42.64% | $6,718,044.72 |
+| ALGO/USDT:USDT | +30.73% | $8,211,499.68 |
+| AGT/USDT:USDT | +27.16% | $3,339,610.67 |
+| STONK/USDT:USDT | +20.28% | $1,266,124.35 |
+| MARSCOIN/USDT:USDT | +15.28% | $3,148,565.38 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| MARSCOIN/USDT:USDT | below_relative_strength | +5.13% | +4.17% |
-| STONK/USDT:USDT | below_1h_threshold | +4.71% | +3.75% |
-| NEAR/USDT:USDT | below_1h_threshold | +3.97% | +3.01% |
-| INJ/USDT:USDT | below_1h_threshold | +2.44% | +1.48% |
-| SOXS/USDT:USDT | below_1h_threshold | +1.92% | +0.96% |
+| MARSCOIN/USDT:USDT | below_1h_threshold | +4.40% | +3.82% |
+| NEAR/USDT:USDT | below_1h_threshold | +4.36% | +3.77% |
+| STONK/USDT:USDT | below_1h_threshold | +3.48% | +2.90% |
+| AGT/USDT:USDT | below_1h_threshold | +2.16% | +1.57% |
+| INJ/USDT:USDT | below_1h_threshold | +2.07% | +1.48% |
 
 ## 7. 次に見るべき不足
 
