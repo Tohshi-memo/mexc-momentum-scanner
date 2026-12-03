@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-03T13:36:32.579954+00:00
+- generated_at: 2026-12-03T13:41:28.300929+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20327**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-03T13:36:21.537810+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.59% price=51715.0
+- 更新: 2026-12-03T13:41:12.961568+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.67% price=51759.9
 - Funnel: target 1105 → liquid 156 → pre 50 → checked 50 → surge 2 → strict 0
 - Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 66.0 >= 65=1, 4h RSI 78.2 >= 65=1
+- Strict後reject: 4h RSI 78.6 >= 65=1, 4h RSI 65.2 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| STRK/USDT:USDT | +42.64% | $6,718,044.72 |
-| ALGO/USDT:USDT | +30.73% | $8,211,499.68 |
-| AGT/USDT:USDT | +27.16% | $3,339,610.67 |
-| STONK/USDT:USDT | +20.28% | $1,266,124.35 |
-| MARSCOIN/USDT:USDT | +15.28% | $3,148,565.38 |
+| STRK/USDT:USDT | +45.28% | $6,794,588.68 |
+| ALGO/USDT:USDT | +30.87% | $8,321,396.24 |
+| AGT/USDT:USDT | +26.10% | $3,347,705.72 |
+| STONK/USDT:USDT | +19.59% | $1,266,415.88 |
+| MARSCOIN/USDT:USDT | +14.95% | $3,150,864.33 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| MARSCOIN/USDT:USDT | below_1h_threshold | +4.40% | +3.82% |
-| NEAR/USDT:USDT | below_1h_threshold | +4.36% | +3.77% |
-| STONK/USDT:USDT | below_1h_threshold | +3.48% | +2.90% |
-| AGT/USDT:USDT | below_1h_threshold | +2.16% | +1.57% |
-| INJ/USDT:USDT | below_1h_threshold | +2.07% | +1.48% |
+| NEAR/USDT:USDT | below_1h_threshold | +4.78% | +4.11% |
+| MARSCOIN/USDT:USDT | below_1h_threshold | +4.15% | +3.48% |
+| STONK/USDT:USDT | below_1h_threshold | +2.89% | +2.21% |
+| ZKSYNC/USDT:USDT | below_1h_threshold | +2.68% | +2.00% |
+| INJ/USDT:USDT | below_1h_threshold | +2.04% | +1.36% |
 
 ## 7. 次に見るべき不足
 
