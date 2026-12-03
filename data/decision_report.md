@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-03T05:31:14.095442+00:00
+- generated_at: 2026-12-03T05:36:34.745250+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20291**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-03T05:31:05.085966+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -2.09% price=57436.3
+- 更新: 2026-12-03T05:36:20.378205+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -1.88% price=57561.7
 - Funnel: target 1103 → liquid 143 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +51.40% | $28,310,177.92 |
-| STONK/USDT:USDT | +31.93% | $1,118,875.17 |
-| BILL/USDT:USDT | +18.34% | $1,183,261.66 |
-| MARSCOIN/USDT:USDT | +16.59% | $2,531,978.17 |
-| KORU/USDT:USDT | +9.28% | $48,849,573.73 |
+| RIVER/USDT:USDT | +48.11% | $28,428,222.17 |
+| STONK/USDT:USDT | +33.34% | $1,123,141.94 |
+| BILL/USDT:USDT | +20.92% | $1,194,793.39 |
+| MARSCOIN/USDT:USDT | +17.62% | $2,557,469.60 |
+| KORU/USDT:USDT | +9.10% | $49,701,436.13 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| AGT/USDT:USDT | below_1h_threshold | +2.59% | +4.68% |
-| BTW/USDT:USDT | below_1h_threshold | +2.09% | +4.18% |
-| KORU/USDT:USDT | below_1h_threshold | +1.53% | +3.62% |
-| SKHYNIXSTOCK/USDT:USDT | below_1h_threshold | +1.16% | +3.24% |
-| SKHYSTOCK/USDT:USDT | below_1h_threshold | +1.03% | +3.12% |
+| AGT/USDT:USDT | below_1h_threshold | +3.63% | +5.51% |
+| KORU/USDT:USDT | below_1h_threshold | +1.53% | +3.41% |
+| BTW/USDT:USDT | below_1h_threshold | +1.24% | +3.12% |
+| SKHYNIXSTOCK/USDT:USDT | below_1h_threshold | +1.16% | +3.03% |
+| SKHYSTOCK/USDT:USDT | below_1h_threshold | +1.03% | +2.90% |
 
 ## 7. 次に見るべき不足
 
