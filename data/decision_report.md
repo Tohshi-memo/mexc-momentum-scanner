@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-03T03:26:37.473411+00:00
+- generated_at: 2026-12-03T03:31:32.140255+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20285**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-03T03:26:21.016739+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.11% price=59355.6
-- Funnel: target 1103 → liquid 139 → pre 50 → checked 50 → surge 2 → strict 0
-- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 74.3 >= 65=1, 4h RSI 69.4 >= 65=1
+- 更新: 2026-12-03T03:31:21.316546+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.08% price=59341.1
+- Funnel: target 1103 → liquid 139 → pre 50 → checked 50 → surge 1 → strict 0
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 69.5 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +66.40% | $21,390,728.29 |
-| MARSCOIN/USDT:USDT | +28.93% | $2,388,440.90 |
-| BILL/USDT:USDT | +25.53% | $1,005,073.19 |
-| 1000RATS/USDT:USDT | +20.64% | $1,105,821.23 |
-| FIGHT/USDT:USDT | +19.72% | $19,973,042.28 |
+| RIVER/USDT:USDT | +58.99% | $21,723,634.44 |
+| MARSCOIN/USDT:USDT | +28.68% | $2,391,875.54 |
+| BILL/USDT:USDT | +27.15% | $1,005,845.94 |
+| 1000RATS/USDT:USDT | +20.90% | $1,109,814.04 |
+| FIGHT/USDT:USDT | +18.88% | $20,008,832.17 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| 1000RATS/USDT:USDT | below_1h_threshold | +3.06% | +2.95% |
-| USELESS/USDT:USDT | below_1h_threshold | +2.41% | +2.30% |
-| PONS/USDT:USDT | below_1h_threshold | +1.32% | +1.21% |
-| KORU/USDT:USDT | below_1h_threshold | +1.30% | +1.20% |
-| BTW/USDT:USDT | below_1h_threshold | +0.86% | +0.75% |
+| RIVER/USDT:USDT | below_1h_threshold | +4.85% | +4.77% |
+| 1000RATS/USDT:USDT | below_1h_threshold | +3.58% | +3.50% |
+| USELESS/USDT:USDT | below_1h_threshold | +2.12% | +2.03% |
+| PONS/USDT:USDT | below_1h_threshold | +1.32% | +1.24% |
+| KORU/USDT:USDT | below_1h_threshold | +1.30% | +1.22% |
 
 ## 7. 次に見るべき不足
 
