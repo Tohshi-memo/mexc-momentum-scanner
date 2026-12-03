@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-03T12:31:30.983509+00:00
+- generated_at: 2026-12-03T12:36:27.969932+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20324**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-03T12:31:18.972296+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -1.18% price=51869.2
+- 更新: 2026-12-03T12:36:15.815078+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -1.18% price=51869.9
 - Funnel: target 1105 → liquid 150 → pre 50 → checked 50 → surge 1 → strict 0
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 66.6 >= 65=1
+- Strict後reject: 4h RSI 66.8 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +38.13% | $40,128,829.49 |
-| STRK/USDT:USDT | +26.15% | $4,943,813.57 |
-| ALGO/USDT:USDT | +25.83% | $6,335,374.78 |
-| SI/USDT:USDT | +16.91% | $1,546,755.16 |
-| STONK/USDT:USDT | +13.65% | $1,267,883.61 |
+| RIVER/USDT:USDT | +36.71% | $40,234,725.37 |
+| ALGO/USDT:USDT | +27.74% | $6,508,477.44 |
+| STRK/USDT:USDT | +26.38% | $4,982,859.13 |
+| SI/USDT:USDT | +18.95% | $1,552,251.33 |
+| STONK/USDT:USDT | +13.82% | $1,268,366.98 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| AGT/USDT:USDT | below_1h_threshold | +4.87% | +6.05% |
-| RIVER/USDT:USDT | below_1h_threshold | +2.38% | +3.56% |
-| SOXS/USDT:USDT | below_1h_threshold | +2.16% | +3.35% |
+| AGT/USDT:USDT | below_1h_threshold | +2.48% | +3.66% |
+| SOXS/USDT:USDT | below_1h_threshold | +2.16% | +3.34% |
+| RIVER/USDT:USDT | below_1h_threshold | +1.39% | +2.57% |
+| ALGO/USDT:USDT | below_1h_threshold | +1.25% | +2.43% |
 | SQQQ/USDT:USDT | below_1h_threshold | +1.15% | +2.33% |
-| STRK/USDT:USDT | below_1h_threshold | +0.52% | +1.70% |
 
 ## 7. 次に見るべき不足
 
