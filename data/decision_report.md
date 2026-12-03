@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-03T00:01:28.642318+00:00
+- generated_at: 2026-12-03T00:06:27.357139+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20271**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-03T00:01:18.462688+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.04% price=58920.7
+- 更新: 2026-12-03T00:06:16.007561+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.30% price=59074.1
 - Funnel: target 1103 → liquid 138 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| MARSCOIN/USDT:USDT | +30.57% | $2,065,078.76 |
-| SI/USDT:USDT | +19.70% | $1,430,337.84 |
-| FIGHT/USDT:USDT | +19.14% | $21,939,852.47 |
-| EVAA/USDT:USDT | +15.63% | $216,920,373.45 |
-| RIVER/USDT:USDT | +15.12% | $10,089,914.59 |
+| MARSCOIN/USDT:USDT | +29.93% | $2,074,528.56 |
+| SI/USDT:USDT | +20.97% | $1,443,191.32 |
+| FIGHT/USDT:USDT | +20.44% | $21,961,696.43 |
+| RIVER/USDT:USDT | +15.38% | $10,201,942.86 |
+| EVAA/USDT:USDT | +14.63% | $217,233,653.34 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| SOXS/USDT:USDT | below_1h_threshold | +3.00% | +2.96% |
-| SQQQ/USDT:USDT | below_1h_threshold | +1.56% | +1.53% |
-| SAMSUNGSTOCK/USDT:USDT | below_1h_threshold | +0.63% | +0.59% |
-| PIEVERSE/USDT:USDT | below_1h_threshold | +0.53% | +0.50% |
-| MARSCOIN/USDT:USDT | below_1h_threshold | +0.26% | +0.22% |
+| SOXS/USDT:USDT | below_1h_threshold | +3.00% | +2.70% |
+| SQQQ/USDT:USDT | below_1h_threshold | +1.56% | +1.27% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +1.55% | +1.25% |
+| PONS/USDT:USDT | below_1h_threshold | +1.48% | +1.18% |
+| SI/USDT:USDT | below_1h_threshold | +1.07% | +0.78% |
 
 ## 7. 次に見るべき不足
 
