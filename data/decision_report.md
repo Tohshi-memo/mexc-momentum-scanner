@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-03T09:51:26.721574+00:00
+- generated_at: 2026-12-03T09:56:29.631162+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20312**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-03T09:51:15.541743+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -3.79% price=53758.1
-- Funnel: target 1103 → liquid 149 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 70.9 >= 65=1
+- 更新: 2026-12-03T09:56:14.519989+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -4.84% price=53172.1
+- Funnel: target 1103 → liquid 150 → pre 50 → checked 50 → surge 2 → strict 0
+- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 72.4 >= 65=1, 4h RSI 73.0 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +33.32% | $36,329,318.21 |
-| AGT/USDT:USDT | +27.39% | $2,343,850.20 |
-| MARSCOIN/USDT:USDT | +16.14% | $2,874,755.87 |
-| STRK/USDT:USDT | +14.58% | $2,874,478.12 |
-| SI/USDT:USDT | +12.91% | $1,558,186.10 |
+| RIVER/USDT:USDT | +29.21% | $36,663,157.96 |
+| AGT/USDT:USDT | +28.78% | $2,352,908.01 |
+| BTW/USDT:USDT | +14.72% | $10,126,820.98 |
+| MARSCOIN/USDT:USDT | +14.09% | $2,905,017.83 |
+| FIGHT/USDT:USDT | +13.03% | $17,674,588.72 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| AGT/USDT:USDT | below_1h_threshold | +3.98% | +7.78% |
-| SQQQ/USDT:USDT | below_1h_threshold | +1.30% | +5.09% |
-| XAU/USDT:USDT | below_1h_threshold | +0.76% | +4.56% |
-| SILVER/USDT:USDT | below_1h_threshold | +0.73% | +4.52% |
-| XAUT/USDT:USDT | below_1h_threshold | +0.70% | +4.50% |
+| SOXS/USDT:USDT | below_1h_threshold | +2.00% | +6.84% |
+| SQQQ/USDT:USDT | below_1h_threshold | +1.30% | +6.14% |
+| XAU/USDT:USDT | below_1h_threshold | +0.99% | +5.84% |
+| SILVER/USDT:USDT | below_1h_threshold | +0.97% | +5.81% |
+| XAUT/USDT:USDT | below_1h_threshold | +0.95% | +5.79% |
 
 ## 7. 次に見るべき不足
 
