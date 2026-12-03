@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-03T11:31:20.556809+00:00
+- generated_at: 2026-12-03T11:36:15.437025+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20320**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-03T11:31:06.951528+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.22% price=52782.1
+- 更新: 2026-12-03T11:36:03.723742+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.05% price=52867.2
 - Funnel: target 1105 → liquid 149 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +32.84% | $38,503,848.79 |
-| STRK/USDT:USDT | +22.98% | $4,222,624.66 |
-| ALGO/USDT:USDT | +20.63% | $4,908,692.39 |
-| AGT/USDT:USDT | +18.77% | $2,833,014.35 |
-| STONK/USDT:USDT | +13.57% | $1,273,414.19 |
+| RIVER/USDT:USDT | +31.81% | $38,603,148.33 |
+| STRK/USDT:USDT | +21.80% | $4,319,735.85 |
+| ALGO/USDT:USDT | +19.78% | $5,086,828.56 |
+| AGT/USDT:USDT | +19.47% | $2,860,744.09 |
+| STONK/USDT:USDT | +12.79% | $1,275,823.16 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| STRK/USDT:USDT | below_1h_threshold | +4.75% | +4.96% |
-| MUU/USDT:USDT | below_1h_threshold | +3.87% | +4.08% |
-| SNXX/USDT:USDT | below_1h_threshold | +3.81% | +4.02% |
-| STONK/USDT:USDT | below_1h_threshold | +3.62% | +3.84% |
-| ALGO/USDT:USDT | below_1h_threshold | +2.58% | +2.80% |
+| MUU/USDT:USDT | below_1h_threshold | +3.87% | +3.92% |
+| SNXX/USDT:USDT | below_1h_threshold | +3.81% | +3.86% |
+| STRK/USDT:USDT | below_1h_threshold | +3.74% | +3.79% |
+| STONK/USDT:USDT | below_1h_threshold | +3.03% | +3.08% |
+| MVLL/USDT:USDT | below_1h_threshold | +2.17% | +2.23% |
 
 ## 7. 次に見るべき不足
 
