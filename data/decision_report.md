@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-04T14:51:34.647186+00:00
+- generated_at: 2026-12-04T14:56:26.309324+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20427**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-04T14:51:17.030284+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -1.33% price=51174.0
-- Funnel: target 1110 → liquid 158 → pre 50 → checked 50 → surge 1 → strict 0
+- 更新: 2026-12-04T14:56:12.873075+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -0.51% price=51597.4
+- Funnel: target 1110 → liquid 159 → pre 50 → checked 50 → surge 1 → strict 0
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 70.2 >= 65=1
+- Strict後reject: 4h RSI 70.5 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| IDOL/USDT:USDT | +32.55% | $1,328,548.80 |
-| BIGTIME/USDT:USDT | +22.87% | $4,295,197.48 |
-| BLESS/USDT:USDT | +21.14% | $7,330,018.26 |
-| SOXS/USDT:USDT | +16.94% | $161,335,803.80 |
-| INIT/USDT:USDT | +11.11% | $1,117,723.99 |
+| IDOL/USDT:USDT | +34.00% | $1,386,968.81 |
+| BIGTIME/USDT:USDT | +23.76% | $4,312,097.75 |
+| BLESS/USDT:USDT | +20.74% | $7,371,478.85 |
+| FIGHT/USDT:USDT | +16.61% | $7,560,384.50 |
+| SOXS/USDT:USDT | +15.22% | $161,375,640.00 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| BLESS/USDT:USDT | below_1h_threshold | +4.08% | +5.41% |
-| SOXS/USDT:USDT | below_1h_threshold | +2.68% | +4.01% |
-| GPROSTOCK/USDT:USDT | below_1h_threshold | +2.34% | +3.67% |
-| SQQQ/USDT:USDT | below_1h_threshold | +1.47% | +2.80% |
-| PIEVERSE/USDT:USDT | below_1h_threshold | +1.44% | +2.77% |
+| BLESS/USDT:USDT | below_1h_threshold | +3.83% | +4.34% |
+| FIGHT/USDT:USDT | below_1h_threshold | +2.91% | +3.42% |
+| SOXS/USDT:USDT | below_1h_threshold | +2.68% | +3.19% |
+| GPROSTOCK/USDT:USDT | below_1h_threshold | +2.34% | +2.85% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +2.02% | +2.53% |
 
 ## 7. 次に見るべき不足
 
