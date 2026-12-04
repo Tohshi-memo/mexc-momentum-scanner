@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-04T10:21:13.710222+00:00
+- generated_at: 2026-12-04T10:26:27.182204+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20414**
 
@@ -70,30 +70,31 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-04T10:21:01.956293+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +1.00% price=50979.6
-- Funnel: target 1108 → liquid 155 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=1, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-04T10:26:10.993933+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +1.84% price=51405.0
+- Funnel: target 1108 → liquid 155 → pre 50 → checked 50 → surge 1 → strict 1
+- Surge前reject: below_1h_threshold=47, below_relative_strength=2, invalid_ohlcv=0, errors=0
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BULLA/USDT:USDT | +65.83% | $2,450,088.38 |
-| BIGTIME/USDT:USDT | +28.16% | $2,783,811.67 |
-| SOXS/USDT:USDT | +12.34% | $167,296,453.50 |
-| BLESS/USDT:USDT | +7.62% | $6,359,045.30 |
-| GPROSTOCK/USDT:USDT | +7.59% | $3,177,245.48 |
+| BULLA/USDT:USDT | +44.19% | $2,713,106.12 |
+| BIGTIME/USDT:USDT | +27.72% | $2,817,759.55 |
+| SOXS/USDT:USDT | +12.06% | $167,574,748.04 |
+| AGT/USDT:USDT | +9.09% | $2,808,562.46 |
+| GPROSTOCK/USDT:USDT | +7.77% | $3,177,593.03 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| PIEVERSE/USDT:USDT | below_relative_strength | +5.23% | +4.23% |
-| BTW/USDT:USDT | below_1h_threshold | +4.09% | +3.09% |
-| S/USDT:USDT | below_1h_threshold | +1.56% | +0.56% |
-| EDGE/USDT:USDT | below_1h_threshold | +1.28% | +0.28% |
-| ASTER/USDT:USDT | below_1h_threshold | +1.15% | +0.15% |
+| RIVER/USDT:USDT | below_relative_strength | +5.36% | +3.51% |
+| ZEC/USDT:USDT | below_relative_strength | +5.23% | +3.39% |
+| PONS/USDT:USDT | below_1h_threshold | +2.42% | +0.58% |
+| VVV/USDT:USDT | below_1h_threshold | +2.30% | +0.45% |
+| MUBARAK/USDT:USDT | below_1h_threshold | +2.11% | +0.27% |
 
 ## 7. 次に見るべき不足
 
