@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-04T00:11:23.642108+00:00
+- generated_at: 2026-12-04T00:16:30.886355+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20391**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-04T00:11:09.598946+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.12% price=52897.1
+- 更新: 2026-12-04T00:16:14.242811+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.41% price=52615.7
 - Funnel: target 1108 → liquid 161 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| EVAA/USDT:USDT | +100.68% | $246,541,637.72 |
-| SNXX/USDT:USDT | +13.91% | $60,406,620.65 |
-| BLESS/USDT:USDT | +12.08% | $7,091,504.89 |
-| AGT/USDT:USDT | +7.60% | $3,136,923.62 |
-| SNDKSTOCK/USDT:USDT | +6.94% | $156,298,698.13 |
+| EVAA/USDT:USDT | +101.75% | $246,860,443.36 |
+| SNXX/USDT:USDT | +12.92% | $60,540,073.86 |
+| BLESS/USDT:USDT | +11.80% | $7,127,592.89 |
+| AGT/USDT:USDT | +7.27% | $3,138,012.63 |
+| ARIA/USDT:USDT | +6.90% | $1,048,719.77 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| ANTHROPIC/USDT:USDT | below_1h_threshold | +1.64% | +1.52% |
-| AGT/USDT:USDT | below_1h_threshold | +1.09% | +0.96% |
-| PONS/USDT:USDT | below_1h_threshold | +0.73% | +0.61% |
-| JUP/USDT:USDT | below_1h_threshold | +0.55% | +0.43% |
-| ALUMINUM/USDT:USDT | below_1h_threshold | +0.44% | +0.32% |
+| ANTHROPIC/USDT:USDT | below_1h_threshold | +1.64% | +2.05% |
+| OPENAI/USDT:USDT | below_1h_threshold | +0.81% | +1.22% |
+| SQQQ/USDT:USDT | below_1h_threshold | +0.75% | +1.16% |
+| AGT/USDT:USDT | below_1h_threshold | +0.59% | +1.01% |
+| ALUMINUM/USDT:USDT | below_1h_threshold | +0.44% | +0.85% |
 
 ## 7. 次に見るべき不足
 
