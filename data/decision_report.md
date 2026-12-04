@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-04T23:01:19.877129+00:00
+- generated_at: 2026-12-04T23:06:20.841142+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20462**
 
@@ -70,30 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-04T23:01:06.793472+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.23% price=45886.8
-- Funnel: target 1110 → liquid 152 → pre 50 → checked 50 → surge 0 → strict 0
+- 更新: 2026-12-04T23:06:09.205629+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -1.26% price=45410.8
+- Funnel: target 1110 → liquid 153 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BTW/USDT:USDT | +12.55% | $18,517,044.00 |
-| BULLA/USDT:USDT | +10.20% | $7,249,992.88 |
-| FRHCSTOCK/USDT:USDT | +6.70% | $1,234,182.35 |
-| ANTHROPIC/USDT:USDT | +5.92% | $92,317,231.37 |
-| LNGSTOCK/USDT:USDT | +4.00% | $1,224,004.93 |
+| BTW/USDT:USDT | +15.01% | $18,572,782.88 |
+| BULLA/USDT:USDT | +10.69% | $7,272,218.41 |
+| FRHCSTOCK/USDT:USDT | +6.59% | $1,234,600.05 |
+| ANTHROPIC/USDT:USDT | +5.36% | $92,460,142.22 |
+| LNGSTOCK/USDT:USDT | +4.06% | $1,224,384.39 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| LNGSTOCK/USDT:USDT | below_1h_threshold | +2.91% | +3.13% |
-| SOXS/USDT:USDT | below_1h_threshold | +2.43% | +2.66% |
-| SQQQ/USDT:USDT | below_1h_threshold | +1.09% | +1.32% |
-| UVXY/USDT:USDT | below_1h_threshold | +0.76% | +0.99% |
-| BULLA/USDT:USDT | below_1h_threshold | +0.56% | +0.79% |
+| LNGSTOCK/USDT:USDT | below_1h_threshold | +2.91% | +4.17% |
+| SOXS/USDT:USDT | below_1h_threshold | +2.43% | +3.69% |
+| BULLA/USDT:USDT | below_1h_threshold | +1.18% | +2.44% |
+| SQQQ/USDT:USDT | below_1h_threshold | +1.09% | +2.35% |
+| UVXY/USDT:USDT | below_1h_threshold | +0.76% | +2.02% |
 
 ## 7. 次に見るべき不足
 
