@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-04T21:56:27.507583+00:00
+- generated_at: 2026-12-04T22:01:23.445157+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20459**
 
@@ -70,31 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-04T21:56:13.457240+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -1.60% price=47996.1
-- Funnel: target 1110 → liquid 150 → pre 50 → checked 50 → surge 1 → strict 1
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-04T22:01:09.137450+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.03% price=48034.5
+- Funnel: target 1110 → liquid 146 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BTW/USDT:USDT | +16.30% | $17,509,186.22 |
-| BULLA/USDT:USDT | +9.35% | $6,993,665.05 |
-| FRHCSTOCK/USDT:USDT | +6.77% | $1,229,408.70 |
-| ANTHROPIC/USDT:USDT | +5.83% | $93,616,834.39 |
-| ZEC/USDT:USDT | +5.75% | $1,357,868,468.89 |
+| BTW/USDT:USDT | +11.71% | $17,292,054.87 |
+| BULLA/USDT:USDT | +10.40% | $7,047,697.31 |
+| FRHCSTOCK/USDT:USDT | +6.83% | $1,228,016.44 |
+| ZEC/USDT:USDT | +6.68% | $1,266,012,914.18 |
+| ANTHROPIC/USDT:USDT | +5.93% | $91,840,408.37 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| ANTHROPIC/USDT:USDT | below_1h_threshold | +4.66% | +6.26% |
-| UVXY/USDT:USDT | below_1h_threshold | +3.01% | +4.61% |
-| SOXS/USDT:USDT | below_1h_threshold | +2.22% | +3.81% |
-| PIEVERSE/USDT:USDT | below_1h_threshold | +0.66% | +2.26% |
-| SPCXSTOCK/USDT:USDT | below_1h_threshold | +0.47% | +2.07% |
+| BTW/USDT:USDT | below_1h_threshold | +1.00% | +1.03% |
+| BULLA/USDT:USDT | below_1h_threshold | +0.95% | +0.99% |
+| FRHCSTOCK/USDT:USDT | below_1h_threshold | +0.35% | +0.38% |
+| TESLA/USDT:USDT | below_1h_threshold | +0.30% | +0.34% |
+| SILVER/USDT:USDT | below_1h_threshold | +0.26% | +0.29% |
 
 ## 7. 次に見るべき不足
 
