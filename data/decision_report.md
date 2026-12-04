@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-04T07:41:26.406390+00:00
+- generated_at: 2026-12-04T07:46:24.834929+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20406**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-04T07:41:12.809628+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.20% price=51347.1
+- 更新: 2026-12-04T07:46:11.392932+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -0.68% price=51101.8
 - Funnel: target 1108 → liquid 159 → pre 50 → checked 50 → surge 1 → strict 0
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 68.8 >= 65=1
+- Strict後reject: 4h RSI 68.9 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BIGTIME/USDT:USDT | +23.44% | $1,142,277.82 |
-| SOXS/USDT:USDT | +14.01% | $172,859,751.77 |
-| AGT/USDT:USDT | +11.85% | $3,211,991.26 |
-| BLESS/USDT:USDT | +7.45% | $6,869,601.63 |
-| SQQQ/USDT:USDT | +6.46% | $3,214,546.18 |
+| BIGTIME/USDT:USDT | +20.78% | $1,160,319.94 |
+| SOXS/USDT:USDT | +13.98% | $172,880,174.62 |
+| AGT/USDT:USDT | +11.70% | $3,215,095.38 |
+| BLESS/USDT:USDT | +7.97% | $6,870,276.46 |
+| SQQQ/USDT:USDT | +6.51% | $3,229,490.11 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| PIEVERSE/USDT:USDT | below_1h_threshold | +2.87% | +3.07% |
-| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +2.43% | +2.64% |
-| MRNASTOCK/USDT:USDT | below_1h_threshold | +1.89% | +2.09% |
-| ARIA/USDT:USDT | below_1h_threshold | +1.32% | +1.52% |
-| BTW/USDT:USDT | below_1h_threshold | +0.98% | +1.18% |
+| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +2.43% | +3.11% |
+| BTW/USDT:USDT | below_1h_threshold | +2.08% | +2.76% |
+| MRNASTOCK/USDT:USDT | below_1h_threshold | +1.89% | +2.57% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +1.76% | +2.44% |
+| LIT/USDT:USDT | below_1h_threshold | +0.61% | +1.29% |
 
 ## 7. 次に見るべき不足
 
