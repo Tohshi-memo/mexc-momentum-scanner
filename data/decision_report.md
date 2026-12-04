@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-04T20:46:26.456375+00:00
+- generated_at: 2026-12-04T20:51:25.189517+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20453**
 
@@ -70,31 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-04T20:46:12.562247+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -1.48% price=48049.2
-- Funnel: target 1110 → liquid 150 → pre 50 → checked 50 → surge 1 → strict 1
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-04T20:51:10.390146+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -0.66% price=48449.5
+- Funnel: target 1110 → liquid 151 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BULLA/USDT:USDT | +20.52% | $6,564,626.70 |
-| BTW/USDT:USDT | +17.10% | $16,594,812.09 |
-| MUU/USDT:USDT | +5.40% | $27,255,813.78 |
-| ZEC/USDT:USDT | +5.22% | $1,361,159,158.75 |
-| SNXX/USDT:USDT | +3.69% | $83,757,965.02 |
+| BTW/USDT:USDT | +18.31% | $16,714,226.83 |
+| BULLA/USDT:USDT | +18.20% | $6,604,981.95 |
+| ZEC/USDT:USDT | +7.39% | $1,368,149,499.75 |
+| MUU/USDT:USDT | +5.78% | $27,350,570.85 |
+| SNXX/USDT:USDT | +4.42% | $84,189,075.81 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| MUU/USDT:USDT | below_1h_threshold | +1.76% | +3.24% |
-| BTW/USDT:USDT | below_1h_threshold | +1.59% | +3.07% |
-| KORU/USDT:USDT | below_1h_threshold | +1.26% | +2.74% |
-| SNXX/USDT:USDT | below_1h_threshold | +1.15% | +2.63% |
-| NBISSTOCK/USDT:USDT | below_1h_threshold | +0.96% | +2.44% |
+| BULLA/USDT:USDT | below_1h_threshold | +4.95% | +5.61% |
+| BTW/USDT:USDT | below_1h_threshold | +3.03% | +3.69% |
+| MUU/USDT:USDT | below_1h_threshold | +1.76% | +2.42% |
+| ZEC/USDT:USDT | below_1h_threshold | +1.67% | +2.32% |
+| KORU/USDT:USDT | below_1h_threshold | +1.26% | +1.92% |
 
 ## 7. 次に見るべき不足
 
