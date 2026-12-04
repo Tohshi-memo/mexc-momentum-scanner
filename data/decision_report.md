@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-04T21:01:38.648924+00:00
+- generated_at: 2026-12-04T21:06:36.255073+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20454**
 
@@ -63,38 +63,38 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8619件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8620件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `LIMIT_2PCT_LONG` (selected_by_causal_log_growth) / causal_score +0.000248 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-04T21:01:24.660320+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.06% price=48747.8
-- Funnel: target 1110 → liquid 147 → pre 50 → checked 50 → surge 1 → strict 1
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-04T21:06:17.179296+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.31% price=48624.7
+- Funnel: target 1110 → liquid 147 → pre 50 → checked 50 → surge 2 → strict 2
+- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BTW/USDT:USDT | +16.90% | $16,541,115.46 |
-| BULLA/USDT:USDT | +16.37% | $6,774,624.41 |
-| ZEC/USDT:USDT | +8.60% | $1,302,610,339.39 |
-| ANTHROPIC/USDT:USDT | +7.19% | $91,526,934.33 |
-| FRHCSTOCK/USDT:USDT | +6.79% | $1,223,807.83 |
+| BULLA/USDT:USDT | +20.33% | $6,804,312.41 |
+| BTW/USDT:USDT | +16.34% | $16,575,707.74 |
+| ZEC/USDT:USDT | +9.28% | $1,311,654,421.14 |
+| ANTHROPIC/USDT:USDT | +6.23% | $92,274,915.26 |
+| FRHCSTOCK/USDT:USDT | +5.98% | $1,224,316.19 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| ANTHROPIC/USDT:USDT | below_1h_threshold | +4.66% | +4.72% |
-| BULLA/USDT:USDT | below_1h_threshold | +4.30% | +4.35% |
-| UVXY/USDT:USDT | below_1h_threshold | +3.01% | +3.07% |
-| NVDL/USDT:USDT | below_1h_threshold | +0.43% | +0.49% |
-| SQQQ/USDT:USDT | below_1h_threshold | +0.38% | +0.44% |
+| ANTHROPIC/USDT:USDT | below_1h_threshold | +4.66% | +4.97% |
+| UVXY/USDT:USDT | below_1h_threshold | +3.01% | +3.32% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +1.18% | +1.49% |
+| HYPE/USDT:USDT | below_1h_threshold | +0.61% | +0.92% |
+| MEME/USDT:USDT | below_1h_threshold | +0.57% | +0.87% |
 
 ## 7. 次に見るべき不足
 
