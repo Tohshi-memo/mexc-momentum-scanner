@@ -1,13 +1,13 @@
 # Decision Report
 
-- generated_at: 2026-12-04T23:37:11.846317+00:00
+- generated_at: 2026-12-04T23:41:41.253582+00:00
 - source: `data/experiments.json` + archive=True
-- closed shadow trades: **20462**
+- closed shadow trades: **20463**
 
 ## 1. 今日の判断
 
 - 結論: **MARKET SHORTは実行候補。直近EV +1.99% / filled 20/20。**
-- 全期間 MARKET基準: n=20462, expectancy=+0.02%
+- 全期間 MARKET基準: n=20463, expectancy=+0.02%
 - 直近20件 MARKET基準: n=20, expectancy=+1.99%
 - live採用条件: `MARKET`のみ / EV >= +0.20% / filled >= 10
 
@@ -24,8 +24,8 @@
 | MARKET | 20/20 | 100.0% | +1.99% | **+1.99%** |
 | LIMIT_3PCT | 14/20 | 70.0% | +1.16% | **+0.81%** |
 | LIMIT_8PCT | 2/20 | 10.0% | +5.85% | **+0.59%** |
-| LIMIT_1PCT | 16/20 | 80.0% | +0.70% | **+0.56%** |
-| LIMIT_2PCT | 14/20 | 70.0% | +0.60% | **+0.42%** |
+| LIMIT_1PCT | 16/20 | 80.0% | +0.69% | **+0.55%** |
+| LIMIT_2PCT | 14/20 | 70.0% | +0.59% | **+0.42%** |
 
 ### シャドウ上位 LONG
 
@@ -35,7 +35,7 @@
 | LIMIT_10PCT_LONG | 2/20 | 10.0% | +2.38% | **+0.24%** |
 | LIMIT_9PCT_LONG | 3/20 | 15.0% | +1.20% | **+0.18%** |
 | LIMIT_1PCT_LONG | 19/20 | 95.0% | +0.13% | **+0.12%** |
-| LIMIT_2PCT_LONG | 16/20 | 80.0% | +0.04% | **+0.03%** |
+| MARKET_LONG | 20/20 | 100.0% | +0.01% | **+0.01%** |
 
 ## 2. $100 Live Portfolio
 
@@ -46,32 +46,32 @@
 
 ## 3. Safe Adaptive DryRun ($100)
 
-- 残高: **$2,544.39** / 初期 $100.00 (+2444.39%)
-- 確定: 8165件 (Win 2338 / Loss 2607 / Flat 3220) / skip 8858件
+- 残高: **$2,531.66** / 初期 $100.00 (+2431.66%)
+- 確定: 8166件 (Win 2338 / Loss 2608 / Flat 3220) / skip 8858件
 - 成長率目線: 平均log +0.000396 / 幾何平均 +0.040% per trade / maxDD +9.04%
 - 次の候補: `MARKET` (selected_by_recent_avg_log_return) / risk 0.50% / daily stop 2.0% / DD stop 10.0%
-- 最新: VVV/USDT:USDT `LIMIT_9PCT_LONG` EXPIRED account +0.18% 残高後 $2,544.39
+- 最新: ALGO/USDT:USDT `MARKET` SL_HIT account -0.50% 残高後 $2,531.66
 
 ## 4. Robust Adaptive DryRun ($100)
 
 - 残高: **$501.63** / 初期 $100.00 (+401.63%)
-- 確定: 5580件 (Win 1481 / Loss 1172 / Flat 2927) / skip 8293件
+- 確定: 5581件 (Win 1481 / Loss 1172 / Flat 2928) / skip 8293件
 - 成長率目線: 平均log +0.000289 / 幾何平均 +0.029% per trade / maxDD +4.29%
 - 次の候補: `LIMIT_9PCT_LONG` (selected_by_robust_growth_score) / robust_score +0.0665 / risk 0.35% / cost 0.15% / daily stop 1.5% / DD stop 8.0%
-- 最新: VVV/USDT:USDT `LIMIT_9PCT_LONG` EXPIRED account +0.11% 残高後 $501.63
+- 最新: ALGO/USDT:USDT `LIMIT_9PCT_LONG` EXPIRED account +0.00% 残高後 $501.63
 
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8624件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8625件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `MARKET` (selected_by_causal_log_growth) / causal_score +0.000326 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-04T23:36:59.082618+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -2.04% price=45054.8
+- 更新: 2026-12-04T23:41:21.689615+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -0.81% price=45620.0
 - Funnel: target 1110 → liquid 160 → pre 50 → checked 50 → surge 1 → strict 1
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
@@ -80,21 +80,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BTW/USDT:USDT | +13.22% | $19,186,243.33 |
-| BULLA/USDT:USDT | +9.83% | $7,346,872.52 |
-| FRHCSTOCK/USDT:USDT | +6.16% | $1,237,786.77 |
-| ANTHROPIC/USDT:USDT | +5.86% | $93,832,503.85 |
-| UVXY/USDT:USDT | +4.24% | $1,710,622.48 |
+| BTW/USDT:USDT | +13.85% | $19,229,340.62 |
+| BULLA/USDT:USDT | +11.90% | $7,348,719.96 |
+| FRHCSTOCK/USDT:USDT | +6.22% | $1,238,092.26 |
+| ANTHROPIC/USDT:USDT | +6.12% | $94,126,212.59 |
+| ALGO/USDT:USDT | +4.61% | $10,082,819.51 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| LNGSTOCK/USDT:USDT | below_1h_threshold | +2.91% | +4.94% |
-| SOXS/USDT:USDT | below_1h_threshold | +2.43% | +4.46% |
-| SQQQ/USDT:USDT | below_1h_threshold | +1.09% | +3.13% |
-| UVXY/USDT:USDT | below_1h_threshold | +0.76% | +2.80% |
-| BULLA/USDT:USDT | below_1h_threshold | +0.23% | +2.26% |
+| VVV/USDT:USDT | below_1h_threshold | +3.20% | +4.01% |
+| LNGSTOCK/USDT:USDT | below_1h_threshold | +2.91% | +3.71% |
+| SOXS/USDT:USDT | below_1h_threshold | +2.43% | +3.24% |
+| BULLA/USDT:USDT | below_1h_threshold | +2.10% | +2.90% |
+| SQQQ/USDT:USDT | below_1h_threshold | +1.09% | +1.90% |
 
 ## 7. 次に見るべき不足
 
