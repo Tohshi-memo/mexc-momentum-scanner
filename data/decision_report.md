@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-04T04:06:22.051875+00:00
+- generated_at: 2026-12-04T04:11:24.087587+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20398**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-04T04:06:07.814936+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.17% price=51936.7
+- 更新: 2026-12-04T04:11:09.705389+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.24% price=51900.6
 - Funnel: target 1108 → liquid 160 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| EVAA/USDT:USDT | +30.89% | $260,772,861.53 |
-| BLESS/USDT:USDT | +10.96% | $7,036,333.11 |
-| SOXS/USDT:USDT | +9.84% | $164,541,460.85 |
-| GPROSTOCK/USDT:USDT | +7.02% | $3,158,494.50 |
-| ARIA/USDT:USDT | +5.42% | $1,035,525.94 |
+| EVAA/USDT:USDT | +36.34% | $261,088,547.51 |
+| BLESS/USDT:USDT | +11.01% | $7,038,869.58 |
+| SOXS/USDT:USDT | +10.32% | $165,201,288.14 |
+| GPROSTOCK/USDT:USDT | +7.96% | $3,161,025.88 |
+| SQQQ/USDT:USDT | +5.24% | $3,107,668.53 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| SOXS/USDT:USDT | below_1h_threshold | +1.52% | +1.69% |
-| CKB/USDT:USDT | below_1h_threshold | +1.18% | +1.34% |
-| SQQQ/USDT:USDT | below_1h_threshold | +0.73% | +0.90% |
-| MUBARAK/USDT:USDT | below_1h_threshold | +0.48% | +0.65% |
-| ZEC/USDT:USDT | below_1h_threshold | +0.44% | +0.61% |
+| EVAA/USDT:USDT | below_1h_threshold | +1.60% | +1.83% |
+| SOXS/USDT:USDT | below_1h_threshold | +1.52% | +1.76% |
+| SQQQ/USDT:USDT | below_1h_threshold | +0.73% | +0.97% |
+| S/USDT:USDT | below_1h_threshold | +0.56% | +0.79% |
+| IRYS/USDT:USDT | below_1h_threshold | +0.53% | +0.76% |
 
 ## 7. 次に見るべき不足
 
