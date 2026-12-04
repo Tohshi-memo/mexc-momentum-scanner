@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-04T05:26:08.314373+00:00
+- generated_at: 2026-12-04T05:31:34.091111+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20400**
 
@@ -63,37 +63,38 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8558件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8559件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `LIMIT_5PCT` (selected_by_causal_log_growth) / causal_score +0.000256 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-04T05:25:59.381053+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.07% price=51680.6
-- Funnel: target 1108 → liquid 161 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=1, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-04T05:31:17.138570+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.17% price=51733.9
+- Funnel: target 1108 → liquid 161 → pre 50 → checked 50 → surge 1 → strict 1
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| SOXS/USDT:USDT | +12.47% | $170,110,337.30 |
-| BLESS/USDT:USDT | +8.58% | $7,119,701.57 |
-| GPROSTOCK/USDT:USDT | +6.45% | $3,163,355.56 |
-| AGT/USDT:USDT | +6.37% | $3,206,258.78 |
-| SQQQ/USDT:USDT | +6.03% | $3,190,413.43 |
+| SOXS/USDT:USDT | +12.57% | $170,190,404.89 |
+| BLESS/USDT:USDT | +9.01% | $7,130,325.95 |
+| EVAA/USDT:USDT | +7.82% | $259,158,296.31 |
+| GPROSTOCK/USDT:USDT | +7.21% | $3,163,697.08 |
+| SQQQ/USDT:USDT | +6.01% | $3,190,745.34 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| CKB/USDT:USDT | below_relative_strength | +5.02% | +4.96% |
-| EVAA/USDT:USDT | below_1h_threshold | +3.19% | +3.12% |
-| BTW/USDT:USDT | below_1h_threshold | +2.39% | +2.32% |
-| AGT/USDT:USDT | below_1h_threshold | +2.04% | +1.97% |
-| SOXS/USDT:USDT | below_1h_threshold | +1.66% | +1.59% |
+| FIGHT/USDT:USDT | below_1h_threshold | +4.65% | +4.48% |
+| CKB/USDT:USDT | below_1h_threshold | +3.07% | +2.90% |
+| BTW/USDT:USDT | below_1h_threshold | +2.79% | +2.62% |
+| SOXS/USDT:USDT | below_1h_threshold | +1.66% | +1.49% |
+| GPROSTOCK/USDT:USDT | below_1h_threshold | +1.42% | +1.25% |
 
 ## 7. 次に見るべき不足
 
