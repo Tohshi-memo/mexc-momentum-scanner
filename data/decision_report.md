@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-04T15:36:32.034828+00:00
+- generated_at: 2026-12-04T15:41:36.104040+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20430**
 
@@ -70,9 +70,9 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-04T15:36:15.925475+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -0.88% price=51018.1
-- Funnel: target 1110 → liquid 153 → pre 50 → checked 50 → surge 2 → strict 2
+- 更新: 2026-12-04T15:41:17.117996+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -0.77% price=51070.9
+- Funnel: target 1110 → liquid 155 → pre 50 → checked 50 → surge 2 → strict 2
 - Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
@@ -80,21 +80,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BLESS/USDT:USDT | +26.08% | $7,868,305.65 |
-| IDOL/USDT:USDT | +25.65% | $1,994,731.38 |
-| SOXS/USDT:USDT | +18.99% | $167,410,760.82 |
-| BIGTIME/USDT:USDT | +18.30% | $4,549,696.00 |
-| GPROSTOCK/USDT:USDT | +14.42% | $3,248,062.43 |
+| BLESS/USDT:USDT | +25.79% | $7,965,788.75 |
+| IDOL/USDT:USDT | +19.12% | $2,070,657.93 |
+| SOXS/USDT:USDT | +18.54% | $169,014,808.59 |
+| BIGTIME/USDT:USDT | +18.22% | $4,554,010.18 |
+| GPROSTOCK/USDT:USDT | +13.47% | $3,248,786.01 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| GPROSTOCK/USDT:USDT | below_1h_threshold | +4.05% | +4.93% |
-| BLESS/USDT:USDT | below_1h_threshold | +3.12% | +4.00% |
-| MRNASTOCK/USDT:USDT | below_1h_threshold | +1.50% | +2.38% |
-| METASTOCK/USDT:USDT | below_1h_threshold | +1.34% | +2.22% |
-| PLTRSTOCK/USDT:USDT | below_1h_threshold | +1.33% | +2.21% |
+| GPROSTOCK/USDT:USDT | below_1h_threshold | +4.05% | +4.82% |
+| BLESS/USDT:USDT | below_1h_threshold | +3.31% | +4.08% |
+| MRNASTOCK/USDT:USDT | below_1h_threshold | +1.50% | +2.28% |
+| METASTOCK/USDT:USDT | below_1h_threshold | +1.34% | +2.11% |
+| PLTRSTOCK/USDT:USDT | below_1h_threshold | +1.33% | +2.10% |
 
 ## 7. 次に見るべき不足
 
