@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-03T23:56:19.464333+00:00
+- generated_at: 2026-12-04T00:01:16.427588+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20390**
 
@@ -70,30 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-03T23:56:07.984494+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -1.11% price=53100.1
-- Funnel: target 1108 → liquid 163 → pre 50 → checked 50 → surge 0 → strict 0
+- 更新: 2026-12-04T00:01:07.809282+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.15% price=52910.3
+- Funnel: target 1108 → liquid 161 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| EVAA/USDT:USDT | +110.21% | $246,942,566.71 |
-| SNXX/USDT:USDT | +15.41% | $61,402,993.89 |
-| BLESS/USDT:USDT | +11.42% | $7,162,560.34 |
-| ARIA/USDT:USDT | +8.28% | $1,037,112.77 |
-| SNDKSTOCK/USDT:USDT | +7.83% | $157,108,140.55 |
+| EVAA/USDT:USDT | +107.26% | $245,065,574.61 |
+| SNXX/USDT:USDT | +15.45% | $60,008,221.27 |
+| BLESS/USDT:USDT | +12.79% | $6,964,710.60 |
+| SNDKSTOCK/USDT:USDT | +7.61% | $156,216,872.16 |
+| ZEC/USDT:USDT | +6.93% | $1,558,019,635.33 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| EVAA/USDT:USDT | below_1h_threshold | +4.22% | +5.33% |
-| SNXX/USDT:USDT | below_1h_threshold | +2.44% | +3.56% |
-| KORU/USDT:USDT | below_1h_threshold | +2.33% | +3.44% |
-| MUU/USDT:USDT | below_1h_threshold | +1.53% | +2.64% |
-| SNDKSTOCK/USDT:USDT | below_1h_threshold | +1.44% | +2.55% |
+| ANTHROPIC/USDT:USDT | below_1h_threshold | +1.64% | +1.49% |
+| ALUMINUM/USDT:USDT | below_1h_threshold | +0.44% | +0.29% |
+| PONS/USDT:USDT | below_1h_threshold | +0.37% | +0.22% |
+| HYPE/USDT:USDT | below_1h_threshold | +0.35% | +0.20% |
+| ZEC/USDT:USDT | below_1h_threshold | +0.35% | +0.20% |
 
 ## 7. 次に見るべき不足
 
