@@ -4,7 +4,7 @@
   "initial_capital": 100.0,
   "balance": 117.6114169450822,
   "started_at": "2026-07-11T08:56:50.346675+00:00",
-  "updated_at": "2026-12-04T11:26:23.489657+00:00",
+  "updated_at": "2026-12-04T11:31:25.967345+00:00",
   "high_watermark": 128.08262302711162,
   "max_drawdown_pct": 8.205992703625467,
   "loss_streak": 0,
@@ -225175,112 +225175,6 @@
   ],
   "skipped": [
     {
-      "key": "FIGHT/USDT:USDT|2026-11-29T18:36:11.003185+00:00",
-      "symbol": "FIGHT/USDT:USDT",
-      "detected_at": "2026-11-29T18:36:11.003185+00:00",
-      "reason": "portfolio_drawdown_stop",
-      "decision": {
-        "strategy": "LIMIT_7PCT",
-        "direction": "short",
-        "reason": "selected_by_causal_log_growth",
-        "causal_score": 0.00019250339183032056,
-        "robust_score": 0.00019250339183032056,
-        "causal_history_count": 19916,
-        "fast": {
-          "strategy": "LIMIT_7PCT",
-          "direction": "short",
-          "total": 50,
-          "filled": 13,
-          "fill_rate": 0.26,
-          "avg_pnl_pct": 2.958554996405459,
-          "effective_ev_pct": 0.7692242990654193,
-          "avg_log_return": 0.0003409165009146816,
-          "geometric_return_pct": 0.034097461954929464,
-          "avg_account_return_pct": 0.03417856308411209,
-          "max_drawdown_pct": 0.34969374999999214,
-          "max_loss_streak": 2
-        },
-        "recent": {
-          "strategy": "LIMIT_7PCT",
-          "direction": "short",
-          "total": 50,
-          "filled": 13,
-          "fill_rate": 0.26,
-          "avg_pnl_pct": 2.958554996405459,
-          "effective_ev_pct": 0.7692242990654193,
-          "avg_log_return": 0.0003409165009146816,
-          "geometric_return_pct": 0.034097461954929464,
-          "avg_account_return_pct": 0.03417856308411209,
-          "max_drawdown_pct": 0.34969374999999214,
-          "max_loss_streak": 2
-        },
-        "mid": {
-          "strategy": "LIMIT_7PCT",
-          "direction": "short",
-          "total": 200,
-          "filled": 33,
-          "fill_rate": 0.165,
-          "avg_pnl_pct": 1.3419286321155455,
-          "effective_ev_pct": 0.22141822429906502,
-          "avg_log_return": 0.00010103240520857053,
-          "geometric_return_pct": 0.010103750915391174,
-          "avg_account_return_pct": 0.010146422313084102,
-          "max_drawdown_pct": 0.6981646428121052,
-          "max_loss_streak": 4
-        },
-        "long": {
-          "strategy": "LIMIT_7PCT",
-          "direction": "short",
-          "total": 1000,
-          "filled": 122,
-          "fill_rate": 0.122,
-          "avg_pnl_pct": 1.9165571249446525,
-          "effective_ev_pct": 0.2338199692432476,
-          "avg_log_return": 0.0001034909838477784,
-          "geometric_return_pct": 0.010349633922435153,
-          "avg_account_return_pct": 0.010377254672897181,
-          "max_drawdown_pct": 0.6981646428121121,
-          "max_loss_streak": 4
-        },
-        "all": {
-          "strategy": "LIMIT_7PCT",
-          "direction": "short",
-          "total": 1000,
-          "filled": 122,
-          "fill_rate": 0.122,
-          "avg_pnl_pct": 1.9165571249446525,
-          "effective_ev_pct": 0.2338199692432476,
-          "avg_log_return": 0.0001034909838477784,
-          "geometric_return_pct": 0.010349633922435153,
-          "avg_account_return_pct": 0.010377254672897181,
-          "max_drawdown_pct": 0.6981646428121121,
-          "max_loss_streak": 4
-        },
-        "alternatives": [
-          {
-            "strategy": "LIMIT_8PCT",
-            "direction": "short",
-            "causal_score": 0.00016543377330922572
-          },
-          {
-            "strategy": "LIMIT_2PCT_LONG",
-            "direction": "long",
-            "causal_score": 0.00014999245420307594
-          },
-          {
-            "strategy": "LIMIT_9PCT",
-            "direction": "short",
-            "causal_score": 0.00014978200536176935
-          },
-          {
-            "strategy": "LIMIT_5PCT",
-            "direction": "short",
-            "causal_score": 0.0001150657703344086
-          }
-        ]
-      }
-    },
-    {
       "key": "EVAA/USDT:USDT|2026-11-29T18:41:07.674952+00:00",
       "symbol": "EVAA/USDT:USDT",
       "detected_at": "2026-11-29T18:41:07.674952+00:00",
@@ -276756,9 +276650,105 @@
           }
         ]
       }
+    },
+    {
+      "key": "FIGHT/USDT:USDT|2026-12-04T11:31:12.963239+00:00",
+      "symbol": "FIGHT/USDT:USDT",
+      "detected_at": "2026-12-04T11:31:12.963239+00:00",
+      "reason": "portfolio_drawdown_stop",
+      "decision": {
+        "strategy": "LIMIT_5PCT",
+        "direction": "short",
+        "reason": "selected_by_causal_log_growth",
+        "causal_score": 0.00021797444811539772,
+        "robust_score": 0.00021797444811539772,
+        "causal_history_count": 20414,
+        "fast": {
+          "strategy": "LIMIT_5PCT",
+          "direction": "short",
+          "total": 50,
+          "filled": 20,
+          "fill_rate": 0.4,
+          "avg_pnl_pct": 1.4966761791848031,
+          "effective_ev_pct": 0.5986704716739213,
+          "avg_log_return": 0.0002604421149991247,
+          "geometric_return_pct": 0.026047603299117483,
+          "avg_account_return_pct": 0.026102083333333265,
+          "max_drawdown_pct": 0.1749999999999984,
+          "max_loss_streak": 1
+        },
+        "recent": {
+          "strategy": "LIMIT_5PCT",
+          "direction": "short",
+          "total": 50,
+          "filled": 20,
+          "fill_rate": 0.4,
+          "avg_pnl_pct": 1.4966761791848031,
+          "effective_ev_pct": 0.5986704716739213,
+          "avg_log_return": 0.0002604421149991247,
+          "geometric_return_pct": 0.026047603299117483,
+          "avg_account_return_pct": 0.026102083333333265,
+          "max_drawdown_pct": 0.1749999999999984,
+          "max_loss_streak": 1
+        },
+        "mid": {
+          "strategy": "LIMIT_5PCT",
+          "direction": "short",
+          "total": 200,
+          "filled": 79,
+          "fill_rate": 0.395,
+          "avg_pnl_pct": 1.0902456129500715,
+          "effective_ev_pct": 0.43064701711527825,
+          "avg_log_return": 0.00019315557344345996,
+          "geometric_return_pct": 0.019317422918230243,
+          "avg_account_return_pct": 0.019362875277697034,
+          "max_drawdown_pct": 0.31471234041016755,
+          "max_loss_streak": 1
+        },
+        "long": {
+          "strategy": "LIMIT_5PCT",
+          "direction": "short",
+          "total": 1000,
+          "filled": 364,
+          "fill_rate": 0.364,
+          "avg_pnl_pct": 0.6579373699704688,
+          "effective_ev_pct": 0.23948920266925064,
+          "avg_log_return": 0.00011189741888560763,
+          "geometric_return_pct": 0.011190367963531678,
+          "avg_account_return_pct": 0.011229407363935585,
+          "max_drawdown_pct": 0.7819773099547489,
+          "max_loss_streak": 3
+        },
+        "all": {
+          "strategy": "LIMIT_5PCT",
+          "direction": "short",
+          "total": 1000,
+          "filled": 364,
+          "fill_rate": 0.364,
+          "avg_pnl_pct": 0.6579373699704688,
+          "effective_ev_pct": 0.23948920266925064,
+          "avg_log_return": 0.00011189741888560763,
+          "geometric_return_pct": 0.011190367963531678,
+          "avg_account_return_pct": 0.011229407363935585,
+          "max_drawdown_pct": 0.7819773099547489,
+          "max_loss_streak": 3
+        },
+        "alternatives": [
+          {
+            "strategy": "LIMIT_9PCT_LONG",
+            "direction": "long",
+            "causal_score": 0.00020170669412169424
+          },
+          {
+            "strategy": "LIMIT_7PCT",
+            "direction": "short",
+            "causal_score": 9.764394271131831e-05
+          }
+        ]
+      }
     }
   ],
-  "skipped_count": 8578,
+  "skipped_count": 8579,
   "applied_keys": [
     "0G/USDT:USDT|2026-07-15T11:56:14.447509+00:00",
     "0G/USDT:USDT|2026-07-15T12:06:12.763179+00:00",
@@ -281982,6 +281972,7 @@
     "FIGHT/USDT:USDT|2026-12-04T06:16:05.901247+00:00",
     "FIGHT/USDT:USDT|2026-12-04T06:56:16.303952+00:00",
     "FIGHT/USDT:USDT|2026-12-04T09:51:15.367054+00:00",
+    "FIGHT/USDT:USDT|2026-12-04T11:31:12.963239+00:00",
     "FILECOIN/USDT:USDT|2026-09-01T17:26:19.132258+00:00",
     "FILECOIN/USDT:USDT|2026-09-13T14:21:09.551076+00:00",
     "FILECOIN/USDT:USDT|2026-09-13T14:36:07.777127+00:00",
