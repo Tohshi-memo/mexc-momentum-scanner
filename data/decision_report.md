@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-04T00:16:30.886355+00:00
+- generated_at: 2026-12-04T00:21:24.579368+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20391**
 
@@ -63,37 +63,39 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8549件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8550件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `LIMIT_5PCT` (selected_by_causal_log_growth) / causal_score +0.000279 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-04T00:16:14.242811+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.41% price=52615.7
-- Funnel: target 1108 → liquid 161 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-04T00:21:10.004076+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.26% price=52694.8
+- Funnel: target 1108 → liquid 162 → pre 50 → checked 50 → surge 1 → strict 0
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 69.1 >= 65=1
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| EVAA/USDT:USDT | +101.75% | $246,860,443.36 |
-| SNXX/USDT:USDT | +12.92% | $60,540,073.86 |
-| BLESS/USDT:USDT | +11.80% | $7,127,592.89 |
-| AGT/USDT:USDT | +7.27% | $3,138,012.63 |
-| ARIA/USDT:USDT | +6.90% | $1,048,719.77 |
+| EVAA/USDT:USDT | +99.09% | $247,467,050.23 |
+| SNXX/USDT:USDT | +13.08% | $60,794,259.73 |
+| BLESS/USDT:USDT | +11.58% | $7,154,870.53 |
+| GPROSTOCK/USDT:USDT | +11.19% | $1,308,900.63 |
+| AGT/USDT:USDT | +7.15% | $3,140,495.27 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| ANTHROPIC/USDT:USDT | below_1h_threshold | +1.64% | +2.05% |
-| OPENAI/USDT:USDT | below_1h_threshold | +0.81% | +1.22% |
-| SQQQ/USDT:USDT | below_1h_threshold | +0.75% | +1.16% |
-| AGT/USDT:USDT | below_1h_threshold | +0.59% | +1.01% |
-| ALUMINUM/USDT:USDT | below_1h_threshold | +0.44% | +0.85% |
+| ANTHROPIC/USDT:USDT | below_1h_threshold | +1.64% | +1.90% |
+| OPENAI/USDT:USDT | below_1h_threshold | +1.24% | +1.50% |
+| SQQQ/USDT:USDT | below_1h_threshold | +0.75% | +1.01% |
+| DOGE/USDT:USDT | below_1h_threshold | +0.62% | +0.88% |
+| PONS/USDT:USDT | below_1h_threshold | +0.55% | +0.81% |
 
 ## 7. 次に見るべき不足
 
