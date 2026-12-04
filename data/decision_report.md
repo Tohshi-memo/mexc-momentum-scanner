@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-04T23:26:29.568597+00:00
+- generated_at: 2026-12-04T23:34:56.891593+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20462**
 
@@ -63,37 +63,38 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8623件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8624件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `MARKET` (selected_by_causal_log_growth) / causal_score +0.000326 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-04T23:26:19.191978+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -2.04% price=45051.9
-- Funnel: target 1110 → liquid 159 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-04T23:34:39.921485+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -2.02% price=45059.9
+- Funnel: target 1110 → liquid 159 → pre 50 → checked 50 → surge 1 → strict 1
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BTW/USDT:USDT | +15.27% | $19,062,297.06 |
-| BULLA/USDT:USDT | +9.47% | $7,329,467.19 |
-| ANTHROPIC/USDT:USDT | +6.71% | $93,512,605.18 |
-| FRHCSTOCK/USDT:USDT | +6.47% | $1,236,071.85 |
-| ZEC/USDT:USDT | +5.17% | $1,286,251,745.75 |
+| BTW/USDT:USDT | +14.16% | $19,146,847.44 |
+| BULLA/USDT:USDT | +9.85% | $7,342,604.93 |
+| ANTHROPIC/USDT:USDT | +6.33% | $93,827,406.51 |
+| FRHCSTOCK/USDT:USDT | +6.06% | $1,237,657.33 |
+| LNGSTOCK/USDT:USDT | +4.14% | $1,302,620.14 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| VVV/USDT:USDT | below_1h_threshold | +3.20% | +5.24% |
-| ZEC/USDT:USDT | below_1h_threshold | +3.05% | +5.09% |
-| LNGSTOCK/USDT:USDT | below_1h_threshold | +2.91% | +4.95% |
-| SOXS/USDT:USDT | below_1h_threshold | +2.43% | +4.47% |
-| HYPE/USDT:USDT | below_1h_threshold | +1.75% | +3.79% |
+| VVV/USDT:USDT | below_1h_threshold | +3.12% | +5.14% |
+| LNGSTOCK/USDT:USDT | below_1h_threshold | +2.91% | +4.93% |
+| SOXS/USDT:USDT | below_1h_threshold | +2.43% | +4.45% |
+| SQQQ/USDT:USDT | below_1h_threshold | +1.09% | +3.12% |
+| UVXY/USDT:USDT | below_1h_threshold | +0.76% | +2.78% |
 
 ## 7. 次に見るべき不足
 
