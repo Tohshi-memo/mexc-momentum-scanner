@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-04T20:26:33.327398+00:00
+- generated_at: 2026-12-04T20:31:40.055830+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20453**
 
@@ -70,31 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-04T20:26:21.111321+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -1.21% price=48180.6
-- Funnel: target 1110 → liquid 148 → pre 50 → checked 50 → surge 1 → strict 1
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-04T20:31:25.761901+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -1.78% price=47902.0
+- Funnel: target 1110 → liquid 148 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BULLA/USDT:USDT | +21.67% | $6,422,209.75 |
-| BTW/USDT:USDT | +19.45% | $16,043,881.45 |
-| MUU/USDT:USDT | +5.01% | $26,695,522.23 |
-| FRHCSTOCK/USDT:USDT | +4.23% | $1,207,715.04 |
-| SNXX/USDT:USDT | +4.04% | $80,494,017.55 |
+| BTW/USDT:USDT | +19.44% | $16,120,399.97 |
+| BULLA/USDT:USDT | +18.07% | $6,474,932.44 |
+| MUU/USDT:USDT | +4.78% | $26,913,683.48 |
+| ZEC/USDT:USDT | +4.23% | $1,339,337,111.03 |
+| ANTHROPIC/USDT:USDT | +3.73% | $94,062,850.79 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| BTW/USDT:USDT | below_1h_threshold | +3.82% | +5.03% |
-| MUU/USDT:USDT | below_1h_threshold | +1.76% | +2.98% |
-| SNXX/USDT:USDT | below_1h_threshold | +1.15% | +2.36% |
-| NBISSTOCK/USDT:USDT | below_1h_threshold | +0.96% | +2.17% |
-| CSOPSKHYNIX2L/USDT:USDT | below_1h_threshold | +0.84% | +2.05% |
+| BULLA/USDT:USDT | below_1h_threshold | +4.30% | +6.08% |
+| BTW/USDT:USDT | below_1h_threshold | +4.02% | +5.80% |
+| MUU/USDT:USDT | below_1h_threshold | +1.76% | +3.55% |
+| SNXX/USDT:USDT | below_1h_threshold | +1.15% | +2.93% |
+| NBISSTOCK/USDT:USDT | below_1h_threshold | +0.96% | +2.74% |
 
 ## 7. 次に見るべき不足
 
