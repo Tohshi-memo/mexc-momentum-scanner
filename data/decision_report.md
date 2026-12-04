@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-04T17:41:31.707761+00:00
+- generated_at: 2026-12-04T17:46:43.967354+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20437**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-04T17:41:13.966358+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -0.56% price=50389.2
+- 更新: 2026-12-04T17:46:23.652744+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -0.63% price=50354.3
 - Funnel: target 1110 → liquid 152 → pre 50 → checked 50 → surge 4 → strict 4
 - Surge前reject: below_1h_threshold=46, below_relative_strength=0, invalid_ohlcv=0, errors=0
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
@@ -80,21 +80,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| HNT/USDT:USDT | +6.53% | $1,016,811.04 |
-| FRHCSTOCK/USDT:USDT | +5.21% | $1,132,386.99 |
-| AAOISTOCK/USDT:USDT | +4.71% | $1,562,993.25 |
-| BTW/USDT:USDT | +4.26% | $11,388,622.59 |
-| ANTHROPIC/USDT:USDT | +3.47% | $90,712,569.99 |
+| HNT/USDT:USDT | +5.58% | $1,046,399.20 |
+| BTW/USDT:USDT | +5.37% | $11,431,992.46 |
+| AAOISTOCK/USDT:USDT | +5.18% | $1,573,181.52 |
+| FRHCSTOCK/USDT:USDT | +4.73% | $1,134,252.44 |
+| RIVER/USDT:USDT | +4.71% | $12,921,876.53 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| MVLL/USDT:USDT | below_1h_threshold | +4.32% | +4.89% |
-| AAOISTOCK/USDT:USDT | below_1h_threshold | +4.03% | +4.60% |
-| IRENSTOCK/USDT:USDT | below_1h_threshold | +4.01% | +4.58% |
-| SNDKSTOCK/USDT:USDT | below_1h_threshold | +3.29% | +3.85% |
-| CSOPSKHYNIX2L/USDT:USDT | below_1h_threshold | +3.24% | +3.81% |
+| MVLL/USDT:USDT | below_1h_threshold | +4.32% | +4.95% |
+| AAOISTOCK/USDT:USDT | below_1h_threshold | +4.03% | +4.67% |
+| IRENSTOCK/USDT:USDT | below_1h_threshold | +4.01% | +4.64% |
+| SNDKSTOCK/USDT:USDT | below_1h_threshold | +3.29% | +3.92% |
+| CSOPSKHYNIX2L/USDT:USDT | below_1h_threshold | +3.24% | +3.88% |
 
 ## 7. 次に見るべき不足
 
