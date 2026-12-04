@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-04T10:41:35.986700+00:00
+- generated_at: 2026-12-04T10:46:18.526503+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20415**
 
@@ -70,31 +70,31 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-04T10:41:16.673665+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +2.05% price=51508.9
+- 更新: 2026-12-04T10:46:06.926443+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +2.10% price=51533.6
 - Funnel: target 1108 → liquid 155 → pre 50 → checked 50 → surge 1 → strict 1
-- Surge前reject: below_1h_threshold=48, below_relative_strength=1, invalid_ohlcv=0, errors=0
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BIGTIME/USDT:USDT | +30.08% | $2,885,545.98 |
-| BULLA/USDT:USDT | +19.95% | $3,308,381.75 |
-| SOXS/USDT:USDT | +12.62% | $169,985,423.10 |
-| GPROSTOCK/USDT:USDT | +10.62% | $3,178,771.81 |
-| PIEVERSE/USDT:USDT | +6.81% | $1,079,182.04 |
+| BIGTIME/USDT:USDT | +30.92% | $2,900,281.44 |
+| BULLA/USDT:USDT | +21.26% | $3,422,008.43 |
+| SOXS/USDT:USDT | +12.90% | $170,178,687.15 |
+| GPROSTOCK/USDT:USDT | +8.91% | $3,182,111.75 |
+| PIEVERSE/USDT:USDT | +7.75% | $1,081,540.46 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| RIVER/USDT:USDT | below_relative_strength | +5.90% | +3.85% |
-| ZEC/USDT:USDT | below_1h_threshold | +2.82% | +0.78% |
-| S/USDT:USDT | below_1h_threshold | +2.56% | +0.51% |
-| BIGTIME/USDT:USDT | below_1h_threshold | +2.24% | +0.19% |
-| ETH/USDT:USDT | below_1h_threshold | +1.90% | -0.15% |
+| S/USDT:USDT | below_1h_threshold | +3.04% | +0.94% |
+| ZEC/USDT:USDT | below_1h_threshold | +2.69% | +0.59% |
+| BIGTIME/USDT:USDT | below_1h_threshold | +2.59% | +0.49% |
+| WIF/USDT:USDT | below_1h_threshold | +2.36% | +0.27% |
+| PONS/USDT:USDT | below_1h_threshold | +2.03% | -0.06% |
 
 ## 7. 次に見るべき不足
 
