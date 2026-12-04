@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-04T01:56:34.245446+00:00
+- generated_at: 2026-12-04T02:01:14.863990+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20393**
 
@@ -63,39 +63,39 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8553件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8554件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `LIMIT_5PCT` (selected_by_causal_log_growth) / causal_score +0.000252 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-04T01:56:19.536603+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.06% price=52817.3
-- Funnel: target 1108 → liquid 161 → pre 50 → checked 50 → surge 1 → strict 0
+- 更新: 2026-12-04T02:01:04.478987+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.11% price=52581.1
+- Funnel: target 1108 → liquid 160 → pre 50 → checked 50 → surge 1 → strict 0
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 67.2 >= 65=1
+- Strict後reject: 4h RSI 71.5 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| EVAA/USDT:USDT | +92.43% | $254,345,174.49 |
-| ZHIPUSTOCK/USDT:USDT | +16.48% | $5,436,582.51 |
-| SNXX/USDT:USDT | +14.22% | $63,928,707.25 |
-| BLESS/USDT:USDT | +13.86% | $7,109,384.99 |
-| ARIA/USDT:USDT | +10.40% | $1,071,620.76 |
+| EVAA/USDT:USDT | +79.15% | $248,238,753.30 |
+| ZHIPUSTOCK/USDT:USDT | +14.72% | $4,598,212.11 |
+| SNXX/USDT:USDT | +13.75% | $63,025,487.12 |
+| BLESS/USDT:USDT | +13.10% | $6,910,341.03 |
+| GPROSTOCK/USDT:USDT | +9.86% | $3,155,485.71 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| MUBARAK/USDT:USDT | below_1h_threshold | +3.69% | +3.76% |
-| CSOPSKHYNIX2L/USDT:USDT | below_1h_threshold | +3.61% | +3.67% |
-| BLESS/USDT:USDT | below_1h_threshold | +2.44% | +2.50% |
-| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +2.31% | +2.37% |
-| ARIA/USDT:USDT | below_1h_threshold | +2.23% | +2.30% |
+| FIGHT/USDT:USDT | below_1h_threshold | +2.85% | +2.73% |
+| LEAD/USDT:USDT | below_1h_threshold | +0.93% | +0.82% |
+| KORU/USDT:USDT | below_1h_threshold | +0.85% | +0.74% |
+| ANTHROPIC/USDT:USDT | below_1h_threshold | +0.76% | +0.65% |
+| OPENAI/USDT:USDT | below_1h_threshold | +0.38% | +0.27% |
 
 ## 7. 次に見るべき不足
 
