@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-04T17:17:06.756239+00:00
+- generated_at: 2026-12-04T17:21:43.206938+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20437**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-04T17:16:39.125908+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.19% price=50576.4
+- 更新: 2026-12-04T17:21:24.127092+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.19% price=50576.2
 - Funnel: target 1110 → liquid 147 → pre 50 → checked 50 → surge 5 → strict 5
 - Surge前reject: below_1h_threshold=45, below_relative_strength=0, invalid_ohlcv=0, errors=0
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
@@ -80,18 +80,18 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +10.45% | $12,111,597.46 |
-| SNXX/USDT:USDT | +6.74% | $74,039,128.85 |
-| MEME/USDT:USDT | +6.59% | $1,275,184.24 |
-| FRHCSTOCK/USDT:USDT | +6.52% | $1,111,876.35 |
-| SOXL/USDT:USDT | +6.41% | $1,733,368,586.53 |
+| RIVER/USDT:USDT | +9.55% | $12,236,398.50 |
+| SNXX/USDT:USDT | +7.01% | $74,168,856.32 |
+| FRHCSTOCK/USDT:USDT | +6.94% | $1,114,679.08 |
+| MEME/USDT:USDT | +5.76% | $1,276,279.18 |
+| SOXL/USDT:USDT | +5.18% | $1,741,731,221.69 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| RIVER/USDT:USDT | below_1h_threshold | +4.97% | +5.16% |
 | MVLL/USDT:USDT | below_1h_threshold | +4.32% | +4.52% |
+| RIVER/USDT:USDT | below_1h_threshold | +4.22% | +4.41% |
 | AAOISTOCK/USDT:USDT | below_1h_threshold | +4.03% | +4.23% |
 | IRENSTOCK/USDT:USDT | below_1h_threshold | +4.01% | +4.21% |
 | SNDKSTOCK/USDT:USDT | below_1h_threshold | +3.29% | +3.48% |
