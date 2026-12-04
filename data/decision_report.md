@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-04T07:26:22.720522+00:00
+- generated_at: 2026-12-04T07:31:28.135397+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20406**
 
@@ -63,37 +63,39 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8564件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8565件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `LIMIT_5PCT` (selected_by_causal_log_growth) / causal_score +0.000216 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-04T07:26:08.679344+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -0.59% price=51149.3
-- Funnel: target 1108 → liquid 158 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-04T07:31:13.394388+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.11% price=51510.1
+- Funnel: target 1108 → liquid 158 → pre 50 → checked 50 → surge 1 → strict 0
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 68.6 >= 65=1
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BIGTIME/USDT:USDT | +23.66% | $1,087,956.83 |
-| SOXS/USDT:USDT | +13.68% | $172,454,838.68 |
-| AGT/USDT:USDT | +10.10% | $3,166,666.39 |
-| BLESS/USDT:USDT | +6.49% | $6,839,449.12 |
-| SQQQ/USDT:USDT | +6.44% | $3,211,948.51 |
+| BIGTIME/USDT:USDT | +25.46% | $1,101,004.41 |
+| SOXS/USDT:USDT | +13.00% | $172,831,027.32 |
+| AGT/USDT:USDT | +11.29% | $3,196,336.33 |
+| BLESS/USDT:USDT | +7.61% | $6,846,217.64 |
+| SQQQ/USDT:USDT | +6.03% | $3,213,845.41 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| AGT/USDT:USDT | below_1h_threshold | +4.90% | +5.49% |
-| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +2.43% | +3.02% |
-| MRNASTOCK/USDT:USDT | below_1h_threshold | +1.89% | +2.47% |
-| PIEVERSE/USDT:USDT | below_1h_threshold | +0.90% | +1.49% |
-| BIGTIME/USDT:USDT | below_1h_threshold | +0.72% | +1.31% |
+| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +2.43% | +2.32% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +2.22% | +2.11% |
+| BIGTIME/USDT:USDT | below_1h_threshold | +2.18% | +2.07% |
+| MRNASTOCK/USDT:USDT | below_1h_threshold | +1.89% | +1.77% |
+| LIT/USDT:USDT | below_1h_threshold | +0.80% | +0.69% |
 
 ## 7. 次に見るべき不足
 
