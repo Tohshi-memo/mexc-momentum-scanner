@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-04T01:51:27.999957+00:00
+- generated_at: 2026-12-04T01:56:34.245446+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20393**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-04T01:51:15.774786+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -0.59% price=52540.5
+- 更新: 2026-12-04T01:56:19.536603+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.06% price=52817.3
 - Funnel: target 1108 → liquid 161 → pre 50 → checked 50 → surge 1 → strict 0
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 67.7 >= 65=1
+- Strict後reject: 4h RSI 67.2 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| EVAA/USDT:USDT | +85.58% | $253,631,731.75 |
-| ZHIPUSTOCK/USDT:USDT | +14.74% | $5,178,569.71 |
-| SNXX/USDT:USDT | +13.08% | $63,606,021.40 |
-| BLESS/USDT:USDT | +12.51% | $7,099,444.28 |
-| ARIA/USDT:USDT | +10.10% | $1,071,046.24 |
+| EVAA/USDT:USDT | +92.43% | $254,345,174.49 |
+| ZHIPUSTOCK/USDT:USDT | +16.48% | $5,436,582.51 |
+| SNXX/USDT:USDT | +14.22% | $63,928,707.25 |
+| BLESS/USDT:USDT | +13.86% | $7,109,384.99 |
+| ARIA/USDT:USDT | +10.40% | $1,071,620.76 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| CSOPSKHYNIX2L/USDT:USDT | below_1h_threshold | +3.61% | +4.19% |
-| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +2.31% | +2.90% |
-| ARIA/USDT:USDT | below_1h_threshold | +2.21% | +2.80% |
-| SKHYNIXSTOCK/USDT:USDT | below_1h_threshold | +2.00% | +2.59% |
-| MUU/USDT:USDT | below_1h_threshold | +1.98% | +2.57% |
+| MUBARAK/USDT:USDT | below_1h_threshold | +3.69% | +3.76% |
+| CSOPSKHYNIX2L/USDT:USDT | below_1h_threshold | +3.61% | +3.67% |
+| BLESS/USDT:USDT | below_1h_threshold | +2.44% | +2.50% |
+| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +2.31% | +2.37% |
+| ARIA/USDT:USDT | below_1h_threshold | +2.23% | +2.30% |
 
 ## 7. 次に見るべき不足
 
