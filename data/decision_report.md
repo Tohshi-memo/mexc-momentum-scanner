@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-04T11:16:36.624851+00:00
+- generated_at: 2026-12-04T11:21:40.634295+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20416**
 
@@ -70,31 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-04T11:16:24.319759+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.14% price=51310.3
-- Funnel: target 1108 → liquid 154 → pre 50 → checked 50 → surge 1 → strict 1
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-04T11:21:30.280140+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.04% price=51263.5
+- Funnel: target 1110 → liquid 154 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BIGTIME/USDT:USDT | +25.68% | $3,360,748.26 |
-| BULLA/USDT:USDT | +24.25% | $3,696,149.39 |
-| SOXS/USDT:USDT | +13.00% | $165,715,343.70 |
-| FIGHT/USDT:USDT | +10.88% | $9,069,108.52 |
-| GPROSTOCK/USDT:USDT | +7.40% | $3,181,508.08 |
+| BIGTIME/USDT:USDT | +26.59% | $3,376,990.75 |
+| BULLA/USDT:USDT | +25.80% | $3,716,689.46 |
+| SOXS/USDT:USDT | +13.10% | $165,746,823.31 |
+| FIGHT/USDT:USDT | +11.12% | $9,092,265.16 |
+| GPROSTOCK/USDT:USDT | +7.21% | $3,181,904.42 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| BULLA/USDT:USDT | below_1h_threshold | +3.35% | +3.21% |
-| FIGHT/USDT:USDT | below_1h_threshold | +2.38% | +2.24% |
-| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +1.42% | +1.28% |
-| ALGO/USDT:USDT | below_1h_threshold | +1.36% | +1.23% |
-| DHRSTOCK/USDT:USDT | below_1h_threshold | +0.90% | +0.76% |
+| BULLA/USDT:USDT | below_1h_threshold | +3.92% | +3.87% |
+| RIVER/USDT:USDT | below_1h_threshold | +3.77% | +3.73% |
+| FIGHT/USDT:USDT | below_1h_threshold | +2.47% | +2.43% |
+| STABLE/USDT:USDT | below_1h_threshold | +1.67% | +1.63% |
+| ALGO/USDT:USDT | below_1h_threshold | +1.60% | +1.56% |
 
 ## 7. 次に見るべき不足
 
