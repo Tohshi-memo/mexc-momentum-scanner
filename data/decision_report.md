@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-04T17:56:47.182791+00:00
+- generated_at: 2026-12-04T18:01:20.071618+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20438**
 
@@ -70,31 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-04T17:56:30.160232+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -0.83% price=50254.3
-- Funnel: target 1110 → liquid 152 → pre 50 → checked 50 → surge 4 → strict 4
-- Surge前reject: below_1h_threshold=46, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-04T18:01:08.540027+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -0.72% price=49803.2
+- Funnel: target 1110 → liquid 148 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| RIVER/USDT:USDT | +6.61% | $13,046,971.95 |
-| AAOISTOCK/USDT:USDT | +6.07% | $1,599,164.47 |
-| SNXX/USDT:USDT | +5.66% | $75,852,563.31 |
-| BTW/USDT:USDT | +5.07% | $11,540,712.58 |
-| SOXL/USDT:USDT | +5.00% | $1,795,158,386.35 |
+| RIVER/USDT:USDT | +7.15% | $12,528,893.54 |
+| AAOISTOCK/USDT:USDT | +5.76% | $1,565,528.26 |
+| FRHCSTOCK/USDT:USDT | +5.60% | $1,149,494.64 |
+| BTW/USDT:USDT | +5.51% | $10,936,280.42 |
+| SNXX/USDT:USDT | +5.12% | $73,805,300.58 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| MVLL/USDT:USDT | below_1h_threshold | +4.32% | +5.15% |
-| AAOISTOCK/USDT:USDT | below_1h_threshold | +4.03% | +4.86% |
-| IRENSTOCK/USDT:USDT | below_1h_threshold | +4.01% | +4.84% |
-| SNDKSTOCK/USDT:USDT | below_1h_threshold | +3.29% | +4.12% |
-| CSOPSKHYNIX2L/USDT:USDT | below_1h_threshold | +3.24% | +4.07% |
+| UVXY/USDT:USDT | below_1h_threshold | +3.51% | +4.23% |
+| ANTHROPIC/USDT:USDT | below_1h_threshold | +2.27% | +2.99% |
+| AAOISTOCK/USDT:USDT | below_1h_threshold | +1.56% | +2.28% |
+| RIVER/USDT:USDT | below_1h_threshold | +0.94% | +1.66% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +0.45% | +1.17% |
 
 ## 7. 次に見るべき不足
 
