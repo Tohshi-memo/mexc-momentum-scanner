@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-04T01:21:27.652471+00:00
+- generated_at: 2026-12-04T01:26:44.299703+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20393**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-04T01:21:13.168944+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.34% price=53030.5
+- 更新: 2026-12-04T01:26:29.723337+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.33% price=53023.3
 - Funnel: target 1108 → liquid 160 → pre 50 → checked 50 → surge 1 → strict 0
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 69.6 >= 65=1
+- Strict後reject: 4h RSI 67.9 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| EVAA/USDT:USDT | +81.02% | $248,822,737.26 |
-| SNXX/USDT:USDT | +14.46% | $61,432,345.87 |
-| BLESS/USDT:USDT | +11.67% | $7,013,727.49 |
-| GPROSTOCK/USDT:USDT | +11.57% | $3,153,452.04 |
-| ARIA/USDT:USDT | +9.32% | $1,054,206.71 |
+| EVAA/USDT:USDT | +72.90% | $249,993,280.20 |
+| SNXX/USDT:USDT | +14.50% | $61,963,000.33 |
+| BLESS/USDT:USDT | +11.42% | $7,042,818.65 |
+| GPROSTOCK/USDT:USDT | +10.05% | $3,153,909.80 |
+| ARIA/USDT:USDT | +9.43% | $1,055,433.27 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| CSOPSKHYNIX2L/USDT:USDT | below_1h_threshold | +3.61% | +3.27% |
-| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +2.31% | +1.97% |
-| SKHYNIXSTOCK/USDT:USDT | below_1h_threshold | +2.00% | +1.66% |
-| MUU/USDT:USDT | below_1h_threshold | +1.98% | +1.64% |
-| SKHYSTOCK/USDT:USDT | below_1h_threshold | +1.62% | +1.28% |
+| CSOPSKHYNIX2L/USDT:USDT | below_1h_threshold | +3.61% | +3.28% |
+| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +2.31% | +1.98% |
+| SKHYNIXSTOCK/USDT:USDT | below_1h_threshold | +2.00% | +1.68% |
+| MUU/USDT:USDT | below_1h_threshold | +1.98% | +1.66% |
+| SKHYSTOCK/USDT:USDT | below_1h_threshold | +1.62% | +1.30% |
 
 ## 7. 次に見るべき不足
 
