@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-04T22:16:15.940500+00:00
+- generated_at: 2026-12-04T22:21:30.398065+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20459**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-04T22:16:06.122239+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.41% price=48246.3
+- 更新: 2026-12-04T22:21:20.061855+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.43% price=48256.8
 - Funnel: target 1110 → liquid 146 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BULLA/USDT:USDT | +12.44% | $7,090,460.00 |
-| BTW/USDT:USDT | +9.45% | $17,681,207.14 |
-| ANTHROPIC/USDT:USDT | +6.33% | $92,163,836.93 |
-| FRHCSTOCK/USDT:USDT | +6.00% | $1,232,354.25 |
-| ZEC/USDT:USDT | +5.84% | $1,274,239,080.96 |
+| BULLA/USDT:USDT | +6.84% | $7,102,512.46 |
+| ANTHROPIC/USDT:USDT | +6.37% | $92,361,839.13 |
+| BTW/USDT:USDT | +6.17% | $17,739,390.30 |
+| FRHCSTOCK/USDT:USDT | +5.92% | $1,232,746.85 |
+| ZEC/USDT:USDT | +5.70% | $1,276,710,637.40 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| BULLA/USDT:USDT | below_1h_threshold | +2.83% | +2.42% |
-| SOXS/USDT:USDT | below_1h_threshold | +0.75% | +0.35% |
-| BIGTIME/USDT:USDT | below_1h_threshold | +0.72% | +0.32% |
-| FRHCSTOCK/USDT:USDT | below_1h_threshold | +0.35% | -0.06% |
-| TESLA/USDT:USDT | below_1h_threshold | +0.30% | -0.10% |
+| SOXS/USDT:USDT | below_1h_threshold | +0.75% | +0.32% |
+| FRHCSTOCK/USDT:USDT | below_1h_threshold | +0.35% | -0.08% |
+| TESLA/USDT:USDT | below_1h_threshold | +0.30% | -0.12% |
+| LNGSTOCK/USDT:USDT | below_1h_threshold | +0.23% | -0.20% |
+| OPENAI/USDT:USDT | below_1h_threshold | +0.13% | -0.29% |
 
 ## 7. 次に見るべき不足
 
