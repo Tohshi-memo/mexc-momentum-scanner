@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-04T02:26:23.585707+00:00
+- generated_at: 2026-12-04T02:31:34.368761+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20393**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-04T02:26:10.652625+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.46% price=52279.9
+- 更新: 2026-12-04T02:31:21.559288+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -0.73% price=52141.2
 - Funnel: target 1108 → liquid 160 → pre 50 → checked 50 → surge 2 → strict 1
 - Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 67.8 >= 65=1
+- Strict後reject: 4h RSI 66.4 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| EVAA/USDT:USDT | +101.18% | $251,449,732.36 |
-| BLESS/USDT:USDT | +12.29% | $7,011,636.27 |
-| GPROSTOCK/USDT:USDT | +11.38% | $3,157,745.02 |
-| ZHIPUSTOCK/USDT:USDT | +9.28% | $5,008,941.00 |
-| SNXX/USDT:USDT | +8.93% | $64,485,603.72 |
+| EVAA/USDT:USDT | +102.91% | $251,913,494.86 |
+| BLESS/USDT:USDT | +12.04% | $7,024,079.24 |
+| GPROSTOCK/USDT:USDT | +10.05% | $3,158,080.28 |
+| ZHIPUSTOCK/USDT:USDT | +8.26% | $5,096,476.82 |
+| ARIA/USDT:USDT | +7.70% | $1,053,725.75 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| LEAD/USDT:USDT | below_1h_threshold | +0.93% | +1.39% |
-| KORU/USDT:USDT | below_1h_threshold | +0.85% | +1.31% |
-| ANTHROPIC/USDT:USDT | below_1h_threshold | +0.76% | +1.22% |
-| FIGHT/USDT:USDT | below_1h_threshold | +0.74% | +1.20% |
-| AGT/USDT:USDT | below_1h_threshold | +0.74% | +1.20% |
+| FIGHT/USDT:USDT | below_1h_threshold | +1.47% | +2.20% |
+| LEAD/USDT:USDT | below_1h_threshold | +0.93% | +1.66% |
+| AGT/USDT:USDT | below_1h_threshold | +0.92% | +1.64% |
+| KORU/USDT:USDT | below_1h_threshold | +0.85% | +1.57% |
+| ALUMINUM/USDT:USDT | below_1h_threshold | +0.25% | +0.97% |
 
 ## 7. 次に見るべき不足
 
