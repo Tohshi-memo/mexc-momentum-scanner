@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-04T10:56:19.557098+00:00
+- generated_at: 2026-12-04T11:01:35.868340+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20416**
 
@@ -70,31 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-04T10:56:07.449904+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +1.50% price=51234.2
-- Funnel: target 1108 → liquid 155 → pre 50 → checked 50 → surge 1 → strict 1
-- Surge前reject: below_1h_threshold=48, below_relative_strength=1, invalid_ohlcv=0, errors=0
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-04T11:01:21.163256+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.12% price=51178.5
+- Funnel: target 1108 → liquid 154 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BIGTIME/USDT:USDT | +29.17% | $2,924,348.04 |
-| BULLA/USDT:USDT | +20.34% | $3,543,974.76 |
-| SOXS/USDT:USDT | +13.48% | $170,834,580.59 |
-| GPROSTOCK/USDT:USDT | +8.34% | $3,184,250.43 |
-| FIGHT/USDT:USDT | +8.22% | $9,369,116.34 |
+| BIGTIME/USDT:USDT | +27.01% | $3,314,274.57 |
+| BULLA/USDT:USDT | +19.01% | $3,574,471.78 |
+| SOXS/USDT:USDT | +13.73% | $163,235,377.42 |
+| FIGHT/USDT:USDT | +8.58% | $8,973,157.94 |
+| GPROSTOCK/USDT:USDT | +7.96% | $3,180,495.28 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| RIVER/USDT:USDT | below_relative_strength | +5.31% | +3.80% |
-| FIGHT/USDT:USDT | below_1h_threshold | +2.89% | +1.38% |
-| WIF/USDT:USDT | below_1h_threshold | +1.92% | +0.42% |
-| S/USDT:USDT | below_1h_threshold | +1.71% | +0.20% |
-| BIGTIME/USDT:USDT | below_1h_threshold | +1.53% | +0.02% |
+| RIVER/USDT:USDT | below_1h_threshold | +2.78% | +2.90% |
+| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +1.42% | +1.54% |
+| DHRSTOCK/USDT:USDT | below_1h_threshold | +0.90% | +1.02% |
+| AGT/USDT:USDT | below_1h_threshold | +0.89% | +1.02% |
+| TESLA/USDT:USDT | below_1h_threshold | +0.78% | +0.91% |
 
 ## 7. 次に見るべき不足
 
