@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-04T09:51:28.540749+00:00
+- generated_at: 2026-12-04T09:56:23.474355+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20411**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-04T09:51:13.992061+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -0.97% price=50660.8
-- Funnel: target 1108 → liquid 162 → pre 50 → checked 50 → surge 3 → strict 1
-- Surge前reject: below_1h_threshold=47, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 69.1 >= 65=1, 4h RSI 70.4 >= 65=1
+- 更新: 2026-12-04T09:56:12.359958+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -1.08% price=50607.2
+- Funnel: target 1108 → liquid 162 → pre 50 → checked 50 → surge 2 → strict 0
+- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 69.4 >= 65=1, 4h RSI 70.2 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BULLA/USDT:USDT | +55.39% | $1,329,605.04 |
-| BIGTIME/USDT:USDT | +29.49% | $2,627,534.18 |
-| SOXS/USDT:USDT | +13.93% | $175,651,160.51 |
-| AGT/USDT:USDT | +9.39% | $2,997,140.85 |
-| BLESS/USDT:USDT | +7.55% | $6,633,990.01 |
+| BULLA/USDT:USDT | +59.69% | $1,468,105.92 |
+| BIGTIME/USDT:USDT | +28.85% | $2,639,407.78 |
+| SOXS/USDT:USDT | +13.98% | $176,025,726.08 |
+| GPROSTOCK/USDT:USDT | +9.29% | $3,178,699.13 |
+| AGT/USDT:USDT | +8.65% | $2,997,709.21 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| BTW/USDT:USDT | below_1h_threshold | +3.89% | +4.87% |
-| GPROSTOCK/USDT:USDT | below_1h_threshold | +3.79% | +4.77% |
-| BIGTIME/USDT:USDT | below_1h_threshold | +3.32% | +4.29% |
-| ZEC/USDT:USDT | below_1h_threshold | +2.07% | +3.04% |
-| STABLE/USDT:USDT | below_1h_threshold | +1.72% | +2.69% |
+| FIGHT/USDT:USDT | below_1h_threshold | +4.33% | +5.41% |
+| GPROSTOCK/USDT:USDT | below_1h_threshold | +3.79% | +4.87% |
+| BIGTIME/USDT:USDT | below_1h_threshold | +2.81% | +3.89% |
+| BTW/USDT:USDT | below_1h_threshold | +2.72% | +3.80% |
+| ZEC/USDT:USDT | below_1h_threshold | +2.08% | +3.16% |
 
 ## 7. 次に見るべき不足
 
