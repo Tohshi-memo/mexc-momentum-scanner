@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-04T11:31:29.341523+00:00
+- generated_at: 2026-12-04T11:36:40.177798+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20416**
 
@@ -63,38 +63,38 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8579件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8580件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `LIMIT_5PCT` (selected_by_causal_log_growth) / causal_score +0.000218 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-04T11:31:12.594136+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.50% price=50985.3
-- Funnel: target 1110 → liquid 155 → pre 50 → checked 50 → surge 1 → strict 1
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-04T11:36:25.654291+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.15% price=51163.3
+- Funnel: target 1110 → liquid 155 → pre 50 → checked 50 → surge 2 → strict 2
+- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BIGTIME/USDT:USDT | +27.06% | $3,403,652.32 |
-| BULLA/USDT:USDT | +25.46% | $3,779,308.65 |
-| INIT/USDT:USDT | +15.87% | $1,005,997.76 |
-| FIGHT/USDT:USDT | +14.52% | $9,162,038.31 |
-| SOXS/USDT:USDT | +12.85% | $165,967,141.12 |
+| BULLA/USDT:USDT | +29.06% | $3,857,232.05 |
+| BIGTIME/USDT:USDT | +27.28% | $3,443,940.17 |
+| INIT/USDT:USDT | +14.99% | $1,011,328.33 |
+| FIGHT/USDT:USDT | +14.69% | $9,175,887.94 |
+| SOXS/USDT:USDT | +12.47% | $166,820,480.24 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| RIVER/USDT:USDT | below_1h_threshold | +4.90% | +5.40% |
-| BULLA/USDT:USDT | below_1h_threshold | +4.36% | +4.86% |
-| STABLE/USDT:USDT | below_1h_threshold | +2.02% | +2.52% |
-| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +1.42% | +1.91% |
-| AGT/USDT:USDT | below_1h_threshold | +1.11% | +1.61% |
+| STABLE/USDT:USDT | below_1h_threshold | +3.70% | +3.85% |
+| RIVER/USDT:USDT | below_1h_threshold | +3.44% | +3.60% |
+| BLESS/USDT:USDT | below_1h_threshold | +1.49% | +1.64% |
+| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +1.42% | +1.57% |
+| ALGO/USDT:USDT | below_1h_threshold | +1.41% | +1.56% |
 
 ## 7. 次に見るべき不足
 
