@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-04T13:21:31.818097+00:00
+- generated_at: 2026-12-04T13:26:21.354597+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20425**
 
@@ -70,30 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-04T13:21:17.483141+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.11% price=51904.2
-- Funnel: target 1110 → liquid 153 → pre 50 → checked 50 → surge 0 → strict 0
+- 更新: 2026-12-04T13:26:06.921459+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.23% price=51844.2
+- Funnel: target 1110 → liquid 154 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BIGTIME/USDT:USDT | +23.29% | $3,857,774.46 |
-| IDOL/USDT:USDT | +21.75% | $1,019,950.20 |
-| BLESS/USDT:USDT | +15.24% | $6,483,792.16 |
-| INIT/USDT:USDT | +14.15% | $1,072,096.70 |
-| SOXS/USDT:USDT | +12.01% | $160,811,522.55 |
+| BIGTIME/USDT:USDT | +23.81% | $3,868,997.60 |
+| IDOL/USDT:USDT | +22.57% | $1,027,745.32 |
+| BLESS/USDT:USDT | +15.20% | $6,583,279.08 |
+| INIT/USDT:USDT | +13.72% | $1,073,059.83 |
+| SOXS/USDT:USDT | +12.52% | $161,490,840.63 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| FIGHT/USDT:USDT | below_1h_threshold | +3.17% | +3.28% |
-| IDOL/USDT:USDT | below_1h_threshold | +2.75% | +2.86% |
-| INIT/USDT:USDT | below_1h_threshold | +1.75% | +1.86% |
-| SNDKSTOCK/USDT:USDT | below_1h_threshold | +1.35% | +1.46% |
-| BTW/USDT:USDT | below_1h_threshold | +1.15% | +1.26% |
+| FIGHT/USDT:USDT | below_1h_threshold | +4.27% | +4.50% |
+| IDOL/USDT:USDT | below_1h_threshold | +3.46% | +3.68% |
+| STABLE/USDT:USDT | below_1h_threshold | +2.71% | +2.93% |
+| INIT/USDT:USDT | below_1h_threshold | +1.37% | +1.60% |
+| SNDKSTOCK/USDT:USDT | below_1h_threshold | +1.35% | +1.57% |
 
 ## 7. 次に見るべき不足
 
