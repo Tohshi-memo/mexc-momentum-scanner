@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-04T01:01:28.817763+00:00
+- generated_at: 2026-12-04T01:06:55.610013+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20393**
 
@@ -39,9 +39,9 @@
 
 ## 2. $100 Live Portfolio
 
-- 残高: **$122.37** / 初期 $100.00 (+22.37%)
-- 確定トレード: 296件 (TP 109 / SL 177 / EXP 10)
-- 最新: BLESS/USDT:USDT SL_HIT PnL -4.00% 残高後 $122.37
+- 残高: **$122.25** / 初期 $100.00 (+22.25%)
+- 確定トレード: 297件 (TP 109 / SL 178 / EXP 10)
+- 最新: SOXL/USDT:USDT SL_HIT PnL -4.00% 残高後 $122.25
 - 最新戦略メタ: tier=S, direction=short, entry=MARKET
 
 ## 3. Safe Adaptive DryRun ($100)
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-04T01:01:13.984655+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.07% price=52888.6
-- Funnel: target 1108 → liquid 159 → pre 50 → checked 50 → surge 1 → strict 0
+- 更新: 2026-12-04T01:06:43.770823+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.56% price=53144.7
+- Funnel: target 1108 → liquid 160 → pre 50 → checked 50 → surge 1 → strict 0
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 72.4 >= 65=1
+- Strict後reject: 4h RSI 69.6 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| EVAA/USDT:USDT | +102.31% | $246,496,885.69 |
-| SNXX/USDT:USDT | +16.52% | $60,539,998.39 |
-| GPROSTOCK/USDT:USDT | +13.47% | $3,148,924.08 |
-| BLESS/USDT:USDT | +11.24% | $6,939,695.70 |
-| AGT/USDT:USDT | +9.02% | $3,156,492.60 |
+| EVAA/USDT:USDT | +101.86% | $246,943,669.94 |
+| SNXX/USDT:USDT | +16.48% | $60,798,034.00 |
+| GPROSTOCK/USDT:USDT | +11.38% | $3,149,553.26 |
+| BLESS/USDT:USDT | +9.74% | $6,968,919.82 |
+| AGT/USDT:USDT | +8.79% | $3,164,511.16 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| CSOPSKHYNIX2L/USDT:USDT | below_1h_threshold | +3.61% | +3.54% |
-| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +2.31% | +2.24% |
-| SKHYNIXSTOCK/USDT:USDT | below_1h_threshold | +2.00% | +1.93% |
-| MUU/USDT:USDT | below_1h_threshold | +1.98% | +1.91% |
-| SKHYSTOCK/USDT:USDT | below_1h_threshold | +1.62% | +1.55% |
+| CSOPSKHYNIX2L/USDT:USDT | below_1h_threshold | +3.61% | +3.05% |
+| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +2.31% | +1.75% |
+| SKHYNIXSTOCK/USDT:USDT | below_1h_threshold | +2.00% | +1.45% |
+| MUU/USDT:USDT | below_1h_threshold | +1.98% | +1.43% |
+| SKHYSTOCK/USDT:USDT | below_1h_threshold | +1.62% | +1.07% |
 
 ## 7. 次に見るべき不足
 
