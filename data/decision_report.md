@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-04T17:06:48.975861+00:00
+- generated_at: 2026-12-04T17:11:58.383626+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20436**
 
@@ -63,38 +63,38 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8603件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8604件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `MARKET` (selected_by_causal_log_growth) / causal_score +0.000282 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-04T17:06:31.760659+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.25% price=50549.7
-- Funnel: target 1110 → liquid 147 → pre 50 → checked 50 → surge 4 → strict 4
-- Surge前reject: below_1h_threshold=46, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-04T17:11:34.323979+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.06% price=50642.9
+- Funnel: target 1110 → liquid 147 → pre 50 → checked 50 → surge 5 → strict 5
+- Surge前reject: below_1h_threshold=45, below_relative_strength=0, invalid_ohlcv=0, errors=0
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| FRHCSTOCK/USDT:USDT | +8.30% | $1,091,322.88 |
-| SOXL/USDT:USDT | +7.55% | $1,711,417,696.05 |
-| MEME/USDT:USDT | +7.50% | $1,265,933.18 |
-| SNXX/USDT:USDT | +6.58% | $73,371,376.00 |
-| BTW/USDT:USDT | +5.65% | $10,960,190.00 |
+| FRHCSTOCK/USDT:USDT | +8.35% | $1,107,036.86 |
+| MEME/USDT:USDT | +7.50% | $1,270,930.69 |
+| SOXL/USDT:USDT | +6.96% | $1,721,684,750.42 |
+| SNXX/USDT:USDT | +5.97% | $73,599,925.67 |
+| BTW/USDT:USDT | +5.77% | $11,011,455.17 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| MVLL/USDT:USDT | below_1h_threshold | +4.32% | +4.57% |
-| AAOISTOCK/USDT:USDT | below_1h_threshold | +4.03% | +4.28% |
-| IRENSTOCK/USDT:USDT | below_1h_threshold | +4.01% | +4.26% |
-| SNDKSTOCK/USDT:USDT | below_1h_threshold | +3.29% | +3.54% |
-| CSOPSKHYNIX2L/USDT:USDT | below_1h_threshold | +3.24% | +3.49% |
+| MVLL/USDT:USDT | below_1h_threshold | +4.32% | +4.38% |
+| AAOISTOCK/USDT:USDT | below_1h_threshold | +4.03% | +4.10% |
+| IRENSTOCK/USDT:USDT | below_1h_threshold | +4.01% | +4.07% |
+| SNDKSTOCK/USDT:USDT | below_1h_threshold | +3.29% | +3.35% |
+| CSOPSKHYNIX2L/USDT:USDT | below_1h_threshold | +3.24% | +3.31% |
 
 ## 7. 次に見るべき不足
 
