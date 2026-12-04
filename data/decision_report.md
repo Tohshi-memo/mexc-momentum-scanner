@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-04T15:46:24.458949+00:00
+- generated_at: 2026-12-04T15:51:44.566934+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20430**
 
@@ -70,31 +70,31 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-04T15:46:09.458683+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -0.60% price=51160.2
-- Funnel: target 1110 → liquid 156 → pre 50 → checked 50 → surge 3 → strict 3
-- Surge前reject: below_1h_threshold=47, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-04T15:51:24.307169+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -0.72% price=51096.0
+- Funnel: target 1110 → liquid 156 → pre 50 → checked 50 → surge 4 → strict 4
+- Surge前reject: below_1h_threshold=46, below_relative_strength=0, invalid_ohlcv=0, errors=0
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BLESS/USDT:USDT | +28.36% | $8,105,647.98 |
-| IDOL/USDT:USDT | +18.80% | $2,102,134.16 |
-| BIGTIME/USDT:USDT | +18.00% | $4,566,801.23 |
-| SOXS/USDT:USDT | +17.93% | $173,875,744.36 |
-| GPROSTOCK/USDT:USDT | +14.99% | $3,249,294.30 |
+| BLESS/USDT:USDT | +29.88% | $8,263,918.21 |
+| SOXS/USDT:USDT | +18.71% | $175,484,055.88 |
+| BIGTIME/USDT:USDT | +17.53% | $4,585,484.03 |
+| IDOL/USDT:USDT | +15.34% | $2,143,681.46 |
+| GPROSTOCK/USDT:USDT | +14.99% | $3,249,594.52 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| GPROSTOCK/USDT:USDT | below_1h_threshold | +4.05% | +4.65% |
-| AGT/USDT:USDT | below_1h_threshold | +3.60% | +4.20% |
-| MRNASTOCK/USDT:USDT | below_1h_threshold | +1.50% | +2.10% |
-| METASTOCK/USDT:USDT | below_1h_threshold | +1.34% | +1.94% |
-| PLTRSTOCK/USDT:USDT | below_1h_threshold | +1.33% | +1.93% |
+| GPROSTOCK/USDT:USDT | below_1h_threshold | +4.05% | +4.77% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +1.70% | +2.43% |
+| MRNASTOCK/USDT:USDT | below_1h_threshold | +1.50% | +2.23% |
+| METASTOCK/USDT:USDT | below_1h_threshold | +1.34% | +2.06% |
+| PLTRSTOCK/USDT:USDT | below_1h_threshold | +1.33% | +2.06% |
 
 ## 7. 次に見るべき不足
 
