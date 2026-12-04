@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-04T13:56:34.078793+00:00
+- generated_at: 2026-12-04T14:01:26.153465+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20426**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-04T13:56:21.399996+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.75% price=52352.4
-- Funnel: target 1110 → liquid 158 → pre 50 → checked 50 → surge 2 → strict 1
-- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 66.8 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-04T14:01:14.151875+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.11% price=51919.0
+- Funnel: target 1110 → liquid 152 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BIGTIME/USDT:USDT | +26.44% | $3,976,311.67 |
-| IDOL/USDT:USDT | +25.88% | $1,087,942.33 |
-| BLESS/USDT:USDT | +16.80% | $6,987,824.65 |
-| FIGHT/USDT:USDT | +11.51% | $7,827,949.63 |
-| SOXS/USDT:USDT | +10.87% | $163,620,718.84 |
+| BIGTIME/USDT:USDT | +26.44% | $3,988,385.23 |
+| IDOL/USDT:USDT | +26.21% | $1,091,715.32 |
+| BLESS/USDT:USDT | +15.54% | $6,718,316.63 |
+| SOXS/USDT:USDT | +15.40% | $155,241,349.27 |
+| FIGHT/USDT:USDT | +12.70% | $7,221,377.89 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| SNXX/USDT:USDT | below_1h_threshold | +2.67% | +1.92% |
-| STABLE/USDT:USDT | below_1h_threshold | +2.42% | +1.67% |
-| BTW/USDT:USDT | below_1h_threshold | +2.40% | +1.65% |
-| VVV/USDT:USDT | below_1h_threshold | +1.93% | +1.17% |
-| XAU/USDT:USDT | below_1h_threshold | +1.73% | +0.98% |
+| SOXS/USDT:USDT | below_1h_threshold | +2.68% | +2.57% |
+| GPROSTOCK/USDT:USDT | below_1h_threshold | +2.34% | +2.23% |
+| SQQQ/USDT:USDT | below_1h_threshold | +1.47% | +1.36% |
+| DASHSTOCK/USDT:USDT | below_1h_threshold | +1.36% | +1.25% |
+| UVXY/USDT:USDT | below_1h_threshold | +1.14% | +1.03% |
 
 ## 7. 次に見るべき不足
 
