@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-04T07:51:24.401616+00:00
+- generated_at: 2026-12-04T07:56:16.816275+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20406**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-04T07:51:11.409708+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -1.82% price=50513.3
-- Funnel: target 1108 → liquid 159 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 68.7 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-04T07:56:05.189923+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -2.39% price=50220.5
+- Funnel: target 1108 → liquid 161 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BIGTIME/USDT:USDT | +20.63% | $1,177,648.82 |
-| SOXS/USDT:USDT | +14.41% | $173,850,740.53 |
-| AGT/USDT:USDT | +11.26% | $3,218,171.80 |
-| BLESS/USDT:USDT | +7.01% | $6,873,611.82 |
-| SQQQ/USDT:USDT | +6.82% | $3,229,837.13 |
+| BIGTIME/USDT:USDT | +21.40% | $1,187,513.25 |
+| SOXS/USDT:USDT | +14.31% | $174,028,264.10 |
+| AGT/USDT:USDT | +8.79% | $3,232,388.20 |
+| BLESS/USDT:USDT | +6.95% | $6,882,738.19 |
+| SQQQ/USDT:USDT | +6.75% | $3,230,207.20 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| BTW/USDT:USDT | below_1h_threshold | +2.51% | +4.33% |
-| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +2.43% | +4.26% |
-| HYPE/USDT:USDT | below_1h_threshold | +2.16% | +3.98% |
-| MRNASTOCK/USDT:USDT | below_1h_threshold | +1.89% | +3.71% |
-| LIT/USDT:USDT | below_1h_threshold | +0.74% | +2.56% |
+| AGT/USDT:USDT | below_1h_threshold | +3.66% | +6.05% |
+| BTW/USDT:USDT | below_1h_threshold | +2.49% | +4.88% |
+| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +2.43% | +4.83% |
+| HYPE/USDT:USDT | below_1h_threshold | +2.10% | +4.50% |
+| MRNASTOCK/USDT:USDT | below_1h_threshold | +1.89% | +4.28% |
 
 ## 7. 次に見るべき不足
 
