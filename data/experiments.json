@@ -374,7 +374,7 @@
       "hours_held": null,
       "max_favorable_pct": 5.910628449350185,
       "max_adverse_pct": -2.253872173758231,
-      "last_price": 2.7425
+      "last_price": 2.7637
     },
     {
       "symbol": "FIGHT/USDT:USDT",
@@ -617,9 +617,9 @@
           "tp_price": 0.023563159200000003,
           "filled": true,
           "filled_at": "2026-12-04T14:05:45.962831+00:00",
-          "outcome": "ACTIVE",
-          "outcome_price": null,
-          "pnl_pct": null
+          "outcome": "SL_HIT",
+          "outcome_price": 0.020945030400000002,
+          "pnl_pct": -4.000000000000002
         },
         {
           "strategy": "LIMIT_3PCT_LONG",
@@ -748,9 +748,9 @@
       "outcome_price": null,
       "pnl_pct": null,
       "hours_held": null,
-      "max_favorable_pct": 5.8303013969366235,
+      "max_favorable_pct": 5.960562368054627,
       "max_adverse_pct": -3.943763194538008,
-      "last_price": 0.02099
+      "last_price": 0.021107
     },
     {
       "symbol": "SNXX/USDT:USDT",
@@ -1125,8 +1125,8 @@
       "pnl_pct": null,
       "hours_held": null,
       "max_favorable_pct": 6.752168992832887,
-      "max_adverse_pct": -0.754432289702,
-      "last_price": 2.582
+      "max_adverse_pct": -0.9430403621275125,
+      "last_price": 2.604
     },
     {
       "symbol": "SNDKSTOCK/USDT:USDT",
@@ -1501,8 +1501,8 @@
       "pnl_pct": null,
       "hours_held": null,
       "max_favorable_pct": 3.535204332840969,
-      "max_adverse_pct": -0.4431314623338285,
-      "last_price": 100.23
+      "max_adverse_pct": -0.5219103889709513,
+      "last_price": 100.66
     },
     {
       "symbol": "AGT/USDT:USDT",
@@ -1878,7 +1878,383 @@
       "hours_held": null,
       "max_favorable_pct": 4.954614220877466,
       "max_adverse_pct": -0.3782148260211777,
-      "last_price": 0.02594
+      "last_price": 0.02607
+    },
+    {
+      "symbol": "BLESS/USDT:USDT",
+      "detected_at": "2026-12-04T15:46:10.845553+00:00",
+      "expires_at": "2026-12-04T23:46:10.845553+00:00",
+      "entry_price": 0.015216,
+      "sl_price": 0.01582464,
+      "tp_price": 0.013998720000000001,
+      "sl_pct": 4.0,
+      "tp_pct": 8.0,
+      "market_regime": "BEARISH",
+      "confirmed_strict": true,
+      "filters": {
+        "rsi": 67.91395729887111,
+        "rsi_4h": 55.58294231794695,
+        "bb_upper": 0.014581580915192781,
+        "price_vs_bb": 1.0435082511626848,
+        "volume_ratio": 3.039590053860514,
+        "volume_trend": "RISING",
+        "atr_pct": 4.649132870542667,
+        "change_1h": 5.104648753194723,
+        "relative_strength": 5.704621552355388,
+        "btc_change_1h": -0.5999727991606654,
+        "funding_rate": 0.005,
+        "obv_divergence": "NONE",
+        "open_interest_usd": null,
+        "oi_change_pct": null,
+        "long_short_ratio": null,
+        "upper_wick_ratio_1h": 0.0675,
+        "consecutive_green_1h": 1,
+        "consecutive_green_4h": 1,
+        "bb_width_pct": 19.7577,
+        "ma20_deviation_pct": 14.6595,
+        "candle_body_ratio": 0.7807,
+        "rsi_15m": 79.30042936581279,
+        "daily_direction": "RED"
+      },
+      "catalyst_type": "NONE",
+      "short_conviction": "HIGH",
+      "news_count": 0,
+      "policy_version": "live-v2-20260806",
+      "policy_fingerprint": "e1a1db5ffe4439e789319db37e6ae0bda4645fe1cf33b11e441cd02425f0eec9",
+      "signal_candle_at": "2026-12-04T14:00:00+00:00",
+      "strict_reject_reasons": [],
+      "ask_price": null,
+      "bid_price": null,
+      "spread_pct": null,
+      "entry_variants": [
+        {
+          "strategy": "MARKET",
+          "entry_price": 0.015216,
+          "sl_price": 0.01582464,
+          "tp_price": 0.013998720000000001,
+          "filled": true,
+          "filled_at": null,
+          "outcome": "ACTIVE",
+          "outcome_price": null,
+          "pnl_pct": null
+        },
+        {
+          "strategy": "LIMIT_1PCT",
+          "entry_price": 0.01536816,
+          "sl_price": 0.0159828864,
+          "tp_price": 0.014138707200000001,
+          "filled": false,
+          "filled_at": null,
+          "outcome": "ACTIVE",
+          "outcome_price": null,
+          "pnl_pct": null
+        },
+        {
+          "strategy": "LIMIT_2PCT",
+          "entry_price": 0.01552032,
+          "sl_price": 0.016141132800000003,
+          "tp_price": 0.014278694400000002,
+          "filled": false,
+          "filled_at": null,
+          "outcome": "ACTIVE",
+          "outcome_price": null,
+          "pnl_pct": null
+        },
+        {
+          "strategy": "LIMIT_3PCT",
+          "entry_price": 0.01567248,
+          "sl_price": 0.0162993792,
+          "tp_price": 0.0144186816,
+          "filled": false,
+          "filled_at": null,
+          "outcome": "ACTIVE",
+          "outcome_price": null,
+          "pnl_pct": null
+        },
+        {
+          "strategy": "LIMIT_4PCT",
+          "entry_price": 0.01582464,
+          "sl_price": 0.0164576256,
+          "tp_price": 0.014558668800000002,
+          "filled": false,
+          "filled_at": null,
+          "outcome": "ACTIVE",
+          "outcome_price": null,
+          "pnl_pct": null
+        },
+        {
+          "strategy": "LIMIT_5PCT",
+          "entry_price": 0.0159768,
+          "sl_price": 0.016615872,
+          "tp_price": 0.014698656,
+          "filled": false,
+          "filled_at": null,
+          "outcome": "ACTIVE",
+          "outcome_price": null,
+          "pnl_pct": null
+        },
+        {
+          "strategy": "LIMIT_6PCT",
+          "entry_price": 0.01612896,
+          "sl_price": 0.016774118400000003,
+          "tp_price": 0.014838643200000001,
+          "filled": false,
+          "filled_at": null,
+          "outcome": "ACTIVE",
+          "outcome_price": null,
+          "pnl_pct": null
+        },
+        {
+          "strategy": "LIMIT_7PCT",
+          "entry_price": 0.01628112,
+          "sl_price": 0.0169323648,
+          "tp_price": 0.0149786304,
+          "filled": false,
+          "filled_at": null,
+          "outcome": "ACTIVE",
+          "outcome_price": null,
+          "pnl_pct": null
+        },
+        {
+          "strategy": "LIMIT_8PCT",
+          "entry_price": 0.01643328,
+          "sl_price": 0.0170906112,
+          "tp_price": 0.015118617600000002,
+          "filled": false,
+          "filled_at": null,
+          "outcome": "ACTIVE",
+          "outcome_price": null,
+          "pnl_pct": null
+        },
+        {
+          "strategy": "LIMIT_9PCT",
+          "entry_price": 0.01658544,
+          "sl_price": 0.0172488576,
+          "tp_price": 0.0152586048,
+          "filled": false,
+          "filled_at": null,
+          "outcome": "ACTIVE",
+          "outcome_price": null,
+          "pnl_pct": null
+        },
+        {
+          "strategy": "LIMIT_10PCT",
+          "entry_price": 0.016737600000000002,
+          "sl_price": 0.017407104000000003,
+          "tp_price": 0.015398592000000003,
+          "filled": false,
+          "filled_at": null,
+          "outcome": "ACTIVE",
+          "outcome_price": null,
+          "pnl_pct": null
+        },
+        {
+          "strategy": "LIMIT_BB3S",
+          "entry_price": 0.015237071372789172,
+          "sl_price": 0.01584655422770074,
+          "tp_price": 0.01401810566296604,
+          "filled": false,
+          "filled_at": null,
+          "outcome": "ACTIVE",
+          "outcome_price": null,
+          "pnl_pct": null
+        },
+        {
+          "strategy": "LIMIT_ATR",
+          "entry_price": 0.015569706028790885,
+          "sl_price": 0.01619249426994252,
+          "tp_price": 0.014324129546487615,
+          "filled": false,
+          "filled_at": null,
+          "outcome": "ACTIVE",
+          "outcome_price": null,
+          "pnl_pct": null
+        },
+        {
+          "strategy": "LIMIT_FIB1272",
+          "entry_price": 0.015995008,
+          "sl_price": 0.016634808320000003,
+          "tp_price": 0.014715407360000002,
+          "filled": false,
+          "filled_at": null,
+          "outcome": "ACTIVE",
+          "outcome_price": null,
+          "pnl_pct": null
+        },
+        {
+          "strategy": "LIMIT_FIB1618",
+          "entry_price": 0.016985952000000002,
+          "sl_price": 0.017665390080000003,
+          "tp_price": 0.015627075840000004,
+          "filled": false,
+          "filled_at": null,
+          "outcome": "ACTIVE",
+          "outcome_price": null,
+          "pnl_pct": null
+        },
+        {
+          "strategy": "MARKET_LONG",
+          "entry_price": 0.015216,
+          "sl_price": 0.01460736,
+          "tp_price": 0.01643328,
+          "filled": true,
+          "filled_at": null,
+          "outcome": "ACTIVE",
+          "outcome_price": null,
+          "pnl_pct": null
+        },
+        {
+          "strategy": "LIMIT_1PCT_LONG",
+          "entry_price": 0.01506384,
+          "sl_price": 0.0144612864,
+          "tp_price": 0.0162689472,
+          "filled": false,
+          "filled_at": null,
+          "outcome": "ACTIVE",
+          "outcome_price": null,
+          "pnl_pct": null
+        },
+        {
+          "strategy": "LIMIT_2PCT_LONG",
+          "entry_price": 0.01491168,
+          "sl_price": 0.0143152128,
+          "tp_price": 0.0161046144,
+          "filled": false,
+          "filled_at": null,
+          "outcome": "ACTIVE",
+          "outcome_price": null,
+          "pnl_pct": null
+        },
+        {
+          "strategy": "LIMIT_3PCT_LONG",
+          "entry_price": 0.01475952,
+          "sl_price": 0.0141691392,
+          "tp_price": 0.0159402816,
+          "filled": false,
+          "filled_at": null,
+          "outcome": "ACTIVE",
+          "outcome_price": null,
+          "pnl_pct": null
+        },
+        {
+          "strategy": "LIMIT_4PCT_LONG",
+          "entry_price": 0.01460736,
+          "sl_price": 0.014023065599999999,
+          "tp_price": 0.0157759488,
+          "filled": false,
+          "filled_at": null,
+          "outcome": "ACTIVE",
+          "outcome_price": null,
+          "pnl_pct": null
+        },
+        {
+          "strategy": "LIMIT_5PCT_LONG",
+          "entry_price": 0.0144552,
+          "sl_price": 0.013876992,
+          "tp_price": 0.015611616,
+          "filled": false,
+          "filled_at": null,
+          "outcome": "ACTIVE",
+          "outcome_price": null,
+          "pnl_pct": null
+        },
+        {
+          "strategy": "LIMIT_6PCT_LONG",
+          "entry_price": 0.01430304,
+          "sl_price": 0.013730918399999998,
+          "tp_price": 0.0154472832,
+          "filled": false,
+          "filled_at": null,
+          "outcome": "ACTIVE",
+          "outcome_price": null,
+          "pnl_pct": null
+        },
+        {
+          "strategy": "LIMIT_7PCT_LONG",
+          "entry_price": 0.01415088,
+          "sl_price": 0.013584844799999999,
+          "tp_price": 0.0152829504,
+          "filled": false,
+          "filled_at": null,
+          "outcome": "ACTIVE",
+          "outcome_price": null,
+          "pnl_pct": null
+        },
+        {
+          "strategy": "LIMIT_8PCT_LONG",
+          "entry_price": 0.013998720000000001,
+          "sl_price": 0.0134387712,
+          "tp_price": 0.015118617600000002,
+          "filled": false,
+          "filled_at": null,
+          "outcome": "ACTIVE",
+          "outcome_price": null,
+          "pnl_pct": null
+        },
+        {
+          "strategy": "LIMIT_9PCT_LONG",
+          "entry_price": 0.01384656,
+          "sl_price": 0.0132926976,
+          "tp_price": 0.014954284800000002,
+          "filled": false,
+          "filled_at": null,
+          "outcome": "ACTIVE",
+          "outcome_price": null,
+          "pnl_pct": null
+        },
+        {
+          "strategy": "LIMIT_10PCT_LONG",
+          "entry_price": 0.0136944,
+          "sl_price": 0.013146624,
+          "tp_price": 0.014789952000000002,
+          "filled": false,
+          "filled_at": null,
+          "outcome": "ACTIVE",
+          "outcome_price": null,
+          "pnl_pct": null
+        },
+        {
+          "strategy": "LIMIT_ATR_LONG",
+          "entry_price": 0.014862293971209114,
+          "sl_price": 0.014267802212360748,
+          "tp_price": 0.016051277488905842,
+          "filled": false,
+          "filled_at": null,
+          "outcome": "ACTIVE",
+          "outcome_price": null,
+          "pnl_pct": null
+        },
+        {
+          "strategy": "LIMIT_FIB1272_LONG",
+          "entry_price": 0.014436992000000001,
+          "sl_price": 0.01385951232,
+          "tp_price": 0.015591951360000002,
+          "filled": false,
+          "filled_at": null,
+          "outcome": "ACTIVE",
+          "outcome_price": null,
+          "pnl_pct": null
+        },
+        {
+          "strategy": "LIMIT_FIB1618_LONG",
+          "entry_price": 0.013446048,
+          "sl_price": 0.01290820608,
+          "tp_price": 0.014521731840000001,
+          "filled": false,
+          "filled_at": null,
+          "outcome": "ACTIVE",
+          "outcome_price": null,
+          "pnl_pct": null
+        }
+      ],
+      "outcome": "ACTIVE",
+      "outcome_at": null,
+      "outcome_price": null,
+      "pnl_pct": null,
+      "hours_held": null,
+      "max_favorable_pct": 0.0,
+      "max_adverse_pct": 0.0,
+      "last_price": 0.015216
     }
   ],
   "closed": [

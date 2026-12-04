@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-04T15:41:36.104040+00:00
+- generated_at: 2026-12-04T15:46:24.458949+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20430**
 
@@ -63,38 +63,38 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8592件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8593件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `LIMIT_9PCT_LONG` (selected_by_causal_log_growth) / causal_score +0.000219 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-04T15:41:17.117996+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -0.77% price=51070.9
-- Funnel: target 1110 → liquid 155 → pre 50 → checked 50 → surge 2 → strict 2
-- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-04T15:46:09.458683+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -0.60% price=51160.2
+- Funnel: target 1110 → liquid 156 → pre 50 → checked 50 → surge 3 → strict 3
+- Surge前reject: below_1h_threshold=47, below_relative_strength=0, invalid_ohlcv=0, errors=0
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BLESS/USDT:USDT | +25.79% | $7,965,788.75 |
-| IDOL/USDT:USDT | +19.12% | $2,070,657.93 |
-| SOXS/USDT:USDT | +18.54% | $169,014,808.59 |
-| BIGTIME/USDT:USDT | +18.22% | $4,554,010.18 |
-| GPROSTOCK/USDT:USDT | +13.47% | $3,248,786.01 |
+| BLESS/USDT:USDT | +28.36% | $8,105,647.98 |
+| IDOL/USDT:USDT | +18.80% | $2,102,134.16 |
+| BIGTIME/USDT:USDT | +18.00% | $4,566,801.23 |
+| SOXS/USDT:USDT | +17.93% | $173,875,744.36 |
+| GPROSTOCK/USDT:USDT | +14.99% | $3,249,294.30 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| GPROSTOCK/USDT:USDT | below_1h_threshold | +4.05% | +4.82% |
-| BLESS/USDT:USDT | below_1h_threshold | +3.31% | +4.08% |
-| MRNASTOCK/USDT:USDT | below_1h_threshold | +1.50% | +2.28% |
-| METASTOCK/USDT:USDT | below_1h_threshold | +1.34% | +2.11% |
-| PLTRSTOCK/USDT:USDT | below_1h_threshold | +1.33% | +2.10% |
+| GPROSTOCK/USDT:USDT | below_1h_threshold | +4.05% | +4.65% |
+| AGT/USDT:USDT | below_1h_threshold | +3.60% | +4.20% |
+| MRNASTOCK/USDT:USDT | below_1h_threshold | +1.50% | +2.10% |
+| METASTOCK/USDT:USDT | below_1h_threshold | +1.34% | +1.94% |
+| PLTRSTOCK/USDT:USDT | below_1h_threshold | +1.33% | +1.93% |
 
 ## 7. 次に見るべき不足
 
