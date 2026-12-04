@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-04T06:16:21.752406+00:00
+- generated_at: 2026-12-04T06:21:17.646337+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20405**
 
@@ -70,31 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-04T06:16:05.539987+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +1.05% price=52047.9
-- Funnel: target 1108 → liquid 158 → pre 50 → checked 50 → surge 1 → strict 1
-- Surge前reject: below_1h_threshold=48, below_relative_strength=1, invalid_ohlcv=0, errors=0
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-04T06:21:05.783853+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.84% price=51939.5
+- Funnel: target 1108 → liquid 158 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| STABLE/USDT:USDT | +17.71% | $1,021,739.47 |
-| SOXS/USDT:USDT | +11.91% | $172,253,742.91 |
-| BLESS/USDT:USDT | +9.44% | $6,897,030.66 |
-| SQQQ/USDT:USDT | +5.91% | $3,175,463.00 |
-| AGT/USDT:USDT | +4.28% | $3,234,325.00 |
+| STABLE/USDT:USDT | +14.61% | $1,039,801.72 |
+| SOXS/USDT:USDT | +12.72% | $172,803,728.32 |
+| BLESS/USDT:USDT | +8.52% | $6,924,014.24 |
+| SQQQ/USDT:USDT | +6.25% | $3,175,760.07 |
+| AGT/USDT:USDT | +4.21% | $3,238,958.80 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| STABLE/USDT:USDT | below_relative_strength | +5.28% | +4.23% |
-| BLESS/USDT:USDT | below_1h_threshold | +4.02% | +2.97% |
-| SOXS/USDT:USDT | below_1h_threshold | +2.66% | +1.60% |
-| ZEC/USDT:USDT | below_1h_threshold | +2.17% | +1.12% |
-| UVXY/USDT:USDT | below_1h_threshold | +1.76% | +0.70% |
+| FIGHT/USDT:USDT | below_1h_threshold | +4.59% | +3.75% |
+| BLESS/USDT:USDT | below_1h_threshold | +2.88% | +2.04% |
+| SOXS/USDT:USDT | below_1h_threshold | +2.66% | +1.81% |
+| STABLE/USDT:USDT | below_1h_threshold | +2.50% | +1.66% |
+| ZEC/USDT:USDT | below_1h_threshold | +1.96% | +1.11% |
 
 ## 7. 次に見るべき不足
 
