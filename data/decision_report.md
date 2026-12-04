@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-04T20:21:38.067587+00:00
+- generated_at: 2026-12-04T20:26:33.327398+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20453**
 
@@ -70,32 +70,31 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-04T20:21:20.988508+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -0.90% price=48330.0
-- Funnel: target 1110 → liquid 148 → pre 50 → checked 50 → surge 2 → strict 1
-- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 78.6 >= 65=1
+- 更新: 2026-12-04T20:26:21.111321+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -1.21% price=48180.6
+- Funnel: target 1110 → liquid 148 → pre 50 → checked 50 → surge 1 → strict 1
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BTW/USDT:USDT | +23.50% | $15,843,653.67 |
-| BULLA/USDT:USDT | +18.34% | $6,369,107.87 |
-| MUU/USDT:USDT | +6.79% | $26,570,390.24 |
-| SNXX/USDT:USDT | +6.51% | $79,854,880.68 |
-| ZEC/USDT:USDT | +4.57% | $1,328,226,702.74 |
+| BULLA/USDT:USDT | +21.67% | $6,422,209.75 |
+| BTW/USDT:USDT | +19.45% | $16,043,881.45 |
+| MUU/USDT:USDT | +5.01% | $26,695,522.23 |
+| FRHCSTOCK/USDT:USDT | +4.23% | $1,207,715.04 |
+| SNXX/USDT:USDT | +4.04% | $80,494,017.55 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| MUU/USDT:USDT | below_1h_threshold | +1.76% | +2.67% |
-| KORU/USDT:USDT | below_1h_threshold | +1.26% | +2.16% |
-| SNXX/USDT:USDT | below_1h_threshold | +1.15% | +2.06% |
-| NBISSTOCK/USDT:USDT | below_1h_threshold | +0.96% | +1.86% |
-| CSOPSKHYNIX2L/USDT:USDT | below_1h_threshold | +0.84% | +1.74% |
+| BTW/USDT:USDT | below_1h_threshold | +3.82% | +5.03% |
+| MUU/USDT:USDT | below_1h_threshold | +1.76% | +2.98% |
+| SNXX/USDT:USDT | below_1h_threshold | +1.15% | +2.36% |
+| NBISSTOCK/USDT:USDT | below_1h_threshold | +0.96% | +2.17% |
+| CSOPSKHYNIX2L/USDT:USDT | below_1h_threshold | +0.84% | +2.05% |
 
 ## 7. 次に見るべき不足
 
