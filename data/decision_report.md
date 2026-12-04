@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-04T11:11:23.982724+00:00
+- generated_at: 2026-12-04T11:16:36.624851+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20416**
 
@@ -63,37 +63,38 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8577件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8578件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `LIMIT_5PCT` (selected_by_causal_log_growth) / causal_score +0.000218 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-04T11:11:12.451327+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.04% price=51220.7
-- Funnel: target 1108 → liquid 154 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-04T11:16:24.319759+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.14% price=51310.3
+- Funnel: target 1108 → liquid 154 → pre 50 → checked 50 → surge 1 → strict 1
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BIGTIME/USDT:USDT | +28.63% | $3,344,923.39 |
-| BULLA/USDT:USDT | +21.07% | $3,661,126.19 |
-| SOXS/USDT:USDT | +13.10% | $165,321,264.61 |
-| FIGHT/USDT:USDT | +10.98% | $9,055,133.20 |
-| GPROSTOCK/USDT:USDT | +8.53% | $3,181,107.26 |
+| BIGTIME/USDT:USDT | +25.68% | $3,360,748.26 |
+| BULLA/USDT:USDT | +24.25% | $3,696,149.39 |
+| SOXS/USDT:USDT | +13.00% | $165,715,343.70 |
+| FIGHT/USDT:USDT | +10.88% | $9,069,108.52 |
+| GPROSTOCK/USDT:USDT | +7.40% | $3,181,508.08 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| ALGO/USDT:USDT | below_1h_threshold | +2.73% | +2.77% |
-| FIGHT/USDT:USDT | below_1h_threshold | +2.02% | +2.06% |
-| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +1.42% | +1.46% |
-| RIVER/USDT:USDT | below_1h_threshold | +1.37% | +1.41% |
-| AGT/USDT:USDT | below_1h_threshold | +1.00% | +1.04% |
+| BULLA/USDT:USDT | below_1h_threshold | +3.35% | +3.21% |
+| FIGHT/USDT:USDT | below_1h_threshold | +2.38% | +2.24% |
+| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +1.42% | +1.28% |
+| ALGO/USDT:USDT | below_1h_threshold | +1.36% | +1.23% |
+| DHRSTOCK/USDT:USDT | below_1h_threshold | +0.90% | +0.76% |
 
 ## 7. 次に見るべき不足
 
