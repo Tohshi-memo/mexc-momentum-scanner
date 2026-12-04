@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-04T11:06:17.706931+00:00
+- generated_at: 2026-12-04T11:11:23.982724+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20416**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-04T11:06:08.073335+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.11% price=51185.4
+- 更新: 2026-12-04T11:11:12.451327+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.04% price=51220.7
 - Funnel: target 1108 → liquid 154 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BIGTIME/USDT:USDT | +28.78% | $3,329,462.57 |
-| BULLA/USDT:USDT | +20.77% | $3,629,735.06 |
-| SOXS/USDT:USDT | +13.66% | $164,485,401.08 |
-| FIGHT/USDT:USDT | +12.90% | $9,024,996.43 |
-| GPROSTOCK/USDT:USDT | +8.91% | $3,180,824.30 |
+| BIGTIME/USDT:USDT | +28.63% | $3,344,923.39 |
+| BULLA/USDT:USDT | +21.07% | $3,661,126.19 |
+| SOXS/USDT:USDT | +13.10% | $165,321,264.61 |
+| FIGHT/USDT:USDT | +10.98% | $9,055,133.20 |
+| GPROSTOCK/USDT:USDT | +8.53% | $3,181,107.26 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| FIGHT/USDT:USDT | below_1h_threshold | +4.11% | +4.22% |
-| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +1.42% | +1.52% |
-| ALGO/USDT:USDT | below_1h_threshold | +1.28% | +1.38% |
-| RIVER/USDT:USDT | below_1h_threshold | +0.99% | +1.10% |
-| DHRSTOCK/USDT:USDT | below_1h_threshold | +0.90% | +1.01% |
+| ALGO/USDT:USDT | below_1h_threshold | +2.73% | +2.77% |
+| FIGHT/USDT:USDT | below_1h_threshold | +2.02% | +2.06% |
+| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +1.42% | +1.46% |
+| RIVER/USDT:USDT | below_1h_threshold | +1.37% | +1.41% |
+| AGT/USDT:USDT | below_1h_threshold | +1.00% | +1.04% |
 
 ## 7. 次に見るべき不足
 
