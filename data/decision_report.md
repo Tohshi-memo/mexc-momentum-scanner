@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-04T16:31:31.161168+00:00
+- generated_at: 2026-12-04T16:36:16.094088+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20435**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-04T16:31:20.634208+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.34% price=50952.1
+- 更新: 2026-12-04T16:36:04.464745+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -0.84% price=50696.3
 - Funnel: target 1110 → liquid 154 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| MUU/USDT:USDT | +4.78% | $27,129,588.73 |
-| SNXX/USDT:USDT | +4.42% | $75,713,020.24 |
-| SOXL/USDT:USDT | +4.41% | $1,845,146,027.36 |
-| MVLL/USDT:USDT | +4.05% | $2,036,775.62 |
-| BTW/USDT:USDT | +3.43% | $10,738,350.47 |
+| SNXX/USDT:USDT | +4.54% | $76,397,386.94 |
+| MUU/USDT:USDT | +4.16% | $27,223,548.12 |
+| SOXL/USDT:USDT | +3.99% | $1,859,301,209.65 |
+| MVLL/USDT:USDT | +3.67% | $2,047,029.29 |
+| BTW/USDT:USDT | +3.14% | $10,791,665.73 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| BTW/USDT:USDT | below_1h_threshold | +3.44% | +3.78% |
-| ANTHROPIC/USDT:USDT | below_1h_threshold | +3.14% | +3.49% |
-| IDOL/USDT:USDT | below_1h_threshold | +2.07% | +2.42% |
-| WLFI/USDT:USDT | below_1h_threshold | +1.53% | +1.87% |
-| INIT/USDT:USDT | below_1h_threshold | +1.51% | +1.86% |
+| ANTHROPIC/USDT:USDT | below_1h_threshold | +3.14% | +3.99% |
+| RIVER/USDT:USDT | below_1h_threshold | +3.01% | +3.86% |
+| BTW/USDT:USDT | below_1h_threshold | +2.88% | +3.72% |
+| BLESS/USDT:USDT | below_1h_threshold | +2.82% | +3.66% |
+| IDOL/USDT:USDT | below_1h_threshold | +2.72% | +3.57% |
 
 ## 7. 次に見るべき不足
 
