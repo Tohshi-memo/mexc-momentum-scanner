@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-04T11:21:40.634295+00:00
+- generated_at: 2026-12-04T11:26:26.284642+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20416**
 
@@ -70,30 +70,31 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-04T11:21:30.280140+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.04% price=51263.5
-- Funnel: target 1110 → liquid 154 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-04T11:26:12.349059+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.01% price=51248.0
+- Funnel: target 1110 → liquid 154 → pre 50 → checked 50 → surge 1 → strict 1
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BIGTIME/USDT:USDT | +26.59% | $3,376,990.75 |
-| BULLA/USDT:USDT | +25.80% | $3,716,689.46 |
-| SOXS/USDT:USDT | +13.10% | $165,746,823.31 |
-| FIGHT/USDT:USDT | +11.12% | $9,092,265.16 |
-| GPROSTOCK/USDT:USDT | +7.21% | $3,181,904.42 |
+| BIGTIME/USDT:USDT | +26.91% | $3,385,291.54 |
+| BULLA/USDT:USDT | +22.45% | $3,756,466.75 |
+| FIGHT/USDT:USDT | +13.05% | $9,111,157.32 |
+| SOXS/USDT:USDT | +12.97% | $165,821,439.27 |
+| PIEVERSE/USDT:USDT | +6.96% | $1,139,579.46 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| BULLA/USDT:USDT | below_1h_threshold | +3.92% | +3.87% |
-| RIVER/USDT:USDT | below_1h_threshold | +3.77% | +3.73% |
-| FIGHT/USDT:USDT | below_1h_threshold | +2.47% | +2.43% |
-| STABLE/USDT:USDT | below_1h_threshold | +1.67% | +1.63% |
-| ALGO/USDT:USDT | below_1h_threshold | +1.60% | +1.56% |
+| FIGHT/USDT:USDT | below_1h_threshold | +4.30% | +4.28% |
+| BULLA/USDT:USDT | below_1h_threshold | +2.08% | +2.07% |
+| STABLE/USDT:USDT | below_1h_threshold | +1.85% | +1.84% |
+| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +1.42% | +1.40% |
+| ALGO/USDT:USDT | below_1h_threshold | +1.18% | +1.16% |
 
 ## 7. 次に見るべき不足
 
