@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-04T21:11:36.062449+00:00
+- generated_at: 2026-12-04T21:16:27.926330+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20458**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-04T21:11:15.922836+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -0.91% price=48331.9
+- 更新: 2026-12-04T21:16:14.039584+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -1.02% price=48279.0
 - Funnel: target 1110 → liquid 147 → pre 50 → checked 50 → surge 2 → strict 2
 - Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
@@ -80,21 +80,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BULLA/USDT:USDT | +25.16% | $6,827,303.80 |
-| BTW/USDT:USDT | +16.29% | $16,799,451.03 |
-| ZEC/USDT:USDT | +8.20% | $1,319,226,744.46 |
-| ANTHROPIC/USDT:USDT | +6.03% | $92,339,298.21 |
-| FRHCSTOCK/USDT:USDT | +5.99% | $1,224,693.84 |
+| BULLA/USDT:USDT | +27.16% | $6,867,685.66 |
+| BTW/USDT:USDT | +16.88% | $16,951,795.07 |
+| ZEC/USDT:USDT | +7.52% | $1,323,570,111.91 |
+| FRHCSTOCK/USDT:USDT | +5.87% | $1,225,122.88 |
+| ANTHROPIC/USDT:USDT | +5.74% | $92,488,782.31 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| ANTHROPIC/USDT:USDT | below_1h_threshold | +4.66% | +5.57% |
-| UVXY/USDT:USDT | below_1h_threshold | +3.01% | +3.92% |
-| PIEVERSE/USDT:USDT | below_1h_threshold | +1.27% | +2.18% |
-| HYPE/USDT:USDT | below_1h_threshold | +0.46% | +1.37% |
-| NVDL/USDT:USDT | below_1h_threshold | +0.43% | +1.34% |
+| ANTHROPIC/USDT:USDT | below_1h_threshold | +4.66% | +5.68% |
+| UVXY/USDT:USDT | below_1h_threshold | +3.01% | +4.03% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +1.52% | +2.54% |
+| NVDL/USDT:USDT | below_1h_threshold | +0.43% | +1.45% |
+| SQQQ/USDT:USDT | below_1h_threshold | +0.38% | +1.40% |
 
 ## 7. 次に見るべき不足
 
