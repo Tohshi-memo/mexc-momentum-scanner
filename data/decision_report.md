@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-05T04:56:36.704622+00:00
+- generated_at: 2026-12-05T05:01:24.869064+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20481**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-05T04:56:19.428225+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.66% price=44395.9
-- Funnel: target 1110 → liquid 160 → pre 50 → checked 50 → surge 3 → strict 1
-- Surge前reject: below_1h_threshold=47, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 67.7 >= 65=1, 4h RSI 68.2 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-05T05:01:13.330061+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.04% price=44521.1
+- Funnel: target 1110 → liquid 159 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| UAI/USDT:USDT | +31.33% | $1,808,752.31 |
-| BTW/USDT:USDT | +23.43% | $20,319,790.53 |
-| O/USDT:USDT | +17.94% | $1,949,799.02 |
-| BULLA/USDT:USDT | +17.01% | $8,716,650.62 |
-| STRK/USDT:USDT | +16.23% | $14,502,256.43 |
+| UAI/USDT:USDT | +32.78% | $1,808,915.91 |
+| BTW/USDT:USDT | +21.41% | $20,094,115.19 |
+| O/USDT:USDT | +17.64% | $1,944,085.10 |
+| STRK/USDT:USDT | +16.35% | $14,232,788.27 |
+| BULLA/USDT:USDT | +15.34% | $9,051,741.38 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| BIGTIME/USDT:USDT | below_1h_threshold | +2.72% | +2.05% |
-| ALGO/USDT:USDT | below_1h_threshold | +2.10% | +1.44% |
-| BTW/USDT:USDT | below_1h_threshold | +2.09% | +1.43% |
-| SNXX/USDT:USDT | below_1h_threshold | +2.07% | +1.41% |
-| MUU/USDT:USDT | below_1h_threshold | +1.82% | +1.15% |
+| BULLA/USDT:USDT | below_1h_threshold | +0.93% | +0.97% |
+| ALGO/USDT:USDT | below_1h_threshold | +0.81% | +0.85% |
+| UAI/USDT:USDT | below_1h_threshold | +0.62% | +0.66% |
+| STRK/USDT:USDT | below_1h_threshold | +0.36% | +0.40% |
+| IRENSTOCK/USDT:USDT | below_1h_threshold | +0.35% | +0.39% |
 
 ## 7. 次に見るべき不足
 
