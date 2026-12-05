@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-05T19:51:25.178222+00:00
+- generated_at: 2026-12-05T19:56:32.049350+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20534**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-05T19:51:09.032918+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -1.66% price=42840.1
+- 更新: 2026-12-05T19:56:15.520494+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -1.47% price=42921.6
 - Funnel: target 1101 → liquid 145 → pre 50 → checked 50 → surge 1 → strict 1
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
@@ -80,21 +80,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| CKB/USDT:USDT | +17.66% | $5,149,268.48 |
-| UAI/USDT:USDT | +14.43% | $16,922,659.51 |
-| TRUMPOFFICIAL/USDT:USDT | +9.14% | $3,686,688.98 |
-| EVAA/USDT:USDT | +9.04% | $94,034,842.26 |
-| RIVER/USDT:USDT | +6.09% | $8,343,046.40 |
+| CKB/USDT:USDT | +17.94% | $5,154,724.34 |
+| UAI/USDT:USDT | +15.57% | $16,940,895.20 |
+| TRUMPOFFICIAL/USDT:USDT | +9.88% | $3,712,326.85 |
+| EVAA/USDT:USDT | +7.78% | $94,221,603.89 |
+| RIVER/USDT:USDT | +6.67% | $8,349,707.86 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| ALGO/USDT:USDT | below_1h_threshold | +0.97% | +2.62% |
-| ASTER/USDT:USDT | below_1h_threshold | +0.56% | +2.21% |
-| STRK/USDT:USDT | below_1h_threshold | +0.45% | +2.11% |
-| RIVER/USDT:USDT | below_1h_threshold | +0.35% | +2.01% |
-| WLFI/USDT:USDT | below_1h_threshold | +0.28% | +1.93% |
+| STRK/USDT:USDT | below_1h_threshold | +2.03% | +3.50% |
+| ALGO/USDT:USDT | below_1h_threshold | +1.46% | +2.93% |
+| RIVER/USDT:USDT | below_1h_threshold | +0.91% | +2.38% |
+| WIF/USDT:USDT | below_1h_threshold | +0.71% | +2.18% |
+| WLFI/USDT:USDT | below_1h_threshold | +0.55% | +2.02% |
 
 ## 7. 次に見るべき不足
 
