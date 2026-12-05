@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-05T09:01:12.532837+00:00
+- generated_at: 2026-12-05T09:06:28.776185+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20489**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-05T09:01:03.860260+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.04% price=45160.3
+- 更新: 2026-12-05T09:06:14.506516+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.21% price=45084.0
 - Funnel: target 1101 → liquid 154 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| UAI/USDT:USDT | +49.06% | $4,591,947.35 |
-| O/USDT:USDT | +32.10% | $2,271,832.97 |
-| BTW/USDT:USDT | +23.10% | $21,420,645.48 |
-| STRK/USDT:USDT | +19.18% | $15,881,222.12 |
-| MEME/USDT:USDT | +15.78% | $1,672,467.95 |
+| UAI/USDT:USDT | +50.82% | $4,671,953.10 |
+| O/USDT:USDT | +32.56% | $2,279,139.08 |
+| BTW/USDT:USDT | +23.22% | $21,487,187.91 |
+| STRK/USDT:USDT | +18.50% | $15,929,029.34 |
+| MEME/USDT:USDT | +14.10% | $1,680,229.17 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| MUU/USDT:USDT | below_1h_threshold | +0.67% | +0.71% |
-| CRCLSTOCK/USDT:USDT | below_1h_threshold | +0.57% | +0.62% |
-| VLOSTOCK/USDT:USDT | below_1h_threshold | +0.45% | +0.49% |
-| STRK/USDT:USDT | below_1h_threshold | +0.35% | +0.40% |
-| MVLL/USDT:USDT | below_1h_threshold | +0.33% | +0.37% |
+| UAI/USDT:USDT | below_1h_threshold | +0.91% | +1.13% |
+| MUU/USDT:USDT | below_1h_threshold | +0.67% | +0.88% |
+| VLOSTOCK/USDT:USDT | below_1h_threshold | +0.45% | +0.66% |
+| MVLL/USDT:USDT | below_1h_threshold | +0.33% | +0.54% |
+| FRHCSTOCK/USDT:USDT | below_1h_threshold | +0.31% | +0.53% |
 
 ## 7. 次に見るべき不足
 
