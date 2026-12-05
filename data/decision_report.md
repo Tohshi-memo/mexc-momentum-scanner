@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-05T18:46:14.156277+00:00
+- generated_at: 2026-12-05T18:51:11.463469+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20530**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-05T18:46:03.252048+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -2.20% price=43417.1
+- 更新: 2026-12-05T18:51:02.183544+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -1.91% price=43547.5
 - Funnel: target 1101 → liquid 149 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| CKB/USDT:USDT | +19.84% | $4,962,651.90 |
-| UAI/USDT:USDT | +16.17% | $16,762,419.45 |
-| TRUMPOFFICIAL/USDT:USDT | +7.96% | $3,900,555.27 |
-| PONS/USDT:USDT | +6.88% | $1,713,073.97 |
-| LIT/USDT:USDT | +6.74% | $6,486,886.68 |
+| CKB/USDT:USDT | +21.67% | $4,996,896.04 |
+| UAI/USDT:USDT | +15.89% | $16,791,736.84 |
+| TRUMPOFFICIAL/USDT:USDT | +8.55% | $3,918,166.50 |
+| PONS/USDT:USDT | +7.28% | $1,713,866.49 |
+| LIT/USDT:USDT | +6.86% | $6,500,765.42 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| BMNRSTOCK/USDT:USDT | below_1h_threshold | +3.67% | +5.87% |
-| SNXX/USDT:USDT | below_1h_threshold | +3.20% | +5.40% |
-| PIEVERSE/USDT:USDT | below_1h_threshold | +3.20% | +5.40% |
-| UAI/USDT:USDT | below_1h_threshold | -0.03% | +2.17% |
-| GRAM/USDT:USDT | below_1h_threshold | -0.13% | +2.07% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +3.01% | +4.92% |
+| FARTCOIN/USDT:USDT | below_1h_threshold | +0.54% | +2.44% |
+| WLFI/USDT:USDT | below_1h_threshold | +0.28% | +2.19% |
+| GRAM/USDT:USDT | below_1h_threshold | +0.26% | +2.17% |
+| UAI/USDT:USDT | below_1h_threshold | +0.10% | +2.01% |
 
 ## 7. 次に見るべき不足
 
