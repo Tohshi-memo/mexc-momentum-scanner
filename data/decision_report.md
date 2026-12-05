@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-05T15:36:21.873014+00:00
+- generated_at: 2026-12-05T15:41:13.710164+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20509**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-05T15:36:11.115005+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -1.00% price=42501.9
-- Funnel: target 1101 → liquid 156 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 77.4 >= 65=1
+- 更新: 2026-12-05T15:41:03.530640+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -1.21% price=42408.8
+- Funnel: target 1101 → liquid 156 → pre 50 → checked 50 → surge 2 → strict 0
+- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 76.8 >= 65=1, 4h RSI 75.5 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| O/USDT:USDT | +49.44% | $3,880,022.22 |
-| STRK/USDT:USDT | +40.13% | $22,733,318.57 |
-| CKB/USDT:USDT | +26.52% | $1,313,428.66 |
-| MEME/USDT:USDT | +23.68% | $6,484,851.03 |
-| ALGO/USDT:USDT | +18.44% | $10,269,196.72 |
+| O/USDT:USDT | +47.46% | $3,909,609.21 |
+| STRK/USDT:USDT | +40.16% | $23,233,547.69 |
+| CKB/USDT:USDT | +29.77% | $1,315,225.99 |
+| MEME/USDT:USDT | +23.40% | $6,486,422.48 |
+| ALGO/USDT:USDT | +18.22% | $10,327,202.41 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| STRK/USDT:USDT | below_1h_threshold | +3.57% | +4.57% |
-| CKB/USDT:USDT | below_1h_threshold | +2.58% | +3.58% |
-| SNXX/USDT:USDT | below_1h_threshold | +2.36% | +3.35% |
-| ALGO/USDT:USDT | below_1h_threshold | +2.21% | +3.21% |
-| MUU/USDT:USDT | below_1h_threshold | +1.50% | +2.50% |
+| STRK/USDT:USDT | below_1h_threshold | +3.64% | +4.85% |
+| SNXX/USDT:USDT | below_1h_threshold | +2.36% | +3.57% |
+| IDOL/USDT:USDT | below_1h_threshold | +2.15% | +3.36% |
+| ALGO/USDT:USDT | below_1h_threshold | +2.12% | +3.34% |
+| MUU/USDT:USDT | below_1h_threshold | +1.50% | +2.72% |
 
 ## 7. 次に見るべき不足
 
