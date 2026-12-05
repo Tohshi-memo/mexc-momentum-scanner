@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-05T14:21:38.504768+00:00
+- generated_at: 2026-12-05T14:26:35.493446+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20505**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-05T14:21:22.622257+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +2.57% price=43326.4
-- Funnel: target 1101 → liquid 157 → pre 50 → checked 50 → surge 3 → strict 1
+- 更新: 2026-12-05T14:26:22.717557+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +3.62% price=43770.1
+- Funnel: target 1101 → liquid 157 → pre 50 → checked 50 → surge 3 → strict 0
 - Surge前reject: below_1h_threshold=46, below_relative_strength=1, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 75.2 >= 65=1, 4h RSI 78.4 >= 65=1
+- Strict後reject: 4h RSI 75.5 >= 65=1, 4h RSI 66.1 >= 65=1, 4h RSI 78.6 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| UAI/USDT:USDT | +76.68% | $11,898,865.86 |
-| O/USDT:USDT | +54.26% | $3,522,257.90 |
-| STRK/USDT:USDT | +33.57% | $19,104,403.83 |
-| MEME/USDT:USDT | +25.14% | $6,363,146.68 |
-| CKB/USDT:USDT | +25.04% | $1,139,278.24 |
+| UAI/USDT:USDT | +72.69% | $11,998,144.14 |
+| O/USDT:USDT | +54.88% | $3,546,211.10 |
+| STRK/USDT:USDT | +34.49% | $19,327,153.95 |
+| MEME/USDT:USDT | +25.89% | $6,372,545.01 |
+| CKB/USDT:USDT | +23.43% | $1,151,985.04 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| CKB/USDT:USDT | below_relative_strength | +6.84% | +4.27% |
-| VVV/USDT:USDT | below_1h_threshold | +3.19% | +0.63% |
-| SPCXSTOCK/USDT:USDT | below_1h_threshold | +2.16% | -0.40% |
-| MEME/USDT:USDT | below_1h_threshold | +2.02% | -0.54% |
-| SNXX/USDT:USDT | below_1h_threshold | +1.80% | -0.77% |
+| CKB/USDT:USDT | below_relative_strength | +5.68% | +2.07% |
+| VVV/USDT:USDT | below_1h_threshold | +2.55% | -1.07% |
+| MEME/USDT:USDT | below_1h_threshold | +2.20% | -1.41% |
+| SPCXSTOCK/USDT:USDT | below_1h_threshold | +2.16% | -1.45% |
+| IDOL/USDT:USDT | below_1h_threshold | +2.06% | -1.56% |
 
 ## 7. 次に見るべき不足
 
