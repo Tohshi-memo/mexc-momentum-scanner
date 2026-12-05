@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-05T19:31:20.996286+00:00
+- generated_at: 2026-12-05T19:36:24.043967+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20533**
 
@@ -63,37 +63,38 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8691件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8692件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `LIMIT_2PCT_LONG` (selected_by_causal_log_growth) / causal_score +0.000406 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-05T19:31:06.413831+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -0.73% price=43244.3
-- Funnel: target 1101 → liquid 145 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-05T19:36:07.743021+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -0.77% price=43225.2
+- Funnel: target 1101 → liquid 145 → pre 50 → checked 50 → surge 1 → strict 1
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| CKB/USDT:USDT | +17.92% | $5,111,521.84 |
-| UAI/USDT:USDT | +17.47% | $16,873,923.90 |
-| TRUMPOFFICIAL/USDT:USDT | +9.58% | $3,644,347.33 |
-| RIVER/USDT:USDT | +6.98% | $8,300,875.73 |
-| PONS/USDT:USDT | +6.88% | $1,586,265.94 |
+| CKB/USDT:USDT | +19.06% | $5,130,804.70 |
+| UAI/USDT:USDT | +16.84% | $16,892,239.67 |
+| TRUMPOFFICIAL/USDT:USDT | +9.73% | $3,668,113.69 |
+| RIVER/USDT:USDT | +7.98% | $8,303,041.42 |
+| PONS/USDT:USDT | +7.01% | $1,586,655.22 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| UAI/USDT:USDT | below_1h_threshold | +1.71% | +2.44% |
-| RIVER/USDT:USDT | below_1h_threshold | +1.28% | +2.01% |
-| FARTCOIN/USDT:USDT | below_1h_threshold | +0.97% | +1.70% |
-| ALGO/USDT:USDT | below_1h_threshold | +0.85% | +1.58% |
-| WIF/USDT:USDT | below_1h_threshold | +0.53% | +1.26% |
+| RIVER/USDT:USDT | below_1h_threshold | +2.17% | +2.95% |
+| FARTCOIN/USDT:USDT | below_1h_threshold | +1.59% | +2.36% |
+| UAI/USDT:USDT | below_1h_threshold | +1.30% | +2.07% |
+| STRK/USDT:USDT | below_1h_threshold | +1.25% | +2.02% |
+| WIF/USDT:USDT | below_1h_threshold | +0.98% | +1.75% |
 
 ## 7. 次に見るべき不足
 
