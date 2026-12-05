@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-05T22:46:29.012706+00:00
+- generated_at: 2026-12-05T22:51:23.850099+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20541**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-05T22:46:17.145124+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -0.50% price=43427.7
-- Funnel: target 1101 → liquid 138 → pre 50 → checked 50 → surge 1 → strict 0
+- 更新: 2026-12-05T22:51:10.816367+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -0.81% price=43294.1
+- Funnel: target 1101 → liquid 140 → pre 50 → checked 50 → surge 1 → strict 0
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 84.7 >= 65=1
+- Strict後reject: 4h RSI 84.5 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| CKB/USDT:USDT | +30.46% | $6,367,546.10 |
-| STRK/USDT:USDT | +23.08% | $33,206,302.51 |
-| UAI/USDT:USDT | +22.06% | $17,714,297.84 |
-| HBAR/USDT:USDT | +15.62% | $11,911,500.15 |
-| S/USDT:USDT | +13.79% | $1,652,207.35 |
+| CKB/USDT:USDT | +31.43% | $6,383,166.41 |
+| UAI/USDT:USDT | +20.87% | $17,760,629.83 |
+| STRK/USDT:USDT | +20.78% | $33,739,661.33 |
+| HBAR/USDT:USDT | +15.42% | $12,159,028.58 |
+| S/USDT:USDT | +13.65% | $1,652,570.31 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| HBAR/USDT:USDT | below_1h_threshold | +4.21% | +4.71% |
-| IRYS/USDT:USDT | below_1h_threshold | +3.46% | +3.96% |
-| XLM/USDT:USDT | below_1h_threshold | +3.31% | +3.81% |
-| CKB/USDT:USDT | below_1h_threshold | +2.83% | +3.33% |
-| S/USDT:USDT | below_1h_threshold | +2.55% | +3.06% |
+| IRYS/USDT:USDT | below_1h_threshold | +4.52% | +5.33% |
+| HBAR/USDT:USDT | below_1h_threshold | +4.45% | +5.26% |
+| CKB/USDT:USDT | below_1h_threshold | +3.59% | +4.40% |
+| XLM/USDT:USDT | below_1h_threshold | +2.81% | +3.62% |
+| S/USDT:USDT | below_1h_threshold | +2.47% | +3.28% |
 
 ## 7. 次に見るべき不足
 
