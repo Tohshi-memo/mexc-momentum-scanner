@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-05T17:46:34.290762+00:00
+- generated_at: 2026-12-05T17:51:23.552830+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20523**
 
@@ -70,32 +70,31 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-05T17:46:21.187054+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +3.33% price=44785.2
-- Funnel: target 1101 → liquid 150 → pre 50 → checked 50 → surge 2 → strict 1
-- Surge前reject: below_1h_threshold=42, below_relative_strength=6, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 75.0 >= 65=1
+- 更新: 2026-12-05T17:51:08.969122+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +2.83% price=44566.4
+- Funnel: target 1101 → liquid 150 → pre 50 → checked 50 → surge 1 → strict 1
+- Surge前reject: below_1h_threshold=44, below_relative_strength=5, invalid_ohlcv=0, errors=0
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| CKB/USDT:USDT | +21.59% | $4,428,142.08 |
-| UAI/USDT:USDT | +14.98% | $16,421,694.19 |
-| PONS/USDT:USDT | +12.05% | $1,723,200.24 |
-| ALGO/USDT:USDT | +11.50% | $11,930,208.56 |
-| VVV/USDT:USDT | +9.76% | $3,636,985.59 |
+| CKB/USDT:USDT | +22.87% | $4,491,445.04 |
+| UAI/USDT:USDT | +14.43% | $16,451,961.46 |
+| PONS/USDT:USDT | +11.25% | $1,723,530.49 |
+| ALGO/USDT:USDT | +9.38% | $12,047,908.91 |
+| VVV/USDT:USDT | +9.33% | $3,645,593.03 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| PONS/USDT:USDT | below_relative_strength | +7.33% | +4.00% |
-| VVV/USDT:USDT | below_relative_strength | +5.85% | +2.52% |
-| ENA/USDT:USDT | below_relative_strength | +5.43% | +2.10% |
-| LIT/USDT:USDT | below_relative_strength | +5.23% | +1.90% |
-| ARB/USDT:USDT | below_relative_strength | +5.06% | +1.73% |
+| ALGO/USDT:USDT | below_relative_strength | +6.56% | +3.73% |
+| PONS/USDT:USDT | below_relative_strength | +6.19% | +3.37% |
+| MUBARAK/USDT:USDT | below_relative_strength | +5.65% | +2.82% |
+| VVV/USDT:USDT | below_relative_strength | +5.44% | +2.62% |
+| ENA/USDT:USDT | below_relative_strength | +5.00% | +2.18% |
 
 ## 7. 次に見るべき不足
 
