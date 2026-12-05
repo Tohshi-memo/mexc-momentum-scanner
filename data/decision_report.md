@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-05T21:01:22.995203+00:00
+- generated_at: 2026-12-05T21:06:28.084516+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20535**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-05T21:01:12.736690+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.03% price=43225.4
+- 更新: 2026-12-05T21:06:13.634640+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.38% price=43377.5
 - Funnel: target 1101 → liquid 140 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| CKB/USDT:USDT | +22.92% | $5,377,627.65 |
-| EVAA/USDT:USDT | +19.46% | $85,070,997.73 |
-| UAI/USDT:USDT | +18.78% | $16,971,610.36 |
-| FIGHT/USDT:USDT | +10.53% | $4,992,619.39 |
-| ALGO/USDT:USDT | +9.81% | $12,859,993.44 |
+| CKB/USDT:USDT | +23.94% | $5,395,926.04 |
+| EVAA/USDT:USDT | +21.57% | $85,315,148.19 |
+| UAI/USDT:USDT | +18.42% | $16,985,637.90 |
+| TRUMPOFFICIAL/USDT:USDT | +10.61% | $3,499,461.14 |
+| ALGO/USDT:USDT | +9.98% | $12,965,957.38 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| EVAA/USDT:USDT | below_1h_threshold | +1.72% | +1.69% |
-| CKB/USDT:USDT | below_1h_threshold | +0.82% | +0.79% |
-| FARTCOIN/USDT:USDT | below_1h_threshold | +0.34% | +0.31% |
-| LDO/USDT:USDT | below_1h_threshold | +0.33% | +0.30% |
-| RIVER/USDT:USDT | below_1h_threshold | +0.31% | +0.28% |
+| EVAA/USDT:USDT | below_1h_threshold | +3.40% | +3.01% |
+| CKB/USDT:USDT | below_1h_threshold | +2.20% | +1.81% |
+| FARTCOIN/USDT:USDT | below_1h_threshold | +1.89% | +1.51% |
+| PONS/USDT:USDT | below_1h_threshold | +1.10% | +0.71% |
+| APT/USDT:USDT | below_1h_threshold | +1.08% | +0.70% |
 
 ## 7. 次に見るべき不足
 
