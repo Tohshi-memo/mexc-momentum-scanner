@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-05T03:01:24.559246+00:00
+- generated_at: 2026-12-05T03:06:18.294928+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20476**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-05T03:01:12.917558+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.02% price=44009.3
+- 更新: 2026-12-05T03:06:06.649980+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.10% price=43959.4
 - Funnel: target 1110 → liquid 159 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| O/USDT:USDT | +19.18% | $1,835,729.06 |
-| BTW/USDT:USDT | +13.47% | $19,588,258.23 |
-| ANTHROPIC/USDT:USDT | +8.37% | $85,919,580.48 |
-| BULLA/USDT:USDT | +6.57% | $8,213,387.91 |
-| STRK/USDT:USDT | +5.37% | $14,302,924.54 |
+| O/USDT:USDT | +17.99% | $1,850,877.09 |
+| BTW/USDT:USDT | +16.94% | $19,736,056.52 |
+| BULLA/USDT:USDT | +9.18% | $8,222,261.39 |
+| ANTHROPIC/USDT:USDT | +8.13% | $85,983,705.10 |
+| STRK/USDT:USDT | +6.38% | $14,364,803.54 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| SOXL/USDT:USDT | below_1h_threshold | +4.48% | +4.46% |
-| MUU/USDT:USDT | below_1h_threshold | +3.20% | +3.18% |
-| BTW/USDT:USDT | below_1h_threshold | +3.14% | +3.12% |
-| SNXX/USDT:USDT | below_1h_threshold | +3.01% | +2.99% |
-| CSOPSKHYNIX2L/USDT:USDT | below_1h_threshold | +2.62% | +2.60% |
+| BTW/USDT:USDT | below_1h_threshold | +4.76% | +4.85% |
+| SOXL/USDT:USDT | below_1h_threshold | +4.48% | +4.58% |
+| BULLA/USDT:USDT | below_1h_threshold | +3.48% | +3.57% |
+| MUU/USDT:USDT | below_1h_threshold | +3.20% | +3.30% |
+| SNXX/USDT:USDT | below_1h_threshold | +3.01% | +3.10% |
 
 ## 7. 次に見るべき不足
 
