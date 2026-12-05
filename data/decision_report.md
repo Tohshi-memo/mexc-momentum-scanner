@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-05T23:51:17.546274+00:00
+- generated_at: 2026-12-05T23:56:14.620567+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20543**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-05T23:51:06.552944+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.10% price=42920.9
+- 更新: 2026-12-05T23:56:04.964663+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.27% price=42995.9
 - Funnel: target 1101 → liquid 136 → pre 50 → checked 50 → surge 1 → strict 0
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 85.9 >= 65=1
+- Strict後reject: 4h RSI 86.6 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| CKB/USDT:USDT | +30.26% | $6,545,517.56 |
-| STRK/USDT:USDT | +28.80% | $36,193,648.28 |
-| UAI/USDT:USDT | +20.56% | $17,865,875.24 |
-| HBAR/USDT:USDT | +19.41% | $12,809,480.74 |
-| S/USDT:USDT | +15.65% | $1,602,098.69 |
+| STRK/USDT:USDT | +30.11% | $36,363,952.09 |
+| CKB/USDT:USDT | +28.54% | $6,556,458.13 |
+| UAI/USDT:USDT | +21.03% | $17,868,667.13 |
+| HBAR/USDT:USDT | +19.86% | $12,985,658.23 |
+| S/USDT:USDT | +15.93% | $1,610,362.90 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| XLM/USDT:USDT | below_1h_threshold | +3.33% | +3.23% |
-| ALGO/USDT:USDT | below_1h_threshold | +2.88% | +2.79% |
-| HBAR/USDT:USDT | below_1h_threshold | +2.77% | +2.67% |
-| KAS/USDT:USDT | below_1h_threshold | +2.28% | +2.18% |
-| S/USDT:USDT | below_1h_threshold | +2.26% | +2.16% |
+| XLM/USDT:USDT | below_1h_threshold | +3.09% | +2.82% |
+| HBAR/USDT:USDT | below_1h_threshold | +2.96% | +2.69% |
+| FARTCOIN/USDT:USDT | below_1h_threshold | +2.60% | +2.33% |
+| S/USDT:USDT | below_1h_threshold | +2.42% | +2.15% |
+| KAS/USDT:USDT | below_1h_threshold | +2.33% | +2.06% |
 
 ## 7. 次に見るべき不足
 
