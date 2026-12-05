@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-05T22:51:23.850099+00:00
+- generated_at: 2026-12-05T22:56:28.344162+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20541**
 
@@ -63,17 +63,17 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8700件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8701件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `LIMIT_2PCT_LONG` (selected_by_causal_log_growth) / causal_score +0.000332 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-05T22:51:10.816367+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -0.81% price=43294.1
-- Funnel: target 1101 → liquid 140 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-05T22:56:13.293607+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -0.94% price=43238.0
+- Funnel: target 1101 → liquid 141 → pre 50 → checked 50 → surge 2 → strict 1
+- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
 - Strict後reject: 4h RSI 84.5 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
@@ -81,21 +81,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| CKB/USDT:USDT | +31.43% | $6,383,166.41 |
-| UAI/USDT:USDT | +20.87% | $17,760,629.83 |
-| STRK/USDT:USDT | +20.78% | $33,739,661.33 |
-| HBAR/USDT:USDT | +15.42% | $12,159,028.58 |
-| S/USDT:USDT | +13.65% | $1,652,570.31 |
+| CKB/USDT:USDT | +30.48% | $6,394,519.22 |
+| STRK/USDT:USDT | +21.79% | $34,056,033.82 |
+| UAI/USDT:USDT | +21.78% | $17,780,594.12 |
+| HBAR/USDT:USDT | +15.89% | $12,304,923.17 |
+| S/USDT:USDT | +14.25% | $1,656,671.70 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| IRYS/USDT:USDT | below_1h_threshold | +4.52% | +5.33% |
-| HBAR/USDT:USDT | below_1h_threshold | +4.45% | +5.26% |
-| CKB/USDT:USDT | below_1h_threshold | +3.59% | +4.40% |
-| XLM/USDT:USDT | below_1h_threshold | +2.81% | +3.62% |
-| S/USDT:USDT | below_1h_threshold | +2.47% | +3.28% |
+| HBAR/USDT:USDT | below_1h_threshold | +4.90% | +5.83% |
+| XLM/USDT:USDT | below_1h_threshold | +3.46% | +4.40% |
+| S/USDT:USDT | below_1h_threshold | +3.02% | +3.95% |
+| CKB/USDT:USDT | below_1h_threshold | +2.84% | +3.78% |
+| FARTCOIN/USDT:USDT | below_1h_threshold | +1.79% | +2.73% |
 
 ## 7. 次に見るべき不足
 
