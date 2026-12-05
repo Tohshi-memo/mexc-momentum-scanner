@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-05T02:01:12.207941+00:00
+- generated_at: 2026-12-05T02:06:15.557618+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20474**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-05T02:01:00.886480+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.09% price=43332.1
+- 更新: 2026-12-05T02:06:03.948235+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.42% price=43549.3
 - Funnel: target 1110 → liquid 160 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| O/USDT:USDT | +22.16% | $1,631,877.51 |
-| BTW/USDT:USDT | +13.48% | $19,411,739.73 |
-| ANTHROPIC/USDT:USDT | +7.95% | $90,333,434.57 |
-| BULLA/USDT:USDT | +5.83% | $8,012,433.59 |
-| FRHCSTOCK/USDT:USDT | +5.44% | $1,233,607.67 |
+| O/USDT:USDT | +18.13% | $1,681,724.19 |
+| BTW/USDT:USDT | +13.28% | $19,435,728.50 |
+| ANTHROPIC/USDT:USDT | +7.69% | $90,685,417.19 |
+| FRHCSTOCK/USDT:USDT | +5.04% | $1,234,824.64 |
+| BULLA/USDT:USDT | +4.36% | $8,022,807.12 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| O/USDT:USDT | below_1h_threshold | +3.73% | +3.81% |
-| ANTHROPIC/USDT:USDT | below_1h_threshold | +2.24% | +2.32% |
-| SNDKSTOCK/USDT:USDT | below_1h_threshold | +0.75% | +0.84% |
-| BULLA/USDT:USDT | below_1h_threshold | +0.46% | +0.54% |
-| BTW/USDT:USDT | below_1h_threshold | +0.46% | +0.54% |
+| ANTHROPIC/USDT:USDT | below_1h_threshold | +2.24% | +1.82% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +1.07% | +0.66% |
+| COPPER/USDT:USDT | below_1h_threshold | +1.07% | +0.66% |
+| SNDKSTOCK/USDT:USDT | below_1h_threshold | +0.75% | +0.34% |
+| EWY/USDT:USDT | below_1h_threshold | +0.44% | +0.02% |
 
 ## 7. 次に見るべき不足
 
