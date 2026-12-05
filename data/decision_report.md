@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-05T07:51:20.389603+00:00
+- generated_at: 2026-12-05T07:56:22.093250+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20487**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-05T07:51:08.696359+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -0.56% price=44696.4
+- 更新: 2026-12-05T07:56:10.286821+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.37% price=44777.7
 - Funnel: target 1101 → liquid 160 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| UAI/USDT:USDT | +42.33% | $3,463,618.13 |
-| O/USDT:USDT | +32.50% | $2,294,246.81 |
-| BTW/USDT:USDT | +16.02% | $20,993,064.00 |
-| STRK/USDT:USDT | +15.90% | $15,911,332.58 |
-| CKB/USDT:USDT | +12.49% | $1,027,960.71 |
+| UAI/USDT:USDT | +45.97% | $3,521,256.84 |
+| O/USDT:USDT | +31.06% | $2,298,041.82 |
+| BTW/USDT:USDT | +16.21% | $21,036,465.33 |
+| STRK/USDT:USDT | +15.12% | $15,929,989.00 |
+| CKB/USDT:USDT | +13.48% | $1,030,069.50 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| PIEVERSE/USDT:USDT | below_1h_threshold | +1.94% | +2.50% |
-| ALGO/USDT:USDT | below_1h_threshold | +1.65% | +2.20% |
-| SNXX/USDT:USDT | below_1h_threshold | +0.98% | +1.54% |
-| MUU/USDT:USDT | below_1h_threshold | +0.75% | +1.30% |
-| MVLL/USDT:USDT | below_1h_threshold | +0.67% | +1.22% |
+| UAI/USDT:USDT | below_1h_threshold | +3.06% | +3.43% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +2.44% | +2.82% |
+| ALGO/USDT:USDT | below_1h_threshold | +1.43% | +1.80% |
+| SNXX/USDT:USDT | below_1h_threshold | +0.98% | +1.36% |
+| MUU/USDT:USDT | below_1h_threshold | +0.75% | +1.12% |
 
 ## 7. 次に見るべき不足
 
