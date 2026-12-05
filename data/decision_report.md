@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-05T13:36:16.531844+00:00
+- generated_at: 2026-12-05T13:41:24.983312+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20502**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-05T13:36:06.418745+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.46% price=41503.1
-- Funnel: target 1101 → liquid 158 → pre 50 → checked 50 → surge 1 → strict 0
+- 更新: 2026-12-05T13:41:10.363480+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +1.54% price=41950.0
+- Funnel: target 1101 → liquid 160 → pre 50 → checked 50 → surge 1 → strict 0
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 69.4 >= 65=1
+- Strict後reject: 4h RSI 71.4 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| UAI/USDT:USDT | +64.71% | $10,735,359.45 |
-| O/USDT:USDT | +44.19% | $3,369,794.27 |
-| BTW/USDT:USDT | +21.99% | $22,767,187.08 |
-| MEME/USDT:USDT | +20.64% | $6,039,687.03 |
-| STRK/USDT:USDT | +18.77% | $17,765,123.68 |
+| UAI/USDT:USDT | +61.54% | $10,842,309.39 |
+| O/USDT:USDT | +44.70% | $3,403,057.17 |
+| STRK/USDT:USDT | +23.84% | $17,932,583.92 |
+| BTW/USDT:USDT | +21.31% | $22,805,496.37 |
+| MEME/USDT:USDT | +20.25% | $6,057,230.29 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| STRK/USDT:USDT | below_1h_threshold | +4.30% | +3.83% |
-| VVV/USDT:USDT | below_1h_threshold | +2.08% | +1.62% |
-| SQQQ/USDT:USDT | below_1h_threshold | +1.86% | +1.40% |
-| UVXY/USDT:USDT | below_1h_threshold | +1.72% | +1.26% |
-| SOXS/USDT:USDT | below_1h_threshold | +1.58% | +1.11% |
+| VVV/USDT:USDT | below_1h_threshold | +2.41% | +0.86% |
+| CKB/USDT:USDT | below_1h_threshold | +1.87% | +0.32% |
+| SQQQ/USDT:USDT | below_1h_threshold | +1.86% | +0.32% |
+| UVXY/USDT:USDT | below_1h_threshold | +1.72% | +0.18% |
+| FIGHT/USDT:USDT | below_1h_threshold | +1.60% | +0.06% |
 
 ## 7. 次に見るべき不足
 
