@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-05T17:51:23.552830+00:00
+- generated_at: 2026-12-05T17:56:10.719468+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20523**
 
@@ -70,31 +70,31 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-05T17:51:08.969122+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +2.83% price=44566.4
+- 更新: 2026-12-05T17:56:01.434685+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +2.54% price=44440.1
 - Funnel: target 1101 → liquid 150 → pre 50 → checked 50 → surge 1 → strict 1
-- Surge前reject: below_1h_threshold=44, below_relative_strength=5, invalid_ohlcv=0, errors=0
+- Surge前reject: below_1h_threshold=45, below_relative_strength=4, invalid_ohlcv=0, errors=0
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| CKB/USDT:USDT | +22.87% | $4,491,445.04 |
-| UAI/USDT:USDT | +14.43% | $16,451,961.46 |
-| PONS/USDT:USDT | +11.25% | $1,723,530.49 |
-| ALGO/USDT:USDT | +9.38% | $12,047,908.91 |
-| VVV/USDT:USDT | +9.33% | $3,645,593.03 |
+| CKB/USDT:USDT | +23.07% | $4,516,286.15 |
+| UAI/USDT:USDT | +14.55% | $16,482,652.25 |
+| PONS/USDT:USDT | +11.78% | $1,725,174.69 |
+| VVV/USDT:USDT | +9.39% | $3,649,018.71 |
+| TRUMPOFFICIAL/USDT:USDT | +9.29% | $4,056,732.58 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| ALGO/USDT:USDT | below_relative_strength | +6.56% | +3.73% |
-| PONS/USDT:USDT | below_relative_strength | +6.19% | +3.37% |
-| MUBARAK/USDT:USDT | below_relative_strength | +5.65% | +2.82% |
-| VVV/USDT:USDT | below_relative_strength | +5.44% | +2.62% |
-| ENA/USDT:USDT | below_relative_strength | +5.00% | +2.18% |
+| PONS/USDT:USDT | below_relative_strength | +6.32% | +3.79% |
+| VVV/USDT:USDT | below_relative_strength | +5.49% | +2.95% |
+| ALGO/USDT:USDT | below_relative_strength | +5.48% | +2.95% |
+| ENA/USDT:USDT | below_relative_strength | +5.42% | +2.89% |
+| HYPE/USDT:USDT | below_1h_threshold | +4.76% | +2.22% |
 
 ## 7. 次に見るべき不足
 
