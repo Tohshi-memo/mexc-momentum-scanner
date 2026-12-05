@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-05T01:06:29.747123+00:00
+- generated_at: 2026-12-05T01:11:28.020961+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20471**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-05T01:06:13.437652+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.58% price=44238.9
+- 更新: 2026-12-05T01:11:17.582816+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +1.13% price=44482.9
 - Funnel: target 1110 → liquid 159 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BTW/USDT:USDT | +16.34% | $19,335,431.07 |
-| O/USDT:USDT | +15.25% | $1,456,173.22 |
-| BULLA/USDT:USDT | +9.47% | $7,800,974.89 |
-| FRHCSTOCK/USDT:USDT | +6.21% | $1,230,872.28 |
-| ANTHROPIC/USDT:USDT | +5.73% | $91,697,411.69 |
+| O/USDT:USDT | +16.56% | $1,465,867.70 |
+| BTW/USDT:USDT | +15.79% | $19,408,948.77 |
+| BULLA/USDT:USDT | +10.43% | $7,808,602.32 |
+| ANTHROPIC/USDT:USDT | +6.67% | $92,058,464.21 |
+| FRHCSTOCK/USDT:USDT | +6.34% | $1,231,469.21 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| BULLA/USDT:USDT | below_1h_threshold | +3.99% | +3.41% |
-| PIEVERSE/USDT:USDT | below_1h_threshold | +1.87% | +1.30% |
-| STRK/USDT:USDT | below_1h_threshold | +1.59% | +1.02% |
-| UVXY/USDT:USDT | below_1h_threshold | +1.24% | +0.66% |
-| SQQQ/USDT:USDT | below_1h_threshold | +0.81% | +0.23% |
+| BULLA/USDT:USDT | below_1h_threshold | +4.90% | +3.77% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +1.69% | +0.56% |
+| UVXY/USDT:USDT | below_1h_threshold | +1.24% | +0.11% |
+| STRK/USDT:USDT | below_1h_threshold | +1.00% | -0.13% |
+| SQQQ/USDT:USDT | below_1h_threshold | +0.81% | -0.33% |
 
 ## 7. 次に見るべき不足
 
