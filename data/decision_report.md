@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-05T05:56:21.516731+00:00
+- generated_at: 2026-12-05T06:01:31.155110+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20484**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-05T05:56:11.822335+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -0.59% price=44275.5
-- Funnel: target 1110 → liquid 162 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 70.6 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-05T06:01:16.415020+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.11% price=44244.1
+- Funnel: target 1110 → liquid 161 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| O/USDT:USDT | +29.21% | $2,076,429.21 |
-| UAI/USDT:USDT | +25.46% | $2,204,549.39 |
-| BTW/USDT:USDT | +17.80% | $20,503,785.51 |
-| STRK/USDT:USDT | +14.56% | $15,618,505.86 |
-| ANTHROPIC/USDT:USDT | +7.59% | $84,082,659.73 |
+| O/USDT:USDT | +31.32% | $2,056,450.52 |
+| UAI/USDT:USDT | +26.25% | $2,199,460.50 |
+| BTW/USDT:USDT | +16.77% | $20,276,718.55 |
+| STRK/USDT:USDT | +14.53% | $15,371,641.02 |
+| ANTHROPIC/USDT:USDT | +7.54% | $79,485,300.45 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| VVV/USDT:USDT | below_1h_threshold | +1.92% | +2.51% |
-| CKB/USDT:USDT | below_1h_threshold | +1.65% | +2.25% |
-| ALGO/USDT:USDT | below_1h_threshold | +0.63% | +1.22% |
-| IRENSTOCK/USDT:USDT | below_1h_threshold | +0.35% | +0.94% |
-| FRHCSTOCK/USDT:USDT | below_1h_threshold | +0.29% | +0.88% |
+| SOXS/USDT:USDT | below_1h_threshold | +0.84% | +0.94% |
+| O/USDT:USDT | below_1h_threshold | +0.42% | +0.52% |
+| USOIL/USDT:USDT | below_1h_threshold | +0.40% | +0.51% |
+| ALUMINUM/USDT:USDT | below_1h_threshold | +0.37% | +0.48% |
+| UKOIL/USDT:USDT | below_1h_threshold | +0.37% | +0.48% |
 
 ## 7. 次に見るべき不足
 
