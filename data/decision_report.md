@@ -1,13 +1,13 @@
 # Decision Report
 
-- generated_at: 2026-12-05T12:41:36.223667+00:00
+- generated_at: 2026-12-05T12:46:56.761951+00:00
 - source: `data/experiments.json` + archive=True
-- closed shadow trades: **20499**
+- closed shadow trades: **20500**
 
 ## 1. 今日の判断
 
 - 結論: **実行可能なMARKET SHORTは安全条件未達。LIMIT/LONGはシャドウで測り、実行側対応まではlive portfolioへ流さない。**
-- 全期間 MARKET基準: n=20499, expectancy=+0.02%
+- 全期間 MARKET基準: n=20500, expectancy=+0.02%
 - 直近20件 MARKET基準: n=20, expectancy=-0.65%
 - live採用条件: `MARKET`のみ / EV >= +0.20% / filled >= 10
 
@@ -25,7 +25,7 @@
 | LIMIT_7PCT | 2/20 | 10.0% | +5.40% | **+0.54%** |
 | LIMIT_BB3S | 5/20 | 25.0% | +2.14% | **+0.54%** |
 | LIMIT_6PCT | 5/20 | 25.0% | +1.89% | **+0.47%** |
-| LIMIT_FIB1272 | 3/20 | 15.0% | +2.65% | **+0.40%** |
+| LIMIT_FIB1272 | 2/20 | 10.0% | +3.93% | **+0.39%** |
 
 ### シャドウ上位 LONG
 
@@ -47,7 +47,7 @@
 ## 3. Safe Adaptive DryRun ($100)
 
 - 残高: **$2,469.00** / 初期 $100.00 (+2369.00%)
-- 確定: 8171件 (Win 2338 / Loss 2613 / Flat 3220) / skip 8889件
+- 確定: 8171件 (Win 2338 / Loss 2613 / Flat 3220) / skip 8890件
 - 成長率目線: 平均log +0.000392 / 幾何平均 +0.039% per trade / maxDD +9.04%
 - 次の候補: `MARKET_LONG` (selected_by_recent_avg_log_return) / risk 0.50% / daily stop 2.0% / DD stop 10.0%
 - 最新: O/USDT:USDT `MARKET` SL_HIT account -0.50% 残高後 $2,469.00
@@ -55,47 +55,47 @@
 ## 4. Robust Adaptive DryRun ($100)
 
 - 残高: **$499.87** / 初期 $100.00 (+399.87%)
-- 確定: 5601件 (Win 1481 / Loss 1173 / Flat 2947) / skip 8309件
+- 確定: 5602件 (Win 1481 / Loss 1173 / Flat 2948) / skip 8309件
 - 成長率目線: 平均log +0.000287 / 幾何平均 +0.029% per trade / maxDD +4.29%
-- 次の候補: `LIMIT_5PCT` (selected_by_robust_growth_score) / robust_score +0.0099 / risk 0.35% / cost 0.15% / daily stop 1.5% / DD stop 8.0%
-- 最新: UAI/USDT:USDT `LIMIT_FIB1272` EXPIRED account +0.00% 残高後 $499.87
+- 次の候補: `LIMIT_5PCT` (selected_by_robust_growth_score) / robust_score +0.0097 / risk 0.35% / cost 0.15% / daily stop 1.5% / DD stop 8.0%
+- 最新: O/USDT:USDT `LIMIT_FIB1272` EXPIRED account +0.00% 残高後 $499.87
 
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8659件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8660件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `MARKET` (selected_by_causal_log_growth) / causal_score +0.000121 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-05T12:41:17.512102+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -2.40% price=42399.7
+- 更新: 2026-12-05T12:46:18.411317+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -2.24% price=42466.1
 - Funnel: target 1101 → liquid 158 → pre 50 → checked 50 → surge 3 → strict 1
 - Surge前reject: below_1h_threshold=47, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 79.6 >= 65=1, 4h RSI 77.7 >= 65=1
+- Strict後reject: 4h RSI 78.5 >= 65=1, 4h RSI 76.9 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| UAI/USDT:USDT | +76.68% | $9,250,429.82 |
-| O/USDT:USDT | +52.11% | $2,689,436.06 |
-| MEME/USDT:USDT | +25.83% | $4,435,976.53 |
-| BTW/USDT:USDT | +23.26% | $22,662,957.11 |
-| STRK/USDT:USDT | +18.14% | $17,165,637.07 |
+| UAI/USDT:USDT | +71.67% | $9,399,255.59 |
+| O/USDT:USDT | +49.58% | $2,755,394.96 |
+| MEME/USDT:USDT | +24.70% | $4,457,564.52 |
+| BTW/USDT:USDT | +24.65% | $22,702,064.10 |
+| STRK/USDT:USDT | +18.20% | $17,293,130.01 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| FIGHT/USDT:USDT | below_1h_threshold | +1.99% | +4.38% |
-| SNXX/USDT:USDT | below_1h_threshold | +1.59% | +3.99% |
-| UVXY/USDT:USDT | below_1h_threshold | +1.07% | +3.47% |
-| SNDKSTOCK/USDT:USDT | below_1h_threshold | +0.74% | +3.14% |
-| VLOSTOCK/USDT:USDT | below_1h_threshold | +0.24% | +2.64% |
+| FIGHT/USDT:USDT | below_1h_threshold | +3.24% | +5.48% |
+| CKB/USDT:USDT | below_1h_threshold | +2.38% | +4.63% |
+| SNXX/USDT:USDT | below_1h_threshold | +1.59% | +3.84% |
+| UVXY/USDT:USDT | below_1h_threshold | +1.07% | +3.32% |
+| SNDKSTOCK/USDT:USDT | below_1h_threshold | +0.74% | +2.98% |
 
 ## 7. 次に見るべき不足
 
