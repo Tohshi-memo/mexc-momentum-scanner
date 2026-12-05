@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-05T11:16:25.398360+00:00
+- generated_at: 2026-12-05T11:21:30.097552+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20494**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-05T11:16:14.777247+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.02% price=44096.9
-- Funnel: target 1101 → liquid 157 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 76.7 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-05T11:21:15.251246+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -0.66% price=43813.0
+- Funnel: target 1101 → liquid 157 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| UAI/USDT:USDT | +60.01% | $6,867,470.55 |
-| O/USDT:USDT | +28.36% | $2,408,398.21 |
-| MEME/USDT:USDT | +26.99% | $2,739,534.55 |
-| BTW/USDT:USDT | +19.97% | $22,013,722.47 |
-| STRK/USDT:USDT | +17.48% | $15,706,518.92 |
+| UAI/USDT:USDT | +54.89% | $6,963,131.96 |
+| MEME/USDT:USDT | +31.82% | $2,753,556.76 |
+| O/USDT:USDT | +27.32% | $2,414,128.13 |
+| BTW/USDT:USDT | +18.64% | $22,081,203.27 |
+| STRK/USDT:USDT | +16.26% | $15,751,986.84 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| VVV/USDT:USDT | below_1h_threshold | +1.78% | +1.80% |
-| ALGO/USDT:USDT | below_1h_threshold | +1.02% | +1.04% |
-| AAPLSTOCK/USDT:USDT | below_1h_threshold | +0.53% | +0.55% |
-| SOXS/USDT:USDT | below_1h_threshold | +0.49% | +0.51% |
-| SQQQ/USDT:USDT | below_1h_threshold | +0.33% | +0.35% |
+| UAI/USDT:USDT | below_1h_threshold | +2.33% | +2.99% |
+| ALGO/USDT:USDT | below_1h_threshold | +2.11% | +2.77% |
+| VVV/USDT:USDT | below_1h_threshold | +1.62% | +2.28% |
+| MEME/USDT:USDT | below_1h_threshold | +1.40% | +2.06% |
+| AAPLSTOCK/USDT:USDT | below_1h_threshold | +0.53% | +1.19% |
 
 ## 7. 次に見るべき不足
 
