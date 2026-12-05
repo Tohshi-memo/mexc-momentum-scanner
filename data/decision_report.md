@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-05T22:21:27.636959+00:00
+- generated_at: 2026-12-05T22:26:31.574192+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20541**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-05T22:21:15.542010+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.21% price=43555.7
-- Funnel: target 1101 → liquid 138 → pre 50 → checked 49 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=1
-- Strict後reject: 4h RSI 83.8 >= 65=1
+- 更新: 2026-12-05T22:26:16.817933+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.10% price=43688.7
+- Funnel: target 1101 → liquid 138 → pre 50 → checked 50 → surge 1 → strict 0
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 84.4 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| CKB/USDT:USDT | +25.29% | $6,253,124.16 |
-| UAI/USDT:USDT | +22.53% | $17,550,678.00 |
-| STRK/USDT:USDT | +20.88% | $31,851,268.75 |
-| HBAR/USDT:USDT | +12.74% | $11,219,621.82 |
-| PIEVERSE/USDT:USDT | +12.61% | $1,501,360.13 |
+| CKB/USDT:USDT | +31.60% | $6,286,429.74 |
+| UAI/USDT:USDT | +23.17% | $17,578,153.84 |
+| STRK/USDT:USDT | +21.18% | $32,025,383.68 |
+| HBAR/USDT:USDT | +13.26% | $11,363,850.02 |
+| PIEVERSE/USDT:USDT | +13.00% | $1,505,549.14 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| RIVER/USDT:USDT | below_1h_threshold | +2.72% | +2.92% |
-| HBAR/USDT:USDT | below_1h_threshold | +1.73% | +1.94% |
-| PIEVERSE/USDT:USDT | below_1h_threshold | +1.64% | +1.85% |
-| FARTCOIN/USDT:USDT | below_1h_threshold | +1.57% | +1.78% |
-| S/USDT:USDT | below_1h_threshold | +1.17% | +1.38% |
+| CKB/USDT:USDT | below_1h_threshold | +3.43% | +3.33% |
+| RIVER/USDT:USDT | below_1h_threshold | +2.87% | +2.77% |
+| MUBARAK/USDT:USDT | below_1h_threshold | +2.26% | +2.16% |
+| HBAR/USDT:USDT | below_1h_threshold | +2.19% | +2.10% |
+| FARTCOIN/USDT:USDT | below_1h_threshold | +1.96% | +1.86% |
 
 ## 7. 次に見るべき不足
 
