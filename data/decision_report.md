@@ -1,13 +1,13 @@
 # Decision Report
 
-- generated_at: 2026-12-05T02:26:25.489485+00:00
+- generated_at: 2026-12-05T02:31:15.485209+00:00
 - source: `data/experiments.json` + archive=True
-- closed shadow trades: **20475**
+- closed shadow trades: **20476**
 
 ## 1. 今日の判断
 
 - 結論: **MARKET SHORTは実行候補。直近EV +1.56% / filled 20/20。**
-- 全期間 MARKET基準: n=20475, expectancy=+0.02%
+- 全期間 MARKET基準: n=20476, expectancy=+0.02%
 - 直近20件 MARKET基準: n=20, expectancy=+1.56%
 - live採用条件: `MARKET`のみ / EV >= +0.20% / filled >= 10
 
@@ -21,11 +21,11 @@
 
 | strategy | filled/total | fill率 | avg PnL | 実質EV |
 |---|---:|---:|---:|---:|
+| LIMIT_1PCT | 17/20 | 85.0% | +2.01% | **+1.71%** |
 | MARKET | 20/20 | 100.0% | +1.56% | **+1.56%** |
 | LIMIT_FIB1272 | 6/20 | 30.0% | +5.04% | **+1.51%** |
-| LIMIT_1PCT | 16/20 | 80.0% | +1.64% | **+1.31%** |
+| LIMIT_2PCT | 16/20 | 80.0% | +1.52% | **+1.22%** |
 | LIMIT_3PCT | 14/20 | 70.0% | +1.59% | **+1.11%** |
-| LIMIT_2PCT | 15/20 | 75.0% | +1.09% | **+0.82%** |
 
 ### シャドウ上位 LONG
 
@@ -47,53 +47,53 @@
 ## 3. Safe Adaptive DryRun ($100)
 
 - 残高: **$2,469.00** / 初期 $100.00 (+2369.00%)
-- 確定: 8171件 (Win 2338 / Loss 2613 / Flat 3220) / skip 8865件
+- 確定: 8171件 (Win 2338 / Loss 2613 / Flat 3220) / skip 8866件
 - 成長率目線: 平均log +0.000392 / 幾何平均 +0.039% per trade / maxDD +9.04%
-- 次の候補: `LIMIT_1PCT_LONG` (selected_by_recent_avg_log_return) / risk 0.50% / daily stop 2.0% / DD stop 10.0%
+- 次の候補: `LIMIT_8PCT_LONG` (selected_by_recent_avg_log_return) / risk 0.50% / daily stop 2.0% / DD stop 10.0%
 - 最新: O/USDT:USDT `MARKET` SL_HIT account -0.50% 残高後 $2,469.00
 
 ## 4. Robust Adaptive DryRun ($100)
 
 - 残高: **$501.63** / 初期 $100.00 (+401.63%)
-- 確定: 5589件 (Win 1481 / Loss 1172 / Flat 2936) / skip 8297件
-- 成長率目線: 平均log +0.000289 / 幾何平均 +0.029% per trade / maxDD +4.29%
-- 次の候補: `LIMIT_FIB1272` (selected_by_robust_growth_score) / robust_score -0.0392 / risk 0.35% / cost 0.15% / daily stop 1.5% / DD stop 8.0%
-- 最新: STRK/USDT:USDT `LIMIT_9PCT_LONG` EXPIRED account +0.00% 残高後 $501.63
+- 確定: 5590件 (Win 1481 / Loss 1172 / Flat 2937) / skip 8297件
+- 成長率目線: 平均log +0.000288 / 幾何平均 +0.029% per trade / maxDD +4.29%
+- 次の候補: `LIMIT_FIB1272` (selected_by_robust_growth_score) / robust_score -0.0399 / risk 0.35% / cost 0.15% / daily stop 1.5% / DD stop 8.0%
+- 最新: BTW/USDT:USDT `LIMIT_9PCT_LONG` EXPIRED account +0.00% 残高後 $501.63
 
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
 - 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8634件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
-- 次の候補: `MARKET` (selected_by_causal_log_growth) / causal_score +0.000147 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
+- 次の候補: `MARKET` (selected_by_causal_log_growth) / causal_score +0.000205 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-05T02:26:10.943927+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +1.56% price=44045.7
+- 更新: 2026-12-05T02:31:04.371410+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +1.39% price=43971.7
 - Funnel: target 1110 → liquid 161 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Surge前reject: below_1h_threshold=49, below_relative_strength=1, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| O/USDT:USDT | +15.44% | $1,759,687.86 |
-| BTW/USDT:USDT | +10.04% | $19,603,801.41 |
-| ANTHROPIC/USDT:USDT | +7.66% | $91,201,604.76 |
-| FRHCSTOCK/USDT:USDT | +5.02% | $1,237,192.04 |
-| STRK/USDT:USDT | +4.17% | $14,371,297.05 |
+| O/USDT:USDT | +14.88% | $1,763,147.12 |
+| BTW/USDT:USDT | +10.57% | $19,643,194.41 |
+| ANTHROPIC/USDT:USDT | +7.69% | $91,451,296.47 |
+| FRHCSTOCK/USDT:USDT | +4.94% | $1,237,545.80 |
+| STRK/USDT:USDT | +3.90% | $14,457,391.43 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| ANTHROPIC/USDT:USDT | below_1h_threshold | +2.24% | +0.68% |
-| STRK/USDT:USDT | below_1h_threshold | +1.87% | +0.31% |
-| ALGO/USDT:USDT | below_1h_threshold | +1.81% | +0.25% |
-| SNXX/USDT:USDT | below_1h_threshold | +1.53% | -0.03% |
-| COPPER/USDT:USDT | below_1h_threshold | +1.41% | -0.15% |
+| CKB/USDT:USDT | below_relative_strength | +5.57% | +4.18% |
+| ALGO/USDT:USDT | below_1h_threshold | +2.87% | +1.48% |
+| ANTHROPIC/USDT:USDT | below_1h_threshold | +2.24% | +0.85% |
+| STRK/USDT:USDT | below_1h_threshold | +1.66% | +0.27% |
+| SNXX/USDT:USDT | below_1h_threshold | +1.53% | +0.14% |
 
 ## 7. 次に見るべき不足
 
