@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-05T02:36:15.507005+00:00
+- generated_at: 2026-12-05T02:41:24.672823+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20476**
 
@@ -63,37 +63,38 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8634件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8635件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `MARKET` (selected_by_causal_log_growth) / causal_score +0.000205 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-05T02:36:06.473071+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +1.26% price=43915.1
-- Funnel: target 1110 → liquid 162 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=1, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-05T02:41:08.676618+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.86% price=43743.1
+- Funnel: target 1110 → liquid 162 → pre 50 → checked 50 → surge 1 → strict 1
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| O/USDT:USDT | +13.69% | $1,770,588.99 |
-| BTW/USDT:USDT | +10.75% | $19,699,196.36 |
-| ANTHROPIC/USDT:USDT | +7.52% | $91,633,835.12 |
-| FRHCSTOCK/USDT:USDT | +4.77% | $1,238,253.27 |
-| LNGSTOCK/USDT:USDT | +3.70% | $1,337,189.17 |
+| O/USDT:USDT | +15.89% | $1,783,389.70 |
+| BTW/USDT:USDT | +10.77% | $19,742,205.95 |
+| ANTHROPIC/USDT:USDT | +7.09% | $91,766,009.02 |
+| FRHCSTOCK/USDT:USDT | +5.20% | $1,238,804.60 |
+| LNGSTOCK/USDT:USDT | +3.48% | $1,337,534.26 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| CKB/USDT:USDT | below_relative_strength | +5.43% | +4.17% |
-| BIGTIME/USDT:USDT | below_1h_threshold | +3.23% | +1.97% |
-| ANTHROPIC/USDT:USDT | below_1h_threshold | +2.24% | +0.98% |
-| ALGO/USDT:USDT | below_1h_threshold | +1.80% | +0.54% |
-| SNXX/USDT:USDT | below_1h_threshold | +1.53% | +0.27% |
+| BIGTIME/USDT:USDT | below_1h_threshold | +4.78% | +3.92% |
+| ANTHROPIC/USDT:USDT | below_1h_threshold | +2.24% | +1.38% |
+| ALGO/USDT:USDT | below_1h_threshold | +2.04% | +1.18% |
+| SNXX/USDT:USDT | below_1h_threshold | +1.53% | +0.66% |
+| COPPER/USDT:USDT | below_1h_threshold | +1.18% | +0.32% |
 
 ## 7. 次に見るべき不足
 
