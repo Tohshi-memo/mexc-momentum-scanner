@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-06T17:26:13.908625+00:00
+- generated_at: 2026-12-06T17:31:23.702585+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20579**
 
@@ -63,37 +63,38 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8738件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8739件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `LIMIT_2PCT_LONG` (selected_by_causal_log_growth) / causal_score +0.000126 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-06T17:26:01.776155+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.29% price=46526.6
-- Funnel: target 1101 → liquid 110 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-06T17:31:07.167495+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.08% price=46697.7
+- Funnel: target 1101 → liquid 110 → pre 50 → checked 50 → surge 1 → strict 1
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| POWER/USDT:USDT | +17.55% | $6,098,042.98 |
-| PIEVERSE/USDT:USDT | +6.52% | $1,857,621.72 |
-| KAS/USDT:USDT | +4.07% | $1,690,426.94 |
-| BTW/USDT:USDT | +1.61% | $13,359,528.90 |
-| O/USDT:USDT | +1.37% | $1,361,916.67 |
+| POWER/USDT:USDT | +12.13% | $6,165,583.42 |
+| BTW/USDT:USDT | +4.78% | $13,418,455.86 |
+| PIEVERSE/USDT:USDT | +4.55% | $1,896,614.42 |
+| KAS/USDT:USDT | +4.24% | $1,693,416.05 |
+| O/USDT:USDT | +1.72% | $1,362,847.66 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| BTW/USDT:USDT | below_1h_threshold | +4.66% | +4.95% |
-| MSTRSTOCK/USDT:USDT | below_1h_threshold | +1.03% | +1.32% |
-| MUU/USDT:USDT | below_1h_threshold | +0.65% | +0.93% |
-| SNXX/USDT:USDT | below_1h_threshold | +0.62% | +0.91% |
-| SKHYNIXSTOCK/USDT:USDT | below_1h_threshold | +0.59% | +0.88% |
+| MSTRSTOCK/USDT:USDT | below_1h_threshold | +1.03% | +0.95% |
+| O/USDT:USDT | below_1h_threshold | +1.00% | +0.92% |
+| HBAR/USDT:USDT | below_1h_threshold | +0.88% | +0.80% |
+| MUU/USDT:USDT | below_1h_threshold | +0.65% | +0.57% |
+| SNXX/USDT:USDT | below_1h_threshold | +0.62% | +0.54% |
 
 ## 7. 次に見るべき不足
 
