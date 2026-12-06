@@ -1,13 +1,13 @@
 # Decision Report
 
-- generated_at: 2026-12-06T02:01:19.814000+00:00
+- generated_at: 2026-12-06T02:06:10.010981+00:00
 - source: `data/experiments.json` + archive=True
-- closed shadow trades: **20547**
+- closed shadow trades: **20548**
 
 ## 1. 今日の判断
 
 - 結論: **実行可能なMARKET SHORTは安全条件未達。LIMIT/LONGはシャドウで測り、実行側対応まではlive portfolioへ流さない。**
-- 全期間 MARKET基準: n=20547, expectancy=+0.02%
+- 全期間 MARKET基準: n=20548, expectancy=+0.02%
 - 直近20件 MARKET基準: n=20, expectancy=-0.40%
 - live採用条件: `MARKET`のみ / EV >= +0.20% / filled >= 10
 
@@ -33,9 +33,9 @@
 |---|---:|---:|---:|---:|
 | LIMIT_3PCT_LONG | 14/20 | 70.0% | +1.89% | **+1.32%** |
 | LIMIT_4PCT_LONG | 12/20 | 60.0% | +2.00% | **+1.20%** |
-| LIMIT_5PCT_LONG | 10/20 | 50.0% | +2.25% | **+1.13%** |
+| LIMIT_5PCT_LONG | 10/20 | 50.0% | +2.17% | **+1.08%** |
 | LIMIT_2PCT_LONG | 16/20 | 80.0% | +0.66% | **+0.53%** |
-| LIMIT_7PCT_LONG | 7/20 | 35.0% | +1.10% | **+0.38%** |
+| LIMIT_6PCT_LONG | 9/20 | 45.0% | +0.62% | **+0.28%** |
 
 ## 2. $100 Live Portfolio
 
@@ -47,7 +47,7 @@
 ## 3. Safe Adaptive DryRun ($100)
 
 - 残高: **$2,469.00** / 初期 $100.00 (+2369.00%)
-- 確定: 8172件 (Win 2338 / Loss 2613 / Flat 3221) / skip 8936件
+- 確定: 8172件 (Win 2338 / Loss 2613 / Flat 3221) / skip 8937件
 - 成長率目線: 平均log +0.000392 / 幾何平均 +0.039% per trade / maxDD +9.04%
 - 次の候補: `LIMIT_3PCT_LONG` (selected_by_recent_avg_log_return) / risk 0.50% / daily stop 2.0% / DD stop 10.0%
 - 最新: EVAA/USDT:USDT `LIMIT_4PCT_LONG` EXPIRED account +0.00% 残高後 $2,469.00
@@ -55,7 +55,7 @@
 ## 4. Robust Adaptive DryRun ($100)
 
 - 残高: **$526.16** / 初期 $100.00 (+426.16%)
-- 確定: 5641件 (Win 1498 / Loss 1182 / Flat 2961) / skip 8317件
+- 確定: 5642件 (Win 1498 / Loss 1182 / Flat 2962) / skip 8317件
 - 成長率目線: 平均log +0.000294 / 幾何平均 +0.029% per trade / maxDD +4.29%
 - 次の候補: `LIMIT_6PCT` (selected_by_robust_growth_score) / robust_score +0.1172 / risk 0.35% / cost 0.15% / daily stop 1.5% / DD stop 8.0%
 - 最新: EVAA/USDT:USDT `LIMIT_6PCT` EXPIRED account +0.00% 残高後 $526.16
@@ -65,13 +65,13 @@
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
 - 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8707件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
-- 次の候補: `LIMIT_2PCT_LONG` (selected_by_causal_log_growth) / causal_score +0.000456 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
+- 次の候補: `LIMIT_2PCT_LONG` (selected_by_causal_log_growth) / causal_score +0.000434 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-06T02:01:09.269663+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.03% price=43527.4
+- 更新: 2026-12-06T02:05:59.806480+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.14% price=43574.5
 - Funnel: target 1101 → liquid 119 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| STRK/USDT:USDT | +47.83% | $44,250,197.01 |
-| CKB/USDT:USDT | +22.52% | $7,058,584.16 |
-| UAI/USDT:USDT | +20.04% | $17,970,204.13 |
-| HBAR/USDT:USDT | +15.49% | $14,384,340.89 |
-| PONS/USDT:USDT | +14.03% | $1,177,972.55 |
+| STRK/USDT:USDT | +36.34% | $45,093,773.46 |
+| CKB/USDT:USDT | +23.37% | $7,066,451.26 |
+| UAI/USDT:USDT | +19.88% | $17,997,383.55 |
+| HBAR/USDT:USDT | +14.95% | $14,583,941.41 |
+| PONS/USDT:USDT | +14.17% | $1,179,024.79 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| EVAA/USDT:USDT | below_1h_threshold | +1.80% | +1.77% |
-| APT/USDT:USDT | below_1h_threshold | +0.36% | +0.33% |
-| NEAR/USDT:USDT | below_1h_threshold | +0.25% | +0.22% |
-| FARTCOIN/USDT:USDT | below_1h_threshold | +0.21% | +0.18% |
-| ZEC/USDT:USDT | below_1h_threshold | +0.17% | +0.14% |
+| CRCLSTOCK/USDT:USDT | below_1h_threshold | +2.05% | +1.91% |
+| APT/USDT:USDT | below_1h_threshold | +0.51% | +0.37% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +0.30% | +0.16% |
+| SUI/USDT:USDT | below_1h_threshold | -0.02% | -0.16% |
+| SEI/USDT:USDT | below_1h_threshold | -0.03% | -0.17% |
 
 ## 7. 次に見るべき不足
 
