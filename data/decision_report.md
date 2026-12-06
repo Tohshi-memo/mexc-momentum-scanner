@@ -1,13 +1,13 @@
 # Decision Report
 
-- generated_at: 2026-12-05T23:56:14.620567+00:00
+- generated_at: 2026-12-06T00:01:23.146361+00:00
 - source: `data/experiments.json` + archive=True
-- closed shadow trades: **20543**
+- closed shadow trades: **20544**
 
 ## 1. 今日の判断
 
 - 結論: **実行可能なMARKET SHORTは安全条件未達。LIMIT/LONGはシャドウで測り、実行側対応まではlive portfolioへ流さない。**
-- 全期間 MARKET基準: n=20543, expectancy=+0.02%
+- 全期間 MARKET基準: n=20544, expectancy=+0.02%
 - 直近20件 MARKET基準: n=20, expectancy=+0.20%
 - live採用条件: `MARKET`のみ / EV >= +0.20% / filled >= 10
 
@@ -25,7 +25,7 @@
 | LIMIT_10PCT | 2/20 | 10.0% | +8.00% | **+0.80%** |
 | LIMIT_9PCT | 2/20 | 10.0% | +6.29% | **+0.63%** |
 | LIMIT_7PCT | 3/20 | 15.0% | +4.00% | **+0.60%** |
-| LIMIT_5PCT | 8/20 | 40.0% | +1.48% | **+0.59%** |
+| LIMIT_8PCT | 2/20 | 10.0% | +5.85% | **+0.59%** |
 
 ### シャドウ上位 LONG
 
@@ -47,7 +47,7 @@
 ## 3. Safe Adaptive DryRun ($100)
 
 - 残高: **$2,469.00** / 初期 $100.00 (+2369.00%)
-- 確定: 8171件 (Win 2338 / Loss 2613 / Flat 3220) / skip 8933件
+- 確定: 8171件 (Win 2338 / Loss 2613 / Flat 3220) / skip 8934件
 - 成長率目線: 平均log +0.000392 / 幾何平均 +0.039% per trade / maxDD +9.04%
 - 次の候補: `LIMIT_4PCT_LONG` (selected_by_recent_avg_log_return) / risk 0.50% / daily stop 2.0% / DD stop 10.0%
 - 最新: O/USDT:USDT `MARKET` SL_HIT account -0.50% 残高後 $2,469.00
@@ -55,7 +55,7 @@
 ## 4. Robust Adaptive DryRun ($100)
 
 - 残高: **$522.57** / 初期 $100.00 (+422.57%)
-- 確定: 5637件 (Win 1497 / Loss 1182 / Flat 2958) / skip 8317件
+- 確定: 5638件 (Win 1497 / Loss 1182 / Flat 2959) / skip 8317件
 - 成長率目線: 平均log +0.000293 / 幾何平均 +0.029% per trade / maxDD +4.29%
 - 次の候補: `LIMIT_6PCT` (selected_by_robust_growth_score) / robust_score +0.1045 / risk 0.35% / cost 0.15% / daily stop 1.5% / DD stop 8.0%
 - 最新: STRK/USDT:USDT `LIMIT_6PCT` EXPIRED account +0.00% 残高後 $522.57
@@ -65,37 +65,35 @@
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
 - 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8702件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
-- 次の候補: `LIMIT_2PCT_LONG` (selected_by_causal_log_growth) / causal_score +0.000366 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
+- 次の候補: `LIMIT_2PCT_LONG` (selected_by_causal_log_growth) / causal_score +0.000362 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-05T23:56:04.964663+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.27% price=42995.9
-- Funnel: target 1101 → liquid 136 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 86.6 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-06T00:01:07.779479+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.08% price=43028.5
+- Funnel: target 1101 → liquid 123 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| STRK/USDT:USDT | +30.11% | $36,363,952.09 |
-| CKB/USDT:USDT | +28.54% | $6,556,458.13 |
-| UAI/USDT:USDT | +21.03% | $17,868,667.13 |
-| HBAR/USDT:USDT | +19.86% | $12,985,658.23 |
-| S/USDT:USDT | +15.93% | $1,610,362.90 |
+| STRK/USDT:USDT | +33.30% | $36,484,428.81 |
+| CKB/USDT:USDT | +27.32% | $6,576,593.27 |
+| UAI/USDT:USDT | +20.28% | $17,816,135.76 |
+| HBAR/USDT:USDT | +20.08% | $12,329,646.46 |
+| S/USDT:USDT | +16.16% | $1,436,476.59 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| XLM/USDT:USDT | below_1h_threshold | +3.09% | +2.82% |
-| HBAR/USDT:USDT | below_1h_threshold | +2.96% | +2.69% |
-| FARTCOIN/USDT:USDT | below_1h_threshold | +2.60% | +2.33% |
-| S/USDT:USDT | below_1h_threshold | +2.42% | +2.15% |
-| KAS/USDT:USDT | below_1h_threshold | +2.33% | +2.06% |
+| BLESS/USDT:USDT | below_1h_threshold | +0.56% | +0.64% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +0.43% | +0.52% |
+| KAS/USDT:USDT | below_1h_threshold | +0.27% | +0.35% |
+| HBAR/USDT:USDT | below_1h_threshold | +0.19% | +0.27% |
+| DOT/USDT:USDT | below_1h_threshold | +0.10% | +0.18% |
 
 ## 7. 次に見るべき不足
 
