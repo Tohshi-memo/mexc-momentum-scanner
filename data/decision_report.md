@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-06T16:56:31.083915+00:00
+- generated_at: 2026-12-06T17:01:25.875317+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20577**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-06T16:56:15.841682+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.47% price=46611.6
-- Funnel: target 1101 → liquid 112 → pre 50 → checked 50 → surge 2 → strict 0
-- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 91.7 >= 65=1, 4h RSI 71.6 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-06T17:01:13.792352+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.17% price=46580.1
+- Funnel: target 1101 → liquid 109 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| POWER/USDT:USDT | +19.42% | $5,583,752.01 |
-| PIEVERSE/USDT:USDT | +7.20% | $1,806,108.21 |
-| EVAA/USDT:USDT | +3.97% | $55,270,895.77 |
-| KAS/USDT:USDT | +2.85% | $1,631,841.82 |
-| ZEC/USDT:USDT | +2.40% | $855,395,782.19 |
+| POWER/USDT:USDT | +20.79% | $5,663,594.09 |
+| PIEVERSE/USDT:USDT | +9.94% | $1,772,815.47 |
+| KAS/USDT:USDT | +4.73% | $1,638,494.61 |
+| EVAA/USDT:USDT | +4.52% | $51,181,761.73 |
+| ZEC/USDT:USDT | +2.86% | $800,998,370.71 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| EVAA/USDT:USDT | below_1h_threshold | +3.91% | +3.44% |
-| KAS/USDT:USDT | below_1h_threshold | +2.86% | +2.39% |
-| ZEC/USDT:USDT | below_1h_threshold | +2.52% | +2.05% |
-| WIF/USDT:USDT | below_1h_threshold | +1.57% | +1.10% |
-| FET/USDT:USDT | below_1h_threshold | +1.55% | +1.08% |
+| EVAA/USDT:USDT | below_1h_threshold | +1.06% | +1.24% |
+| MSTRSTOCK/USDT:USDT | below_1h_threshold | +1.03% | +1.21% |
+| MUU/USDT:USDT | below_1h_threshold | +0.65% | +0.82% |
+| SNXX/USDT:USDT | below_1h_threshold | +0.62% | +0.80% |
+| SKHYNIXSTOCK/USDT:USDT | below_1h_threshold | +0.59% | +0.76% |
 
 ## 7. 次に見るべき不足
 
