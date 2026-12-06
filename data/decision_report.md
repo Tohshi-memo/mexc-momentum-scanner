@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-06T02:56:28.379227+00:00
+- generated_at: 2026-12-06T03:01:18.124839+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20549**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-06T02:56:17.713357+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.46% price=43714.0
-- Funnel: target 1101 → liquid 120 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 87.7 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-06T03:01:06.065007+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.10% price=43678.1
+- Funnel: target 1101 → liquid 121 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| STRK/USDT:USDT | +35.41% | $52,249,459.90 |
-| CKB/USDT:USDT | +30.84% | $7,245,546.57 |
-| ZKSYNC/USDT:USDT | +23.61% | $1,014,281.54 |
-| UAI/USDT:USDT | +17.95% | $18,024,282.73 |
-| PONS/USDT:USDT | +15.23% | $1,188,581.81 |
+| STRK/USDT:USDT | +36.40% | $51,547,095.31 |
+| CKB/USDT:USDT | +32.33% | $7,294,270.82 |
+| ZKSYNC/USDT:USDT | +24.91% | $1,014,096.70 |
+| UAI/USDT:USDT | +18.03% | $17,906,395.98 |
+| PONS/USDT:USDT | +14.17% | $1,160,064.21 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| HYPE/USDT:USDT | below_1h_threshold | +2.05% | +1.59% |
-| ETH/USDT:USDT | below_1h_threshold | +1.27% | +0.81% |
-| BCH/USDT:USDT | below_1h_threshold | +1.01% | +0.55% |
-| LPT/USDT:USDT | below_1h_threshold | +0.85% | +0.39% |
-| PONS/USDT:USDT | below_1h_threshold | +0.81% | +0.35% |
+| CRCLSTOCK/USDT:USDT | below_1h_threshold | +0.39% | +0.50% |
+| ZKSYNC/USDT:USDT | below_1h_threshold | +0.23% | +0.34% |
+| RIVER/USDT:USDT | below_1h_threshold | +0.08% | +0.18% |
+| STRK/USDT:USDT | below_1h_threshold | +0.02% | +0.12% |
+| ICP/USDT:USDT | below_1h_threshold | +0.00% | +0.10% |
 
 ## 7. 次に見るべき不足
 
