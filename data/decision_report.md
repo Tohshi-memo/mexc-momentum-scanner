@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-06T14:01:18.312736+00:00
+- generated_at: 2026-12-06T14:06:32.164314+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20563**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-06T14:01:07.939882+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.08% price=46001.0
+- 更新: 2026-12-06T14:06:21.608688+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.05% price=46012.7
 - Funnel: target 1101 → liquid 111 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| AVAAI/USDT:USDT | +71.30% | $1,306,817.66 |
-| POWER/USDT:USDT | +70.16% | $2,186,796.30 |
-| STRK/USDT:USDT | +49.52% | $80,867,181.31 |
-| UAI/USDT:USDT | +36.21% | $9,625,637.16 |
-| XEC/USDT:USDT | +33.81% | $1,696,196.95 |
+| POWER/USDT:USDT | +74.09% | $2,209,689.30 |
+| AVAAI/USDT:USDT | +71.11% | $1,313,878.59 |
+| STRK/USDT:USDT | +42.91% | $81,927,954.25 |
+| UAI/USDT:USDT | +35.98% | $9,647,670.85 |
+| XEC/USDT:USDT | +32.74% | $1,699,534.05 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| XEC/USDT:USDT | below_1h_threshold | +0.35% | +0.42% |
-| STRK/USDT:USDT | below_1h_threshold | +0.23% | +0.31% |
-| POWER/USDT:USDT | below_1h_threshold | +0.14% | +0.22% |
-| LIT/USDT:USDT | below_1h_threshold | +0.08% | +0.16% |
-| BLESS/USDT:USDT | below_1h_threshold | +0.08% | +0.16% |
+| POWER/USDT:USDT | below_1h_threshold | +2.46% | +2.51% |
+| WLFI/USDT:USDT | below_1h_threshold | +1.33% | +1.38% |
+| AKE/USDT:USDT | below_1h_threshold | +1.01% | +1.06% |
+| S/USDT:USDT | below_1h_threshold | +0.98% | +1.04% |
+| RAY/USDT:USDT | below_1h_threshold | +0.88% | +0.94% |
 
 ## 7. 次に見るべき不足
 
