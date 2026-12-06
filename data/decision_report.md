@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-06T08:31:19.449993+00:00
+- generated_at: 2026-12-06T08:37:29.424756+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20555**
 
@@ -63,15 +63,15 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8714件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8715件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `LIMIT_2PCT_LONG` (selected_by_causal_log_growth) / causal_score +0.000405 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-06T08:31:07.634314+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.19% price=43908.9
+- 更新: 2026-12-06T08:36:07.673640+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.01% price=43986.7
 - Funnel: target 1101 → liquid 117 → pre 50 → checked 50 → surge 1 → strict 1
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
@@ -80,21 +80,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| POWER/USDT:USDT | +53.06% | $1,495,046.34 |
-| STRK/USDT:USDT | +37.88% | $61,813,276.04 |
-| UAI/USDT:USDT | +29.10% | $15,503,210.27 |
-| ZKSYNC/USDT:USDT | +18.96% | $1,346,510.02 |
-| S/USDT:USDT | +16.30% | $1,270,921.85 |
+| POWER/USDT:USDT | +57.00% | $1,508,695.98 |
+| STRK/USDT:USDT | +32.94% | $62,232,499.51 |
+| UAI/USDT:USDT | +26.13% | $15,534,891.46 |
+| ZKSYNC/USDT:USDT | +17.66% | $1,349,667.51 |
+| S/USDT:USDT | +16.72% | $1,271,868.85 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| BLESS/USDT:USDT | below_1h_threshold | +3.96% | +4.14% |
-| RIVER/USDT:USDT | below_1h_threshold | +3.05% | +3.24% |
-| AKE/USDT:USDT | below_1h_threshold | +2.35% | +2.54% |
-| BEAT/USDT:USDT | below_1h_threshold | +2.23% | +2.42% |
-| INJ/USDT:USDT | below_1h_threshold | +1.83% | +2.02% |
+| RIVER/USDT:USDT | below_1h_threshold | +4.17% | +4.18% |
+| UAI/USDT:USDT | below_1h_threshold | +3.30% | +3.32% |
+| AKE/USDT:USDT | below_1h_threshold | +3.21% | +3.22% |
+| BEAT/USDT:USDT | below_1h_threshold | +2.39% | +2.40% |
+| S/USDT:USDT | below_1h_threshold | +1.99% | +2.00% |
 
 ## 7. 次に見るべき不足
 
