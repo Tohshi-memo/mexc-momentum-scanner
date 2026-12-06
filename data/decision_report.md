@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-06T16:11:26.692724+00:00
+- generated_at: 2026-12-06T16:16:35.614295+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20572**
 
@@ -63,37 +63,39 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8732件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8733件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `LIMIT_2PCT_LONG` (selected_by_causal_log_growth) / causal_score +0.000185 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-06T16:11:16.201781+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.12% price=46450.8
-- Funnel: target 1101 → liquid 110 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-06T16:16:20.630074+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.36% price=46558.1
+- Funnel: target 1101 → liquid 110 → pre 50 → checked 50 → surge 1 → strict 0
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 90.9 >= 65=1
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ALGO/USDT:USDT | +3.48% | $16,452,211.63 |
-| WIF/USDT:USDT | +1.64% | $1,270,783.17 |
-| LIT/USDT:USDT | +1.37% | $2,801,485.18 |
-| ZEC/USDT:USDT | +1.34% | $826,338,914.92 |
-| ZKSYNC/USDT:USDT | +1.27% | $1,783,326.07 |
+| POWER/USDT:USDT | +9.34% | $4,517,145.42 |
+| ALGO/USDT:USDT | +3.97% | $16,568,832.46 |
+| ZKSYNC/USDT:USDT | +2.73% | $1,784,145.14 |
+| WIF/USDT:USDT | +2.04% | $1,276,141.82 |
+| LIT/USDT:USDT | +2.03% | $2,820,582.60 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| ALGO/USDT:USDT | below_1h_threshold | +3.48% | +3.36% |
-| XPL/USDT:USDT | below_1h_threshold | +2.00% | +1.88% |
-| WIF/USDT:USDT | below_1h_threshold | +1.65% | +1.52% |
-| LIT/USDT:USDT | below_1h_threshold | +1.37% | +1.25% |
-| ZEC/USDT:USDT | below_1h_threshold | +1.33% | +1.20% |
+| ALGO/USDT:USDT | below_1h_threshold | +4.43% | +4.07% |
+| ZKSYNC/USDT:USDT | below_1h_threshold | +2.73% | +2.38% |
+| WIF/USDT:USDT | below_1h_threshold | +2.12% | +1.76% |
+| LIT/USDT:USDT | below_1h_threshold | +2.03% | +1.68% |
+| O/USDT:USDT | below_1h_threshold | +1.94% | +1.59% |
 
 ## 7. 次に見るべき不足
 
