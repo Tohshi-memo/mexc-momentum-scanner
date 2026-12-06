@@ -1,13 +1,13 @@
 # Decision Report
 
-- generated_at: 2026-12-06T22:06:16.099495+00:00
+- generated_at: 2026-12-06T22:11:30.847366+00:00
 - source: `data/experiments.json` + archive=True
-- closed shadow trades: **20601**
+- closed shadow trades: **20602**
 
 ## 1. 今日の判断
 
 - 結論: **MARKET SHORTは実行候補。直近EV +1.68% / filled 20/20。**
-- 全期間 MARKET基準: n=20601, expectancy=+0.02%
+- 全期間 MARKET基準: n=20602, expectancy=+0.02%
 - 直近20件 MARKET基準: n=20, expectancy=+1.68%
 - live採用条件: `MARKET`のみ / EV >= +0.20% / filled >= 10
 
@@ -21,7 +21,7 @@
 
 | strategy | filled/total | fill率 | avg PnL | 実質EV |
 |---|---:|---:|---:|---:|
-| LIMIT_1PCT | 20/20 | 100.0% | +1.98% | **+1.98%** |
+| LIMIT_1PCT | 20/20 | 100.0% | +2.03% | **+2.03%** |
 | MARKET | 20/20 | 100.0% | +1.68% | **+1.68%** |
 | LIMIT_8PCT | 3/20 | 15.0% | +6.57% | **+0.99%** |
 | LIMIT_2PCT | 16/20 | 80.0% | +1.12% | **+0.90%** |
@@ -47,7 +47,7 @@
 ## 3. Safe Adaptive DryRun ($100)
 
 - 残高: **$2,456.66** / 初期 $100.00 (+2356.66%)
-- 確定: 8175件 (Win 2338 / Loss 2614 / Flat 3223) / skip 8987件
+- 確定: 8175件 (Win 2338 / Loss 2614 / Flat 3223) / skip 8988件
 - 成長率目線: 平均log +0.000392 / 幾何平均 +0.039% per trade / maxDD +9.04%
 - 次の候補: `LIMIT_BB3S_LONG` (selected_by_recent_avg_log_return) / risk 0.50% / daily stop 2.0% / DD stop 10.0%
 - 最新: AVAAI/USDT:USDT `LIMIT_1PCT_LONG` SL_HIT account -0.50% 残高後 $2,456.66
@@ -55,9 +55,9 @@
 ## 4. Robust Adaptive DryRun ($100)
 
 - 残高: **$535.56** / 初期 $100.00 (+435.56%)
-- 確定: 5690件 (Win 1510 / Loss 1194 / Flat 2986) / skip 8322件
+- 確定: 5690件 (Win 1510 / Loss 1194 / Flat 2986) / skip 8323件
 - 成長率目線: 平均log +0.000295 / 幾何平均 +0.029% per trade / maxDD +4.29%
-- 次の候補: `LIMIT_1PCT_LONG` (selected_by_robust_growth_score) / robust_score +0.0464 / risk 0.35% / cost 0.15% / daily stop 1.5% / DD stop 8.0%
+- 次の候補: `LIMIT_1PCT_LONG` (selected_by_robust_growth_score) / robust_score +0.0632 / risk 0.35% / cost 0.15% / daily stop 1.5% / DD stop 8.0%
 - 最新: AVAAI/USDT:USDT `LIMIT_1PCT_LONG` SL_HIT account -0.35% 残高後 $535.56
 
 ## 5. Causal Adaptive DryRun ($100)
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-06T22:06:04.372812+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.22% price=46400.8
+- 更新: 2026-12-06T22:11:13.878250+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.40% price=46320.7
 - Funnel: target 1101 → liquid 107 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| AVAAI/USDT:USDT | +80.99% | $3,684,124.88 |
-| POWER/USDT:USDT | +34.06% | $9,986,927.60 |
-| JASMY/USDT:USDT | +9.68% | $1,166,370.73 |
-| KAS/USDT:USDT | +6.11% | $2,390,354.60 |
-| PIEVERSE/USDT:USDT | +4.35% | $2,069,660.21 |
+| AVAAI/USDT:USDT | +83.66% | $3,757,261.86 |
+| POWER/USDT:USDT | +33.82% | $10,002,773.60 |
+| JASMY/USDT:USDT | +9.96% | $1,197,188.02 |
+| KAS/USDT:USDT | +6.77% | $2,392,001.58 |
+| PIEVERSE/USDT:USDT | +4.75% | $2,071,591.18 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| POWER/USDT:USDT | below_1h_threshold | +1.31% | +1.54% |
-| FIGHT/USDT:USDT | below_1h_threshold | +1.22% | +1.44% |
-| PIEVERSE/USDT:USDT | below_1h_threshold | +1.09% | +1.31% |
-| FARTCOIN/USDT:USDT | below_1h_threshold | +0.97% | +1.19% |
-| BCH/USDT:USDT | below_1h_threshold | +0.39% | +0.62% |
+| AVAAI/USDT:USDT | below_1h_threshold | +2.07% | +2.46% |
+| ZEC/USDT:USDT | below_1h_threshold | +1.60% | +2.00% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +1.48% | +1.87% |
+| POWER/USDT:USDT | below_1h_threshold | +1.19% | +1.59% |
+| FARTCOIN/USDT:USDT | below_1h_threshold | +0.80% | +1.20% |
 
 ## 7. 次に見るべき不足
 
