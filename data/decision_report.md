@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-06T20:16:21.920379+00:00
+- generated_at: 2026-12-06T20:21:16.112534+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20592**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-06T20:16:10.255673+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.09% price=46718.2
+- 更新: 2026-12-06T20:21:06.661379+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.21% price=46577.9
 - Funnel: target 1101 → liquid 107 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| AVAAI/USDT:USDT | +47.93% | $2,423,569.64 |
-| POWER/USDT:USDT | +32.79% | $9,218,915.91 |
-| ESPORTS/USDT:USDT | +6.07% | $1,348,577.97 |
-| SOXL/USDT:USDT | +5.12% | $24,907,101.55 |
-| FIGHT/USDT:USDT | +4.71% | $2,989,442.80 |
+| AVAAI/USDT:USDT | +48.90% | $2,450,339.28 |
+| POWER/USDT:USDT | +34.73% | $9,248,291.33 |
+| SOXL/USDT:USDT | +5.15% | $24,915,636.88 |
+| KAS/USDT:USDT | +4.73% | $2,005,644.88 |
+| FIGHT/USDT:USDT | +4.68% | $2,991,838.19 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| AVAAI/USDT:USDT | below_1h_threshold | +3.31% | +3.21% |
-| SOXL/USDT:USDT | below_1h_threshold | +1.44% | +1.35% |
-| ZKSYNC/USDT:USDT | below_1h_threshold | +0.99% | +0.90% |
-| USELESS/USDT:USDT | below_1h_threshold | +0.99% | +0.89% |
-| NVIDIA/USDT:USDT | below_1h_threshold | +0.76% | +0.67% |
+| AVAAI/USDT:USDT | below_1h_threshold | +3.81% | +4.02% |
+| SOXL/USDT:USDT | below_1h_threshold | +1.44% | +1.65% |
+| VVV/USDT:USDT | below_1h_threshold | +1.21% | +1.41% |
+| USELESS/USDT:USDT | below_1h_threshold | +1.20% | +1.40% |
+| ZKSYNC/USDT:USDT | below_1h_threshold | +0.86% | +1.07% |
 
 ## 7. 次に見るべき不足
 
