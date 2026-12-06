@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-06T19:51:27.709761+00:00
+- generated_at: 2026-12-06T19:56:30.533346+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20591**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-06T19:51:13.653823+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +1.02% price=46524.0
+- 更新: 2026-12-06T19:56:16.276738+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +1.31% price=46659.8
 - Funnel: target 1101 → liquid 107 → pre 50 → checked 50 → surge 2 → strict 0
 - Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 93.5 >= 65=1, 4h RSI 89.3 >= 65=1
+- Strict後reject: 4h RSI 89.7 >= 65=1, 4h RSI 93.4 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| AVAAI/USDT:USDT | +41.88% | $2,247,035.61 |
-| POWER/USDT:USDT | +39.09% | $9,116,577.67 |
-| ESPORTS/USDT:USDT | +12.23% | $1,306,386.43 |
-| FIGHT/USDT:USDT | +5.83% | $3,099,013.31 |
-| SOXL/USDT:USDT | +4.39% | $25,650,945.41 |
+| AVAAI/USDT:USDT | +43.31% | $2,297,357.13 |
+| POWER/USDT:USDT | +37.50% | $9,160,414.95 |
+| ESPORTS/USDT:USDT | +9.65% | $1,316,606.52 |
+| FIGHT/USDT:USDT | +5.52% | $3,105,689.03 |
+| KAS/USDT:USDT | +4.03% | $1,992,273.86 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| QNT/USDT:USDT | below_1h_threshold | +2.59% | +1.57% |
-| SPX/USDT:USDT | below_1h_threshold | +2.19% | +1.17% |
-| SNXX/USDT:USDT | below_1h_threshold | +1.99% | +0.98% |
-| BCH/USDT:USDT | below_1h_threshold | +1.79% | +0.77% |
-| SOXL/USDT:USDT | below_1h_threshold | +1.70% | +0.68% |
+| QNT/USDT:USDT | below_1h_threshold | +3.18% | +1.86% |
+| SPX/USDT:USDT | below_1h_threshold | +2.27% | +0.96% |
+| BCH/USDT:USDT | below_1h_threshold | +2.14% | +0.83% |
+| SNXX/USDT:USDT | below_1h_threshold | +1.99% | +0.68% |
+| SOXL/USDT:USDT | below_1h_threshold | +1.70% | +0.38% |
 
 ## 7. 次に見るべき不足
 
