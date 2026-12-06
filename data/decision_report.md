@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-06T19:36:24.026825+00:00
+- generated_at: 2026-12-06T19:41:18.913008+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20591**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-06T19:36:12.019033+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.12% price=46109.6
+- 更新: 2026-12-06T19:41:06.757063+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.09% price=46097.3
 - Funnel: target 1101 → liquid 107 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=48, below_relative_strength=1, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 89.0 >= 65=1
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 88.9 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| AVAAI/USDT:USDT | +38.88% | $2,127,214.94 |
-| POWER/USDT:USDT | +34.32% | $8,977,155.69 |
-| ESPORTS/USDT:USDT | +12.23% | $1,290,322.36 |
-| FIGHT/USDT:USDT | +6.70% | $3,078,263.41 |
-| KAS/USDT:USDT | +3.75% | $1,944,217.50 |
+| AVAAI/USDT:USDT | +38.02% | $2,169,119.12 |
+| POWER/USDT:USDT | +33.04% | $9,011,865.56 |
+| ESPORTS/USDT:USDT | +12.84% | $1,294,813.15 |
+| FIGHT/USDT:USDT | +7.41% | $3,084,453.06 |
+| KAS/USDT:USDT | +4.03% | $1,945,160.32 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| POWER/USDT:USDT | below_relative_strength | +5.01% | +4.89% |
-| EVAA/USDT:USDT | below_1h_threshold | +3.72% | +3.60% |
-| SNXX/USDT:USDT | below_1h_threshold | +1.99% | +1.88% |
-| SOXL/USDT:USDT | below_1h_threshold | +1.70% | +1.58% |
-| RAY/USDT:USDT | below_1h_threshold | +1.30% | +1.19% |
+| POWER/USDT:USDT | below_1h_threshold | +4.18% | +4.08% |
+| EVAA/USDT:USDT | below_1h_threshold | +2.56% | +2.47% |
+| SNXX/USDT:USDT | below_1h_threshold | +1.99% | +1.90% |
+| SOXL/USDT:USDT | below_1h_threshold | +1.70% | +1.60% |
+| SPX/USDT:USDT | below_1h_threshold | +1.59% | +1.50% |
 
 ## 7. 次に見るべき不足
 
