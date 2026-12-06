@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-06T08:41:27.271036+00:00
+- generated_at: 2026-12-06T08:46:58.653042+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20555**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-06T08:41:12.950460+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.12% price=43938.1
+- 更新: 2026-12-06T08:46:15.316434+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.04% price=43973.7
 - Funnel: target 1101 → liquid 117 → pre 50 → checked 50 → surge 1 → strict 1
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
@@ -80,21 +80,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| POWER/USDT:USDT | +55.29% | $1,515,530.12 |
-| STRK/USDT:USDT | +33.62% | $62,546,684.18 |
-| UAI/USDT:USDT | +25.26% | $15,592,846.44 |
-| BLESS/USDT:USDT | +19.47% | $5,950,562.85 |
-| ZKSYNC/USDT:USDT | +18.46% | $1,350,001.73 |
+| POWER/USDT:USDT | +55.35% | $1,517,341.58 |
+| STRK/USDT:USDT | +33.32% | $62,802,405.43 |
+| UAI/USDT:USDT | +25.38% | $15,610,515.74 |
+| ZKSYNC/USDT:USDT | +18.16% | $1,350,406.05 |
+| BLESS/USDT:USDT | +17.73% | $6,041,863.53 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| RIVER/USDT:USDT | below_1h_threshold | +3.76% | +3.88% |
-| MUBARAK/USDT:USDT | below_1h_threshold | +2.70% | +2.83% |
-| UAI/USDT:USDT | below_1h_threshold | +2.59% | +2.71% |
-| BEAT/USDT:USDT | below_1h_threshold | +2.53% | +2.65% |
-| INJ/USDT:USDT | below_1h_threshold | +1.69% | +1.81% |
+| BEAT/USDT:USDT | below_1h_threshold | +3.56% | +3.60% |
+| MUBARAK/USDT:USDT | below_1h_threshold | +3.45% | +3.49% |
+| RIVER/USDT:USDT | below_1h_threshold | +3.01% | +3.05% |
+| UAI/USDT:USDT | below_1h_threshold | +2.69% | +2.73% |
+| BCH/USDT:USDT | below_1h_threshold | +2.08% | +2.12% |
 
 ## 7. 次に見るべき不足
 
