@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-06T23:36:27.515180+00:00
+- generated_at: 2026-12-06T23:41:07.349174+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20603**
 
@@ -70,30 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-06T23:36:12.644218+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.98% price=46238.6
-- Funnel: target 1101 → liquid 111 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-06T23:40:57.400206+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.94% price=46222.0
+- Funnel: target 1101 → liquid 112 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=49, below_relative_strength=1, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| POWER/USDT:USDT | +33.31% | $10,212,710.84 |
-| JASMY/USDT:USDT | +6.81% | $1,563,154.66 |
-| AVAAI/USDT:USDT | +5.41% | $4,988,024.80 |
-| KAS/USDT:USDT | +4.89% | $2,427,124.54 |
-| PIEVERSE/USDT:USDT | +2.95% | $2,030,363.96 |
+| POWER/USDT:USDT | +27.40% | $10,278,466.18 |
+| JCT/USDT:USDT | +22.29% | $1,019,167.76 |
+| JASMY/USDT:USDT | +5.98% | $1,580,780.53 |
+| KAS/USDT:USDT | +4.89% | $2,428,230.39 |
+| PIEVERSE/USDT:USDT | +2.86% | $2,033,196.06 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| QNT/USDT:USDT | below_1h_threshold | +1.06% | +0.08% |
-| BCH/USDT:USDT | below_1h_threshold | +1.02% | +0.04% |
-| SPX/USDT:USDT | below_1h_threshold | +0.99% | +0.01% |
-| ADA/USDT:USDT | below_1h_threshold | +0.94% | -0.04% |
-| POWER/USDT:USDT | below_1h_threshold | +0.89% | -0.09% |
+| JCT/USDT:USDT | below_relative_strength | +5.48% | +4.54% |
+| SPX/USDT:USDT | below_1h_threshold | +1.11% | +0.17% |
+| QNT/USDT:USDT | below_1h_threshold | +1.04% | +0.10% |
+| ADA/USDT:USDT | below_1h_threshold | +1.02% | +0.08% |
+| FILECOIN/USDT:USDT | below_1h_threshold | +1.00% | +0.06% |
 
 ## 7. 次に見るべき不足
 
