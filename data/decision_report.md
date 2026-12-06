@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-06T10:51:29.863977+00:00
+- generated_at: 2026-12-06T10:56:33.391678+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20559**
 
@@ -63,37 +63,38 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8719件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8720件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `LIMIT_2PCT_LONG` (selected_by_causal_log_growth) / causal_score +0.000394 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-06T10:51:15.951652+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.46% price=44805.5
-- Funnel: target 1101 → liquid 119 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-06T10:56:16.434308+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.68% price=44901.3
+- Funnel: target 1101 → liquid 120 → pre 50 → checked 50 → surge 1 → strict 1
+- Surge前reject: below_1h_threshold=48, below_relative_strength=1, invalid_ohlcv=0, errors=0
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| AVAAI/USDT:USDT | +71.06% | $1,090,403.04 |
-| POWER/USDT:USDT | +57.34% | $1,708,168.63 |
-| STRK/USDT:USDT | +33.09% | $69,670,718.43 |
-| UAI/USDT:USDT | +31.63% | $14,289,538.82 |
-| PONS/USDT:USDT | +23.31% | $1,167,695.10 |
+| AVAAI/USDT:USDT | +70.27% | $1,096,897.62 |
+| POWER/USDT:USDT | +61.99% | $1,724,949.77 |
+| STRK/USDT:USDT | +34.27% | $69,920,269.00 |
+| UAI/USDT:USDT | +33.29% | $14,335,570.17 |
+| PONS/USDT:USDT | +24.10% | $1,177,087.52 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| UAI/USDT:USDT | below_1h_threshold | +4.45% | +3.99% |
-| JUP/USDT:USDT | below_1h_threshold | +3.63% | +3.16% |
-| PONS/USDT:USDT | below_1h_threshold | +3.56% | +3.10% |
-| APT/USDT:USDT | below_1h_threshold | +3.56% | +3.09% |
-| USELESS/USDT:USDT | below_1h_threshold | +3.22% | +2.76% |
+| UAI/USDT:USDT | below_relative_strength | +5.68% | +5.00% |
+| PONS/USDT:USDT | below_1h_threshold | +4.34% | +3.66% |
+| APT/USDT:USDT | below_1h_threshold | +3.93% | +3.25% |
+| POWER/USDT:USDT | below_1h_threshold | +3.63% | +2.95% |
+| JUP/USDT:USDT | below_1h_threshold | +3.63% | +2.95% |
 
 ## 7. 次に見るべき不足
 
