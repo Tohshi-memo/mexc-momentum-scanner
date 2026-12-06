@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-06T22:46:14.280076+00:00
+- generated_at: 2026-12-06T22:51:27.283860+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20602**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-06T22:46:02.144231+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -1.41% price=45850.9
-- Funnel: target 1101 → liquid 108 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 93.7 >= 65=1
+- 更新: 2026-12-06T22:51:12.322236+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -1.81% price=45663.6
+- Funnel: target 1101 → liquid 108 → pre 50 → checked 49 → surge 1 → strict 0
+- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=1
+- Strict後reject: 4h RSI 93.4 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| AVAAI/USDT:USDT | +96.70% | $4,184,149.01 |
-| POWER/USDT:USDT | +36.53% | $10,102,860.47 |
-| JASMY/USDT:USDT | +12.54% | $1,391,346.39 |
-| PIEVERSE/USDT:USDT | +5.24% | $2,112,904.96 |
-| KAS/USDT:USDT | +4.69% | $2,416,377.65 |
+| AVAAI/USDT:USDT | +90.24% | $4,263,675.34 |
+| POWER/USDT:USDT | +35.26% | $10,121,076.65 |
+| JASMY/USDT:USDT | +10.14% | $1,439,838.29 |
+| PIEVERSE/USDT:USDT | +5.08% | $2,115,237.99 |
+| KAS/USDT:USDT | +4.20% | $2,421,674.85 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| POWER/USDT:USDT | below_1h_threshold | +3.17% | +4.58% |
-| JASMY/USDT:USDT | below_1h_threshold | +2.55% | +3.95% |
-| PIEVERSE/USDT:USDT | below_1h_threshold | +1.95% | +3.36% |
-| VVV/USDT:USDT | below_1h_threshold | +0.58% | +1.98% |
-| BLESS/USDT:USDT | below_1h_threshold | +0.17% | +1.58% |
+| POWER/USDT:USDT | below_1h_threshold | +2.22% | +4.03% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +1.68% | +3.49% |
+| VVV/USDT:USDT | below_1h_threshold | +0.29% | +2.10% |
+| JASMY/USDT:USDT | below_1h_threshold | +0.23% | +2.04% |
+| BLESS/USDT:USDT | below_1h_threshold | +0.22% | +2.03% |
 
 ## 7. 次に見るべき不足
 
