@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-06T09:46:25.612157+00:00
+- generated_at: 2026-12-06T09:51:36.331635+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20556**
 
@@ -70,32 +70,31 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-06T09:46:12.095281+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.78% price=44286.6
-- Funnel: target 1101 → liquid 118 → pre 50 → checked 50 → surge 3 → strict 1
-- Surge前reject: below_1h_threshold=47, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 72.3 >= 65=1, 4h RSI 82.4 >= 65=1
+- 更新: 2026-12-06T09:51:19.511001+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.92% price=44350.2
+- Funnel: target 1101 → liquid 118 → pre 50 → checked 50 → surge 1 → strict 1
+- Surge前reject: below_1h_threshold=48, below_relative_strength=1, invalid_ohlcv=0, errors=0
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| POWER/USDT:USDT | +59.71% | $1,611,470.08 |
-| STRK/USDT:USDT | +44.56% | $64,866,605.49 |
-| UAI/USDT:USDT | +26.49% | $14,755,032.33 |
-| ZKSYNC/USDT:USDT | +22.58% | $1,532,687.85 |
-| PONS/USDT:USDT | +18.41% | $1,148,358.95 |
+| POWER/USDT:USDT | +57.72% | $1,615,091.42 |
+| STRK/USDT:USDT | +34.91% | $65,546,542.04 |
+| UAI/USDT:USDT | +26.49% | $14,765,581.56 |
+| ZKSYNC/USDT:USDT | +20.61% | $1,592,684.85 |
+| PONS/USDT:USDT | +18.14% | $1,148,797.21 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| ZKSYNC/USDT:USDT | below_1h_threshold | +4.80% | +4.02% |
-| APT/USDT:USDT | below_1h_threshold | +3.31% | +2.54% |
-| INJ/USDT:USDT | below_1h_threshold | +2.87% | +2.09% |
-| MUBARAK/USDT:USDT | below_1h_threshold | +2.63% | +1.86% |
-| ARB/USDT:USDT | below_1h_threshold | +2.60% | +1.82% |
+| CKB/USDT:USDT | below_relative_strength | +5.88% | +4.95% |
+| APT/USDT:USDT | below_1h_threshold | +3.34% | +2.42% |
+| ZKSYNC/USDT:USDT | below_1h_threshold | +2.92% | +2.00% |
+| INJ/USDT:USDT | below_1h_threshold | +2.51% | +1.59% |
+| ARB/USDT:USDT | below_1h_threshold | +2.16% | +1.24% |
 
 ## 7. 次に見るべき不足
 
