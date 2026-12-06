@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-06T21:56:19.970429+00:00
+- generated_at: 2026-12-06T22:01:17.138184+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20601**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-06T21:56:08.103554+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.35% price=46604.9
-- Funnel: target 1101 → liquid 109 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 92.7 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-06T22:01:06.178067+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.27% price=46380.5
+- Funnel: target 1101 → liquid 107 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| AVAAI/USDT:USDT | +77.13% | $3,540,093.77 |
-| POWER/USDT:USDT | +31.58% | $10,047,063.39 |
-| JASMY/USDT:USDT | +8.49% | $1,024,546.54 |
-| KAS/USDT:USDT | +6.52% | $2,442,647.75 |
-| PIEVERSE/USDT:USDT | +4.38% | $2,105,099.19 |
+| AVAAI/USDT:USDT | +77.06% | $3,606,078.19 |
+| POWER/USDT:USDT | +32.70% | $9,962,324.33 |
+| JASMY/USDT:USDT | +10.46% | $1,077,135.18 |
+| KAS/USDT:USDT | +6.20% | $2,382,647.97 |
+| PIEVERSE/USDT:USDT | +2.80% | $2,057,106.79 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| JASMY/USDT:USDT | below_1h_threshold | +2.65% | +3.00% |
-| PIEVERSE/USDT:USDT | below_1h_threshold | +1.49% | +1.84% |
-| FIGHT/USDT:USDT | below_1h_threshold | +0.90% | +1.25% |
-| HYPE/USDT:USDT | below_1h_threshold | +0.89% | +1.24% |
-| KAS/USDT:USDT | below_1h_threshold | +0.77% | +1.13% |
+| JASMY/USDT:USDT | below_1h_threshold | +1.14% | +1.41% |
+| POWER/USDT:USDT | below_1h_threshold | +0.28% | +0.55% |
+| FIGHT/USDT:USDT | below_1h_threshold | +0.08% | +0.35% |
+| BPSTOCK/USDT:USDT | below_1h_threshold | +0.04% | +0.30% |
+| XAU/USDT:USDT | below_1h_threshold | +0.01% | +0.28% |
 
 ## 7. 次に見るべき不足
 
