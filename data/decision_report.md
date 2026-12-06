@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-06T16:01:23.277388+00:00
+- generated_at: 2026-12-06T16:06:25.709059+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20572**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-06T16:01:12.214911+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.02% price=46402.2
+- 更新: 2026-12-06T16:06:13.783594+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.12% price=46450.9
 - Funnel: target 1101 → liquid 110 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| NVIDIA/USDT:USDT | +0.89% | $35,933,431.36 |
-| STRK/USDT:USDT | +0.73% | $84,028,549.68 |
-| FIGHT/USDT:USDT | +0.64% | $3,097,010.89 |
-| MUU/USDT:USDT | +0.64% | $2,772,879.37 |
-| PIEVERSE/USDT:USDT | +0.63% | $1,471,286.19 |
+| FIGHT/USDT:USDT | +1.57% | $3,114,339.69 |
+| ALGO/USDT:USDT | +1.31% | $16,188,120.59 |
+| XPL/USDT:USDT | +1.24% | $4,095,650.11 |
+| PYTH/USDT:USDT | +1.08% | $1,084,396.65 |
+| WIF/USDT:USDT | +1.02% | $1,266,842.58 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| PIEVERSE/USDT:USDT | below_1h_threshold | +0.68% | +0.66% |
-| STRK/USDT:USDT | below_1h_threshold | +0.68% | +0.66% |
-| FIGHT/USDT:USDT | below_1h_threshold | +0.64% | +0.62% |
-| MUBARAK/USDT:USDT | below_1h_threshold | +0.61% | +0.59% |
-| PEPE/USDT:USDT | below_1h_threshold | +0.45% | +0.43% |
+| FIGHT/USDT:USDT | below_1h_threshold | +1.58% | +1.45% |
+| WIF/USDT:USDT | below_1h_threshold | +1.41% | +1.29% |
+| XPL/USDT:USDT | below_1h_threshold | +1.25% | +1.12% |
+| ALGO/USDT:USDT | below_1h_threshold | +1.16% | +1.03% |
+| HBAR/USDT:USDT | below_1h_threshold | +1.13% | +1.00% |
 
 ## 7. 次に見るべき不足
 
