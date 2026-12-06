@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-06T23:16:19.658966+00:00
+- generated_at: 2026-12-06T23:21:22.736227+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20603**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-06T23:16:07.615669+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.92% price=46209.2
+- 更新: 2026-12-06T23:21:09.243215+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.83% price=46169.3
 - Funnel: target 1101 → liquid 111 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| AVAAI/USDT:USDT | +79.82% | $4,710,570.20 |
-| POWER/USDT:USDT | +37.34% | $10,134,259.21 |
-| JASMY/USDT:USDT | +7.56% | $1,539,705.35 |
-| KAS/USDT:USDT | +5.26% | $2,413,571.58 |
-| PIEVERSE/USDT:USDT | +4.93% | $2,008,405.24 |
+| AVAAI/USDT:USDT | +78.39% | $4,775,311.38 |
+| POWER/USDT:USDT | +37.14% | $10,150,560.46 |
+| JASMY/USDT:USDT | +7.31% | $1,549,205.55 |
+| KAS/USDT:USDT | +5.09% | $2,415,662.28 |
+| PIEVERSE/USDT:USDT | +4.68% | $2,011,812.79 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| POWER/USDT:USDT | below_1h_threshold | +4.12% | +3.21% |
-| QNT/USDT:USDT | below_1h_threshold | +1.31% | +0.40% |
-| ZEC/USDT:USDT | below_1h_threshold | +1.29% | +0.38% |
-| AAVE/USDT:USDT | below_1h_threshold | +1.14% | +0.22% |
-| BCH/USDT:USDT | below_1h_threshold | +1.11% | +0.19% |
+| POWER/USDT:USDT | below_1h_threshold | +3.90% | +3.07% |
+| QNT/USDT:USDT | below_1h_threshold | +1.07% | +0.24% |
+| SILVER/USDT:USDT | below_1h_threshold | +1.01% | +0.18% |
+| AAVE/USDT:USDT | below_1h_threshold | +0.95% | +0.12% |
+| XPT/USDT:USDT | below_1h_threshold | +0.89% | +0.06% |
 
 ## 7. 次に見るべき不足
 
