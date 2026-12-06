@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-06T20:46:31.804340+00:00
+- generated_at: 2026-12-06T20:51:25.174527+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20597**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-06T20:46:14.568852+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.24% price=46786.1
+- 更新: 2026-12-06T20:51:10.585397+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.08% price=46709.4
 - Funnel: target 1101 → liquid 107 → pre 50 → checked 50 → surge 1 → strict 0
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 91.4 >= 65=1
+- Strict後reject: 4h RSI 91.5 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| AVAAI/USDT:USDT | +57.68% | $2,784,303.15 |
-| POWER/USDT:USDT | +20.14% | $9,578,379.22 |
-| KAS/USDT:USDT | +6.16% | $2,141,685.19 |
-| SOXL/USDT:USDT | +3.95% | $25,886,223.39 |
-| PIEVERSE/USDT:USDT | +3.13% | $1,972,466.99 |
+| AVAAI/USDT:USDT | +63.03% | $2,828,894.47 |
+| POWER/USDT:USDT | +38.86% | $9,701,720.16 |
+| KAS/USDT:USDT | +6.16% | $2,149,256.58 |
+| PIEVERSE/USDT:USDT | +3.99% | $1,975,564.81 |
+| SOXL/USDT:USDT | +3.95% | $25,887,158.56 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| PIEVERSE/USDT:USDT | below_1h_threshold | +3.09% | +2.85% |
-| USELESS/USDT:USDT | below_1h_threshold | +2.17% | +1.93% |
-| LTC/USDT:USDT | below_1h_threshold | +2.12% | +1.88% |
-| KAS/USDT:USDT | below_1h_threshold | +2.00% | +1.76% |
-| VVV/USDT:USDT | below_1h_threshold | +1.74% | +1.50% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +3.95% | +3.87% |
+| USELESS/USDT:USDT | below_1h_threshold | +2.15% | +2.07% |
+| POWER/USDT:USDT | below_1h_threshold | +2.14% | +2.06% |
+| KAS/USDT:USDT | below_1h_threshold | +2.04% | +1.96% |
+| BCH/USDT:USDT | below_1h_threshold | +1.97% | +1.90% |
 
 ## 7. 次に見るべき不足
 
