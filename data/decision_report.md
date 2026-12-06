@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-06T07:56:11.056111+00:00
+- generated_at: 2026-12-06T08:01:11.076076+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20554**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-06T07:56:01.947467+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.67% price=43899.4
-- Funnel: target 1101 → liquid 117 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 80.9 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-06T08:01:01.773711+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.06% price=43965.4
+- Funnel: target 1101 → liquid 114 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| POWER/USDT:USDT | +57.62% | $1,429,885.64 |
-| STRK/USDT:USDT | +35.67% | $59,873,896.71 |
-| UAI/USDT:USDT | +22.61% | $16,400,031.08 |
-| ZKSYNC/USDT:USDT | +18.55% | $1,331,730.53 |
-| S/USDT:USDT | +14.44% | $1,283,205.58 |
+| POWER/USDT:USDT | +57.44% | $1,435,618.22 |
+| STRK/USDT:USDT | +37.46% | $59,711,505.46 |
+| UAI/USDT:USDT | +22.49% | $15,411,384.93 |
+| ZKSYNC/USDT:USDT | +19.45% | $1,327,418.88 |
+| S/USDT:USDT | +14.58% | $1,268,134.84 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| AKE/USDT:USDT | below_1h_threshold | +4.20% | +3.53% |
-| POWER/USDT:USDT | below_1h_threshold | +3.89% | +3.22% |
-| JCT/USDT:USDT | below_1h_threshold | +3.20% | +2.52% |
-| USELESS/USDT:USDT | below_1h_threshold | +2.68% | +2.00% |
-| HYPE/USDT:USDT | below_1h_threshold | +2.50% | +1.83% |
+| BLESS/USDT:USDT | below_1h_threshold | +0.78% | +0.84% |
+| CRCLSTOCK/USDT:USDT | below_1h_threshold | +0.74% | +0.80% |
+| AKE/USDT:USDT | below_1h_threshold | +0.43% | +0.49% |
+| UAI/USDT:USDT | below_1h_threshold | +0.32% | +0.38% |
+| USELESS/USDT:USDT | below_1h_threshold | +0.25% | +0.31% |
 
 ## 7. 次に見るべき不足
 
