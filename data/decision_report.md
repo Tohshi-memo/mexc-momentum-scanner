@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-06T12:51:28.172921+00:00
+- generated_at: 2026-12-06T12:56:31.810687+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20561**
 
@@ -63,37 +63,38 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8720件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8721件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `LIMIT_2PCT_LONG` (selected_by_causal_log_growth) / causal_score +0.000350 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-06T12:51:17.940028+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +4.10% price=46798.9
-- Funnel: target 1101 → liquid 119 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=47, below_relative_strength=3, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-06T12:56:15.071128+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +4.01% price=46758.8
+- Funnel: target 1101 → liquid 119 → pre 50 → checked 50 → surge 1 → strict 1
+- Surge前reject: below_1h_threshold=46, below_relative_strength=3, invalid_ohlcv=0, errors=0
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| AVAAI/USDT:USDT | +70.46% | $1,231,133.74 |
-| POWER/USDT:USDT | +64.78% | $1,958,729.96 |
-| UAI/USDT:USDT | +34.16% | $13,092,359.80 |
-| STRK/USDT:USDT | +33.98% | $78,455,077.83 |
-| XEC/USDT:USDT | +28.69% | $1,659,243.48 |
+| AVAAI/USDT:USDT | +70.71% | $1,238,127.29 |
+| POWER/USDT:USDT | +65.50% | $1,965,052.74 |
+| UAI/USDT:USDT | +33.68% | $13,100,341.87 |
+| STRK/USDT:USDT | +30.68% | $78,978,383.47 |
+| XEC/USDT:USDT | +30.44% | $1,659,657.36 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| AKE/USDT:USDT | below_relative_strength | +6.69% | +2.60% |
-| PEPE/USDT:USDT | below_relative_strength | +6.43% | +2.33% |
-| KAS/USDT:USDT | below_relative_strength | +5.19% | +1.09% |
-| ENA/USDT:USDT | below_1h_threshold | +4.34% | +0.24% |
-| ARB/USDT:USDT | below_1h_threshold | +4.34% | +0.24% |
+| PEPE/USDT:USDT | below_relative_strength | +7.50% | +3.49% |
+| AKE/USDT:USDT | below_relative_strength | +5.88% | +1.87% |
+| KAS/USDT:USDT | below_relative_strength | +5.23% | +1.22% |
+| DOGE/USDT:USDT | below_1h_threshold | +4.63% | +0.63% |
+| INJ/USDT:USDT | below_1h_threshold | +4.04% | +0.04% |
 
 ## 7. 次に見るべき不足
 
