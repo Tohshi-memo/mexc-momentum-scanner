@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-06T21:11:15.356752+00:00
+- generated_at: 2026-12-06T21:16:24.656888+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20599**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-06T21:11:04.319048+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.38% price=46593.3
+- 更新: 2026-12-06T21:16:12.701245+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -0.55% price=46512.5
 - Funnel: target 1101 → liquid 107 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| AVAAI/USDT:USDT | +51.01% | $3,083,063.43 |
-| POWER/USDT:USDT | +29.50% | $9,838,098.51 |
-| KAS/USDT:USDT | +6.69% | $2,163,320.24 |
-| SOXL/USDT:USDT | +2.84% | $25,860,940.86 |
-| QNT/USDT:USDT | +2.37% | $15,841,224.96 |
+| AVAAI/USDT:USDT | +54.71% | $3,128,082.42 |
+| POWER/USDT:USDT | +28.51% | $9,872,907.68 |
+| KAS/USDT:USDT | +6.32% | $2,236,853.02 |
+| PIEVERSE/USDT:USDT | +2.62% | $1,968,945.32 |
+| SOXL/USDT:USDT | +2.61% | $26,012,476.83 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| ESPORTS/USDT:USDT | below_1h_threshold | +2.67% | +3.05% |
-| BTW/USDT:USDT | below_1h_threshold | +0.89% | +1.27% |
-| KAS/USDT:USDT | below_1h_threshold | +0.89% | +1.27% |
-| WIF/USDT:USDT | below_1h_threshold | +0.54% | +0.92% |
-| XLM/USDT:USDT | below_1h_threshold | +0.48% | +0.86% |
+| ESPORTS/USDT:USDT | below_1h_threshold | +3.23% | +3.78% |
+| KAS/USDT:USDT | below_1h_threshold | +0.46% | +1.01% |
+| SPCXSTOCK/USDT:USDT | below_1h_threshold | +0.36% | +0.91% |
+| XLM/USDT:USDT | below_1h_threshold | +0.32% | +0.88% |
+| SPX/USDT:USDT | below_1h_threshold | +0.12% | +0.67% |
 
 ## 7. 次に見るべき不足
 
