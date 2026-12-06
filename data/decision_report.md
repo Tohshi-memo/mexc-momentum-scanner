@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-06T02:41:22.453586+00:00
+- generated_at: 2026-12-06T02:46:22.225831+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20549**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-06T02:41:09.077554+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.48% price=43722.8
-- Funnel: target 1101 → liquid 119 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 87.6 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-06T02:46:07.819069+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.51% price=43735.9
+- Funnel: target 1101 → liquid 119 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| STRK/USDT:USDT | +33.11% | $51,099,581.85 |
-| CKB/USDT:USDT | +31.13% | $7,165,958.22 |
-| UAI/USDT:USDT | +17.63% | $18,020,642.95 |
-| PONS/USDT:USDT | +15.36% | $1,183,818.46 |
-| HBAR/USDT:USDT | +14.38% | $15,363,449.10 |
+| STRK/USDT:USDT | +31.67% | $51,391,646.30 |
+| CKB/USDT:USDT | +28.79% | $7,199,913.84 |
+| UAI/USDT:USDT | +17.04% | $18,021,842.01 |
+| PONS/USDT:USDT | +16.15% | $1,187,692.40 |
+| HBAR/USDT:USDT | +14.50% | $15,462,295.75 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| HYPE/USDT:USDT | below_1h_threshold | +1.89% | +1.41% |
-| BCH/USDT:USDT | below_1h_threshold | +1.20% | +0.72% |
-| VVV/USDT:USDT | below_1h_threshold | +1.07% | +0.59% |
-| ETH/USDT:USDT | below_1h_threshold | +1.02% | +0.54% |
-| PONS/USDT:USDT | below_1h_threshold | +0.93% | +0.45% |
+| CKB/USDT:USDT | below_1h_threshold | +4.44% | +3.93% |
+| APE/USDT:USDT | below_1h_threshold | +2.59% | +2.08% |
+| HYPE/USDT:USDT | below_1h_threshold | +2.49% | +1.98% |
+| PONS/USDT:USDT | below_1h_threshold | +1.62% | +1.11% |
+| BCH/USDT:USDT | below_1h_threshold | +1.16% | +0.65% |
 
 ## 7. 次に見るべき不足
 
