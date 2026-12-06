@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-06T16:51:23.169737+00:00
+- generated_at: 2026-12-06T16:56:31.083915+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20577**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-06T16:51:11.802881+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.57% price=46656.0
+- 更新: 2026-12-06T16:56:15.841682+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.47% price=46611.6
 - Funnel: target 1101 → liquid 112 → pre 50 → checked 50 → surge 2 → strict 0
-- Surge前reject: below_1h_threshold=47, below_relative_strength=1, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 92.0 >= 65=1, 4h RSI 71.1 >= 65=1
+- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 91.7 >= 65=1, 4h RSI 71.6 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| POWER/USDT:USDT | +20.40% | $5,457,614.57 |
-| PIEVERSE/USDT:USDT | +6.21% | $1,798,235.02 |
-| EVAA/USDT:USDT | +5.50% | $55,156,893.00 |
-| ZEC/USDT:USDT | +2.86% | $853,878,401.95 |
-| FET/USDT:USDT | +2.17% | $2,320,458.05 |
+| POWER/USDT:USDT | +19.42% | $5,583,752.01 |
+| PIEVERSE/USDT:USDT | +7.20% | $1,806,108.21 |
+| EVAA/USDT:USDT | +3.97% | $55,270,895.77 |
+| KAS/USDT:USDT | +2.85% | $1,631,841.82 |
+| ZEC/USDT:USDT | +2.40% | $855,395,782.19 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| EVAA/USDT:USDT | below_relative_strength | +5.34% | +4.77% |
-| ZEC/USDT:USDT | below_1h_threshold | +2.89% | +2.32% |
-| FET/USDT:USDT | below_1h_threshold | +2.17% | +1.61% |
-| KAS/USDT:USDT | below_1h_threshold | +2.04% | +1.47% |
-| WIF/USDT:USDT | below_1h_threshold | +1.65% | +1.08% |
+| EVAA/USDT:USDT | below_1h_threshold | +3.91% | +3.44% |
+| KAS/USDT:USDT | below_1h_threshold | +2.86% | +2.39% |
+| ZEC/USDT:USDT | below_1h_threshold | +2.52% | +2.05% |
+| WIF/USDT:USDT | below_1h_threshold | +1.57% | +1.10% |
+| FET/USDT:USDT | below_1h_threshold | +1.55% | +1.08% |
 
 ## 7. 次に見るべき不足
 
