@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-06T17:01:25.875317+00:00
+- generated_at: 2026-12-06T17:06:30.653692+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20577**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-06T17:01:13.792352+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.17% price=46580.1
+- 更新: 2026-12-06T17:06:15.978955+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.04% price=46642.1
 - Funnel: target 1101 → liquid 109 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| POWER/USDT:USDT | +20.79% | $5,663,594.09 |
-| PIEVERSE/USDT:USDT | +9.94% | $1,772,815.47 |
-| KAS/USDT:USDT | +4.73% | $1,638,494.61 |
-| EVAA/USDT:USDT | +4.52% | $51,181,761.73 |
-| ZEC/USDT:USDT | +2.86% | $800,998,370.71 |
+| POWER/USDT:USDT | +21.68% | $5,708,969.53 |
+| PIEVERSE/USDT:USDT | +10.39% | $1,782,470.58 |
+| KAS/USDT:USDT | +4.03% | $1,665,407.41 |
+| EVAA/USDT:USDT | +2.75% | $51,256,776.63 |
+| ZEC/USDT:USDT | +2.64% | $803,412,184.06 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| EVAA/USDT:USDT | below_1h_threshold | +1.06% | +1.24% |
-| MSTRSTOCK/USDT:USDT | below_1h_threshold | +1.03% | +1.21% |
-| MUU/USDT:USDT | below_1h_threshold | +0.65% | +0.82% |
-| SNXX/USDT:USDT | below_1h_threshold | +0.62% | +0.80% |
-| SKHYNIXSTOCK/USDT:USDT | below_1h_threshold | +0.59% | +0.76% |
+| POWER/USDT:USDT | below_1h_threshold | +1.29% | +1.33% |
+| MUBARAK/USDT:USDT | below_1h_threshold | +1.14% | +1.18% |
+| MSTRSTOCK/USDT:USDT | below_1h_threshold | +1.03% | +1.07% |
+| BLESS/USDT:USDT | below_1h_threshold | +0.87% | +0.92% |
+| JUP/USDT:USDT | below_1h_threshold | +0.74% | +0.78% |
 
 ## 7. 次に見るべき不足
 
