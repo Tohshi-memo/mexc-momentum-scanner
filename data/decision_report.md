@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-06T16:06:25.709059+00:00
+- generated_at: 2026-12-06T16:11:26.692724+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20572**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-06T16:06:13.783594+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.12% price=46450.9
+- 更新: 2026-12-06T16:11:16.201781+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.12% price=46450.8
 - Funnel: target 1101 → liquid 110 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| FIGHT/USDT:USDT | +1.57% | $3,114,339.69 |
-| ALGO/USDT:USDT | +1.31% | $16,188,120.59 |
-| XPL/USDT:USDT | +1.24% | $4,095,650.11 |
-| PYTH/USDT:USDT | +1.08% | $1,084,396.65 |
-| WIF/USDT:USDT | +1.02% | $1,266,842.58 |
+| ALGO/USDT:USDT | +3.48% | $16,452,211.63 |
+| WIF/USDT:USDT | +1.64% | $1,270,783.17 |
+| LIT/USDT:USDT | +1.37% | $2,801,485.18 |
+| ZEC/USDT:USDT | +1.34% | $826,338,914.92 |
+| ZKSYNC/USDT:USDT | +1.27% | $1,783,326.07 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| FIGHT/USDT:USDT | below_1h_threshold | +1.58% | +1.45% |
-| WIF/USDT:USDT | below_1h_threshold | +1.41% | +1.29% |
-| XPL/USDT:USDT | below_1h_threshold | +1.25% | +1.12% |
-| ALGO/USDT:USDT | below_1h_threshold | +1.16% | +1.03% |
-| HBAR/USDT:USDT | below_1h_threshold | +1.13% | +1.00% |
+| ALGO/USDT:USDT | below_1h_threshold | +3.48% | +3.36% |
+| XPL/USDT:USDT | below_1h_threshold | +2.00% | +1.88% |
+| WIF/USDT:USDT | below_1h_threshold | +1.65% | +1.52% |
+| LIT/USDT:USDT | below_1h_threshold | +1.37% | +1.25% |
+| ZEC/USDT:USDT | below_1h_threshold | +1.33% | +1.20% |
 
 ## 7. 次に見るべき不足
 
