@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-06T17:41:29.253719+00:00
+- generated_at: 2026-12-06T17:46:15.473602+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20579**
 
@@ -70,30 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-06T17:41:14.756537+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.23% price=46554.0
-- Funnel: target 1101 → liquid 110 → pre 50 → checked 50 → surge 0 → strict 0
+- 更新: 2026-12-06T17:46:05.712081+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -0.61% price=46374.3
+- Funnel: target 1101 → liquid 111 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| POWER/USDT:USDT | +13.69% | $6,406,239.53 |
-| KAS/USDT:USDT | +4.61% | $1,732,761.89 |
-| PIEVERSE/USDT:USDT | +4.30% | $1,935,933.42 |
-| O/USDT:USDT | +2.24% | $1,364,197.32 |
-| BTW/USDT:USDT | +1.97% | $13,500,694.90 |
+| POWER/USDT:USDT | +22.08% | $6,545,054.57 |
+| ESPORTS/USDT:USDT | +12.93% | $1,025,706.09 |
+| PIEVERSE/USDT:USDT | +4.57% | $1,951,581.07 |
+| KAS/USDT:USDT | +4.20% | $1,747,083.58 |
+| BTW/USDT:USDT | +2.95% | $13,526,135.65 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| BTW/USDT:USDT | below_1h_threshold | +4.24% | +4.47% |
-| ALGO/USDT:USDT | below_1h_threshold | +3.36% | +3.59% |
-| O/USDT:USDT | below_1h_threshold | +1.39% | +1.62% |
-| BLESS/USDT:USDT | below_1h_threshold | +1.10% | +1.33% |
-| MSTRSTOCK/USDT:USDT | below_1h_threshold | +1.03% | +1.26% |
+| BTW/USDT:USDT | below_1h_threshold | +4.84% | +5.46% |
+| ALGO/USDT:USDT | below_1h_threshold | +2.24% | +2.85% |
+| POWER/USDT:USDT | below_1h_threshold | +1.46% | +2.08% |
+| FIGHT/USDT:USDT | below_1h_threshold | +1.35% | +1.97% |
+| BLESS/USDT:USDT | below_1h_threshold | +1.05% | +1.66% |
 
 ## 7. 次に見るべき不足
 
