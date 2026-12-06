@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-06T07:21:12.381679+00:00
+- generated_at: 2026-12-06T07:26:14.256920+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20554**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-06T07:21:01.766032+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.20% price=43690.5
+- 更新: 2026-12-06T07:26:02.624377+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.02% price=43613.3
 - Funnel: target 1101 → liquid 117 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| POWER/USDT:USDT | +50.00% | $1,327,848.29 |
-| STRK/USDT:USDT | +28.80% | $58,129,303.04 |
-| UAI/USDT:USDT | +21.47% | $16,376,359.56 |
-| ZKSYNC/USDT:USDT | +15.60% | $1,290,657.89 |
-| CKB/USDT:USDT | +15.47% | $8,500,973.57 |
+| POWER/USDT:USDT | +53.75% | $1,339,401.53 |
+| STRK/USDT:USDT | +28.06% | $58,222,984.57 |
+| UAI/USDT:USDT | +21.82% | $16,380,473.30 |
+| ZKSYNC/USDT:USDT | +15.70% | $1,301,154.25 |
+| PONS/USDT:USDT | +14.70% | $1,172,269.68 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| JCT/USDT:USDT | below_1h_threshold | +3.34% | +3.15% |
-| AKE/USDT:USDT | below_1h_threshold | +3.10% | +2.90% |
-| STRK/USDT:USDT | below_1h_threshold | +2.64% | +2.45% |
-| CKB/USDT:USDT | below_1h_threshold | +2.31% | +2.12% |
-| USELESS/USDT:USDT | below_1h_threshold | +1.54% | +1.35% |
+| STRK/USDT:USDT | below_1h_threshold | +2.14% | +2.12% |
+| USELESS/USDT:USDT | below_1h_threshold | +1.87% | +1.85% |
+| HYPE/USDT:USDT | below_1h_threshold | +1.76% | +1.74% |
+| CKB/USDT:USDT | below_1h_threshold | +1.55% | +1.53% |
+| AKE/USDT:USDT | below_1h_threshold | +1.55% | +1.53% |
 
 ## 7. 次に見るべき不足
 
