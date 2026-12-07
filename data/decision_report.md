@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-07T07:36:32.833795+00:00
+- generated_at: 2026-12-07T07:41:30.108490+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20618**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-07T07:36:18.728347+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.13% price=48150.0
+- 更新: 2026-12-07T07:41:13.469795+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.11% price=48036.8
 - Funnel: target 1101 → liquid 121 → pre 50 → checked 50 → surge 1 → strict 1
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
@@ -80,21 +80,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ICNT/USDT:USDT | +22.64% | $2,305,223.90 |
-| ZETA/USDT:USDT | +22.14% | $1,034,080.08 |
-| POWER/USDT:USDT | +20.29% | $12,519,609.98 |
-| JCT/USDT:USDT | +20.13% | $2,106,784.99 |
-| CKB/USDT:USDT | +16.34% | $3,249,971.44 |
+| ICNT/USDT:USDT | +20.96% | $2,316,694.10 |
+| ZETA/USDT:USDT | +20.15% | $1,045,863.37 |
+| JCT/USDT:USDT | +17.56% | $2,139,182.85 |
+| POWER/USDT:USDT | +16.16% | $12,561,557.72 |
+| MUBARAK/USDT:USDT | +14.34% | $3,973,630.83 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| EVAA/USDT:USDT | below_1h_threshold | +4.18% | +4.06% |
-| MUBARAK/USDT:USDT | below_1h_threshold | +2.24% | +2.11% |
-| ZETA/USDT:USDT | below_1h_threshold | +1.96% | +1.84% |
-| PEPE/USDT:USDT | below_1h_threshold | +1.45% | +1.32% |
-| RIVER/USDT:USDT | below_1h_threshold | +1.26% | +1.13% |
+| EVAA/USDT:USDT | below_1h_threshold | +3.24% | +3.35% |
+| MUBARAK/USDT:USDT | below_1h_threshold | +2.64% | +2.75% |
+| PEPE/USDT:USDT | below_1h_threshold | +1.62% | +1.72% |
+| SPX/USDT:USDT | below_1h_threshold | +0.77% | +0.87% |
+| QNT/USDT:USDT | below_1h_threshold | +0.68% | +0.78% |
 
 ## 7. 次に見るべき不足
 
