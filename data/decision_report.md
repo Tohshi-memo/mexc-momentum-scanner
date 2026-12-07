@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-07T09:56:37.228811+00:00
+- generated_at: 2026-12-07T10:01:36.027707+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20620**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-07T09:56:24.470521+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -0.89% price=48107.3
-- Funnel: target 1107 → liquid 126 → pre 50 → checked 50 → surge 2 → strict 1
-- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 81.7 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-07T10:01:25.798563+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.05% price=48083.2
+- Funnel: target 1107 → liquid 124 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| AZTEC/USDT:USDT | +65.14% | $1,326,545.08 |
-| POWER/USDT:USDT | +35.67% | $13,578,391.71 |
-| SKYAI/USDT:USDT | +34.50% | $1,045,780.72 |
-| ZETA/USDT:USDT | +24.55% | $1,170,883.22 |
-| ICNT/USDT:USDT | +17.84% | $2,503,432.59 |
+| AZTEC/USDT:USDT | +64.25% | $1,341,478.82 |
+| POWER/USDT:USDT | +34.26% | $13,499,395.62 |
+| SKYAI/USDT:USDT | +33.95% | $1,045,774.90 |
+| ZETA/USDT:USDT | +25.33% | $1,166,208.59 |
+| MUBARAK/USDT:USDT | +17.89% | $4,762,246.62 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| CKB/USDT:USDT | below_1h_threshold | +4.37% | +5.26% |
-| PIEVERSE/USDT:USDT | below_1h_threshold | +4.16% | +5.05% |
-| RIVER/USDT:USDT | below_1h_threshold | +3.72% | +4.62% |
-| ZETA/USDT:USDT | below_1h_threshold | +2.90% | +3.79% |
-| MSTRSTOCK/USDT:USDT | below_1h_threshold | +2.07% | +2.97% |
+| CKB/USDT:USDT | below_1h_threshold | +0.83% | +0.78% |
+| SOXS/USDT:USDT | below_1h_threshold | +0.39% | +0.34% |
+| BPSTOCK/USDT:USDT | below_1h_threshold | +0.32% | +0.28% |
+| JCT/USDT:USDT | below_1h_threshold | +0.23% | +0.19% |
+| PEPE/USDT:USDT | below_1h_threshold | +0.23% | +0.19% |
 
 ## 7. 次に見るべき不足
 
