@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-07T14:56:37.722552+00:00
+- generated_at: 2026-12-07T15:01:32.601539+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20644**
 
@@ -63,39 +63,39 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8805件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8806件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `LIMIT_9PCT_LONG` (selected_by_causal_log_growth) / causal_score +0.000139 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-07T14:56:20.093761+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.27% price=46464.5
-- Funnel: target 1111 → liquid 129 → pre 50 → checked 50 → surge 2 → strict 0
-- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 68.8 >= 65=1, 4h RSI 75.4 >= 65=1
+- 更新: 2026-12-07T15:01:22.086396+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.27% price=46628.2
+- Funnel: target 1111 → liquid 128 → pre 50 → checked 50 → surge 1 → strict 0
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 82.7 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ZETA/USDT:USDT | +46.95% | $6,775,572.87 |
-| SKYAI/USDT:USDT | +41.88% | $1,604,880.38 |
-| AZTEC/USDT:USDT | +35.89% | $1,987,828.03 |
-| POWER/USDT:USDT | +28.27% | $16,607,453.76 |
-| PIEVERSE/USDT:USDT | +20.15% | $7,834,744.40 |
+| ZETA/USDT:USDT | +43.60% | $7,017,516.42 |
+| SKYAI/USDT:USDT | +40.91% | $1,626,132.83 |
+| AZTEC/USDT:USDT | +35.00% | $2,019,729.84 |
+| POWER/USDT:USDT | +28.63% | $16,304,677.10 |
+| BLESS/USDT:USDT | +21.08% | $7,250,486.22 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| POWER/USDT:USDT | below_1h_threshold | +3.71% | +3.98% |
-| JCT/USDT:USDT | below_1h_threshold | +2.49% | +2.76% |
-| AKE/USDT:USDT | below_1h_threshold | +2.28% | +2.55% |
-| SOXS/USDT:USDT | below_1h_threshold | +1.70% | +1.96% |
-| SPX/USDT:USDT | below_1h_threshold | +0.93% | +1.20% |
+| CRCLSTOCK/USDT:USDT | below_1h_threshold | +4.36% | +4.08% |
+| SOXS/USDT:USDT | below_1h_threshold | +3.13% | +2.86% |
+| METASTOCK/USDT:USDT | below_1h_threshold | +2.05% | +1.77% |
+| SKYAI/USDT:USDT | below_1h_threshold | +1.58% | +1.31% |
+| PLTRSTOCK/USDT:USDT | below_1h_threshold | +1.34% | +1.07% |
 
 ## 7. 次に見るべき不足
 
