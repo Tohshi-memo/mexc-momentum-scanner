@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-07T08:46:12.618726+00:00
+- generated_at: 2026-12-07T08:51:29.683496+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20619**
 
@@ -63,37 +63,39 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8779件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8780件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `LIMIT_9PCT_LONG` (selected_by_causal_log_growth) / causal_score +0.000154 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-07T08:46:03.058142+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +1.18% price=48410.6
-- Funnel: target 1101 → liquid 123 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-07T08:51:14.849862+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +1.09% price=48364.9
+- Funnel: target 1101 → liquid 124 → pre 50 → checked 50 → surge 1 → strict 0
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 80.2 >= 65=1
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| POWER/USDT:USDT | +25.12% | $12,912,521.50 |
-| ZETA/USDT:USDT | +19.92% | $1,096,508.88 |
-| ICNT/USDT:USDT | +19.86% | $2,452,029.74 |
-| JCT/USDT:USDT | +18.24% | $2,449,254.67 |
-| MUBARAK/USDT:USDT | +14.22% | $4,494,190.22 |
+| AZTEC/USDT:USDT | +64.69% | $1,003,705.82 |
+| POWER/USDT:USDT | +26.57% | $12,961,602.73 |
+| ICNT/USDT:USDT | +19.38% | $2,456,261.50 |
+| ZETA/USDT:USDT | +18.52% | $1,097,744.39 |
+| JCT/USDT:USDT | +17.43% | $2,452,310.02 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| POWER/USDT:USDT | below_1h_threshold | +4.99% | +3.80% |
-| XRP/USDT:USDT | below_1h_threshold | +2.21% | +1.02% |
-| PEPE/USDT:USDT | below_1h_threshold | +1.96% | +0.78% |
-| RIVER/USDT:USDT | below_1h_threshold | +1.81% | +0.62% |
-| AKE/USDT:USDT | below_1h_threshold | +1.76% | +0.58% |
+| AZTEC/USDT:USDT | below_1h_threshold | +4.50% | +3.41% |
+| PEPE/USDT:USDT | below_1h_threshold | +3.07% | +1.98% |
+| FARTCOIN/USDT:USDT | below_1h_threshold | +2.55% | +1.46% |
+| XRP/USDT:USDT | below_1h_threshold | +2.42% | +1.33% |
+| AKE/USDT:USDT | below_1h_threshold | +2.16% | +1.07% |
 
 ## 7. 次に見るべき不足
 
