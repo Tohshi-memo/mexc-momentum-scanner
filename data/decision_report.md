@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-07T04:56:27.278721+00:00
+- generated_at: 2026-12-07T05:01:07.701339+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20614**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-07T04:56:13.911382+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.68% price=47491.8
-- Funnel: target 1101 → liquid 121 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 70.6 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-07T05:00:58.740128+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.17% price=47398.4
+- Funnel: target 1101 → liquid 119 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| POWER/USDT:USDT | +26.86% | $12,226,393.53 |
-| ICNT/USDT:USDT | +14.27% | $1,806,947.94 |
-| CKB/USDT:USDT | +13.44% | $3,329,483.75 |
-| JCT/USDT:USDT | +13.10% | $1,669,603.79 |
-| MUBARAK/USDT:USDT | +10.62% | $3,655,226.04 |
+| POWER/USDT:USDT | +28.31% | $12,104,733.68 |
+| CKB/USDT:USDT | +13.64% | $2,913,762.44 |
+| JCT/USDT:USDT | +12.83% | $1,660,158.97 |
+| ICNT/USDT:USDT | +10.79% | $1,813,530.64 |
+| MUBARAK/USDT:USDT | +10.05% | $3,708,270.99 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| JCT/USDT:USDT | below_1h_threshold | +2.81% | +2.14% |
-| HYPE/USDT:USDT | below_1h_threshold | +1.94% | +1.26% |
-| MUBARAK/USDT:USDT | below_1h_threshold | +1.73% | +1.05% |
-| SOXS/USDT:USDT | below_1h_threshold | +1.43% | +0.75% |
-| PEPE/USDT:USDT | below_1h_threshold | +1.40% | +0.73% |
+| MSTRSTOCK/USDT:USDT | below_1h_threshold | +1.66% | +1.82% |
+| SOXS/USDT:USDT | below_1h_threshold | +0.64% | +0.81% |
+| CKB/USDT:USDT | below_1h_threshold | +0.45% | +0.62% |
+| BPSTOCK/USDT:USDT | below_1h_threshold | +0.17% | +0.34% |
+| AAPLSTOCK/USDT:USDT | below_1h_threshold | +0.14% | +0.31% |
 
 ## 7. 次に見るべき不足
 
