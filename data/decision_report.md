@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-07T20:56:34.295715+00:00
+- generated_at: 2026-12-07T21:01:16.758810+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20669**
 
@@ -70,31 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-07T20:56:18.292479+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.18% price=47547.9
-- Funnel: target 1111 → liquid 132 → pre 50 → checked 50 → surge 1 → strict 1
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-07T21:01:06.556071+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.04% price=47639.6
+- Funnel: target 1111 → liquid 132 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BB/USDT:USDT | +29.10% | $1,932,054.21 |
-| ZETA/USDT:USDT | +26.45% | $16,632,960.91 |
-| BTW/USDT:USDT | +14.63% | $13,208,958.42 |
-| PIEVERSE/USDT:USDT | +8.26% | $8,965,389.33 |
-| OPENAI/USDT:USDT | +5.47% | $2,533,809.77 |
+| BB/USDT:USDT | +29.68% | $1,987,830.01 |
+| ZETA/USDT:USDT | +22.67% | $16,787,234.15 |
+| BTW/USDT:USDT | +14.21% | $13,019,240.78 |
+| PIEVERSE/USDT:USDT | +8.14% | $8,861,156.77 |
+| OPENAI/USDT:USDT | +5.42% | $2,542,238.72 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| PIEVERSE/USDT:USDT | below_1h_threshold | +3.92% | +4.11% |
-| CKB/USDT:USDT | below_1h_threshold | +2.19% | +2.37% |
-| FIGHT/USDT:USDT | below_1h_threshold | +1.67% | +1.85% |
-| OPENAI/USDT:USDT | below_1h_threshold | +1.58% | +1.76% |
-| BB/USDT:USDT | below_1h_threshold | +1.21% | +1.39% |
+| MUU/USDT:USDT | below_1h_threshold | +3.37% | +3.41% |
+| ORCLSTOCK/USDT:USDT | below_1h_threshold | +2.15% | +2.19% |
+| SOXL/USDT:USDT | below_1h_threshold | +1.83% | +1.87% |
+| MUSTOCK/USDT:USDT | below_1h_threshold | +1.49% | +1.53% |
+| MVLL/USDT:USDT | below_1h_threshold | +1.39% | +1.43% |
 
 ## 7. 次に見るべき不足
 
