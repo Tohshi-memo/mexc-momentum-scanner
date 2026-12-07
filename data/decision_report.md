@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-07T15:21:23.014616+00:00
+- generated_at: 2026-12-07T15:26:23.235353+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20645**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-07T15:21:10.620312+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +1.34% price=47126.0
+- 更新: 2026-12-07T15:26:10.536683+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +1.49% price=47195.0
 - Funnel: target 1111 → liquid 131 → pre 50 → checked 50 → surge 2 → strict 1
-- Surge前reject: below_1h_threshold=47, below_relative_strength=1, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 82.6 >= 65=1
+- Surge前reject: below_1h_threshold=46, below_relative_strength=2, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 82.8 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ZETA/USDT:USDT | +47.37% | $7,874,677.32 |
-| SKYAI/USDT:USDT | +41.77% | $1,714,826.48 |
-| AZTEC/USDT:USDT | +33.53% | $2,053,998.56 |
-| ESP/USDT:USDT | +33.19% | $1,020,183.07 |
-| POWER/USDT:USDT | +27.82% | $16,484,259.49 |
+| ZETA/USDT:USDT | +47.18% | $8,003,808.03 |
+| SKYAI/USDT:USDT | +44.55% | $1,730,243.30 |
+| ESP/USDT:USDT | +34.47% | $1,050,123.62 |
+| AZTEC/USDT:USDT | +33.08% | $2,058,410.48 |
+| POWER/USDT:USDT | +28.88% | $16,527,148.05 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| DASHSTOCK/USDT:USDT | below_relative_strength | +5.59% | +4.25% |
-| AKE/USDT:USDT | below_1h_threshold | +4.80% | +3.46% |
-| CRCLSTOCK/USDT:USDT | below_1h_threshold | +4.36% | +3.01% |
-| SOXS/USDT:USDT | below_1h_threshold | +3.13% | +1.79% |
-| SKYAI/USDT:USDT | below_1h_threshold | +2.83% | +1.49% |
+| AKE/USDT:USDT | below_relative_strength | +6.46% | +4.97% |
+| DASHSTOCK/USDT:USDT | below_relative_strength | +5.59% | +4.10% |
+| CRCLSTOCK/USDT:USDT | below_1h_threshold | +4.36% | +2.87% |
+| SKYAI/USDT:USDT | below_1h_threshold | +4.19% | +2.70% |
+| SOXS/USDT:USDT | below_1h_threshold | +3.13% | +1.64% |
 
 ## 7. 次に見るべき不足
 
