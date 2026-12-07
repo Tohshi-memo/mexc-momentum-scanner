@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-07T07:56:35.255142+00:00
+- generated_at: 2026-12-07T08:01:26.907314+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20619**
 
@@ -70,31 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-07T07:56:15.575426+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.40% price=47894.4
-- Funnel: target 1101 → liquid 121 → pre 50 → checked 50 → surge 1 → strict 1
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-07T08:01:12.549142+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.08% price=47884.0
+- Funnel: target 1101 → liquid 121 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ICNT/USDT:USDT | +19.69% | $2,373,894.93 |
-| ZETA/USDT:USDT | +18.91% | $1,066,828.34 |
-| JCT/USDT:USDT | +17.16% | $2,227,789.42 |
-| POWER/USDT:USDT | +16.06% | $12,687,088.73 |
-| MUBARAK/USDT:USDT | +15.65% | $4,185,601.75 |
+| ICNT/USDT:USDT | +20.26% | $2,373,398.58 |
+| ZETA/USDT:USDT | +19.21% | $1,056,939.05 |
+| POWER/USDT:USDT | +17.68% | $12,572,466.21 |
+| JCT/USDT:USDT | +17.43% | $2,250,745.29 |
+| MUBARAK/USDT:USDT | +16.67% | $4,191,298.19 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| MUBARAK/USDT:USDT | below_1h_threshold | +3.82% | +4.22% |
-| PIEVERSE/USDT:USDT | below_1h_threshold | +1.22% | +1.62% |
-| PEPE/USDT:USDT | below_1h_threshold | +0.96% | +1.37% |
-| SPX/USDT:USDT | below_1h_threshold | +0.80% | +1.21% |
-| TAO/USDT:USDT | below_1h_threshold | +0.73% | +1.13% |
+| MUBARAK/USDT:USDT | below_1h_threshold | +0.88% | +0.80% |
+| USELESS/USDT:USDT | below_1h_threshold | +0.62% | +0.54% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +0.51% | +0.43% |
+| RAY/USDT:USDT | below_1h_threshold | +0.44% | +0.35% |
+| MSTRSTOCK/USDT:USDT | below_1h_threshold | +0.38% | +0.30% |
 
 ## 7. 次に見るべき不足
 
