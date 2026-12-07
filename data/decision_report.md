@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-07T14:26:32.807065+00:00
+- generated_at: 2026-12-07T14:31:31.295702+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20640**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-07T14:26:20.312190+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.18% price=46502.7
+- 更新: 2026-12-07T14:31:17.158676+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -0.77% price=46230.2
 - Funnel: target 1111 → liquid 126 → pre 50 → checked 50 → surge 1 → strict 1
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
@@ -80,21 +80,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ZETA/USDT:USDT | +64.53% | $5,589,198.69 |
-| SKYAI/USDT:USDT | +38.02% | $1,474,931.07 |
-| AZTEC/USDT:USDT | +35.74% | $1,947,873.91 |
-| PIEVERSE/USDT:USDT | +35.29% | $7,167,090.29 |
-| POWER/USDT:USDT | +25.85% | $16,372,450.05 |
+| ZETA/USDT:USDT | +62.94% | $5,790,388.16 |
+| SKYAI/USDT:USDT | +38.10% | $1,482,825.93 |
+| AZTEC/USDT:USDT | +35.15% | $1,956,892.47 |
+| PIEVERSE/USDT:USDT | +34.43% | $7,196,378.53 |
+| POWER/USDT:USDT | +27.01% | $16,415,328.30 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| SKYAI/USDT:USDT | below_1h_threshold | +3.70% | +3.88% |
-| PIEVERSE/USDT:USDT | below_1h_threshold | +2.30% | +2.49% |
-| POWER/USDT:USDT | below_1h_threshold | +1.93% | +2.11% |
-| JCT/USDT:USDT | below_1h_threshold | +1.74% | +1.93% |
-| SOXS/USDT:USDT | below_1h_threshold | +1.70% | +1.88% |
+| SKYAI/USDT:USDT | below_1h_threshold | +3.47% | +4.24% |
+| BLESS/USDT:USDT | below_1h_threshold | +3.07% | +3.84% |
+| POWER/USDT:USDT | below_1h_threshold | +2.80% | +3.56% |
+| JCT/USDT:USDT | below_1h_threshold | +1.99% | +2.76% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +1.79% | +2.56% |
 
 ## 7. 次に見るべき不足
 
