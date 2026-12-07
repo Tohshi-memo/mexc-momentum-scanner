@@ -1,13 +1,13 @@
 # Decision Report
 
-- generated_at: 2026-12-07T10:31:30.214114+00:00
+- generated_at: 2026-12-07T10:36:38.264195+00:00
 - source: `data/experiments.json` + archive=True
-- closed shadow trades: **20620**
+- closed shadow trades: **20621**
 
 ## 1. 今日の判断
 
 - 結論: **実行可能なMARKET SHORTは安全条件未達。LIMIT/LONGはシャドウで測り、実行側対応まではlive portfolioへ流さない。**
-- 全期間 MARKET基準: n=20620, expectancy=+0.02%
+- 全期間 MARKET基準: n=20621, expectancy=+0.02%
 - 直近20件 MARKET基準: n=20, expectancy=+0.20%
 - live採用条件: `MARKET`のみ / EV >= +0.20% / filled >= 10
 
@@ -33,7 +33,7 @@
 |---|---:|---:|---:|---:|
 | LIMIT_8PCT_LONG | 10/20 | 50.0% | +2.40% | **+1.20%** |
 | LIMIT_7PCT_LONG | 12/20 | 60.0% | +1.97% | **+1.18%** |
-| LIMIT_ATR_LONG | 14/20 | 70.0% | +1.55% | **+1.08%** |
+| LIMIT_ATR_LONG | 14/20 | 70.0% | +1.67% | **+1.17%** |
 | LIMIT_9PCT_LONG | 5/20 | 25.0% | +4.22% | **+1.05%** |
 | LIMIT_10PCT_LONG | 4/20 | 20.0% | +3.56% | **+0.71%** |
 
@@ -47,7 +47,7 @@
 ## 3. Safe Adaptive DryRun ($100)
 
 - 残高: **$2,444.37** / 初期 $100.00 (+2344.37%)
-- 確定: 8176件 (Win 2338 / Loss 2615 / Flat 3223) / skip 9005件
+- 確定: 8176件 (Win 2338 / Loss 2615 / Flat 3223) / skip 9006件
 - 成長率目線: 平均log +0.000391 / 幾何平均 +0.039% per trade / maxDD +9.04%
 - 次の候補: `LIMIT_8PCT_LONG` (selected_by_recent_avg_log_return) / risk 0.50% / daily stop 2.0% / DD stop 10.0%
 - 最新: AVAAI/USDT:USDT `LIMIT_8PCT_LONG` SL_HIT account -0.50% 残高後 $2,444.37
@@ -55,9 +55,9 @@
 ## 4. Robust Adaptive DryRun ($100)
 
 - 残高: **$535.56** / 初期 $100.00 (+435.56%)
-- 確定: 5691件 (Win 1510 / Loss 1194 / Flat 2987) / skip 8340件
+- 確定: 5691件 (Win 1510 / Loss 1194 / Flat 2987) / skip 8341件
 - 成長率目線: 平均log +0.000295 / 幾何平均 +0.029% per trade / maxDD +4.29%
-- 次の候補: `LIMIT_1PCT_LONG` (selected_by_robust_growth_score) / robust_score +0.0383 / risk 0.35% / cost 0.15% / daily stop 1.5% / DD stop 8.0%
+- 次の候補: `LIMIT_6PCT` (selected_by_robust_growth_score) / robust_score +0.0344 / risk 0.35% / cost 0.15% / daily stop 1.5% / DD stop 8.0%
 - 最新: POWER/USDT:USDT `LIMIT_6PCT` EXPIRED account +0.00% 残高後 $535.56
 
 ## 5. Causal Adaptive DryRun ($100)
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-07T10:31:15.397454+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.41% price=47861.3
+- 更新: 2026-12-07T10:36:25.801043+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -1.02% price=47570.7
 - Funnel: target 1107 → liquid 125 → pre 50 → checked 50 → surge 1 → strict 0
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 73.9 >= 65=1
+- Strict後reject: 4h RSI 74.7 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| AZTEC/USDT:USDT | +58.78% | $1,433,339.24 |
-| SKYAI/USDT:USDT | +32.20% | $1,101,061.92 |
-| POWER/USDT:USDT | +28.04% | $13,757,032.23 |
-| ZETA/USDT:USDT | +26.66% | $1,242,623.12 |
-| CKB/USDT:USDT | +21.13% | $2,759,505.25 |
+| AZTEC/USDT:USDT | +58.34% | $1,450,086.17 |
+| SKYAI/USDT:USDT | +30.09% | $1,109,897.87 |
+| ZETA/USDT:USDT | +27.35% | $1,262,427.27 |
+| CKB/USDT:USDT | +24.68% | $2,785,911.65 |
+| POWER/USDT:USDT | +23.52% | $13,868,706.12 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| PIEVERSE/USDT:USDT | below_1h_threshold | +4.62% | +5.04% |
-| FIGHT/USDT:USDT | below_1h_threshold | +1.83% | +2.24% |
-| ZETA/USDT:USDT | below_1h_threshold | +1.09% | +1.51% |
-| KAS/USDT:USDT | below_1h_threshold | +0.88% | +1.30% |
-| XLM/USDT:USDT | below_1h_threshold | +0.71% | +1.13% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +3.93% | +4.95% |
+| FIGHT/USDT:USDT | below_1h_threshold | +3.39% | +4.41% |
+| ZETA/USDT:USDT | below_1h_threshold | +1.80% | +2.81% |
+| KAS/USDT:USDT | below_1h_threshold | +0.88% | +1.90% |
+| GOOGLSTOCK/USDT:USDT | below_1h_threshold | +0.41% | +1.43% |
 
 ## 7. 次に見るべき不足
 
