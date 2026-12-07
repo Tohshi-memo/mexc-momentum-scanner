@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-07T16:01:18.914864+00:00
+- generated_at: 2026-12-07T16:06:29.285610+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20648**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-07T16:01:08.659911+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.04% price=47575.1
+- 更新: 2026-12-07T16:06:14.850015+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.46% price=47810.9
 - Funnel: target 1111 → liquid 132 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| CKB/USDT:USDT | +1.58% | $2,863,479.00 |
-| VVV/USDT:USDT | +0.80% | $2,539,035.07 |
-| AVAAI/USDT:USDT | +0.60% | $5,520,065.90 |
-| ZETA/USDT:USDT | +0.52% | $8,509,886.54 |
-| ESPORTS/USDT:USDT | +0.38% | $1,407,972.76 |
+| AZTEC/USDT:USDT | +2.42% | $2,087,039.90 |
+| CKB/USDT:USDT | +1.91% | $2,880,364.32 |
+| JCT/USDT:USDT | +1.30% | $2,888,191.14 |
+| AVAAI/USDT:USDT | +0.88% | $5,532,216.32 |
+| KAS/USDT:USDT | +0.72% | $2,857,245.34 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| NVDL/USDT:USDT | below_1h_threshold | +4.90% | +4.93% |
-| NVIDIA/USDT:USDT | below_1h_threshold | +2.38% | +2.42% |
-| UVXY/USDT:USDT | below_1h_threshold | +2.36% | +2.39% |
-| MUSTOCK/USDT:USDT | below_1h_threshold | +1.72% | +1.75% |
-| CKB/USDT:USDT | below_1h_threshold | +1.58% | +1.62% |
+| AZTEC/USDT:USDT | below_1h_threshold | +2.42% | +1.96% |
+| CKB/USDT:USDT | below_1h_threshold | +2.42% | +1.96% |
+| UVXY/USDT:USDT | below_1h_threshold | +2.36% | +1.90% |
+| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +1.20% | +0.74% |
+| JCT/USDT:USDT | below_1h_threshold | +1.07% | +0.61% |
 
 ## 7. 次に見るべき不足
 
