@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-07T22:11:22.986807+00:00
+- generated_at: 2026-12-07T22:16:18.267455+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20669**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-07T22:11:10.788586+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.13% price=47735.8
+- 更新: 2026-12-07T22:16:06.614721+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.08% price=47637.2
 - Funnel: target 1111 → liquid 132 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BB/USDT:USDT | +21.40% | $2,632,368.76 |
-| BTW/USDT:USDT | +14.76% | $13,015,053.19 |
-| ZETA/USDT:USDT | +10.06% | $18,626,229.20 |
-| PIEVERSE/USDT:USDT | +7.21% | $8,981,013.52 |
-| FIGHT/USDT:USDT | +6.05% | $2,661,579.66 |
+| BB/USDT:USDT | +22.03% | $2,663,024.44 |
+| BTW/USDT:USDT | +15.55% | $13,030,582.94 |
+| ZETA/USDT:USDT | +8.37% | $18,766,359.62 |
+| PIEVERSE/USDT:USDT | +7.38% | $8,999,881.05 |
+| FIGHT/USDT:USDT | +6.14% | $2,664,970.77 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| BTW/USDT:USDT | below_1h_threshold | +1.13% | +0.99% |
-| NEAR/USDT:USDT | below_1h_threshold | +0.65% | +0.52% |
-| AXTISTOCK/USDT:USDT | below_1h_threshold | +0.56% | +0.43% |
-| QNT/USDT:USDT | below_1h_threshold | +0.50% | +0.37% |
-| SOXL/USDT:USDT | below_1h_threshold | +0.48% | +0.35% |
+| BTW/USDT:USDT | below_1h_threshold | +2.22% | +2.30% |
+| AXTISTOCK/USDT:USDT | below_1h_threshold | +0.56% | +0.64% |
+| SOXL/USDT:USDT | below_1h_threshold | +0.48% | +0.56% |
+| UVXY/USDT:USDT | below_1h_threshold | +0.42% | +0.50% |
+| QNT/USDT:USDT | below_1h_threshold | +0.35% | +0.43% |
 
 ## 7. 次に見るべき不足
 
