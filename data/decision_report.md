@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-07T14:46:34.075585+00:00
+- generated_at: 2026-12-07T14:51:24.395468+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20643**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-07T14:46:19.898062+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.17% price=46669.7
-- Funnel: target 1111 → liquid 127 → pre 50 → checked 50 → surge 2 → strict 0
+- 更新: 2026-12-07T14:51:13.356915+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.35% price=46427.0
+- Funnel: target 1111 → liquid 128 → pre 50 → checked 50 → surge 2 → strict 0
 - Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 75.8 >= 65=1, 4h RSI 68.9 >= 65=1
+- Strict後reject: 4h RSI 76.8 >= 65=1, 4h RSI 68.5 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ZETA/USDT:USDT | +58.48% | $6,352,872.70 |
-| SKYAI/USDT:USDT | +43.18% | $1,526,467.06 |
-| AZTEC/USDT:USDT | +34.41% | $1,973,926.60 |
-| POWER/USDT:USDT | +28.21% | $16,530,898.20 |
-| PIEVERSE/USDT:USDT | +26.87% | $7,504,390.09 |
+| ZETA/USDT:USDT | +54.96% | $6,546,850.79 |
+| SKYAI/USDT:USDT | +43.43% | $1,543,287.38 |
+| AZTEC/USDT:USDT | +34.26% | $1,981,619.92 |
+| POWER/USDT:USDT | +28.14% | $16,575,580.61 |
+| PIEVERSE/USDT:USDT | +24.44% | $7,655,795.77 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| POWER/USDT:USDT | below_1h_threshold | +3.31% | +3.14% |
-| AKE/USDT:USDT | below_1h_threshold | +1.90% | +1.73% |
-| JCT/USDT:USDT | below_1h_threshold | +1.87% | +1.69% |
-| SOXS/USDT:USDT | below_1h_threshold | +1.70% | +1.52% |
-| SPX/USDT:USDT | below_1h_threshold | +1.24% | +1.07% |
+| POWER/USDT:USDT | below_1h_threshold | +3.65% | +4.00% |
+| JCT/USDT:USDT | below_1h_threshold | +2.49% | +2.84% |
+| AKE/USDT:USDT | below_1h_threshold | +2.28% | +2.63% |
+| SOXS/USDT:USDT | below_1h_threshold | +1.70% | +2.04% |
+| SPX/USDT:USDT | below_1h_threshold | +1.28% | +1.63% |
 
 ## 7. 次に見るべき不足
 
