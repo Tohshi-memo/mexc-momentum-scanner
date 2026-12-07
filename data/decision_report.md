@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-07T09:11:20.203355+00:00
+- generated_at: 2026-12-07T09:16:26.339377+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20620**
 
@@ -63,37 +63,38 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8781件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8782件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `LIMIT_7PCT` (selected_by_causal_log_growth) / causal_score +0.000156 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-07T09:11:06.040385+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.09% price=48583.9
-- Funnel: target 1107 → liquid 124 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-07T09:16:09.874804+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.09% price=48584.2
+- Funnel: target 1107 → liquid 124 → pre 50 → checked 50 → surge 1 → strict 1
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| AZTEC/USDT:USDT | +74.88% | $1,150,644.37 |
-| POWER/USDT:USDT | +30.01% | $13,085,481.04 |
-| ZETA/USDT:USDT | +21.26% | $1,131,092.54 |
-| ICNT/USDT:USDT | +19.03% | $2,466,840.55 |
-| MUBARAK/USDT:USDT | +17.32% | $4,558,447.49 |
+| AZTEC/USDT:USDT | +69.57% | $1,196,453.66 |
+| POWER/USDT:USDT | +33.65% | $13,195,806.84 |
+| ZETA/USDT:USDT | +22.37% | $1,131,556.66 |
+| ICNT/USDT:USDT | +19.20% | $2,472,517.83 |
+| MUBARAK/USDT:USDT | +16.14% | $4,559,620.27 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| POWER/USDT:USDT | below_1h_threshold | +2.90% | +2.81% |
+| RIVER/USDT:USDT | below_1h_threshold | +4.76% | +4.67% |
+| POWER/USDT:USDT | below_1h_threshold | +4.49% | +4.40% |
 | MSTRSTOCK/USDT:USDT | below_1h_threshold | +2.07% | +1.98% |
-| RIVER/USDT:USDT | below_1h_threshold | +1.35% | +1.27% |
-| BPSTOCK/USDT:USDT | below_1h_threshold | +0.96% | +0.87% |
-| AZTEC/USDT:USDT | below_1h_threshold | +0.94% | +0.85% |
+| CRCLSTOCK/USDT:USDT | below_1h_threshold | +1.29% | +1.20% |
+| ZETA/USDT:USDT | below_1h_threshold | +0.99% | +0.90% |
 
 ## 7. 次に見るべき不足
 
