@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-07T00:01:22.129499+00:00
+- generated_at: 2026-12-07T00:06:13.240302+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20603**
 
@@ -70,30 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-07T00:01:08.182638+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.04% price=46388.2
-- Funnel: target 1101 → liquid 111 → pre 50 → checked 50 → surge 0 → strict 0
+- 更新: 2026-12-07T00:06:03.907767+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.17% price=46484.6
+- Funnel: target 1101 → liquid 112 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| POWER/USDT:USDT | +25.29% | $10,381,963.25 |
-| JCT/USDT:USDT | +22.97% | $1,111,539.51 |
-| ICNT/USDT:USDT | +20.96% | $1,012,211.12 |
-| KAS/USDT:USDT | +6.60% | $2,361,679.77 |
-| JASMY/USDT:USDT | +6.02% | $1,626,445.90 |
+| POWER/USDT:USDT | +26.23% | $10,444,854.94 |
+| ICNT/USDT:USDT | +20.08% | $1,024,377.17 |
+| JCT/USDT:USDT | +16.89% | $1,143,445.58 |
+| JASMY/USDT:USDT | +7.09% | $1,656,748.47 |
+| KAS/USDT:USDT | +6.69% | $2,370,972.57 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| MSTRSTOCK/USDT:USDT | below_1h_threshold | +1.88% | +1.92% |
-| NBISSTOCK/USDT:USDT | below_1h_threshold | +1.14% | +1.18% |
-| SOXL/USDT:USDT | below_1h_threshold | +0.63% | +0.67% |
-| NAS100/USDT:USDT | below_1h_threshold | +0.42% | +0.46% |
-| KAS/USDT:USDT | below_1h_threshold | +0.42% | +0.46% |
+| FIGHT/USDT:USDT | below_1h_threshold | +1.91% | +1.74% |
+| JASMY/USDT:USDT | below_1h_threshold | +1.39% | +1.22% |
+| NBISSTOCK/USDT:USDT | below_1h_threshold | +1.14% | +0.97% |
+| SOXL/USDT:USDT | below_1h_threshold | +0.63% | +0.46% |
+| SILVER/USDT:USDT | below_1h_threshold | +0.60% | +0.43% |
 
 ## 7. 次に見るべき不足
 
