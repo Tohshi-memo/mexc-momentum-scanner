@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-07T23:06:28.541188+00:00
+- generated_at: 2026-12-07T23:11:20.566983+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20671**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-07T23:06:14.662099+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.03% price=47659.1
+- 更新: 2026-12-07T23:11:08.823423+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.18% price=47757.7
 - Funnel: target 1111 → liquid 132 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BB/USDT:USDT | +23.76% | $3,026,715.69 |
-| BTW/USDT:USDT | +15.31% | $12,922,851.79 |
-| OPENAI/USDT:USDT | +7.53% | $3,371,385.78 |
-| FIGHT/USDT:USDT | +6.39% | $2,754,688.36 |
-| PIEVERSE/USDT:USDT | +6.11% | $9,070,816.79 |
+| BB/USDT:USDT | +22.67% | $3,052,150.44 |
+| BTW/USDT:USDT | +13.58% | $12,968,865.73 |
+| OPENAI/USDT:USDT | +7.59% | $3,390,172.30 |
+| PIEVERSE/USDT:USDT | +7.37% | $9,079,375.47 |
+| FIGHT/USDT:USDT | +6.58% | $2,758,428.09 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| KORU/USDT:USDT | below_1h_threshold | +0.95% | +0.98% |
-| XPL/USDT:USDT | below_1h_threshold | +0.53% | +0.56% |
-| DOT/USDT:USDT | below_1h_threshold | +0.47% | +0.50% |
-| USELESS/USDT:USDT | below_1h_threshold | +0.46% | +0.49% |
-| ORCLSTOCK/USDT:USDT | below_1h_threshold | +0.45% | +0.48% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +1.31% | +1.13% |
+| KORU/USDT:USDT | below_1h_threshold | +0.95% | +0.77% |
+| NEAR/USDT:USDT | below_1h_threshold | +0.72% | +0.54% |
+| ICNT/USDT:USDT | below_1h_threshold | +0.72% | +0.54% |
+| ARB/USDT:USDT | below_1h_threshold | +0.56% | +0.38% |
 
 ## 7. 次に見るべき不足
 
