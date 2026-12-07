@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-07T18:56:38.931767+00:00
+- generated_at: 2026-12-07T19:01:26.896337+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20663**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-07T18:56:18.623178+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.64% price=47601.4
-- Funnel: target 1111 → liquid 133 → pre 50 → checked 50 → surge 2 → strict 1
-- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 81.2 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-07T19:01:11.813541+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.05% price=47466.8
+- Funnel: target 1111 → liquid 132 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BLESS/USDT:USDT | +32.32% | $12,795,306.98 |
-| ZETA/USDT:USDT | +28.60% | $12,500,358.04 |
-| BTW/USDT:USDT | +10.07% | $13,244,332.50 |
-| FIGHT/USDT:USDT | +5.37% | $3,013,916.72 |
-| UVXY/USDT:USDT | +3.69% | $1,283,069.80 |
+| ZETA/USDT:USDT | +33.98% | $12,644,960.61 |
+| BLESS/USDT:USDT | +24.87% | $13,092,592.94 |
+| BTW/USDT:USDT | +9.29% | $12,937,489.71 |
+| FIGHT/USDT:USDT | +5.60% | $2,796,230.98 |
+| UVXY/USDT:USDT | +4.07% | $1,281,301.48 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| ZETA/USDT:USDT | below_1h_threshold | +4.14% | +3.49% |
-| UVXY/USDT:USDT | below_1h_threshold | +3.81% | +3.16% |
-| AZTEC/USDT:USDT | below_1h_threshold | +3.07% | +2.43% |
-| RIVER/USDT:USDT | below_1h_threshold | +2.89% | +2.25% |
-| TRUMPOFFICIAL/USDT:USDT | below_1h_threshold | +2.41% | +1.77% |
+| SOXL/USDT:USDT | below_1h_threshold | +1.59% | +1.54% |
+| KORU/USDT:USDT | below_1h_threshold | +1.37% | +1.32% |
+| CBRSSTOCK/USDT:USDT | below_1h_threshold | +0.94% | +0.88% |
+| MVLL/USDT:USDT | below_1h_threshold | +0.67% | +0.62% |
+| AXTISTOCK/USDT:USDT | below_1h_threshold | +0.66% | +0.60% |
 
 ## 7. 次に見るべき不足
 
