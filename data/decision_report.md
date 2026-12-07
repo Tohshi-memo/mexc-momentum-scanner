@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-07T08:21:25.605269+00:00
+- generated_at: 2026-12-07T08:26:12.184849+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20619**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-07T08:21:10.635223+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.46% price=48064.5
+- 更新: 2026-12-07T08:26:02.738058+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.55% price=48106.7
 - Funnel: target 1101 → liquid 123 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| POWER/USDT:USDT | +22.28% | $12,743,331.26 |
-| ZETA/USDT:USDT | +18.56% | $1,075,862.82 |
-| ICNT/USDT:USDT | +17.57% | $2,416,394.65 |
-| JCT/USDT:USDT | +17.02% | $2,260,841.27 |
-| MUBARAK/USDT:USDT | +12.95% | $4,350,954.09 |
+| POWER/USDT:USDT | +24.48% | $12,776,201.58 |
+| ZETA/USDT:USDT | +20.09% | $1,076,583.18 |
+| JCT/USDT:USDT | +17.83% | $2,286,796.21 |
+| ICNT/USDT:USDT | +17.57% | $2,417,351.40 |
+| MUBARAK/USDT:USDT | +13.64% | $4,352,521.09 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| POWER/USDT:USDT | below_1h_threshold | +2.61% | +2.15% |
-| PEPE/USDT:USDT | below_1h_threshold | +1.47% | +1.01% |
-| FARTCOIN/USDT:USDT | below_1h_threshold | +0.80% | +0.34% |
-| SOL/USDT:USDT | below_1h_threshold | +0.79% | +0.33% |
-| XPT/USDT:USDT | below_1h_threshold | +0.74% | +0.28% |
+| POWER/USDT:USDT | below_1h_threshold | +4.72% | +4.17% |
+| PEPE/USDT:USDT | below_1h_threshold | +1.66% | +1.11% |
+| FARTCOIN/USDT:USDT | below_1h_threshold | +0.85% | +0.30% |
+| KAS/USDT:USDT | below_1h_threshold | +0.78% | +0.23% |
+| ZETA/USDT:USDT | below_1h_threshold | +0.77% | +0.22% |
 
 ## 7. 次に見るべき不足
 
