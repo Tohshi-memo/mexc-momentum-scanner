@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-07T09:26:35.683694+00:00
+- generated_at: 2026-12-07T09:31:33.322831+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20620**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-07T09:26:18.638007+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.25% price=48419.4
+- 更新: 2026-12-07T09:31:16.707747+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.28% price=48405.8
 - Funnel: target 1107 → liquid 124 → pre 50 → checked 50 → surge 2 → strict 1
 - Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 81.4 >= 65=1
+- Strict後reject: 4h RSI 81.9 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| AZTEC/USDT:USDT | +68.68% | $1,225,374.43 |
-| POWER/USDT:USDT | +33.90% | $13,309,914.84 |
-| ZETA/USDT:USDT | +22.24% | $1,140,914.53 |
-| ICNT/USDT:USDT | +19.64% | $2,481,644.22 |
-| MUBARAK/USDT:USDT | +15.85% | $4,562,644.12 |
+| AZTEC/USDT:USDT | +66.91% | $1,237,441.79 |
+| POWER/USDT:USDT | +35.85% | $13,357,627.16 |
+| ZETA/USDT:USDT | +21.10% | $1,142,360.66 |
+| ICNT/USDT:USDT | +20.48% | $2,483,872.02 |
+| JCT/USDT:USDT | +16.48% | $2,505,416.21 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| RIVER/USDT:USDT | below_1h_threshold | +2.24% | +2.49% |
-| MSTRSTOCK/USDT:USDT | below_1h_threshold | +2.07% | +2.32% |
-| CKB/USDT:USDT | below_1h_threshold | +1.99% | +2.24% |
-| PIEVERSE/USDT:USDT | below_1h_threshold | +1.54% | +1.80% |
-| CRCLSTOCK/USDT:USDT | below_1h_threshold | +1.29% | +1.54% |
+| RIVER/USDT:USDT | below_1h_threshold | +2.60% | +2.88% |
+| CKB/USDT:USDT | below_1h_threshold | +2.50% | +2.78% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +2.14% | +2.42% |
+| MSTRSTOCK/USDT:USDT | below_1h_threshold | +2.07% | +2.35% |
+| CRCLSTOCK/USDT:USDT | below_1h_threshold | +1.29% | +1.57% |
 
 ## 7. 次に見るべき不足
 
