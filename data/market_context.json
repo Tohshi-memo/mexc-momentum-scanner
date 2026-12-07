@@ -1,501 +1,8 @@
 {
-  "updated_at": "2026-12-07T17:21:09.206623+00:00",
+  "updated_at": "2026-12-07T17:26:11.779461+00:00",
   "max_records": 288,
   "record_count": 288,
   "records": [
-    {
-      "timestamp": "2026-12-06T17:26:01.776155+00:00",
-      "cycle": 1,
-      "btc": {
-        "symbol": "BTC/USDT:USDT",
-        "price": 46526.6,
-        "change_1h_pct": -0.288,
-        "regime": "BULLISH",
-        "signal_active": true
-      },
-      "scan": {
-        "available": true,
-        "thresholds": {
-          "alt_surge_pct": 5.0,
-          "relative_strength_pct": 5.0,
-          "min_volume_usdt": 1000000.0,
-          "max_ohlcv_checks": 50
-        },
-        "symbol_counts": {
-          "target_symbols": 1101,
-          "tickers_fetched": 1098,
-          "usdt_swap_tickers": 1098,
-          "liquid_symbols": 110,
-          "pre_candidates": 50,
-          "ohlcv_checked": 50,
-          "surge_candidates": 0
-        },
-        "top_by_24h": [
-          {
-            "symbol": "POWER/USDT:USDT",
-            "last": 0.1598,
-            "change_24h_pct": 17.55,
-            "volume_24h_usdt": 6098042.98
-          },
-          {
-            "symbol": "PIEVERSE/USDT:USDT",
-            "last": 3.5729,
-            "change_24h_pct": 6.52,
-            "volume_24h_usdt": 1857621.72
-          },
-          {
-            "symbol": "KAS/USDT:USDT",
-            "last": 0.0255,
-            "change_24h_pct": 4.07,
-            "volume_24h_usdt": 1690426.94
-          },
-          {
-            "symbol": "BTW/USDT:USDT",
-            "last": 2.7673,
-            "change_24h_pct": 1.61,
-            "volume_24h_usdt": 13359528.9
-          },
-          {
-            "symbol": "O/USDT:USDT",
-            "last": 0.8824,
-            "change_24h_pct": 1.37,
-            "volume_24h_usdt": 1361916.67
-          },
-          {
-            "symbol": "KORU/USDT:USDT",
-            "last": 7.836,
-            "change_24h_pct": 0.73,
-            "volume_24h_usdt": 3374008.97
-          },
-          {
-            "symbol": "BNB/USDT:USDT",
-            "last": 459.99,
-            "change_24h_pct": 0.64,
-            "volume_24h_usdt": 10008002.65
-          },
-          {
-            "symbol": "MUU/USDT:USDT",
-            "last": 14.04,
-            "change_24h_pct": 0.64,
-            "volume_24h_usdt": 2776072.5
-          },
-          {
-            "symbol": "SKHYNIXSTOCK/USDT:USDT",
-            "last": 989.18,
-            "change_24h_pct": 0.6,
-            "volume_24h_usdt": 42965550.22
-          },
-          {
-            "symbol": "AKE/USDT:USDT",
-            "last": 0.0005,
-            "change_24h_pct": 0.59,
-            "volume_24h_usdt": 1570084.33
-          },
-          {
-            "symbol": "SOXL/USDT:USDT",
-            "last": 38.85,
-            "change_24h_pct": 0.54,
-            "volume_24h_usdt": 27583860.84
-          },
-          {
-            "symbol": "ETH/USDT:USDT",
-            "last": 1443.0,
-            "change_24h_pct": 0.5,
-            "volume_24h_usdt": 869492571.06
-          },
-          {
-            "symbol": "NVIDIA/USDT:USDT",
-            "last": 140.2,
-            "change_24h_pct": 0.48,
-            "volume_24h_usdt": 35757799.51
-          },
-          {
-            "symbol": "SOL/USDT:USDT",
-            "last": 61.96,
-            "change_24h_pct": 0.45,
-            "volume_24h_usdt": 500763085.89
-          },
-          {
-            "symbol": "LIT/USDT:USDT",
-            "last": 2.1104,
-            "change_24h_pct": 0.45,
-            "volume_24h_usdt": 2814948.52
-          },
-          {
-            "symbol": "EVAA/USDT:USDT",
-            "last": 0.4927,
-            "change_24h_pct": 0.42,
-            "volume_24h_usdt": 51422105.2
-          },
-          {
-            "symbol": "MSTRSTOCK/USDT:USDT",
-            "last": 63.16,
-            "change_24h_pct": 0.41,
-            "volume_24h_usdt": 9119602.48
-          },
-          {
-            "symbol": "SKHYSTOCK/USDT:USDT",
-            "last": 135.28,
-            "change_24h_pct": 0.4,
-            "volume_24h_usdt": 24432696.77
-          },
-          {
-            "symbol": "DRAM/USDT:USDT",
-            "last": 42.97,
-            "change_24h_pct": 0.35,
-            "volume_24h_usdt": 1010135.68
-          },
-          {
-            "symbol": "MUSTOCK/USDT:USDT",
-            "last": 743.84,
-            "change_24h_pct": 0.31,
-            "volume_24h_usdt": 46882283.18
-          }
-        ],
-        "near_misses": [
-          {
-            "symbol": "BTW/USDT:USDT",
-            "last": 2.7673,
-            "change_24h_pct": 1.61,
-            "volume_24h_usdt": 13359528.9,
-            "close_1h": 2.7886,
-            "change_1h_pct": 4.6615,
-            "relative_strength_pct": 4.9495,
-            "reject_reason": "below_1h_threshold"
-          },
-          {
-            "symbol": "MSTRSTOCK/USDT:USDT",
-            "last": 63.16,
-            "change_24h_pct": 0.41,
-            "volume_24h_usdt": 9119602.48,
-            "close_1h": 63.55,
-            "change_1h_pct": 1.0334,
-            "relative_strength_pct": 1.3214,
-            "reject_reason": "below_1h_threshold"
-          },
-          {
-            "symbol": "MUU/USDT:USDT",
-            "last": 14.04,
-            "change_24h_pct": 0.64,
-            "volume_24h_usdt": 2776072.5,
-            "close_1h": 14.04,
-            "change_1h_pct": 0.6452,
-            "relative_strength_pct": 0.9332,
-            "reject_reason": "below_1h_threshold"
-          },
-          {
-            "symbol": "SNXX/USDT:USDT",
-            "last": 2.895,
-            "change_24h_pct": 0.2,
-            "volume_24h_usdt": 3160569.35,
-            "close_1h": 2.907,
-            "change_1h_pct": 0.6231,
-            "relative_strength_pct": 0.9111,
-            "reject_reason": "below_1h_threshold"
-          },
-          {
-            "symbol": "SKHYNIXSTOCK/USDT:USDT",
-            "last": 989.18,
-            "change_24h_pct": 0.6,
-            "volume_24h_usdt": 42965550.22,
-            "close_1h": 989.05,
-            "change_1h_pct": 0.5899,
-            "relative_strength_pct": 0.8779,
-            "reject_reason": "below_1h_threshold"
-          },
-          {
-            "symbol": "NVIDIA/USDT:USDT",
-            "last": 140.2,
-            "change_24h_pct": 0.48,
-            "volume_24h_usdt": 35757799.51,
-            "close_1h": 140.34,
-            "change_1h_pct": 0.5877,
-            "relative_strength_pct": 0.8758,
-            "reject_reason": "below_1h_threshold"
-          },
-          {
-            "symbol": "KORU/USDT:USDT",
-            "last": 7.836,
-            "change_24h_pct": 0.73,
-            "volume_24h_usdt": 3374008.97,
-            "close_1h": 7.824,
-            "change_1h_pct": 0.5785,
-            "relative_strength_pct": 0.8665,
-            "reject_reason": "below_1h_threshold"
-          },
-          {
-            "symbol": "O/USDT:USDT",
-            "last": 0.8824,
-            "change_24h_pct": 1.37,
-            "volume_24h_usdt": 1361916.67,
-            "close_1h": 0.8824,
-            "change_1h_pct": 0.5584,
-            "relative_strength_pct": 0.8464,
-            "reject_reason": "below_1h_threshold"
-          },
-          {
-            "symbol": "SKHYSTOCK/USDT:USDT",
-            "last": 135.28,
-            "change_24h_pct": 0.4,
-            "volume_24h_usdt": 24432696.77,
-            "close_1h": 135.31,
-            "change_1h_pct": 0.4305,
-            "relative_strength_pct": 0.7185,
-            "reject_reason": "below_1h_threshold"
-          },
-          {
-            "symbol": "MUSTOCK/USDT:USDT",
-            "last": 743.84,
-            "change_24h_pct": 0.31,
-            "volume_24h_usdt": 46882283.18,
-            "close_1h": 743.88,
-            "change_1h_pct": 0.325,
-            "relative_strength_pct": 0.6131,
-            "reject_reason": "below_1h_threshold"
-          },
-          {
-            "symbol": "SNDKSTOCK/USDT:USDT",
-            "last": 106.18,
-            "change_24h_pct": 0.16,
-            "volume_24h_usdt": 5648442.5,
-            "close_1h": 106.33,
-            "change_1h_pct": 0.3113,
-            "relative_strength_pct": 0.5994,
-            "reject_reason": "below_1h_threshold"
-          },
-          {
-            "symbol": "SAMSUNGSTOCK/USDT:USDT",
-            "last": 147.8,
-            "change_24h_pct": 0.26,
-            "volume_24h_usdt": 3602766.79,
-            "close_1h": 147.86,
-            "change_1h_pct": 0.3053,
-            "relative_strength_pct": 0.5933,
-            "reject_reason": "below_1h_threshold"
-          },
-          {
-            "symbol": "DASHSTOCK/USDT:USDT",
-            "last": 172.1,
-            "change_24h_pct": 0.16,
-            "volume_24h_usdt": 2953276.48,
-            "close_1h": 172.34,
-            "change_1h_pct": 0.3026,
-            "relative_strength_pct": 0.5907,
-            "reject_reason": "below_1h_threshold"
-          },
-          {
-            "symbol": "SOXL/USDT:USDT",
-            "last": 38.85,
-            "change_24h_pct": 0.54,
-            "volume_24h_usdt": 27583860.84,
-            "close_1h": 38.75,
-            "change_1h_pct": 0.2847,
-            "relative_strength_pct": 0.5727,
-            "reject_reason": "below_1h_threshold"
-          },
-          {
-            "symbol": "DRAM/USDT:USDT",
-            "last": 42.97,
-            "change_24h_pct": 0.35,
-            "volume_24h_usdt": 1010135.68,
-            "close_1h": 42.94,
-            "change_1h_pct": 0.2802,
-            "relative_strength_pct": 0.5683,
-            "reject_reason": "below_1h_threshold"
-          },
-          {
-            "symbol": "INTCSTOCK/USDT:USDT",
-            "last": 58.62,
-            "change_24h_pct": 0.17,
-            "volume_24h_usdt": 3614520.45,
-            "close_1h": 58.67,
-            "change_1h_pct": 0.2563,
-            "relative_strength_pct": 0.5444,
-            "reject_reason": "below_1h_threshold"
-          },
-          {
-            "symbol": "BPSTOCK/USDT:USDT",
-            "last": 44.079,
-            "change_24h_pct": 0.05,
-            "volume_24h_usdt": 4253616.28,
-            "close_1h": 44.162,
-            "change_1h_pct": 0.2452,
-            "relative_strength_pct": 0.5332,
-            "reject_reason": "below_1h_threshold"
-          },
-          {
-            "symbol": "NBISSTOCK/USDT:USDT",
-            "last": 102.39,
-            "change_24h_pct": 0.18,
-            "volume_24h_usdt": 3397896.36,
-            "close_1h": 102.45,
-            "change_1h_pct": 0.2446,
-            "relative_strength_pct": 0.5327,
-            "reject_reason": "below_1h_threshold"
-          },
-          {
-            "symbol": "AVAAI/USDT:USDT",
-            "last": 0.009,
-            "change_24h_pct": 0.12,
-            "volume_24h_usdt": 1473096.28,
-            "close_1h": 0.009,
-            "change_1h_pct": 0.2342,
-            "relative_strength_pct": 0.5222,
-            "reject_reason": "below_1h_threshold"
-          },
-          {
-            "symbol": "EWY/USDT:USDT",
-            "last": 149.66,
-            "change_24h_pct": 0.24,
-            "volume_24h_usdt": 2883786.32,
-            "close_1h": 149.6,
-            "change_1h_pct": 0.2009,
-            "relative_strength_pct": 0.489,
-            "reject_reason": "below_1h_threshold"
-          },
-          {
-            "symbol": "BLESS/USDT:USDT",
-            "last": 0.015,
-            "change_24h_pct": 0.12,
-            "volume_24h_usdt": 5803223.06,
-            "close_1h": 0.015,
-            "change_1h_pct": 0.2003,
-            "relative_strength_pct": 0.4883,
-            "reject_reason": "below_1h_threshold"
-          },
-          {
-            "symbol": "AMDSTOCK/USDT:USDT",
-            "last": 455.6,
-            "change_24h_pct": 0.07,
-            "volume_24h_usdt": 1142417.91,
-            "close_1h": 455.77,
-            "change_1h_pct": 0.112,
-            "relative_strength_pct": 0.4001,
-            "reject_reason": "below_1h_threshold"
-          },
-          {
-            "symbol": "AVGOSTOCK/USDT:USDT",
-            "last": 318.41,
-            "change_24h_pct": 0.14,
-            "volume_24h_usdt": 3475747.9,
-            "close_1h": 318.26,
-            "change_1h_pct": 0.0944,
-            "relative_strength_pct": 0.3824,
-            "reject_reason": "below_1h_threshold"
-          },
-          {
-            "symbol": "SPY/USDT:USDT",
-            "last": 731.75,
-            "change_24h_pct": 0.0,
-            "volume_24h_usdt": 2325436.48,
-            "close_1h": 732.4,
-            "change_1h_pct": 0.0888,
-            "relative_strength_pct": 0.3769,
-            "reject_reason": "below_1h_threshold"
-          },
-          {
-            "symbol": "TSMSTOCK/USDT:USDT",
-            "last": 360.4,
-            "change_24h_pct": 0.08,
-            "volume_24h_usdt": 2379702.42,
-            "close_1h": 360.36,
-            "change_1h_pct": 0.075,
-            "relative_strength_pct": 0.363,
-            "reject_reason": "below_1h_threshold"
-          },
-          {
-            "symbol": "SILVER/USDT:USDT",
-            "last": 46.5,
-            "change_24h_pct": 0.23,
-            "volume_24h_usdt": 11382474.0,
-            "close_1h": 46.5,
-            "change_1h_pct": 0.0646,
-            "relative_strength_pct": 0.3526,
-            "reject_reason": "below_1h_threshold"
-          },
-          {
-            "symbol": "XAUT/USDT:USDT",
-            "last": 3769.13,
-            "change_24h_pct": 0.13,
-            "volume_24h_usdt": 3738599.98,
-            "close_1h": 3769.13,
-            "change_1h_pct": 0.0149,
-            "relative_strength_pct": 0.3029,
-            "reject_reason": "below_1h_threshold"
-          },
-          {
-            "symbol": "XAU/USDT:USDT",
-            "last": 3803.39,
-            "change_24h_pct": 0.09,
-            "volume_24h_usdt": 52077703.77,
-            "close_1h": 3803.4,
-            "change_1h_pct": 0.0,
-            "relative_strength_pct": 0.288,
-            "reject_reason": "below_1h_threshold"
-          },
-          {
-            "symbol": "TRX/USDT:USDT",
-            "last": 0.2633,
-            "change_24h_pct": 0.2,
-            "volume_24h_usdt": 1507619.37,
-            "close_1h": 0.2633,
-            "change_1h_pct": -0.0114,
-            "relative_strength_pct": 0.2766,
-            "reject_reason": "below_1h_threshold"
-          },
-          {
-            "symbol": "DHRSTOCK/USDT:USDT",
-            "last": 231.33,
-            "change_24h_pct": 0.03,
-            "volume_24h_usdt": 2191374.5,
-            "close_1h": 231.2,
-            "change_1h_pct": -0.0216,
-            "relative_strength_pct": 0.2664,
-            "reject_reason": "below_1h_threshold"
-          }
-        ],
-        "reject_counts": {
-          "below_1h_threshold": 50,
-          "below_relative_strength": 0,
-          "invalid_ohlcv": 0,
-          "errors": 0
-        },
-        "checked_1h_summary": {
-          "count": 50,
-          "min": -2.7187,
-          "p50": 0.0646,
-          "p90": 0.5877,
-          "p95": 0.6231,
-          "max": 4.6615,
-          "avg": -0.1876
-        },
-        "relative_strength_summary": {
-          "count": 50,
-          "min": -2.4306,
-          "p50": 0.3526,
-          "p90": 0.8758,
-          "p95": 0.9111,
-          "max": 4.9495,
-          "avg": 0.1004
-        }
-      },
-      "analysis": {
-        "analyzed": 0,
-        "confirmed_strict": 0,
-        "rejected_strict": 0,
-        "reject_reason_counts": {},
-        "data_coverage": {
-          "total": 0,
-          "funding_rate": 0,
-          "open_interest_usd": 0,
-          "oi_change_pct": 0,
-          "long_short_ratio": 0,
-          "rsi_15m": 0,
-          "daily_direction": 0
-        },
-        "top_analyzed": []
-      }
-    },
     {
       "timestamp": "2026-12-06T17:31:07.167495+00:00",
       "cycle": 1,
@@ -146621,6 +146128,523 @@
             "volume_trend": "FLAT",
             "bb_width_pct": 54.5321,
             "ma20_deviation_pct": 24.0471,
+            "daily_direction": "GREEN"
+          }
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-12-07T17:26:11.779461+00:00",
+      "cycle": 1,
+      "btc": {
+        "symbol": "BTC/USDT:USDT",
+        "price": 47300.8,
+        "change_1h_pct": -0.2861,
+        "regime": "BULLISH",
+        "signal_active": true
+      },
+      "scan": {
+        "available": true,
+        "thresholds": {
+          "alt_surge_pct": 5.0,
+          "relative_strength_pct": 5.0,
+          "min_volume_usdt": 1000000.0,
+          "max_ohlcv_checks": 50
+        },
+        "symbol_counts": {
+          "target_symbols": 1111,
+          "tickers_fetched": 1108,
+          "usdt_swap_tickers": 1108,
+          "liquid_symbols": 133,
+          "pre_candidates": 50,
+          "ohlcv_checked": 50,
+          "surge_candidates": 1
+        },
+        "top_by_24h": [
+          {
+            "symbol": "ZETA/USDT:USDT",
+            "last": 0.0484,
+            "change_24h_pct": 15.76,
+            "volume_24h_usdt": 10013559.7
+          },
+          {
+            "symbol": "BTW/USDT:USDT",
+            "last": 2.1474,
+            "change_24h_pct": 14.27,
+            "volume_24h_usdt": 12719106.82
+          },
+          {
+            "symbol": "CKB/USDT:USDT",
+            "last": 0.0017,
+            "change_24h_pct": 4.57,
+            "volume_24h_usdt": 2819351.34
+          },
+          {
+            "symbol": "UVXY/USDT:USDT",
+            "last": 21.7,
+            "change_24h_pct": 4.12,
+            "volume_24h_usdt": 1224443.87
+          },
+          {
+            "symbol": "BLESS/USDT:USDT",
+            "last": 0.0193,
+            "change_24h_pct": 3.9,
+            "volume_24h_usdt": 8689679.53
+          },
+          {
+            "symbol": "XPL/USDT:USDT",
+            "last": 0.0257,
+            "change_24h_pct": 2.1,
+            "volume_24h_usdt": 4536025.71
+          },
+          {
+            "symbol": "AZTEC/USDT:USDT",
+            "last": 0.0093,
+            "change_24h_pct": 1.98,
+            "volume_24h_usdt": 2136806.16
+          },
+          {
+            "symbol": "WLFI/USDT:USDT",
+            "last": 0.0074,
+            "change_24h_pct": 1.79,
+            "volume_24h_usdt": 2679206.21
+          },
+          {
+            "symbol": "ALGO/USDT:USDT",
+            "last": 0.1132,
+            "change_24h_pct": 0.9,
+            "volume_24h_usdt": 16115194.93
+          },
+          {
+            "symbol": "PIEVERSE/USDT:USDT",
+            "last": 3.8218,
+            "change_24h_pct": 0.73,
+            "volume_24h_usdt": 8706099.79
+          },
+          {
+            "symbol": "POWER/USDT:USDT",
+            "last": 0.1852,
+            "change_24h_pct": 0.69,
+            "volume_24h_usdt": 17223276.3
+          },
+          {
+            "symbol": "MUU/USDT:USDT",
+            "last": 11.47,
+            "change_24h_pct": 0.61,
+            "volume_24h_usdt": 20241205.12
+          },
+          {
+            "symbol": "SQQQ/USDT:USDT",
+            "last": 47.15,
+            "change_24h_pct": 0.53,
+            "volume_24h_usdt": 1418406.9
+          },
+          {
+            "symbol": "AVGOSTOCK/USDT:USDT",
+            "last": 310.24,
+            "change_24h_pct": 0.5,
+            "volume_24h_usdt": 18192988.94
+          },
+          {
+            "symbol": "ASTER/USDT:USDT",
+            "last": 0.3855,
+            "change_24h_pct": 0.41,
+            "volume_24h_usdt": 2738944.23
+          },
+          {
+            "symbol": "PLTRSTOCK/USDT:USDT",
+            "last": 177.24,
+            "change_24h_pct": 0.4,
+            "volume_24h_usdt": 1352428.5
+          },
+          {
+            "symbol": "MUSTOCK/USDT:USDT",
+            "last": 673.94,
+            "change_24h_pct": 0.35,
+            "volume_24h_usdt": 280138732.88
+          },
+          {
+            "symbol": "ICNT/USDT:USDT",
+            "last": 0.2643,
+            "change_24h_pct": 0.34,
+            "volume_24h_usdt": 2800228.08
+          },
+          {
+            "symbol": "SOXS/USDT:USDT",
+            "last": 52.79,
+            "change_24h_pct": 0.28,
+            "volume_24h_usdt": 67301869.42
+          },
+          {
+            "symbol": "HBAR/USDT:USDT",
+            "last": 0.0498,
+            "change_24h_pct": 0.14,
+            "volume_24h_usdt": 12809157.88
+          }
+        ],
+        "near_misses": [
+          {
+            "symbol": "CKB/USDT:USDT",
+            "last": 0.0017,
+            "change_24h_pct": 4.57,
+            "volume_24h_usdt": 2819351.34,
+            "close_1h": 0.0017,
+            "change_1h_pct": 2.8414,
+            "relative_strength_pct": 3.1275,
+            "reject_reason": "below_1h_threshold"
+          },
+          {
+            "symbol": "BLESS/USDT:USDT",
+            "last": 0.0193,
+            "change_24h_pct": 3.9,
+            "volume_24h_usdt": 8689679.53,
+            "close_1h": 0.0193,
+            "change_1h_pct": 2.1813,
+            "relative_strength_pct": 2.4673,
+            "reject_reason": "below_1h_threshold"
+          },
+          {
+            "symbol": "UVXY/USDT:USDT",
+            "last": 21.7,
+            "change_24h_pct": 4.12,
+            "volume_24h_usdt": 1224443.87,
+            "close_1h": 21.28,
+            "change_1h_pct": 2.1113,
+            "relative_strength_pct": 2.3974,
+            "reject_reason": "below_1h_threshold"
+          },
+          {
+            "symbol": "XPL/USDT:USDT",
+            "last": 0.0257,
+            "change_24h_pct": 2.1,
+            "volume_24h_usdt": 4536025.71,
+            "close_1h": 0.0257,
+            "change_1h_pct": 2.0246,
+            "relative_strength_pct": 2.3107,
+            "reject_reason": "below_1h_threshold"
+          },
+          {
+            "symbol": "ALGO/USDT:USDT",
+            "last": 0.1132,
+            "change_24h_pct": 0.9,
+            "volume_24h_usdt": 16115194.93,
+            "close_1h": 0.113,
+            "change_1h_pct": 1.6545,
+            "relative_strength_pct": 1.9406,
+            "reject_reason": "below_1h_threshold"
+          },
+          {
+            "symbol": "AZTEC/USDT:USDT",
+            "last": 0.0093,
+            "change_24h_pct": 1.98,
+            "volume_24h_usdt": 2136806.16,
+            "close_1h": 0.0092,
+            "change_1h_pct": 1.6484,
+            "relative_strength_pct": 1.9344,
+            "reject_reason": "below_1h_threshold"
+          },
+          {
+            "symbol": "MUU/USDT:USDT",
+            "last": 11.47,
+            "change_24h_pct": 0.61,
+            "volume_24h_usdt": 20241205.12,
+            "close_1h": 11.54,
+            "change_1h_pct": 1.2281,
+            "relative_strength_pct": 1.5141,
+            "reject_reason": "below_1h_threshold"
+          },
+          {
+            "symbol": "ICNT/USDT:USDT",
+            "last": 0.2643,
+            "change_24h_pct": 0.34,
+            "volume_24h_usdt": 2800228.08,
+            "close_1h": 0.2645,
+            "change_1h_pct": 1.1472,
+            "relative_strength_pct": 1.4333,
+            "reject_reason": "below_1h_threshold"
+          },
+          {
+            "symbol": "PIEVERSE/USDT:USDT",
+            "last": 3.8218,
+            "change_24h_pct": 0.73,
+            "volume_24h_usdt": 8706099.79,
+            "close_1h": 3.8213,
+            "change_1h_pct": 0.935,
+            "relative_strength_pct": 1.2211,
+            "reject_reason": "below_1h_threshold"
+          },
+          {
+            "symbol": "HBAR/USDT:USDT",
+            "last": 0.0498,
+            "change_24h_pct": 0.14,
+            "volume_24h_usdt": 12809157.88,
+            "close_1h": 0.0498,
+            "change_1h_pct": 0.6867,
+            "relative_strength_pct": 0.9728,
+            "reject_reason": "below_1h_threshold"
+          },
+          {
+            "symbol": "MUSTOCK/USDT:USDT",
+            "last": 673.94,
+            "change_24h_pct": 0.35,
+            "volume_24h_usdt": 280138732.88,
+            "close_1h": 675.51,
+            "change_1h_pct": 0.5912,
+            "relative_strength_pct": 0.8772,
+            "reject_reason": "below_1h_threshold"
+          },
+          {
+            "symbol": "AVGOSTOCK/USDT:USDT",
+            "last": 310.24,
+            "change_24h_pct": 0.5,
+            "volume_24h_usdt": 18192988.94,
+            "close_1h": 310.25,
+            "change_1h_pct": 0.5119,
+            "relative_strength_pct": 0.7979,
+            "reject_reason": "below_1h_threshold"
+          },
+          {
+            "symbol": "PLTRSTOCK/USDT:USDT",
+            "last": 177.24,
+            "change_24h_pct": 0.4,
+            "volume_24h_usdt": 1352428.5,
+            "close_1h": 177.4,
+            "change_1h_pct": 0.4985,
+            "relative_strength_pct": 0.7846,
+            "reject_reason": "below_1h_threshold"
+          },
+          {
+            "symbol": "ASTER/USDT:USDT",
+            "last": 0.3855,
+            "change_24h_pct": 0.41,
+            "volume_24h_usdt": 2738944.23,
+            "close_1h": 0.3855,
+            "change_1h_pct": 0.4429,
+            "relative_strength_pct": 0.729,
+            "reject_reason": "below_1h_threshold"
+          },
+          {
+            "symbol": "WLFI/USDT:USDT",
+            "last": 0.0074,
+            "change_24h_pct": 1.79,
+            "volume_24h_usdt": 2679206.21,
+            "close_1h": 0.0074,
+            "change_1h_pct": 0.4076,
+            "relative_strength_pct": 0.6937,
+            "reject_reason": "below_1h_threshold"
+          },
+          {
+            "symbol": "METASTOCK/USDT:USDT",
+            "last": 653.34,
+            "change_24h_pct": 0.01,
+            "volume_24h_usdt": 1597564.82,
+            "close_1h": 655.16,
+            "change_1h_pct": 0.2939,
+            "relative_strength_pct": 0.58,
+            "reject_reason": "below_1h_threshold"
+          },
+          {
+            "symbol": "SOXS/USDT:USDT",
+            "last": 52.79,
+            "change_24h_pct": 0.28,
+            "volume_24h_usdt": 67301869.42,
+            "close_1h": 52.74,
+            "change_1h_pct": 0.19,
+            "relative_strength_pct": 0.476,
+            "reject_reason": "below_1h_threshold"
+          },
+          {
+            "symbol": "GOOGLSTOCK/USDT:USDT",
+            "last": 289.1,
+            "change_24h_pct": -0.03,
+            "volume_24h_usdt": 14947547.38,
+            "close_1h": 289.7,
+            "change_1h_pct": 0.1729,
+            "relative_strength_pct": 0.459,
+            "reject_reason": "below_1h_threshold"
+          },
+          {
+            "symbol": "BPSTOCK/USDT:USDT",
+            "last": 44.619,
+            "change_24h_pct": 0.02,
+            "volume_24h_usdt": 1657278.94,
+            "close_1h": 44.68,
+            "change_1h_pct": 0.1592,
+            "relative_strength_pct": 0.4452,
+            "reject_reason": "below_1h_threshold"
+          },
+          {
+            "symbol": "CBRSSTOCK/USDT:USDT",
+            "last": 97.96,
+            "change_24h_pct": -0.03,
+            "volume_24h_usdt": 1405045.85,
+            "close_1h": 98.12,
+            "change_1h_pct": 0.1327,
+            "relative_strength_pct": 0.4187,
+            "reject_reason": "below_1h_threshold"
+          },
+          {
+            "symbol": "DRAM/USDT:USDT",
+            "last": 39.52,
+            "change_24h_pct": -0.07,
+            "volume_24h_usdt": 17904987.53,
+            "close_1h": 39.59,
+            "change_1h_pct": 0.1011,
+            "relative_strength_pct": 0.3872,
+            "reject_reason": "below_1h_threshold"
+          },
+          {
+            "symbol": "TRX/USDT:USDT",
+            "last": 0.2653,
+            "change_24h_pct": -0.1,
+            "volume_24h_usdt": 1417915.91,
+            "close_1h": 0.2653,
+            "change_1h_pct": 0.0981,
+            "relative_strength_pct": 0.3842,
+            "reject_reason": "below_1h_threshold"
+          },
+          {
+            "symbol": "SKHYNIXSTOCK/USDT:USDT",
+            "last": 913.59,
+            "change_24h_pct": 0.04,
+            "volume_24h_usdt": 436157293.02,
+            "close_1h": 913.83,
+            "change_1h_pct": 0.0712,
+            "relative_strength_pct": 0.3572,
+            "reject_reason": "below_1h_threshold"
+          },
+          {
+            "symbol": "USDC/USDT:USDT",
+            "last": 0.9999,
+            "change_24h_pct": 0.0,
+            "volume_24h_usdt": 1279870.38,
+            "close_1h": 0.9999,
+            "change_1h_pct": 0.001,
+            "relative_strength_pct": 0.2871,
+            "reject_reason": "below_1h_threshold"
+          },
+          {
+            "symbol": "XAU/USDT:USDT",
+            "last": 3761.3,
+            "change_24h_pct": 0.0,
+            "volume_24h_usdt": 372482888.31,
+            "close_1h": 3761.14,
+            "change_1h_pct": -0.0138,
+            "relative_strength_pct": 0.2722,
+            "reject_reason": "below_1h_threshold"
+          },
+          {
+            "symbol": "SQQQ/USDT:USDT",
+            "last": 47.15,
+            "change_24h_pct": 0.53,
+            "volume_24h_usdt": 1418406.9,
+            "close_1h": 46.89,
+            "change_1h_pct": -0.0213,
+            "relative_strength_pct": 0.2647,
+            "reject_reason": "below_1h_threshold"
+          },
+          {
+            "symbol": "US30/USDT:USDT",
+            "last": 50462.8,
+            "change_24h_pct": -0.14,
+            "volume_24h_usdt": 1781693.83,
+            "close_1h": 50523.22,
+            "change_1h_pct": -0.0228,
+            "relative_strength_pct": 0.2633,
+            "reject_reason": "below_1h_threshold"
+          },
+          {
+            "symbol": "XAUT/USDT:USDT",
+            "last": 3731.16,
+            "change_24h_pct": 0.0,
+            "volume_24h_usdt": 67191970.36,
+            "close_1h": 3730.79,
+            "change_1h_pct": -0.0273,
+            "relative_strength_pct": 0.2587,
+            "reject_reason": "below_1h_threshold"
+          },
+          {
+            "symbol": "SPX500/USDT:USDT",
+            "last": 7215.0,
+            "change_24h_pct": -0.19,
+            "volume_24h_usdt": 5983752.03,
+            "close_1h": 7227.0,
+            "change_1h_pct": -0.029,
+            "relative_strength_pct": 0.257,
+            "reject_reason": "below_1h_threshold"
+          },
+          {
+            "symbol": "SPY/USDT:USDT",
+            "last": 721.11,
+            "change_24h_pct": -0.19,
+            "volume_24h_usdt": 37739959.87,
+            "close_1h": 722.25,
+            "change_1h_pct": -0.036,
+            "relative_strength_pct": 0.2501,
+            "reject_reason": "below_1h_threshold"
+          }
+        ],
+        "reject_counts": {
+          "below_1h_threshold": 49,
+          "below_relative_strength": 0,
+          "invalid_ohlcv": 0,
+          "errors": 0
+        },
+        "checked_1h_summary": {
+          "count": 50,
+          "min": -8.1111,
+          "p50": -0.0138,
+          "p90": 1.6545,
+          "p95": 2.1113,
+          "max": 5.7923,
+          "avg": 0.1959
+        },
+        "relative_strength_summary": {
+          "count": 50,
+          "min": -7.825,
+          "p50": 0.2722,
+          "p90": 1.9406,
+          "p95": 2.3974,
+          "max": 6.0784,
+          "avg": 0.482
+        }
+      },
+      "analysis": {
+        "analyzed": 1,
+        "confirmed_strict": 0,
+        "rejected_strict": 1,
+        "reject_reason_counts": {
+          "4h RSI 86.3 >= 65": 1
+        },
+        "data_coverage": {
+          "total": 1,
+          "funding_rate": 1,
+          "open_interest_usd": 0,
+          "oi_change_pct": 0,
+          "long_short_ratio": 0,
+          "rsi_15m": 1,
+          "daily_direction": 1
+        },
+        "top_analyzed": [
+          {
+            "symbol": "ZETA/USDT:USDT",
+            "price": 0.0484,
+            "change_1h_pct": 5.7923,
+            "relative_strength_pct": 6.0784,
+            "volume_24h_usdt": 10013559.7,
+            "confirmed_strict": false,
+            "reject_reasons": [
+              "4h RSI 86.3 >= 65"
+            ],
+            "rsi": 67.461,
+            "rsi_4h": 86.3021,
+            "atr_pct": 7.1689,
+            "funding_rate": 0.005,
+            "oi_change_pct": null,
+            "long_short_ratio": null,
+            "volume_trend": "RISING",
+            "bb_width_pct": 54.6583,
+            "ma20_deviation_pct": 22.7538,
             "daily_direction": "GREEN"
           }
         ]
