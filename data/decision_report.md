@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-07T02:31:33.312069+00:00
+- generated_at: 2026-12-07T02:36:18.279165+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20610**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-07T02:31:18.426640+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.85% price=46971.4
-- Funnel: target 1101 → liquid 118 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 68.3 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-07T02:36:07.560703+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.85% price=46969.6
+- Funnel: target 1101 → liquid 118 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| POWER/USDT:USDT | +40.78% | $11,614,809.03 |
-| ICNT/USDT:USDT | +25.33% | $1,394,454.45 |
-| JCT/USDT:USDT | +13.10% | $1,530,732.49 |
-| MUBARAK/USDT:USDT | +10.82% | $3,116,678.27 |
-| CKB/USDT:USDT | +8.39% | $3,670,751.03 |
+| POWER/USDT:USDT | +38.51% | $11,640,347.09 |
+| ICNT/USDT:USDT | +27.88% | $1,410,053.92 |
+| JCT/USDT:USDT | +13.10% | $1,541,735.58 |
+| MUBARAK/USDT:USDT | +11.64% | $3,117,418.79 |
+| JASMY/USDT:USDT | +7.74% | $1,891,470.34 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| MSTRSTOCK/USDT:USDT | below_1h_threshold | +2.12% | +1.26% |
-| BCH/USDT:USDT | below_1h_threshold | +1.61% | +0.76% |
-| JASMY/USDT:USDT | below_1h_threshold | +1.55% | +0.70% |
-| SYRUP/USDT:USDT | below_1h_threshold | +1.49% | +0.63% |
-| MUBARAK/USDT:USDT | below_1h_threshold | +1.42% | +0.57% |
+| CKB/USDT:USDT | below_1h_threshold | +3.48% | +2.63% |
+| MUBARAK/USDT:USDT | below_1h_threshold | +2.28% | +1.44% |
+| MSTRSTOCK/USDT:USDT | below_1h_threshold | +2.12% | +1.27% |
+| BCH/USDT:USDT | below_1h_threshold | +1.65% | +0.80% |
+| XLM/USDT:USDT | below_1h_threshold | +1.51% | +0.66% |
 
 ## 7. 次に見るべき不足
 
