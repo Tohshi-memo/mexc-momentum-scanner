@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-07T11:56:31.634420+00:00
+- generated_at: 2026-12-07T12:01:30.887143+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20630**
 
@@ -63,39 +63,38 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8790件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8791件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `LIMIT_9PCT_LONG` (selected_by_causal_log_growth) / causal_score +0.000164 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-07T11:56:16.735221+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.11% price=47533.0
-- Funnel: target 1107 → liquid 127 → pre 50 → checked 50 → surge 2 → strict 0
-- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 84.7 >= 65=1, 4h RSI 81.2 >= 65=1
+- 更新: 2026-12-07T12:01:16.805658+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.02% price=47558.3
+- Funnel: target 1107 → liquid 126 → pre 50 → checked 50 → surge 1 → strict 1
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| AZTEC/USDT:USDT | +48.30% | $1,708,986.04 |
-| ZETA/USDT:USDT | +37.18% | $1,553,496.59 |
-| PIEVERSE/USDT:USDT | +34.72% | $4,790,716.57 |
-| SKYAI/USDT:USDT | +32.65% | $1,190,391.22 |
-| POWER/USDT:USDT | +26.08% | $15,091,971.67 |
+| AZTEC/USDT:USDT | +46.82% | $1,681,929.44 |
+| PIEVERSE/USDT:USDT | +38.40% | $4,842,888.10 |
+| ZETA/USDT:USDT | +35.85% | $1,577,167.86 |
+| SKYAI/USDT:USDT | +32.69% | $1,189,280.96 |
+| POWER/USDT:USDT | +27.01% | $15,059,027.04 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| ICNT/USDT:USDT | below_1h_threshold | +4.57% | +4.68% |
-| FIGHT/USDT:USDT | below_1h_threshold | +2.86% | +2.97% |
-| POWER/USDT:USDT | below_1h_threshold | +2.71% | +2.82% |
-| JCT/USDT:USDT | below_1h_threshold | +2.23% | +2.34% |
-| RIVER/USDT:USDT | below_1h_threshold | +1.74% | +1.85% |
+| GOOGLSTOCK/USDT:USDT | below_1h_threshold | +0.65% | +0.67% |
+| BLESS/USDT:USDT | below_1h_threshold | +0.50% | +0.53% |
+| AAPLSTOCK/USDT:USDT | below_1h_threshold | +0.45% | +0.48% |
+| JCT/USDT:USDT | below_1h_threshold | +0.36% | +0.39% |
+| ZETA/USDT:USDT | below_1h_threshold | +0.34% | +0.36% |
 
 ## 7. 次に見るべき不足
 
