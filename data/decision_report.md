@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-07T00:41:32.845765+00:00
+- generated_at: 2026-12-07T00:46:29.855614+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20603**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-07T00:41:18.050712+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.18% price=46490.5
+- 更新: 2026-12-07T00:46:15.424395+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.28% price=46538.0
 - Funnel: target 1101 → liquid 115 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| POWER/USDT:USDT | +24.48% | $10,604,503.79 |
-| ICNT/USDT:USDT | +20.88% | $1,126,130.00 |
-| JCT/USDT:USDT | +15.27% | $1,261,285.73 |
-| JASMY/USDT:USDT | +6.74% | $1,742,378.56 |
-| KAS/USDT:USDT | +6.44% | $2,394,406.43 |
+| POWER/USDT:USDT | +27.83% | $10,624,084.24 |
+| ICNT/USDT:USDT | +20.88% | $1,133,917.44 |
+| JCT/USDT:USDT | +16.89% | $1,268,196.99 |
+| KAS/USDT:USDT | +6.52% | $2,400,330.42 |
+| JASMY/USDT:USDT | +6.38% | $1,745,568.53 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| FIGHT/USDT:USDT | below_1h_threshold | +2.01% | +1.82% |
-| MSTRSTOCK/USDT:USDT | below_1h_threshold | +1.88% | +1.70% |
-| PEPE/USDT:USDT | below_1h_threshold | +1.40% | +1.22% |
-| JASMY/USDT:USDT | below_1h_threshold | +0.98% | +0.80% |
-| WLD/USDT:USDT | below_1h_threshold | +0.93% | +0.74% |
+| MUBARAK/USDT:USDT | below_1h_threshold | +2.25% | +1.96% |
+| FIGHT/USDT:USDT | below_1h_threshold | +2.25% | +1.96% |
+| MSTRSTOCK/USDT:USDT | below_1h_threshold | +1.88% | +1.60% |
+| POWER/USDT:USDT | below_1h_threshold | +1.53% | +1.25% |
+| PEPE/USDT:USDT | below_1h_threshold | +1.08% | +0.79% |
 
 ## 7. 次に見るべき不足
 
