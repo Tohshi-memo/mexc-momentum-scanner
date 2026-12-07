@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-07T01:46:30.316656+00:00
+- generated_at: 2026-12-07T01:51:15.938400+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20607**
 
@@ -63,39 +63,39 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8765件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8766件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `LIMIT_7PCT` (selected_by_causal_log_growth) / causal_score +0.000147 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-07T01:46:17.427154+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.04% price=46156.9
-- Funnel: target 1101 → liquid 116 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 87.1 >= 65=1
+- 更新: 2026-12-07T01:51:03.776226+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.09% price=46218.8
+- Funnel: target 1101 → liquid 117 → pre 50 → checked 50 → surge 2 → strict 1
+- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 86.2 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| POWER/USDT:USDT | +49.94% | $11,316,073.11 |
-| ICNT/USDT:USDT | +24.88% | $1,245,873.38 |
-| JCT/USDT:USDT | +15.67% | $1,431,404.51 |
-| MUBARAK/USDT:USDT | +5.84% | $3,028,350.94 |
-| JASMY/USDT:USDT | +5.44% | $1,847,738.32 |
+| POWER/USDT:USDT | +42.71% | $11,382,968.81 |
+| ICNT/USDT:USDT | +26.51% | $1,265,406.45 |
+| JCT/USDT:USDT | +15.27% | $1,439,330.18 |
+| MUBARAK/USDT:USDT | +6.90% | $3,032,982.46 |
+| JASMY/USDT:USDT | +5.77% | $1,850,282.86 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| SOXS/USDT:USDT | below_1h_threshold | +3.69% | +3.73% |
-| MUBARAK/USDT:USDT | below_1h_threshold | +3.37% | +3.40% |
-| ICNT/USDT:USDT | below_1h_threshold | +2.90% | +2.94% |
-| PIEVERSE/USDT:USDT | below_1h_threshold | +1.24% | +1.28% |
-| PUMPFUN/USDT:USDT | below_1h_threshold | +0.47% | +0.51% |
+| MUBARAK/USDT:USDT | below_1h_threshold | +4.81% | +4.71% |
+| ICNT/USDT:USDT | below_1h_threshold | +4.25% | +4.15% |
+| SOXS/USDT:USDT | below_1h_threshold | +3.69% | +3.59% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +1.39% | +1.30% |
+| PUMPFUN/USDT:USDT | below_1h_threshold | +0.60% | +0.50% |
 
 ## 7. 次に見るべき不足
 
