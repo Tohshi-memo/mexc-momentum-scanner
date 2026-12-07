@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-07T01:21:05.343459+00:00
+- generated_at: 2026-12-07T01:26:27.328268+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20603**
 
@@ -63,37 +63,39 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8760件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8761件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `LIMIT_7PCT` (selected_by_causal_log_growth) / causal_score +0.000110 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-07T01:20:56.396290+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.14% price=46239.4
-- Funnel: target 1101 → liquid 116 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-07T01:26:16.449142+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.37% price=46003.1
+- Funnel: target 1101 → liquid 116 → pre 50 → checked 50 → surge 1 → strict 0
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 87.1 >= 65=1
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| POWER/USDT:USDT | +25.79% | $10,730,920.26 |
-| ICNT/USDT:USDT | +24.44% | $1,187,232.39 |
-| JCT/USDT:USDT | +17.43% | $1,367,484.22 |
-| JASMY/USDT:USDT | +6.13% | $1,814,355.43 |
-| KAS/USDT:USDT | +4.65% | $2,391,602.69 |
+| POWER/USDT:USDT | +46.32% | $10,894,950.97 |
+| ICNT/USDT:USDT | +22.51% | $1,199,458.89 |
+| JCT/USDT:USDT | +18.10% | $1,375,001.30 |
+| SOXS/USDT:USDT | +6.17% | $18,178,808.55 |
+| JASMY/USDT:USDT | +5.19% | $1,817,614.94 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| SOXS/USDT:USDT | below_1h_threshold | +3.69% | +3.55% |
-| POWER/USDT:USDT | below_1h_threshold | +3.06% | +2.92% |
-| ICNT/USDT:USDT | below_1h_threshold | +2.69% | +2.55% |
-| PUMPFUN/USDT:USDT | below_1h_threshold | +1.19% | +1.05% |
-| AAVE/USDT:USDT | below_1h_threshold | +0.79% | +0.65% |
+| SOXS/USDT:USDT | below_1h_threshold | +3.69% | +4.06% |
+| ICNT/USDT:USDT | below_1h_threshold | +0.98% | +1.35% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +0.78% | +1.16% |
+| PUMPFUN/USDT:USDT | below_1h_threshold | +0.68% | +1.05% |
+| LTC/USDT:USDT | below_1h_threshold | +0.57% | +0.94% |
 
 ## 7. 次に見るべき不足
 
