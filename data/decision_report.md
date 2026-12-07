@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-07T14:16:44.945855+00:00
+- generated_at: 2026-12-07T14:21:21.360374+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20640**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-07T14:16:33.824132+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.08% price=46626.1
-- Funnel: target 1111 → liquid 125 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 74.9 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-07T14:21:09.092575+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.21% price=46489.4
+- Funnel: target 1111 → liquid 125 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ZETA/USDT:USDT | +76.06% | $5,121,860.22 |
-| SKYAI/USDT:USDT | +40.17% | $1,447,232.49 |
-| AZTEC/USDT:USDT | +37.51% | $1,931,267.59 |
-| PIEVERSE/USDT:USDT | +36.26% | $7,092,840.47 |
-| POWER/USDT:USDT | +23.87% | $16,269,693.94 |
+| ZETA/USDT:USDT | +74.47% | $5,267,335.13 |
+| SKYAI/USDT:USDT | +37.84% | $1,458,706.76 |
+| AZTEC/USDT:USDT | +36.18% | $1,938,338.78 |
+| PIEVERSE/USDT:USDT | +36.01% | $7,127,197.00 |
+| POWER/USDT:USDT | +25.20% | $16,334,758.45 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| FIGHT/USDT:USDT | below_1h_threshold | +4.33% | +4.25% |
-| AKE/USDT:USDT | below_1h_threshold | +3.42% | +3.34% |
-| PIEVERSE/USDT:USDT | below_1h_threshold | +3.23% | +3.15% |
-| RIVER/USDT:USDT | below_1h_threshold | +2.66% | +2.58% |
-| BLESS/USDT:USDT | below_1h_threshold | +2.52% | +2.44% |
+| FIGHT/USDT:USDT | below_1h_threshold | +4.48% | +4.70% |
+| SKYAI/USDT:USDT | below_1h_threshold | +3.36% | +3.58% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +3.12% | +3.34% |
+| RIVER/USDT:USDT | below_1h_threshold | +2.87% | +3.08% |
+| AKE/USDT:USDT | below_1h_threshold | +2.28% | +2.49% |
 
 ## 7. 次に見るべき不足
 
