@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-07T17:31:23.833049+00:00
+- generated_at: 2026-12-07T17:36:25.885955+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20657**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-07T17:31:11.635571+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.49% price=47205.7
+- 更新: 2026-12-07T17:36:13.438399+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.25% price=47316.9
 - Funnel: target 1111 → liquid 133 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ZETA/USDT:USDT | +14.97% | $10,112,152.15 |
-| BTW/USDT:USDT | +12.48% | $12,777,315.95 |
-| CKB/USDT:USDT | +5.43% | $2,825,900.53 |
-| BLESS/USDT:USDT | +5.25% | $8,799,806.86 |
-| UVXY/USDT:USDT | +4.94% | $1,227,642.77 |
+| ZETA/USDT:USDT | +14.61% | $10,257,134.42 |
+| BTW/USDT:USDT | +14.26% | $12,816,009.67 |
+| CKB/USDT:USDT | +6.11% | $2,832,720.94 |
+| BLESS/USDT:USDT | +5.79% | $8,899,262.17 |
+| UVXY/USDT:USDT | +5.42% | $1,231,139.02 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| ZETA/USDT:USDT | below_1h_threshold | +4.96% | +5.45% |
-| CKB/USDT:USDT | below_1h_threshold | +3.74% | +4.23% |
-| BLESS/USDT:USDT | below_1h_threshold | +3.16% | +3.65% |
-| SKYAI/USDT:USDT | below_1h_threshold | +2.80% | +3.29% |
-| AVAAI/USDT:USDT | below_1h_threshold | +2.24% | +2.73% |
+| ZETA/USDT:USDT | below_1h_threshold | +4.61% | +4.86% |
+| CKB/USDT:USDT | below_1h_threshold | +4.42% | +4.68% |
+| BLESS/USDT:USDT | below_1h_threshold | +3.88% | +4.13% |
+| SKYAI/USDT:USDT | below_1h_threshold | +2.80% | +3.05% |
+| UVXY/USDT:USDT | below_1h_threshold | +2.11% | +2.36% |
 
 ## 7. 次に見るべき不足
 
