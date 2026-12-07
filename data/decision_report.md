@@ -1,13 +1,13 @@
 # Decision Report
 
-- generated_at: 2026-12-07T06:21:18.816780+00:00
+- generated_at: 2026-12-07T06:26:19.927788+00:00
 - source: `data/experiments.json` + archive=True
-- closed shadow trades: **20617**
+- closed shadow trades: **20618**
 
 ## 1. 今日の判断
 
 - 結論: **MARKET SHORTは実行候補。直近EV +0.68% / filled 20/20。**
-- 全期間 MARKET基準: n=20617, expectancy=+0.02%
+- 全期間 MARKET基準: n=20618, expectancy=+0.02%
 - 直近20件 MARKET基準: n=20, expectancy=+0.68%
 - live採用条件: `MARKET`のみ / EV >= +0.20% / filled >= 10
 
@@ -21,11 +21,11 @@
 
 | strategy | filled/total | fill率 | avg PnL | 実質EV |
 |---|---:|---:|---:|---:|
-| LIMIT_1PCT | 19/20 | 95.0% | +2.41% | **+2.28%** |
-| LIMIT_4PCT | 12/20 | 60.0% | +2.33% | **+1.40%** |
-| LIMIT_2PCT | 15/20 | 75.0% | +1.34% | **+1.01%** |
-| LIMIT_6PCT | 5/20 | 25.0% | +3.11% | **+0.78%** |
-| LIMIT_3PCT | 13/20 | 65.0% | +1.09% | **+0.71%** |
+| LIMIT_1PCT | 19/20 | 95.0% | +2.46% | **+2.34%** |
+| LIMIT_4PCT | 12/20 | 60.0% | +2.67% | **+1.60%** |
+| LIMIT_2PCT | 15/20 | 75.0% | +1.48% | **+1.11%** |
+| LIMIT_3PCT | 13/20 | 65.0% | +1.32% | **+0.86%** |
+| MARKET | 20/20 | 100.0% | +0.68% | **+0.68%** |
 
 ### シャドウ上位 LONG
 
@@ -47,7 +47,7 @@
 ## 3. Safe Adaptive DryRun ($100)
 
 - 残高: **$2,444.37** / 初期 $100.00 (+2344.37%)
-- 確定: 8176件 (Win 2338 / Loss 2615 / Flat 3223) / skip 9002件
+- 確定: 8176件 (Win 2338 / Loss 2615 / Flat 3223) / skip 9003件
 - 成長率目線: 平均log +0.000391 / 幾何平均 +0.039% per trade / maxDD +9.04%
 - 次の候補: `LIMIT_8PCT_LONG` (selected_by_recent_avg_log_return) / risk 0.50% / daily stop 2.0% / DD stop 10.0%
 - 最新: AVAAI/USDT:USDT `LIMIT_8PCT_LONG` SL_HIT account -0.50% 残高後 $2,444.37
@@ -55,9 +55,9 @@
 ## 4. Robust Adaptive DryRun ($100)
 
 - 残高: **$535.56** / 初期 $100.00 (+435.56%)
-- 確定: 5690件 (Win 1510 / Loss 1194 / Flat 2986) / skip 8338件
+- 確定: 5690件 (Win 1510 / Loss 1194 / Flat 2986) / skip 8339件
 - 成長率目線: 平均log +0.000295 / 幾何平均 +0.029% per trade / maxDD +4.29%
-- 次の候補: `LIMIT_1PCT_LONG` (selected_by_robust_growth_score) / robust_score +0.0449 / risk 0.35% / cost 0.15% / daily stop 1.5% / DD stop 8.0%
+- 次の候補: `LIMIT_1PCT_LONG` (selected_by_robust_growth_score) / robust_score +0.0628 / risk 0.35% / cost 0.15% / daily stop 1.5% / DD stop 8.0%
 - 最新: AVAAI/USDT:USDT `LIMIT_1PCT_LONG` SL_HIT account -0.35% 残高後 $535.56
 
 ## 5. Causal Adaptive DryRun ($100)
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-07T06:21:06.794335+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.61% price=48093.3
-- Funnel: target 1101 → liquid 120 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 67.7 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-07T06:26:05.818097+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.52% price=48048.5
+- Funnel: target 1101 → liquid 120 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| CKB/USDT:USDT | +28.26% | $2,965,313.41 |
-| POWER/USDT:USDT | +25.36% | $12,325,693.29 |
-| ICNT/USDT:USDT | +24.27% | $2,060,999.81 |
-| JCT/USDT:USDT | +14.45% | $1,848,279.03 |
-| MUBARAK/USDT:USDT | +10.25% | $3,708,297.99 |
+| CKB/USDT:USDT | +27.39% | $3,010,790.37 |
+| POWER/USDT:USDT | +25.43% | $12,342,816.75 |
+| ICNT/USDT:USDT | +22.68% | $2,090,093.00 |
+| JCT/USDT:USDT | +16.89% | $1,897,050.86 |
+| MUBARAK/USDT:USDT | +10.38% | $3,710,321.69 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| SOXS/USDT:USDT | below_1h_threshold | +3.38% | +2.76% |
-| RIVER/USDT:USDT | below_1h_threshold | +2.38% | +1.76% |
-| PEPE/USDT:USDT | below_1h_threshold | +1.30% | +0.68% |
-| ETC/USDT:USDT | below_1h_threshold | +1.03% | +0.42% |
-| AKE/USDT:USDT | below_1h_threshold | +1.00% | +0.38% |
+| ICNT/USDT:USDT | below_1h_threshold | +4.46% | +3.94% |
+| SOXS/USDT:USDT | below_1h_threshold | +3.38% | +2.86% |
+| JCT/USDT:USDT | below_1h_threshold | +1.53% | +1.01% |
+| FIGHT/USDT:USDT | below_1h_threshold | +1.41% | +0.89% |
+| AKE/USDT:USDT | below_1h_threshold | +1.39% | +0.87% |
 
 ## 7. 次に見るべき不足
 
