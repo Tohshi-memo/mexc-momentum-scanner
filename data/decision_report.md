@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-07T22:56:18.660119+00:00
+- generated_at: 2026-12-07T23:01:18.854208+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20670**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-07T22:56:04.500848+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.13% price=47735.2
+- 更新: 2026-12-07T23:01:06.478389+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.04% price=47650.4
 - Funnel: target 1111 → liquid 132 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BB/USDT:USDT | +24.21% | $2,923,879.56 |
-| BTW/USDT:USDT | +15.90% | $13,181,135.26 |
-| ZETA/USDT:USDT | +7.94% | $19,537,272.92 |
-| OPENAI/USDT:USDT | +7.26% | $3,356,283.13 |
-| FIGHT/USDT:USDT | +6.68% | $2,825,643.78 |
+| BB/USDT:USDT | +25.19% | $2,981,777.14 |
+| BTW/USDT:USDT | +15.47% | $12,884,827.39 |
+| ZETA/USDT:USDT | +7.31% | $19,571,382.90 |
+| OPENAI/USDT:USDT | +7.12% | $3,354,690.83 |
+| FIGHT/USDT:USDT | +5.83% | $2,744,873.70 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| BTW/USDT:USDT | below_1h_threshold | +2.13% | +2.00% |
-| OPENAI/USDT:USDT | below_1h_threshold | +1.59% | +1.46% |
-| XPL/USDT:USDT | below_1h_threshold | +1.42% | +1.29% |
-| BB/USDT:USDT | below_1h_threshold | +1.04% | +0.91% |
-| XLM/USDT:USDT | below_1h_threshold | +0.90% | +0.77% |
+| KORU/USDT:USDT | below_1h_threshold | +0.95% | +1.00% |
+| ORCLSTOCK/USDT:USDT | below_1h_threshold | +0.45% | +0.50% |
+| MUU/USDT:USDT | below_1h_threshold | +0.43% | +0.48% |
+| MVLL/USDT:USDT | below_1h_threshold | +0.38% | +0.42% |
+| SAMSUNGSTOCK/USDT:USDT | below_1h_threshold | +0.37% | +0.41% |
 
 ## 7. 次に見るべき不足
 
