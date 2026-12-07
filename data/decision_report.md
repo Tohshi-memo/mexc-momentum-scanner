@@ -1,13 +1,13 @@
 # Decision Report
 
-- generated_at: 2026-12-07T18:01:17.581522+00:00
+- generated_at: 2026-12-07T18:06:29.377790+00:00
 - source: `data/experiments.json` + archive=True
-- closed shadow trades: **20658**
+- closed shadow trades: **20659**
 
 ## 1. 今日の判断
 
 - 結論: **実行可能なMARKET SHORTは安全条件未達。LIMIT/LONGはシャドウで測り、実行側対応まではlive portfolioへ流さない。**
-- 全期間 MARKET基準: n=20658, expectancy=+0.02%
+- 全期間 MARKET基準: n=20659, expectancy=+0.02%
 - 直近20件 MARKET基準: n=20, expectancy=-1.00%
 - live採用条件: `MARKET`のみ / EV >= +0.20% / filled >= 10
 
@@ -21,9 +21,9 @@
 
 | strategy | filled/total | fill率 | avg PnL | 実質EV |
 |---|---:|---:|---:|---:|
-| LIMIT_BB3S | 6/17 | 35.3% | +1.52% | **+0.54%** |
+| LIMIT_BB3S | 5/17 | 29.4% | +2.17% | **+0.64%** |
 | LIMIT_6PCT | 5/20 | 25.0% | +0.71% | **+0.18%** |
-| LIMIT_5PCT | 8/20 | 40.0% | +0.33% | **+0.13%** |
+| LIMIT_5PCT | 7/20 | 35.0% | +0.24% | **+0.09%** |
 | LIMIT_3PCT | 17/20 | 85.0% | -0.09% | **-0.08%** |
 | LIMIT_4PCT | 15/20 | 75.0% | -0.27% | **-0.20%** |
 
@@ -47,15 +47,15 @@
 ## 3. Safe Adaptive DryRun ($100)
 
 - 残高: **$2,468.82** / 初期 $100.00 (+2368.82%)
-- 確定: 8178件 (Win 2339 / Loss 2615 / Flat 3224) / skip 9041件
+- 確定: 8179件 (Win 2339 / Loss 2615 / Flat 3225) / skip 9041件
 - 成長率目線: 平均log +0.000392 / 幾何平均 +0.039% per trade / maxDD +9.04%
 - 次の候補: `LIMIT_ATR_LONG` (selected_by_recent_avg_log_return) / risk 0.50% / daily stop 2.0% / DD stop 10.0%
-- 最新: ZETA/USDT:USDT `LIMIT_ATR_LONG` TP_HIT account +1.00% 残高後 $2,468.82
+- 最新: ZETA/USDT:USDT `LIMIT_ATR_LONG` EXPIRED account +0.00% 残高後 $2,468.82
 
 ## 4. Robust Adaptive DryRun ($100)
 
 - 残高: **$535.56** / 初期 $100.00 (+435.56%)
-- 確定: 5691件 (Win 1510 / Loss 1194 / Flat 2987) / skip 8378件
+- 確定: 5691件 (Win 1510 / Loss 1194 / Flat 2987) / skip 8379件
 - 成長率目線: 平均log +0.000295 / 幾何平均 +0.029% per trade / maxDD +4.29%
 - 次の候補: `見送り` (no_strategy_passed_robust_filters) / robust_score n/a / risk 0.35% / cost 0.15% / daily stop 1.5% / DD stop 8.0%
 - 最新: POWER/USDT:USDT `LIMIT_6PCT` EXPIRED account +0.00% 残高後 $535.56
@@ -65,13 +65,13 @@
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
 - 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8822件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
-- 次の候補: `LIMIT_2PCT_LONG` (selected_by_causal_log_growth) / causal_score +0.000237 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
+- 次の候補: `LIMIT_2PCT_LONG` (selected_by_causal_log_growth) / causal_score +0.000240 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-07T18:01:05.788680+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.06% price=47324.2
+- 更新: 2026-12-07T18:06:11.382076+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.55% price=47558.5
 - Funnel: target 1111 → liquid 131 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ZETA/USDT:USDT | +23.96% | $11,020,907.00 |
-| BTW/USDT:USDT | +16.15% | $12,752,761.93 |
-| CKB/USDT:USDT | +9.40% | $2,836,432.41 |
-| BLESS/USDT:USDT | +7.71% | $9,062,197.60 |
-| UVXY/USDT:USDT | +6.19% | $1,248,036.53 |
+| ZETA/USDT:USDT | +23.65% | $11,222,132.33 |
+| BTW/USDT:USDT | +17.16% | $12,791,220.86 |
+| BLESS/USDT:USDT | +11.33% | $9,315,826.77 |
+| CKB/USDT:USDT | +8.66% | $2,861,389.21 |
+| UVXY/USDT:USDT | +5.90% | $1,248,926.54 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| UVXY/USDT:USDT | below_1h_threshold | +3.81% | +3.75% |
-| MVLL/USDT:USDT | below_1h_threshold | +1.35% | +1.30% |
-| SQQQ/USDT:USDT | below_1h_threshold | +1.24% | +1.18% |
-| SOXS/USDT:USDT | below_1h_threshold | +1.18% | +1.12% |
-| BLESS/USDT:USDT | below_1h_threshold | +0.73% | +0.67% |
+| BLESS/USDT:USDT | below_1h_threshold | +4.48% | +3.93% |
+| UVXY/USDT:USDT | below_1h_threshold | +3.81% | +3.25% |
+| FIGHT/USDT:USDT | below_1h_threshold | +2.16% | +1.61% |
+| MVLL/USDT:USDT | below_1h_threshold | +1.35% | +0.80% |
+| SQQQ/USDT:USDT | below_1h_threshold | +1.24% | +0.68% |
 
 ## 7. 次に見るべき不足
 
