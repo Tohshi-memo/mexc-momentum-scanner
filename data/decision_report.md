@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-07T09:01:44.008544+00:00
+- generated_at: 2026-12-07T09:06:24.043675+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20619**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-07T09:01:29.223794+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.05% price=48518.2
+- 更新: 2026-12-07T09:06:08.940688+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.06% price=48512.1
 - Funnel: target 1107 → liquid 123 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| AZTEC/USDT:USDT | +72.08% | $1,089,303.41 |
-| POWER/USDT:USDT | +26.83% | $12,924,473.68 |
-| ZETA/USDT:USDT | +22.30% | $1,121,282.41 |
-| ICNT/USDT:USDT | +19.86% | $2,452,455.81 |
-| JCT/USDT:USDT | +17.56% | $2,444,540.06 |
+| AZTEC/USDT:USDT | +73.85% | $1,118,314.42 |
+| POWER/USDT:USDT | +23.27% | $12,969,005.27 |
+| ZETA/USDT:USDT | +20.48% | $1,125,563.73 |
+| ICNT/USDT:USDT | +20.30% | $2,455,840.02 |
+| JCT/USDT:USDT | +18.24% | $2,461,830.55 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| MSTRSTOCK/USDT:USDT | below_1h_threshold | +2.07% | +2.12% |
-| BPSTOCK/USDT:USDT | below_1h_threshold | +0.96% | +1.01% |
-| RIVER/USDT:USDT | below_1h_threshold | +0.83% | +0.88% |
-| CKB/USDT:USDT | below_1h_threshold | +0.59% | +0.64% |
-| AKE/USDT:USDT | below_1h_threshold | +0.57% | +0.62% |
+| MSTRSTOCK/USDT:USDT | below_1h_threshold | +2.07% | +2.13% |
+| RIVER/USDT:USDT | below_1h_threshold | +1.66% | +1.72% |
+| BPSTOCK/USDT:USDT | below_1h_threshold | +0.96% | +1.02% |
+| PEPE/USDT:USDT | below_1h_threshold | +0.89% | +0.95% |
+| JCT/USDT:USDT | below_1h_threshold | +0.69% | +0.75% |
 
 ## 7. 次に見るべき不足
 
