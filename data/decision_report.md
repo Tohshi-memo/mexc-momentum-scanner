@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-07T17:46:29.114568+00:00
+- generated_at: 2026-12-07T17:51:37.819158+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20657**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-07T17:46:16.841313+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.22% price=47540.3
-- Funnel: target 1111 → liquid 135 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 86.6 >= 65=1
+- 更新: 2026-12-07T17:51:26.559229+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.05% price=47413.3
+- Funnel: target 1111 → liquid 135 → pre 50 → checked 50 → surge 2 → strict 0
+- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 87.5 >= 65=1, 4h RSI 67.2 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ZETA/USDT:USDT | +18.08% | $10,497,793.87 |
-| BTW/USDT:USDT | +16.84% | $12,899,024.75 |
-| CKB/USDT:USDT | +6.72% | $2,859,183.57 |
-| BLESS/USDT:USDT | +6.27% | $9,095,310.67 |
-| UVXY/USDT:USDT | +5.27% | $1,247,168.65 |
+| ZETA/USDT:USDT | +19.58% | $10,663,667.98 |
+| BTW/USDT:USDT | +15.24% | $13,007,008.82 |
+| CKB/USDT:USDT | +7.60% | $2,865,994.19 |
+| BLESS/USDT:USDT | +6.21% | $9,156,234.36 |
+| UVXY/USDT:USDT | +5.80% | $1,248,957.57 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| CKB/USDT:USDT | below_1h_threshold | +4.61% | +4.39% |
-| BLESS/USDT:USDT | below_1h_threshold | +4.38% | +4.16% |
-| RIVER/USDT:USDT | below_1h_threshold | +4.09% | +3.87% |
-| SKYAI/USDT:USDT | below_1h_threshold | +3.09% | +2.87% |
-| XPL/USDT:USDT | below_1h_threshold | +2.86% | +2.64% |
+| BLESS/USDT:USDT | below_1h_threshold | +4.34% | +4.38% |
+| AVAAI/USDT:USDT | below_1h_threshold | +3.45% | +3.50% |
+| SAPIEN/USDT:USDT | below_1h_threshold | +2.46% | +2.51% |
+| UVXY/USDT:USDT | below_1h_threshold | +2.11% | +2.16% |
+| XPL/USDT:USDT | below_1h_threshold | +1.91% | +1.95% |
 
 ## 7. 次に見るべき不足
 
