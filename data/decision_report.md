@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-07T22:41:30.016135+00:00
+- generated_at: 2026-12-07T22:46:16.127855+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20670**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-07T22:41:15.233099+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.38% price=47856.1
+- 更新: 2026-12-07T22:46:06.690221+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.59% price=47954.8
 - Funnel: target 1111 → liquid 132 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BB/USDT:USDT | +21.69% | $2,814,673.63 |
-| BTW/USDT:USDT | +16.81% | $13,123,644.86 |
-| ZETA/USDT:USDT | +8.25% | $19,256,167.49 |
-| OPENAI/USDT:USDT | +7.76% | $3,324,343.58 |
-| FIGHT/USDT:USDT | +6.88% | $2,801,682.08 |
+| BB/USDT:USDT | +22.19% | $2,861,068.36 |
+| BTW/USDT:USDT | +17.40% | $13,143,018.84 |
+| FIGHT/USDT:USDT | +7.45% | $2,810,852.88 |
+| OPENAI/USDT:USDT | +7.25% | $3,328,292.43 |
+| ZETA/USDT:USDT | +7.07% | $19,366,903.76 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| BTW/USDT:USDT | below_1h_threshold | +2.84% | +2.46% |
-| OPENAI/USDT:USDT | below_1h_threshold | +2.07% | +1.69% |
-| XPL/USDT:USDT | below_1h_threshold | +1.53% | +1.15% |
-| XLM/USDT:USDT | below_1h_threshold | +1.08% | +0.69% |
-| CKB/USDT:USDT | below_1h_threshold | +1.05% | +0.67% |
+| BTW/USDT:USDT | below_1h_threshold | +3.46% | +2.87% |
+| XPL/USDT:USDT | below_1h_threshold | +1.61% | +1.02% |
+| OPENAI/USDT:USDT | below_1h_threshold | +1.45% | +0.86% |
+| FIGHT/USDT:USDT | below_1h_threshold | +1.31% | +0.72% |
+| XLM/USDT:USDT | below_1h_threshold | +1.14% | +0.55% |
 
 ## 7. 次に見るべき不足
 
