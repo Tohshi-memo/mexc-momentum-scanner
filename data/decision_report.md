@@ -1,13 +1,13 @@
 # Decision Report
 
-- generated_at: 2026-12-07T07:51:29.818976+00:00
+- generated_at: 2026-12-07T07:56:35.255142+00:00
 - source: `data/experiments.json` + archive=True
-- closed shadow trades: **20618**
+- closed shadow trades: **20619**
 
 ## 1. 今日の判断
 
 - 結論: **MARKET SHORTは実行候補。直近EV +0.68% / filled 20/20。**
-- 全期間 MARKET基準: n=20618, expectancy=+0.02%
+- 全期間 MARKET基準: n=20619, expectancy=+0.02%
 - 直近20件 MARKET基準: n=20, expectancy=+0.68%
 - live採用条件: `MARKET`のみ / EV >= +0.20% / filled >= 10
 
@@ -21,7 +21,7 @@
 
 | strategy | filled/total | fill率 | avg PnL | 実質EV |
 |---|---:|---:|---:|---:|
-| LIMIT_1PCT | 19/20 | 95.0% | +2.46% | **+2.34%** |
+| LIMIT_1PCT | 18/20 | 90.0% | +2.15% | **+1.94%** |
 | LIMIT_4PCT | 12/20 | 60.0% | +2.67% | **+1.60%** |
 | LIMIT_2PCT | 15/20 | 75.0% | +1.48% | **+1.11%** |
 | LIMIT_3PCT | 13/20 | 65.0% | +1.32% | **+0.86%** |
@@ -32,10 +32,10 @@
 | strategy | filled/total | fill率 | avg PnL | 実質EV |
 |---|---:|---:|---:|---:|
 | LIMIT_8PCT_LONG | 10/20 | 50.0% | +2.40% | **+1.20%** |
-| LIMIT_FIB1272_LONG | 7/20 | 35.0% | +3.24% | **+1.13%** |
-| LIMIT_9PCT_LONG | 6/20 | 30.0% | +3.70% | **+1.11%** |
-| LIMIT_10PCT_LONG | 5/20 | 25.0% | +3.29% | **+0.82%** |
-| LIMIT_7PCT_LONG | 11/20 | 55.0% | +1.16% | **+0.64%** |
+| LIMIT_9PCT_LONG | 5/20 | 25.0% | +4.22% | **+1.05%** |
+| LIMIT_FIB1272_LONG | 7/20 | 35.0% | +2.54% | **+0.89%** |
+| LIMIT_7PCT_LONG | 11/20 | 55.0% | +1.43% | **+0.78%** |
+| LIMIT_10PCT_LONG | 4/20 | 20.0% | +3.56% | **+0.71%** |
 
 ## 2. $100 Live Portfolio
 
@@ -47,7 +47,7 @@
 ## 3. Safe Adaptive DryRun ($100)
 
 - 残高: **$2,444.37** / 初期 $100.00 (+2344.37%)
-- 確定: 8176件 (Win 2338 / Loss 2615 / Flat 3223) / skip 9003件
+- 確定: 8176件 (Win 2338 / Loss 2615 / Flat 3223) / skip 9004件
 - 成長率目線: 平均log +0.000391 / 幾何平均 +0.039% per trade / maxDD +9.04%
 - 次の候補: `LIMIT_8PCT_LONG` (selected_by_recent_avg_log_return) / risk 0.50% / daily stop 2.0% / DD stop 10.0%
 - 最新: AVAAI/USDT:USDT `LIMIT_8PCT_LONG` SL_HIT account -0.50% 残高後 $2,444.37
@@ -55,9 +55,9 @@
 ## 4. Robust Adaptive DryRun ($100)
 
 - 残高: **$535.56** / 初期 $100.00 (+435.56%)
-- 確定: 5690件 (Win 1510 / Loss 1194 / Flat 2986) / skip 8339件
+- 確定: 5690件 (Win 1510 / Loss 1194 / Flat 2986) / skip 8340件
 - 成長率目線: 平均log +0.000295 / 幾何平均 +0.029% per trade / maxDD +4.29%
-- 次の候補: `LIMIT_1PCT_LONG` (selected_by_robust_growth_score) / robust_score +0.0628 / risk 0.35% / cost 0.15% / daily stop 1.5% / DD stop 8.0%
+- 次の候補: `LIMIT_1PCT_LONG` (selected_by_robust_growth_score) / robust_score +0.0449 / risk 0.35% / cost 0.15% / daily stop 1.5% / DD stop 8.0%
 - 最新: AVAAI/USDT:USDT `LIMIT_1PCT_LONG` SL_HIT account -0.35% 残高後 $535.56
 
 ## 5. Causal Adaptive DryRun ($100)
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-07T07:51:15.777230+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.45% price=47870.0
+- 更新: 2026-12-07T07:56:15.575426+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.40% price=47894.4
 - Funnel: target 1101 → liquid 121 → pre 50 → checked 50 → surge 1 → strict 1
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
@@ -80,21 +80,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ZETA/USDT:USDT | +19.83% | $1,062,128.87 |
-| ICNT/USDT:USDT | +19.38% | $2,348,185.16 |
-| JCT/USDT:USDT | +18.51% | $2,201,395.70 |
-| POWER/USDT:USDT | +18.48% | $12,651,851.05 |
-| MUBARAK/USDT:USDT | +15.57% | $4,182,264.00 |
+| ICNT/USDT:USDT | +19.69% | $2,373,894.93 |
+| ZETA/USDT:USDT | +18.91% | $1,066,828.34 |
+| JCT/USDT:USDT | +17.16% | $2,227,789.42 |
+| POWER/USDT:USDT | +16.06% | $12,687,088.73 |
+| MUBARAK/USDT:USDT | +15.65% | $4,185,601.75 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| MUBARAK/USDT:USDT | below_1h_threshold | +3.71% | +4.16% |
-| PEPE/USDT:USDT | below_1h_threshold | +1.42% | +1.88% |
-| SPX/USDT:USDT | below_1h_threshold | +1.11% | +1.57% |
-| RIVER/USDT:USDT | below_1h_threshold | +1.07% | +1.52% |
-| QNT/USDT:USDT | below_1h_threshold | +0.73% | +1.18% |
+| MUBARAK/USDT:USDT | below_1h_threshold | +3.82% | +4.22% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +1.22% | +1.62% |
+| PEPE/USDT:USDT | below_1h_threshold | +0.96% | +1.37% |
+| SPX/USDT:USDT | below_1h_threshold | +0.80% | +1.21% |
+| TAO/USDT:USDT | below_1h_threshold | +0.73% | +1.13% |
 
 ## 7. 次に見るべき不足
 
