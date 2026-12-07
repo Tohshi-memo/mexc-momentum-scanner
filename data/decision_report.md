@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-07T01:01:16.836968+00:00
+- generated_at: 2026-12-07T01:06:24.303450+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20603**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-07T01:01:05.201732+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.08% price=46139.0
+- 更新: 2026-12-07T01:06:09.686192+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -0.57% price=45910.3
 - Funnel: target 1101 → liquid 116 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| POWER/USDT:USDT | +23.30% | $10,597,767.71 |
-| ICNT/USDT:USDT | +20.79% | $1,151,560.44 |
-| JCT/USDT:USDT | +17.56% | $1,291,103.73 |
-| JASMY/USDT:USDT | +6.05% | $1,794,027.13 |
-| KAS/USDT:USDT | +4.61% | $2,377,170.21 |
+| ICNT/USDT:USDT | +21.67% | $1,164,060.31 |
+| POWER/USDT:USDT | +20.11% | $10,634,491.39 |
+| JCT/USDT:USDT | +16.62% | $1,302,203.39 |
+| SOXS/USDT:USDT | +6.41% | $14,892,613.06 |
+| JASMY/USDT:USDT | +6.09% | $1,804,438.62 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| SOXS/USDT:USDT | below_1h_threshold | +3.69% | +3.76% |
-| POWER/USDT:USDT | below_1h_threshold | +0.92% | +0.99% |
-| USOIL/USDT:USDT | below_1h_threshold | +0.41% | +0.49% |
-| UKOIL/USDT:USDT | below_1h_threshold | +0.39% | +0.47% |
-| KAS/USDT:USDT | below_1h_threshold | +0.23% | +0.31% |
+| SOXS/USDT:USDT | below_1h_threshold | +3.69% | +4.26% |
+| USOIL/USDT:USDT | below_1h_threshold | +0.41% | +0.98% |
+| UKOIL/USDT:USDT | below_1h_threshold | +0.39% | +0.97% |
+| ICNT/USDT:USDT | below_1h_threshold | +0.29% | +0.86% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +0.22% | +0.80% |
 
 ## 7. 次に見るべき不足
 
