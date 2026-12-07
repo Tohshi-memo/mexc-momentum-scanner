@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-07T20:01:30.447822+00:00
+- generated_at: 2026-12-07T20:06:20.918250+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20667**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-07T20:01:20.012148+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.12% price=47692.8
+- 更新: 2026-12-07T20:06:09.050810+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.02% price=47644.0
 - Funnel: target 1111 → liquid 131 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ZETA/USDT:USDT | +32.26% | $15,083,358.77 |
-| BB/USDT:USDT | +24.50% | $1,300,863.63 |
-| BTW/USDT:USDT | +8.70% | $12,832,871.64 |
-| UVXY/USDT:USDT | +4.65% | $1,309,823.78 |
-| PIEVERSE/USDT:USDT | +4.24% | $8,743,285.18 |
+| ZETA/USDT:USDT | +31.45% | $15,212,076.01 |
+| BB/USDT:USDT | +24.80% | $1,363,289.37 |
+| BTW/USDT:USDT | +8.71% | $12,851,930.55 |
+| PIEVERSE/USDT:USDT | +5.20% | $8,769,191.17 |
+| UVXY/USDT:USDT | +4.41% | $1,310,234.82 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| SOXS/USDT:USDT | below_1h_threshold | +1.12% | +1.00% |
-| BLESS/USDT:USDT | below_1h_threshold | +0.85% | +0.73% |
-| ANTHROPIC/USDT:USDT | below_1h_threshold | +0.65% | +0.53% |
-| BTW/USDT:USDT | below_1h_threshold | +0.58% | +0.46% |
-| ZETA/USDT:USDT | below_1h_threshold | +0.53% | +0.41% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +1.14% | +1.12% |
+| SOXS/USDT:USDT | below_1h_threshold | +1.12% | +1.10% |
+| ANTHROPIC/USDT:USDT | below_1h_threshold | +0.65% | +0.63% |
+| BLESS/USDT:USDT | below_1h_threshold | +0.59% | +0.57% |
+| HBAR/USDT:USDT | below_1h_threshold | +0.58% | +0.56% |
 
 ## 7. 次に見るべき不足
 
