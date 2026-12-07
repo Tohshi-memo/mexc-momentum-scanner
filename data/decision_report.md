@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-07T04:21:27.918098+00:00
+- generated_at: 2026-12-07T04:26:19.047011+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20613**
 
@@ -70,30 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-07T04:21:17.385046+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.08% price=47212.9
-- Funnel: target 1101 → liquid 120 → pre 50 → checked 50 → surge 0 → strict 0
+- 更新: 2026-12-07T04:26:07.218063+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.15% price=47242.7
+- Funnel: target 1101 → liquid 121 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| POWER/USDT:USDT | +27.99% | $12,139,219.70 |
-| ICNT/USDT:USDT | +18.28% | $1,716,063.87 |
-| JCT/USDT:USDT | +10.94% | $1,592,327.58 |
-| PIEVERSE/USDT:USDT | +8.95% | $2,022,132.75 |
-| MUBARAK/USDT:USDT | +8.58% | $3,551,673.00 |
+| POWER/USDT:USDT | +25.79% | $12,159,644.63 |
+| ICNT/USDT:USDT | +17.04% | $1,725,701.69 |
+| MUBARAK/USDT:USDT | +10.91% | $3,554,069.05 |
+| JCT/USDT:USDT | +10.54% | $1,595,986.57 |
+| PIEVERSE/USDT:USDT | +8.54% | $2,023,918.74 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| POWER/USDT:USDT | below_1h_threshold | +1.96% | +1.87% |
-| CKB/USDT:USDT | below_1h_threshold | +1.56% | +1.47% |
-| SOXS/USDT:USDT | below_1h_threshold | +1.43% | +1.35% |
-| PIEVERSE/USDT:USDT | below_1h_threshold | +0.98% | +0.89% |
-| XLM/USDT:USDT | below_1h_threshold | +0.45% | +0.37% |
+| CKB/USDT:USDT | below_1h_threshold | +4.74% | +4.60% |
+| MUBARAK/USDT:USDT | below_1h_threshold | +2.03% | +1.88% |
+| SOXS/USDT:USDT | below_1h_threshold | +1.43% | +1.28% |
+| XLM/USDT:USDT | below_1h_threshold | +0.81% | +0.66% |
+| DOGE/USDT:USDT | below_1h_threshold | +0.65% | +0.50% |
 
 ## 7. 次に見るべき不足
 
