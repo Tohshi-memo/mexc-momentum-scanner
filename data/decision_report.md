@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-07T11:31:29.195754+00:00
+- generated_at: 2026-12-07T11:36:29.083978+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20629**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-07T11:31:12.171142+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.20% price=47682.9
-- Funnel: target 1107 → liquid 126 → pre 50 → checked 50 → surge 2 → strict 1
-- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 85.4 >= 65=1
+- 更新: 2026-12-07T11:36:14.242681+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.07% price=47619.2
+- Funnel: target 1107 → liquid 126 → pre 50 → checked 50 → surge 1 → strict 0
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 85.5 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| AZTEC/USDT:USDT | +50.96% | $1,647,000.19 |
-| PIEVERSE/USDT:USDT | +36.59% | $3,855,212.62 |
-| ZETA/USDT:USDT | +33.21% | $1,437,371.87 |
-| SKYAI/USDT:USDT | +31.39% | $1,173,694.18 |
-| POWER/USDT:USDT | +24.07% | $14,886,247.72 |
+| AZTEC/USDT:USDT | +48.44% | $1,663,624.24 |
+| PIEVERSE/USDT:USDT | +37.39% | $3,977,395.57 |
+| ZETA/USDT:USDT | +34.12% | $1,453,450.01 |
+| SKYAI/USDT:USDT | +31.57% | $1,175,076.30 |
+| POWER/USDT:USDT | +24.62% | $14,908,780.01 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| FIGHT/USDT:USDT | below_1h_threshold | +4.79% | +4.59% |
-| RIVER/USDT:USDT | below_1h_threshold | +2.64% | +2.44% |
-| ZETA/USDT:USDT | below_1h_threshold | +2.63% | +2.43% |
-| SOXS/USDT:USDT | below_1h_threshold | +1.52% | +1.32% |
-| DASHSTOCK/USDT:USDT | below_1h_threshold | +1.43% | +1.23% |
+| FIGHT/USDT:USDT | below_1h_threshold | +4.79% | +4.72% |
+| ICNT/USDT:USDT | below_1h_threshold | +4.08% | +4.01% |
+| ZETA/USDT:USDT | below_1h_threshold | +3.13% | +3.06% |
+| RIVER/USDT:USDT | below_1h_threshold | +2.60% | +2.53% |
+| KAS/USDT:USDT | below_1h_threshold | +1.60% | +1.53% |
 
 ## 7. 次に見るべき不足
 
