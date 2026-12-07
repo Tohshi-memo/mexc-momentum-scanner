@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-07T09:31:33.322831+00:00
+- generated_at: 2026-12-07T09:36:16.072790+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20620**
 
@@ -70,32 +70,31 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-07T09:31:16.707747+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.28% price=48405.8
-- Funnel: target 1107 → liquid 124 → pre 50 → checked 50 → surge 2 → strict 1
-- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 81.9 >= 65=1
+- 更新: 2026-12-07T09:36:04.572061+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.48% price=48310.0
+- Funnel: target 1107 → liquid 125 → pre 50 → checked 50 → surge 1 → strict 1
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| AZTEC/USDT:USDT | +66.91% | $1,237,441.79 |
-| POWER/USDT:USDT | +35.85% | $13,357,627.16 |
-| ZETA/USDT:USDT | +21.10% | $1,142,360.66 |
-| ICNT/USDT:USDT | +20.48% | $2,483,872.02 |
-| JCT/USDT:USDT | +16.48% | $2,505,416.21 |
+| AZTEC/USDT:USDT | +71.49% | $1,243,753.99 |
+| SKYAI/USDT:USDT | +35.80% | $1,002,240.43 |
+| POWER/USDT:USDT | +33.72% | $13,412,601.74 |
+| ZETA/USDT:USDT | +22.30% | $1,144,749.36 |
+| ICNT/USDT:USDT | +20.66% | $2,485,554.26 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| RIVER/USDT:USDT | below_1h_threshold | +2.60% | +2.88% |
-| CKB/USDT:USDT | below_1h_threshold | +2.50% | +2.78% |
-| PIEVERSE/USDT:USDT | below_1h_threshold | +2.14% | +2.42% |
-| MSTRSTOCK/USDT:USDT | below_1h_threshold | +2.07% | +2.35% |
-| CRCLSTOCK/USDT:USDT | below_1h_threshold | +1.29% | +1.57% |
+| POWER/USDT:USDT | below_1h_threshold | +4.95% | +5.43% |
+| MSTRSTOCK/USDT:USDT | below_1h_threshold | +2.07% | +2.55% |
+| RIVER/USDT:USDT | below_1h_threshold | +2.03% | +2.51% |
+| CKB/USDT:USDT | below_1h_threshold | +1.71% | +2.18% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +1.57% | +2.04% |
 
 ## 7. 次に見るべき不足
 
