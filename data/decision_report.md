@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-07T23:21:24.993131+00:00
+- generated_at: 2026-12-07T23:26:28.180901+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20672**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-07T23:21:11.134295+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.58% price=47946.0
+- 更新: 2026-12-07T23:26:13.633372+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.59% price=47954.4
 - Funnel: target 1111 → liquid 133 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BB/USDT:USDT | +24.72% | $3,104,621.70 |
-| BTW/USDT:USDT | +12.61% | $13,035,957.97 |
-| OPENAI/USDT:USDT | +8.04% | $3,409,628.86 |
-| PIEVERSE/USDT:USDT | +7.13% | $9,138,245.26 |
-| FIGHT/USDT:USDT | +6.26% | $2,766,700.96 |
+| BB/USDT:USDT | +22.22% | $3,113,494.29 |
+| BTW/USDT:USDT | +13.21% | $13,057,632.17 |
+| OPENAI/USDT:USDT | +8.15% | $3,419,163.18 |
+| PIEVERSE/USDT:USDT | +7.84% | $9,150,184.94 |
+| PONS/USDT:USDT | +5.73% | $1,006,026.98 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| PIEVERSE/USDT:USDT | below_1h_threshold | +1.09% | +0.52% |
-| USELESS/USDT:USDT | below_1h_threshold | +1.06% | +0.48% |
-| KORU/USDT:USDT | below_1h_threshold | +0.95% | +0.38% |
-| OPENAI/USDT:USDT | below_1h_threshold | +0.87% | +0.29% |
-| ICNT/USDT:USDT | below_1h_threshold | +0.83% | +0.26% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +1.74% | +1.15% |
+| KORU/USDT:USDT | below_1h_threshold | +0.95% | +0.36% |
+| OPENAI/USDT:USDT | below_1h_threshold | +0.93% | +0.34% |
+| AKE/USDT:USDT | below_1h_threshold | +0.72% | +0.13% |
+| ARB/USDT:USDT | below_1h_threshold | +0.71% | +0.12% |
 
 ## 7. 次に見るべき不足
 
