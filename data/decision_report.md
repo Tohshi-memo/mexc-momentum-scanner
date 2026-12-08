@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-08T20:36:24.691274+00:00
+- generated_at: 2026-12-08T20:41:22.770050+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20751**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-08T20:36:12.739423+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.04% price=47674.3
+- 更新: 2026-12-08T20:41:10.972215+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.10% price=47699.9
 - Funnel: target 1107 → liquid 126 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| PORTAL/USDT:USDT | +27.18% | $2,474,491.31 |
-| ENA/USDT:USDT | +22.63% | $21,356,213.59 |
-| MUBARAK/USDT:USDT | +8.24% | $1,658,768.15 |
-| SNXX/USDT:USDT | +8.03% | $43,643,460.71 |
-| EDEN/USDT:USDT | +7.59% | $6,934,736.03 |
+| PORTAL/USDT:USDT | +27.49% | $2,479,358.04 |
+| ENA/USDT:USDT | +23.53% | $21,545,482.26 |
+| SNXX/USDT:USDT | +8.44% | $44,304,259.89 |
+| EDEN/USDT:USDT | +8.31% | $6,953,831.15 |
+| MUBARAK/USDT:USDT | +8.08% | $1,659,122.28 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| EDEN/USDT:USDT | below_1h_threshold | +1.75% | +1.70% |
-| TAKE/USDT:USDT | below_1h_threshold | +1.65% | +1.61% |
-| PENDLE/USDT:USDT | below_1h_threshold | +1.35% | +1.31% |
-| ANTHROPIC/USDT:USDT | below_1h_threshold | +1.27% | +1.23% |
-| ENA/USDT:USDT | below_1h_threshold | +1.23% | +1.19% |
+| EDEN/USDT:USDT | below_1h_threshold | +2.57% | +2.48% |
+| ENA/USDT:USDT | below_1h_threshold | +1.93% | +1.84% |
+| TAKE/USDT:USDT | below_1h_threshold | +1.84% | +1.74% |
+| ETHFI/USDT:USDT | below_1h_threshold | +1.81% | +1.72% |
+| PENDLE/USDT:USDT | below_1h_threshold | +1.58% | +1.49% |
 
 ## 7. 次に見るべき不足
 
