@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-08T15:06:09.485614+00:00
+- generated_at: 2026-12-08T15:11:24.865859+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20735**
 
@@ -70,30 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-08T15:06:00.170134+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.41% price=46862.5
+- 更新: 2026-12-08T15:11:13.044101+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.38% price=46848.6
 - Funnel: target 1107 → liquid 132 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=1, invalid_ohlcv=0, errors=0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ZETA/USDT:USDT | +85.84% | $64,732,410.50 |
-| EDEN/USDT:USDT | +82.55% | $3,783,993.95 |
-| RIVER/USDT:USDT | +36.67% | $10,511,283.88 |
-| PORTAL/USDT:USDT | +31.56% | $1,056,655.14 |
-| INIT/USDT:USDT | +25.51% | $1,262,325.82 |
+| EDEN/USDT:USDT | +83.68% | $3,828,166.46 |
+| ZETA/USDT:USDT | +80.67% | $65,105,014.04 |
+| PORTAL/USDT:USDT | +36.13% | $1,116,280.08 |
+| RIVER/USDT:USDT | +35.82% | $10,601,532.93 |
+| TAKE/USDT:USDT | +25.93% | $1,217,251.52 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| SOXS/USDT:USDT | below_relative_strength | +5.01% | +4.60% |
-| EDEN/USDT:USDT | below_1h_threshold | +3.63% | +3.22% |
-| PLTRSTOCK/USDT:USDT | below_1h_threshold | +3.47% | +3.06% |
-| EVAA/USDT:USDT | below_1h_threshold | +3.26% | +2.85% |
-| MSFTSTOCK/USDT:USDT | below_1h_threshold | +3.20% | +2.79% |
+| EDEN/USDT:USDT | below_1h_threshold | +4.03% | +3.65% |
+| PORTAL/USDT:USDT | below_1h_threshold | +3.64% | +3.26% |
+| PLTRSTOCK/USDT:USDT | below_1h_threshold | +3.47% | +3.09% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +3.32% | +2.94% |
+| MSFTSTOCK/USDT:USDT | below_1h_threshold | +3.20% | +2.82% |
 
 ## 7. 次に見るべき不足
 
