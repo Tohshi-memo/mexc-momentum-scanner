@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-08T19:46:31.092906+00:00
+- generated_at: 2026-12-08T19:51:18.913042+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20751**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-08T19:46:16.027799+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.08% price=47642.1
+- 更新: 2026-12-08T19:51:08.055238+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.09% price=47645.1
 - Funnel: target 1107 → liquid 126 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| PORTAL/USDT:USDT | +27.56% | $2,469,437.93 |
-| ENA/USDT:USDT | +22.48% | $18,608,166.58 |
-| MUBARAK/USDT:USDT | +9.50% | $1,598,018.28 |
-| FF/USDT:USDT | +8.72% | $2,168,808.54 |
-| SNXX/USDT:USDT | +6.96% | $39,921,542.90 |
+| PORTAL/USDT:USDT | +26.25% | $2,480,570.55 |
+| ENA/USDT:USDT | +21.94% | $18,997,976.94 |
+| MUBARAK/USDT:USDT | +9.21% | $1,602,501.76 |
+| FF/USDT:USDT | +8.82% | $2,171,602.55 |
+| SNXX/USDT:USDT | +6.25% | $40,399,324.04 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| ENA/USDT:USDT | below_1h_threshold | +4.67% | +4.59% |
-| EVAA/USDT:USDT | below_1h_threshold | +3.58% | +3.49% |
-| FF/USDT:USDT | below_1h_threshold | +3.28% | +3.19% |
-| SNXX/USDT:USDT | below_1h_threshold | +3.15% | +3.07% |
-| MSTRSTOCK/USDT:USDT | below_1h_threshold | +3.05% | +2.97% |
+| ENA/USDT:USDT | below_1h_threshold | +4.70% | +4.61% |
+| FF/USDT:USDT | below_1h_threshold | +3.26% | +3.17% |
+| SNXX/USDT:USDT | below_1h_threshold | +3.15% | +3.06% |
+| MSTRSTOCK/USDT:USDT | below_1h_threshold | +3.05% | +2.96% |
+| SNDKSTOCK/USDT:USDT | below_1h_threshold | +1.50% | +1.41% |
 
 ## 7. 次に見るべき不足
 
