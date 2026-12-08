@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-08T17:11:26.136942+00:00
+- generated_at: 2026-12-08T17:16:30.365539+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20744**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-08T17:11:13.534988+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.24% price=46380.0
-- Funnel: target 1107 → liquid 127 → pre 50 → checked 50 → surge 2 → strict 0
-- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 94.8 >= 65=1, 4h RSI 70.2 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-08T17:16:17.623861+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.30% price=46406.5
+- Funnel: target 1107 → liquid 127 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| PORTAL/USDT:USDT | +30.57% | $1,688,865.06 |
-| EDEN/USDT:USDT | +15.36% | $5,490,588.13 |
-| ZETA/USDT:USDT | +9.72% | $72,270,186.65 |
-| MOVR/USDT:USDT | +5.26% | $1,799,305.83 |
-| BLESS/USDT:USDT | +3.30% | $21,518,368.35 |
+| PORTAL/USDT:USDT | +32.12% | $1,710,325.80 |
+| EDEN/USDT:USDT | +10.25% | $5,589,462.93 |
+| ZETA/USDT:USDT | +6.85% | $72,570,741.11 |
+| MOVR/USDT:USDT | +5.74% | $1,809,446.20 |
+| ENA/USDT:USDT | +2.90% | $10,157,242.19 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| OPENAI/USDT:USDT | below_1h_threshold | +2.25% | +2.01% |
-| FF/USDT:USDT | below_1h_threshold | +1.69% | +1.45% |
-| ANTHROPIC/USDT:USDT | below_1h_threshold | +1.37% | +1.13% |
-| KORU/USDT:USDT | below_1h_threshold | +1.17% | +0.93% |
-| ENA/USDT:USDT | below_1h_threshold | +1.13% | +0.89% |
+| ZETA/USDT:USDT | below_1h_threshold | +4.13% | +3.83% |
+| EDEN/USDT:USDT | below_1h_threshold | +3.42% | +3.12% |
+| OPENAI/USDT:USDT | below_1h_threshold | +2.59% | +2.29% |
+| LIT/USDT:USDT | below_1h_threshold | +1.95% | +1.65% |
+| ENA/USDT:USDT | below_1h_threshold | +1.83% | +1.53% |
 
 ## 7. 次に見るべき不足
 
