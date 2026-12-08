@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-08T18:41:41.954542+00:00
+- generated_at: 2026-12-08T18:46:20.039984+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20750**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-08T18:41:31.111691+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +1.39% price=47553.5
+- 更新: 2026-12-08T18:46:08.264004+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +1.38% price=47551.6
 - Funnel: target 1107 → liquid 130 → pre 50 → checked 50 → surge 1 → strict 0
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 70.6 >= 65=1
+- Strict後reject: 4h RSI 70.3 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| PORTAL/USDT:USDT | +28.80% | $2,181,917.66 |
-| ENA/USDT:USDT | +17.18% | $13,891,743.78 |
-| MOVR/USDT:USDT | +9.84% | $1,963,147.04 |
-| MUBARAK/USDT:USDT | +9.21% | $1,635,101.19 |
-| BLESS/USDT:USDT | +6.20% | $21,614,151.97 |
+| PORTAL/USDT:USDT | +29.18% | $2,191,778.37 |
+| ENA/USDT:USDT | +17.55% | $14,147,999.77 |
+| MUBARAK/USDT:USDT | +9.38% | $1,637,268.81 |
+| MOVR/USDT:USDT | +8.11% | $1,969,266.71 |
+| SNXX/USDT:USDT | +5.98% | $36,744,411.27 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| MOVR/USDT:USDT | below_1h_threshold | +4.34% | +2.95% |
-| ZRO/USDT:USDT | below_1h_threshold | +3.71% | +2.33% |
-| MUBARAK/USDT:USDT | below_1h_threshold | +3.41% | +2.02% |
-| MSTRSTOCK/USDT:USDT | below_1h_threshold | +2.83% | +1.44% |
-| ZEC/USDT:USDT | below_1h_threshold | +2.71% | +1.32% |
+| ZRO/USDT:USDT | below_1h_threshold | +4.44% | +3.06% |
+| MUBARAK/USDT:USDT | below_1h_threshold | +3.33% | +1.95% |
+| ZEC/USDT:USDT | below_1h_threshold | +3.20% | +1.82% |
+| MOVR/USDT:USDT | below_1h_threshold | +2.83% | +1.45% |
+| MSTRSTOCK/USDT:USDT | below_1h_threshold | +2.83% | +1.45% |
 
 ## 7. 次に見るべき不足
 
