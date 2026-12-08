@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-08T21:01:18.356806+00:00
+- generated_at: 2026-12-08T21:06:24.290021+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20751**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-08T21:01:06.076974+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.19% price=47395.3
+- 更新: 2026-12-08T21:06:09.705133+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.06% price=47455.4
 - Funnel: target 1107 → liquid 127 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| PORTAL/USDT:USDT | +27.56% | $2,444,695.94 |
-| ENA/USDT:USDT | +21.50% | $21,973,038.50 |
-| SNXX/USDT:USDT | +6.74% | $44,603,686.56 |
-| MUBARAK/USDT:USDT | +6.70% | $1,610,121.25 |
-| TAKE/USDT:USDT | +5.52% | $1,113,759.72 |
+| PORTAL/USDT:USDT | +27.41% | $2,456,850.69 |
+| ENA/USDT:USDT | +21.89% | $22,111,409.70 |
+| MUBARAK/USDT:USDT | +7.07% | $1,673,672.85 |
+| SNXX/USDT:USDT | +6.29% | $44,631,305.14 |
+| TAKE/USDT:USDT | +5.62% | $1,115,088.01 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| MRNASTOCK/USDT:USDT | below_1h_threshold | +2.23% | +2.42% |
-| AVGOSTOCK/USDT:USDT | below_1h_threshold | +1.13% | +1.32% |
-| TESLA/USDT:USDT | below_1h_threshold | +0.96% | +1.15% |
-| INTCSTOCK/USDT:USDT | below_1h_threshold | +0.78% | +0.97% |
-| PORTAL/USDT:USDT | below_1h_threshold | +0.55% | +0.73% |
+| MRNASTOCK/USDT:USDT | below_1h_threshold | +2.23% | +2.29% |
+| AVGOSTOCK/USDT:USDT | below_1h_threshold | +1.13% | +1.19% |
+| TESLA/USDT:USDT | below_1h_threshold | +0.96% | +1.02% |
+| INTCSTOCK/USDT:USDT | below_1h_threshold | +0.78% | +0.84% |
+| EDEN/USDT:USDT | below_1h_threshold | +0.72% | +0.78% |
 
 ## 7. 次に見るべき不足
 
