@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-08T13:16:29.849776+00:00
+- generated_at: 2026-12-08T13:21:21.790123+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20722**
 
@@ -63,38 +63,39 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8884件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8885件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `LIMIT_2PCT_LONG` (selected_by_causal_log_growth) / causal_score +0.000187 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-08T13:16:12.894670+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.31% price=47457.2
-- Funnel: target 1107 → liquid 129 → pre 50 → checked 50 → surge 1 → strict 1
+- 更新: 2026-12-08T13:21:09.906939+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.44% price=47394.1
+- Funnel: target 1107 → liquid 129 → pre 50 → checked 50 → surge 1 → strict 0
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 66.5 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| EDEN/USDT:USDT | +69.59% | $2,673,862.52 |
-| ZETA/USDT:USDT | +48.91% | $57,521,497.21 |
-| TAKE/USDT:USDT | +41.52% | $1,283,876.91 |
-| RIVER/USDT:USDT | +35.92% | $7,135,787.81 |
-| H/USDT:USDT | +18.54% | $1,332,225.95 |
+| EDEN/USDT:USDT | +69.69% | $2,697,035.52 |
+| ZETA/USDT:USDT | +57.88% | $57,873,408.03 |
+| TAKE/USDT:USDT | +38.36% | $1,287,520.24 |
+| RIVER/USDT:USDT | +35.48% | $7,219,429.12 |
+| H/USDT:USDT | +17.11% | $1,333,012.25 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| PIEVERSE/USDT:USDT | below_1h_threshold | +3.93% | +4.24% |
-| FIGHT/USDT:USDT | below_1h_threshold | +2.79% | +3.10% |
-| RIVER/USDT:USDT | below_1h_threshold | +2.46% | +2.77% |
-| TAKE/USDT:USDT | below_1h_threshold | +1.77% | +2.08% |
-| H/USDT:USDT | below_1h_threshold | +1.63% | +1.94% |
+| ENA/USDT:USDT | below_1h_threshold | +4.56% | +5.00% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +2.30% | +2.74% |
+| FIGHT/USDT:USDT | below_1h_threshold | +2.11% | +2.56% |
+| RIVER/USDT:USDT | below_1h_threshold | +1.87% | +2.31% |
+| EVAA/USDT:USDT | below_1h_threshold | +1.72% | +2.17% |
 
 ## 7. 次に見るべき不足
 
