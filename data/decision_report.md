@@ -1,13 +1,13 @@
 # Decision Report
 
-- generated_at: 2026-12-08T09:56:30.211431+00:00
+- generated_at: 2026-12-08T10:01:35.115437+00:00
 - source: `data/experiments.json` + archive=True
-- closed shadow trades: **20712**
+- closed shadow trades: **20713**
 
 ## 1. 今日の判断
 
 - 結論: **実行可能なMARKET SHORTは安全条件未達。LIMIT/LONGはシャドウで測り、実行側対応まではlive portfolioへ流さない。**
-- 全期間 MARKET基準: n=20712, expectancy=+0.02%
+- 全期間 MARKET基準: n=20713, expectancy=+0.02%
 - 直近20件 MARKET基準: n=20, expectancy=-0.39%
 - live採用条件: `MARKET`のみ / EV >= +0.20% / filled >= 10
 
@@ -24,8 +24,8 @@
 | LIMIT_8PCT | 4/20 | 20.0% | +3.93% | **+0.79%** |
 | LIMIT_9PCT | 3/20 | 15.0% | +4.00% | **+0.60%** |
 | LIMIT_10PCT | 3/20 | 15.0% | +4.00% | **+0.60%** |
-| LIMIT_ATR | 16/20 | 80.0% | +0.21% | **+0.17%** |
-| LIMIT_FIB1272 | 6/20 | 30.0% | +0.34% | **+0.10%** |
+| LIMIT_ATR | 17/20 | 85.0% | +0.67% | **+0.57%** |
+| LIMIT_FIB1272 | 7/20 | 35.0% | +1.44% | **+0.50%** |
 
 ### シャドウ上位 LONG
 
@@ -47,17 +47,17 @@
 ## 3. Safe Adaptive DryRun ($100)
 
 - 残高: **$2,473.53** / 初期 $100.00 (+2373.53%)
-- 確定: 8227件 (Win 2346 / Loss 2627 / Flat 3254) / skip 9046件
+- 確定: 8228件 (Win 2346 / Loss 2627 / Flat 3255) / skip 9046件
 - 成長率目線: 平均log +0.000390 / 幾何平均 +0.039% per trade / maxDD +9.04%
-- 次の候補: `LIMIT_3PCT_LONG` (selected_by_recent_avg_log_return) / risk 0.50% / daily stop 2.0% / DD stop 10.0%
-- 最新: ZETA/USDT:USDT `LIMIT_FIB1272_LONG` EXPIRED account +0.00% 残高後 $2,473.53
+- 次の候補: `LIMIT_1PCT_LONG` (selected_by_recent_avg_log_return) / risk 0.50% / daily stop 2.0% / DD stop 10.0%
+- 最新: FF/USDT:USDT `LIMIT_BB3S` EXPIRED account +0.00% 残高後 $2,473.53
 
 ## 4. Robust Adaptive DryRun ($100)
 
 - 残高: **$535.56** / 初期 $100.00 (+435.56%)
-- 確定: 5692件 (Win 1510 / Loss 1194 / Flat 2988) / skip 8431件
+- 確定: 5692件 (Win 1510 / Loss 1194 / Flat 2988) / skip 8432件
 - 成長率目線: 平均log +0.000295 / 幾何平均 +0.029% per trade / maxDD +4.29%
-- 次の候補: `LIMIT_1PCT_LONG` (selected_by_robust_growth_score) / robust_score +0.0198 / risk 0.35% / cost 0.15% / daily stop 1.5% / DD stop 8.0%
+- 次の候補: `LIMIT_1PCT_LONG` (selected_by_robust_growth_score) / robust_score +0.0202 / risk 0.35% / cost 0.15% / daily stop 1.5% / DD stop 8.0%
 - 最新: ZETA/USDT:USDT `LIMIT_6PCT` EXPIRED account +0.00% 残高後 $535.56
 
 ## 5. Causal Adaptive DryRun ($100)
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-08T09:56:15.023199+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.48% price=47552.8
-- Funnel: target 1105 → liquid 132 → pre 50 → checked 50 → surge 2 → strict 1
-- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 66.2 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-08T10:01:20.667895+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.05% price=47482.5
+- Funnel: target 1105 → liquid 130 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ZETA/USDT:USDT | +117.24% | $43,790,158.36 |
-| EDEN/USDT:USDT | +64.99% | $1,560,546.96 |
-| TAKE/USDT:USDT | +39.53% | $1,474,063.60 |
-| H/USDT:USDT | +25.76% | $1,062,561.16 |
-| APE/USDT:USDT | +21.95% | $3,625,410.94 |
+| ZETA/USDT:USDT | +107.22% | $44,212,485.29 |
+| EDEN/USDT:USDT | +56.09% | $1,595,912.03 |
+| TAKE/USDT:USDT | +40.47% | $1,475,212.74 |
+| H/USDT:USDT | +22.47% | $1,045,025.16 |
+| RIVER/USDT:USDT | +21.95% | $4,235,424.25 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| RIVER/USDT:USDT | below_1h_threshold | +4.78% | +5.26% |
-| ZETA/USDT:USDT | below_1h_threshold | +3.30% | +3.79% |
-| SKYAI/USDT:USDT | below_1h_threshold | +2.82% | +3.30% |
-| AAVE/USDT:USDT | below_1h_threshold | +2.44% | +2.92% |
-| KAS/USDT:USDT | below_1h_threshold | +2.41% | +2.89% |
+| BTW/USDT:USDT | below_1h_threshold | +1.13% | +1.18% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +0.94% | +1.00% |
+| KAS/USDT:USDT | below_1h_threshold | +0.74% | +0.79% |
+| ZKSYNC/USDT:USDT | below_1h_threshold | +0.27% | +0.32% |
+| SKYAI/USDT:USDT | below_1h_threshold | +0.24% | +0.29% |
 
 ## 7. 次に見るべき不足
 
