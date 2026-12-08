@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-08T18:16:27.098825+00:00
+- generated_at: 2026-12-08T18:21:36.328632+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20750**
 
@@ -63,37 +63,39 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8911件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8912件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `LIMIT_2PCT_LONG` (selected_by_causal_log_growth) / causal_score +0.000152 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-08T18:16:15.097021+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +1.27% price=47500.0
-- Funnel: target 1107 → liquid 128 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=1, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-08T18:21:21.658872+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.89% price=47319.0
+- Funnel: target 1107 → liquid 128 → pre 50 → checked 50 → surge 1 → strict 0
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 68.7 >= 65=1
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| PORTAL/USDT:USDT | +29.03% | $2,100,373.13 |
-| ENA/USDT:USDT | +15.11% | $12,110,208.97 |
-| EDEN/USDT:USDT | +8.67% | $6,301,557.75 |
-| BLESS/USDT:USDT | +7.28% | $21,352,232.16 |
-| MUBARAK/USDT:USDT | +6.95% | $1,509,123.96 |
+| PORTAL/USDT:USDT | +31.19% | $2,119,651.13 |
+| ENA/USDT:USDT | +15.37% | $12,587,486.21 |
+| MUBARAK/USDT:USDT | +7.78% | $1,511,634.03 |
+| EDEN/USDT:USDT | +6.68% | $6,327,096.49 |
+| MOVR/USDT:USDT | +6.28% | $1,940,203.67 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| ENA/USDT:USDT | below_relative_strength | +5.89% | +4.62% |
-| ZRO/USDT:USDT | below_1h_threshold | +3.47% | +2.19% |
-| ANTHROPIC/USDT:USDT | below_1h_threshold | +3.40% | +2.13% |
-| ZEC/USDT:USDT | below_1h_threshold | +3.33% | +2.06% |
-| MSTRSTOCK/USDT:USDT | below_1h_threshold | +2.83% | +1.56% |
+| ANTHROPIC/USDT:USDT | below_1h_threshold | +3.40% | +2.51% |
+| ZRO/USDT:USDT | below_1h_threshold | +3.13% | +2.24% |
+| MSTRSTOCK/USDT:USDT | below_1h_threshold | +2.83% | +1.94% |
+| ZEC/USDT:USDT | below_1h_threshold | +2.65% | +1.77% |
+| FF/USDT:USDT | below_1h_threshold | +2.50% | +1.61% |
 
 ## 7. 次に見るべき不足
 
