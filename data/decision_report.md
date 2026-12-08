@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-08T05:11:15.686001+00:00
+- generated_at: 2026-12-08T05:16:17.097549+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20694**
 
@@ -63,37 +63,39 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8856件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8857件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `LIMIT_2PCT_LONG` (selected_by_causal_log_growth) / causal_score +0.000113 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-08T05:11:03.927236+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.24% price=47185.6
-- Funnel: target 1111 → liquid 127 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-08T05:16:06.861275+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.15% price=47368.7
+- Funnel: target 1111 → liquid 127 → pre 50 → checked 50 → surge 1 → strict 0
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 76.8 >= 65=1
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ZETA/USDT:USDT | +49.00% | $26,777,643.57 |
-| BB/USDT:USDT | +24.24% | $5,952,013.18 |
-| BTW/USDT:USDT | +14.19% | $12,468,338.15 |
-| PIEVERSE/USDT:USDT | +12.16% | $9,494,331.16 |
-| ZHIPUSTOCK/USDT:USDT | +12.12% | $4,634,780.23 |
+| ZETA/USDT:USDT | +56.15% | $27,001,719.40 |
+| BB/USDT:USDT | +25.17% | $5,970,181.15 |
+| BTW/USDT:USDT | +14.20% | $12,483,164.28 |
+| ZHIPUSTOCK/USDT:USDT | +12.46% | $4,667,937.74 |
+| PIEVERSE/USDT:USDT | +11.86% | $9,503,499.18 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| ZETA/USDT:USDT | below_1h_threshold | +3.08% | +3.31% |
-| STRK/USDT:USDT | below_1h_threshold | +1.99% | +2.22% |
-| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +1.82% | +2.05% |
-| PIEVERSE/USDT:USDT | below_1h_threshold | +1.58% | +1.81% |
-| KORU/USDT:USDT | below_1h_threshold | +1.25% | +1.49% |
+| STRK/USDT:USDT | below_1h_threshold | +3.50% | +3.35% |
+| CKB/USDT:USDT | below_1h_threshold | +2.83% | +2.68% |
+| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +1.82% | +1.67% |
+| FIGHT/USDT:USDT | below_1h_threshold | +1.76% | +1.61% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +1.55% | +1.40% |
 
 ## 7. 次に見るべき不足
 
