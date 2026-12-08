@@ -1,13 +1,13 @@
 # Decision Report
 
-- generated_at: 2026-12-08T08:11:27.972163+00:00
+- generated_at: 2026-12-08T08:16:34.305651+00:00
 - source: `data/experiments.json` + archive=True
-- closed shadow trades: **20704**
+- closed shadow trades: **20705**
 
 ## 1. 今日の判断
 
 - 結論: **実行可能なMARKET SHORTは安全条件未達。LIMIT/LONGはシャドウで測り、実行側対応まではlive portfolioへ流さない。**
-- 全期間 MARKET基準: n=20704, expectancy=+0.02%
+- 全期間 MARKET基準: n=20705, expectancy=+0.02%
 - 直近20件 MARKET基準: n=20, expectancy=-0.94%
 - live採用条件: `MARKET`のみ / EV >= +0.20% / filled >= 10
 
@@ -46,18 +46,18 @@
 
 ## 3. Safe Adaptive DryRun ($100)
 
-- 残高: **$2,473.71** / 初期 $100.00 (+2373.71%)
-- 確定: 8219件 (Win 2345 / Loss 2625 / Flat 3249) / skip 9046件
+- 残高: **$2,461.35** / 初期 $100.00 (+2361.35%)
+- 確定: 8220件 (Win 2345 / Loss 2626 / Flat 3249) / skip 9046件
 - 成長率目線: 平均log +0.000390 / 幾何平均 +0.039% per trade / maxDD +9.04%
 - 次の候補: `LIMIT_1PCT_LONG` (selected_by_recent_avg_log_return) / risk 0.50% / daily stop 2.0% / DD stop 10.0%
-- 最新: ZETA/USDT:USDT `LIMIT_BB3S` EXPIRED account +0.00% 残高後 $2,473.71
+- 最新: EVAA/USDT:USDT `LIMIT_FIB1272_LONG` SL_HIT account -0.50% 残高後 $2,461.35
 
 ## 4. Robust Adaptive DryRun ($100)
 
 - 残高: **$535.56** / 初期 $100.00 (+435.56%)
-- 確定: 5692件 (Win 1510 / Loss 1194 / Flat 2988) / skip 8423件
+- 確定: 5692件 (Win 1510 / Loss 1194 / Flat 2988) / skip 8424件
 - 成長率目線: 平均log +0.000295 / 幾何平均 +0.029% per trade / maxDD +4.29%
-- 次の候補: `LIMIT_1PCT_LONG` (selected_by_robust_growth_score) / robust_score +0.0451 / risk 0.35% / cost 0.15% / daily stop 1.5% / DD stop 8.0%
+- 次の候補: `LIMIT_1PCT_LONG` (selected_by_robust_growth_score) / robust_score +0.0271 / risk 0.35% / cost 0.15% / daily stop 1.5% / DD stop 8.0%
 - 最新: ZETA/USDT:USDT `LIMIT_6PCT` EXPIRED account +0.00% 残高後 $535.56
 
 ## 5. Causal Adaptive DryRun ($100)
@@ -65,35 +65,36 @@
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
 - 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8870件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
-- 次の候補: `LIMIT_2PCT_LONG` (selected_by_causal_log_growth) / causal_score +0.000140 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
+- 次の候補: `LIMIT_2PCT_LONG` (selected_by_causal_log_growth) / causal_score +0.000132 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-08T08:11:13.945514+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.15% price=47521.3
-- Funnel: target 1111 → liquid 130 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-08T08:16:17.467606+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.00% price=47594.0
+- Funnel: target 1111 → liquid 131 → pre 50 → checked 50 → surge 1 → strict 1
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ZETA/USDT:USDT | +100.00% | $35,141,136.59 |
-| EDEN/USDT:USDT | +57.80% | $1,082,898.37 |
-| TAKE/USDT:USDT | +47.78% | $1,340,765.39 |
-| APE/USDT:USDT | +27.10% | $3,276,789.82 |
-| BB/USDT:USDT | +19.11% | $6,482,982.90 |
+| ZETA/USDT:USDT | +102.10% | $35,471,991.56 |
+| EDEN/USDT:USDT | +60.31% | $1,097,219.47 |
+| TAKE/USDT:USDT | +47.95% | $1,347,466.92 |
+| APE/USDT:USDT | +25.20% | $3,293,955.53 |
+| BB/USDT:USDT | +18.74% | $6,495,054.01 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| AVAAI/USDT:USDT | below_1h_threshold | +2.71% | +2.86% |
-| FIGHT/USDT:USDT | below_1h_threshold | +1.89% | +2.04% |
-| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +0.91% | +1.06% |
-| TAKE/USDT:USDT | below_1h_threshold | +0.60% | +0.75% |
-| PONS/USDT:USDT | below_1h_threshold | +0.54% | +0.69% |
+| FIGHT/USDT:USDT | below_1h_threshold | +1.66% | +1.66% |
+| EDEN/USDT:USDT | below_1h_threshold | +1.61% | +1.61% |
+| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +0.91% | +0.91% |
+| TAKE/USDT:USDT | below_1h_threshold | +0.71% | +0.71% |
+| INTCSTOCK/USDT:USDT | below_1h_threshold | +0.38% | +0.38% |
 
 ## 7. 次に見るべき不足
 
