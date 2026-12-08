@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-08T02:51:39.249854+00:00
+- generated_at: 2026-12-08T02:56:44.250111+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20687**
 
@@ -63,38 +63,39 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8848件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8850件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `LIMIT_9PCT_LONG` (selected_by_causal_log_growth) / causal_score +0.000071 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-08T02:51:20.394593+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.30% price=46990.9
-- Funnel: target 1111 → liquid 131 → pre 50 → checked 50 → surge 2 → strict 2
-- Surge前reject: below_1h_threshold=47, below_relative_strength=1, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-08T02:56:29.073862+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.06% price=46880.1
+- Funnel: target 1111 → liquid 131 → pre 50 → checked 50 → surge 3 → strict 2
+- Surge前reject: below_1h_threshold=47, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 71.9 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| SNXX/USDT:USDT | +703.74% | $34,928,539.37 |
-| BB/USDT:USDT | +29.66% | $5,507,702.80 |
-| ZETA/USDT:USDT | +29.32% | $23,491,805.71 |
-| BTW/USDT:USDT | +17.90% | $13,000,553.62 |
-| PIEVERSE/USDT:USDT | +10.15% | $9,412,850.15 |
+| BB/USDT:USDT | +29.79% | $5,513,978.25 |
+| ZETA/USDT:USDT | +28.70% | $23,574,451.50 |
+| BTW/USDT:USDT | +17.72% | $13,016,084.85 |
+| PIEVERSE/USDT:USDT | +10.38% | $9,425,906.91 |
+| EVAA/USDT:USDT | +8.06% | $13,686,152.39 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| BLESS/USDT:USDT | below_relative_strength | +5.23% | +4.93% |
-| CKB/USDT:USDT | below_1h_threshold | +3.78% | +3.48% |
-| EVAA/USDT:USDT | below_1h_threshold | +3.30% | +3.00% |
-| SKYAI/USDT:USDT | below_1h_threshold | +2.98% | +2.68% |
-| RIVER/USDT:USDT | below_1h_threshold | +2.79% | +2.50% |
+| CKB/USDT:USDT | below_1h_threshold | +4.42% | +4.36% |
+| EVAA/USDT:USDT | below_1h_threshold | +3.65% | +3.59% |
+| SKYAI/USDT:USDT | below_1h_threshold | +3.47% | +3.41% |
+| ALGO/USDT:USDT | below_1h_threshold | +3.33% | +3.26% |
+| AVAAI/USDT:USDT | below_1h_threshold | +3.27% | +3.21% |
 
 ## 7. 次に見るべき不足
 
