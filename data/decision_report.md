@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-08T18:56:31.506352+00:00
+- generated_at: 2026-12-08T19:01:33.653749+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20750**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-08T18:56:16.422647+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +1.49% price=47602.1
-- Funnel: target 1107 → liquid 131 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=48, below_relative_strength=1, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 69.7 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-08T19:01:22.009557+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.02% price=47592.3
+- Funnel: target 1107 → liquid 126 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| PORTAL/USDT:USDT | +25.32% | $2,287,213.36 |
-| ENA/USDT:USDT | +16.27% | $14,484,103.68 |
-| MUBARAK/USDT:USDT | +9.63% | $1,659,803.21 |
-| SNXX/USDT:USDT | +6.19% | $37,567,179.55 |
-| MSTRSTOCK/USDT:USDT | +6.15% | $18,566,525.29 |
+| PORTAL/USDT:USDT | +31.27% | $2,320,065.22 |
+| ENA/USDT:USDT | +16.68% | $14,272,404.56 |
+| MUBARAK/USDT:USDT | +10.38% | $1,473,541.96 |
+| SNXX/USDT:USDT | +6.21% | $35,783,284.26 |
+| BLESS/USDT:USDT | +5.97% | $17,801,960.33 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| H/USDT:USDT | below_relative_strength | +5.26% | +3.77% |
-| ZRO/USDT:USDT | below_1h_threshold | +4.07% | +2.58% |
-| MUBARAK/USDT:USDT | below_1h_threshold | +3.85% | +2.36% |
-| FF/USDT:USDT | below_1h_threshold | +3.42% | +1.93% |
-| ZEC/USDT:USDT | below_1h_threshold | +3.34% | +1.84% |
+| SNXX/USDT:USDT | below_1h_threshold | +3.15% | +3.18% |
+| MSTRSTOCK/USDT:USDT | below_1h_threshold | +3.05% | +3.08% |
+| SNDKSTOCK/USDT:USDT | below_1h_threshold | +1.50% | +1.52% |
+| CRCLSTOCK/USDT:USDT | below_1h_threshold | +1.43% | +1.45% |
+| NBISSTOCK/USDT:USDT | below_1h_threshold | +1.02% | +1.04% |
 
 ## 7. 次に見るべき不足
 
