@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-08T19:41:37.430092+00:00
+- generated_at: 2026-12-08T19:46:31.092906+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20751**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-08T19:41:19.143234+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.25% price=47723.1
-- Funnel: target 1107 → liquid 126 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 74.5 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-08T19:46:16.027799+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.08% price=47642.1
+- Funnel: target 1107 → liquid 126 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| PORTAL/USDT:USDT | +26.71% | $2,447,195.36 |
-| ENA/USDT:USDT | +23.43% | $18,317,585.33 |
-| MUBARAK/USDT:USDT | +9.79% | $1,590,876.44 |
-| FF/USDT:USDT | +8.87% | $2,166,144.40 |
-| SNXX/USDT:USDT | +7.42% | $39,522,473.39 |
+| PORTAL/USDT:USDT | +27.56% | $2,469,437.93 |
+| ENA/USDT:USDT | +22.48% | $18,608,166.58 |
+| MUBARAK/USDT:USDT | +9.50% | $1,598,018.28 |
+| FF/USDT:USDT | +8.72% | $2,168,808.54 |
+| SNXX/USDT:USDT | +6.96% | $39,921,542.90 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| FF/USDT:USDT | below_1h_threshold | +3.32% | +3.07% |
-| SNXX/USDT:USDT | below_1h_threshold | +3.15% | +2.90% |
-| MSTRSTOCK/USDT:USDT | below_1h_threshold | +3.05% | +2.80% |
-| TAKE/USDT:USDT | below_1h_threshold | +1.54% | +1.28% |
-| SNDKSTOCK/USDT:USDT | below_1h_threshold | +1.50% | +1.24% |
+| ENA/USDT:USDT | below_1h_threshold | +4.67% | +4.59% |
+| EVAA/USDT:USDT | below_1h_threshold | +3.58% | +3.49% |
+| FF/USDT:USDT | below_1h_threshold | +3.28% | +3.19% |
+| SNXX/USDT:USDT | below_1h_threshold | +3.15% | +3.07% |
+| MSTRSTOCK/USDT:USDT | below_1h_threshold | +3.05% | +2.97% |
 
 ## 7. 次に見るべき不足
 
