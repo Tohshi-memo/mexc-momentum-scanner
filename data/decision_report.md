@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-08T05:56:36.571519+00:00
+- generated_at: 2026-12-08T06:01:12.017015+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20697**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-08T05:56:16.620686+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.58% price=47573.1
-- Funnel: target 1111 → liquid 128 → pre 50 → checked 50 → surge 2 → strict 1
-- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 80.3 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-08T06:01:03.204258+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.08% price=47493.3
+- Funnel: target 1111 → liquid 127 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ZETA/USDT:USDT | +78.83% | $29,092,247.15 |
-| BB/USDT:USDT | +27.21% | $6,121,363.91 |
-| APE/USDT:USDT | +21.13% | $1,114,603.55 |
-| BTW/USDT:USDT | +18.02% | $12,696,579.30 |
-| PIEVERSE/USDT:USDT | +12.74% | $9,653,125.82 |
+| ZETA/USDT:USDT | +77.68% | $29,181,816.52 |
+| BB/USDT:USDT | +26.63% | $6,122,498.74 |
+| APE/USDT:USDT | +23.84% | $1,125,894.02 |
+| BTW/USDT:USDT | +19.01% | $12,488,627.22 |
+| PIEVERSE/USDT:USDT | +13.39% | $9,608,041.72 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| AZTEC/USDT:USDT | below_1h_threshold | +4.89% | +4.31% |
-| AKE/USDT:USDT | below_1h_threshold | +2.95% | +2.36% |
-| AVAAI/USDT:USDT | below_1h_threshold | +2.70% | +2.12% |
-| RIVER/USDT:USDT | below_1h_threshold | +2.43% | +1.84% |
-| PIEVERSE/USDT:USDT | below_1h_threshold | +2.27% | +1.69% |
+| ZETA/USDT:USDT | below_1h_threshold | +1.68% | +1.76% |
+| SOXL/USDT:USDT | below_1h_threshold | +1.36% | +1.45% |
+| MVLL/USDT:USDT | below_1h_threshold | +1.27% | +1.35% |
+| CRWVSTOCK/USDT:USDT | below_1h_threshold | +1.23% | +1.31% |
+| KORU/USDT:USDT | below_1h_threshold | +1.07% | +1.16% |
 
 ## 7. 次に見るべき不足
 
