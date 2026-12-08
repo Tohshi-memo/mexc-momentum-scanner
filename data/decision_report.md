@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-08T05:41:27.095687+00:00
+- generated_at: 2026-12-08T05:46:15.528426+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20696**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-08T05:41:11.996780+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.14% price=47230.8
-- Funnel: target 1111 → liquid 128 → pre 50 → checked 50 → surge 2 → strict 0
-- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 78.9 >= 65=1, 4h RSI 65.7 >= 65=1
+- 更新: 2026-12-08T05:46:06.101562+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.11% price=47349.1
+- Funnel: target 1111 → liquid 128 → pre 50 → checked 50 → surge 1 → strict 0
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 78.8 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ZETA/USDT:USDT | +69.88% | $28,471,619.97 |
-| BB/USDT:USDT | +28.25% | $6,078,462.93 |
-| APE/USDT:USDT | +19.24% | $1,044,438.06 |
-| BTW/USDT:USDT | +17.39% | $12,612,550.94 |
-| ZHIPUSTOCK/USDT:USDT | +11.79% | $4,836,285.40 |
+| ZETA/USDT:USDT | +69.98% | $28,564,466.72 |
+| BB/USDT:USDT | +26.23% | $6,097,433.92 |
+| APE/USDT:USDT | +17.88% | $1,078,471.20 |
+| BTW/USDT:USDT | +17.64% | $12,659,646.23 |
+| ZHIPUSTOCK/USDT:USDT | +11.35% | $4,853,574.95 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| STRK/USDT:USDT | below_1h_threshold | +3.78% | +3.92% |
-| APE/USDT:USDT | below_1h_threshold | +3.77% | +3.91% |
-| AZTEC/USDT:USDT | below_1h_threshold | +2.45% | +2.59% |
-| BB/USDT:USDT | below_1h_threshold | +2.44% | +2.58% |
-| AVAAI/USDT:USDT | below_1h_threshold | +2.12% | +2.26% |
+| CKB/USDT:USDT | below_1h_threshold | +3.24% | +3.13% |
+| AVAAI/USDT:USDT | below_1h_threshold | +3.02% | +2.91% |
+| AZTEC/USDT:USDT | below_1h_threshold | +2.66% | +2.55% |
+| APE/USDT:USDT | below_1h_threshold | +2.59% | +2.48% |
+| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +1.82% | +1.71% |
 
 ## 7. 次に見るべき不足
 
