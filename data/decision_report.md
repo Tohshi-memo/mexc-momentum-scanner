@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-08T12:36:25.911989+00:00
+- generated_at: 2026-12-08T12:41:30.371562+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20720**
 
@@ -63,37 +63,38 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8882件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8883件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `LIMIT_2PCT_LONG` (selected_by_causal_log_growth) / causal_score +0.000113 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-08T12:36:12.230323+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.21% price=47748.1
-- Funnel: target 1107 → liquid 129 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-08T12:41:15.994287+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.28% price=47714.5
+- Funnel: target 1107 → liquid 129 → pre 50 → checked 50 → surge 1 → strict 1
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| EDEN/USDT:USDT | +68.96% | $2,407,614.14 |
-| ZETA/USDT:USDT | +64.31% | $56,044,710.47 |
-| TAKE/USDT:USDT | +39.40% | $1,310,067.90 |
-| RIVER/USDT:USDT | +31.42% | $6,386,242.34 |
-| NMR/USDT:USDT | +19.59% | $1,465,991.62 |
+| EDEN/USDT:USDT | +68.08% | $2,451,385.05 |
+| ZETA/USDT:USDT | +64.86% | $56,177,350.32 |
+| TAKE/USDT:USDT | +40.45% | $1,322,204.01 |
+| RIVER/USDT:USDT | +32.03% | $6,503,502.08 |
+| NMR/USDT:USDT | +18.58% | $1,468,152.61 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| SNXX/USDT:USDT | below_1h_threshold | +2.14% | +2.35% |
-| SOXL/USDT:USDT | below_1h_threshold | +1.78% | +1.99% |
-| KORU/USDT:USDT | below_1h_threshold | +1.68% | +1.89% |
-| MVLL/USDT:USDT | below_1h_threshold | +1.67% | +1.88% |
-| MUU/USDT:USDT | below_1h_threshold | +1.50% | +1.71% |
+| EVAA/USDT:USDT | below_1h_threshold | +2.16% | +2.44% |
+| SNXX/USDT:USDT | below_1h_threshold | +2.14% | +2.42% |
+| SOXL/USDT:USDT | below_1h_threshold | +1.78% | +2.06% |
+| KORU/USDT:USDT | below_1h_threshold | +1.68% | +1.96% |
+| MVLL/USDT:USDT | below_1h_threshold | +1.67% | +1.95% |
 
 ## 7. 次に見るべき不足
 
