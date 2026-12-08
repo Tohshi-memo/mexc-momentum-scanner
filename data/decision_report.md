@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-08T14:51:31.633017+00:00
+- generated_at: 2026-12-08T14:56:31.065482+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20735**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-08T14:51:15.981600+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -1.42% price=46932.4
+- 更新: 2026-12-08T14:56:20.844819+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -1.46% price=46915.9
 - Funnel: target 1107 → liquid 136 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ZETA/USDT:USDT | +99.18% | $66,302,256.32 |
-| EDEN/USDT:USDT | +76.95% | $3,629,324.31 |
-| RIVER/USDT:USDT | +37.13% | $10,228,344.83 |
-| INIT/USDT:USDT | +36.27% | $1,153,593.02 |
-| TAKE/USDT:USDT | +36.21% | $1,180,145.31 |
+| ZETA/USDT:USDT | +92.01% | $66,788,825.58 |
+| EDEN/USDT:USDT | +78.18% | $3,675,906.33 |
+| TAKE/USDT:USDT | +36.96% | $1,181,994.00 |
+| RIVER/USDT:USDT | +35.50% | $10,444,845.78 |
+| PORTAL/USDT:USDT | +30.73% | $1,060,030.20 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| EVAA/USDT:USDT | below_1h_threshold | +4.87% | +6.30% |
-| NMR/USDT:USDT | below_1h_threshold | +3.55% | +4.97% |
-| SKYAI/USDT:USDT | below_1h_threshold | +0.90% | +2.33% |
-| OPENAI/USDT:USDT | below_1h_threshold | +0.42% | +1.84% |
-| RIVER/USDT:USDT | below_1h_threshold | +0.30% | +1.72% |
+| EVAA/USDT:USDT | below_1h_threshold | +3.85% | +5.31% |
+| NMR/USDT:USDT | below_1h_threshold | +3.62% | +5.07% |
+| BTW/USDT:USDT | below_1h_threshold | +0.89% | +2.34% |
+| SILVER/USDT:USDT | below_1h_threshold | +0.55% | +2.01% |
+| OPENAI/USDT:USDT | below_1h_threshold | +0.49% | +1.94% |
 
 ## 7. 次に見るべき不足
 
