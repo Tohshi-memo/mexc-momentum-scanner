@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-08T04:36:35.460317+00:00
+- generated_at: 2026-12-08T04:41:16.005536+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20693**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-08T04:36:22.332290+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.28% price=47176.9
-- Funnel: target 1111 → liquid 129 → pre 50 → checked 50 → surge 2 → strict 1
-- Surge前reject: below_1h_threshold=47, below_relative_strength=1, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 73.7 >= 65=1
+- 更新: 2026-12-08T04:41:06.199248+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.22% price=47145.6
+- Funnel: target 1111 → liquid 129 → pre 50 → checked 50 → surge 1 → strict 0
+- Surge前reject: below_1h_threshold=48, below_relative_strength=1, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 74.0 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ZETA/USDT:USDT | +40.22% | $25,613,544.01 |
-| BB/USDT:USDT | +22.94% | $5,823,387.55 |
-| BTW/USDT:USDT | +16.20% | $12,644,348.49 |
-| ZHIPUSTOCK/USDT:USDT | +14.29% | $4,386,375.01 |
-| BLESS/USDT:USDT | +9.51% | $22,110,560.51 |
+| ZETA/USDT:USDT | +41.78% | $25,829,431.45 |
+| BB/USDT:USDT | +23.39% | $5,835,378.88 |
+| BTW/USDT:USDT | +15.63% | $12,656,563.88 |
+| ZHIPUSTOCK/USDT:USDT | +15.04% | $4,392,655.97 |
+| BLESS/USDT:USDT | +9.78% | $22,157,443.27 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| SNXX/USDT:USDT | below_relative_strength | +5.20% | +4.92% |
-| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +3.11% | +2.83% |
-| AKE/USDT:USDT | below_1h_threshold | +1.60% | +1.32% |
-| LTC/USDT:USDT | below_1h_threshold | +1.13% | +0.85% |
-| AZTEC/USDT:USDT | below_1h_threshold | +1.08% | +0.79% |
+| SNXX/USDT:USDT | below_relative_strength | +5.20% | +4.99% |
+| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +3.11% | +2.89% |
+| FIGHT/USDT:USDT | below_1h_threshold | +2.70% | +2.48% |
+| LTC/USDT:USDT | below_1h_threshold | +1.39% | +1.17% |
+| OPENAI/USDT:USDT | below_1h_threshold | +0.78% | +0.56% |
 
 ## 7. 次に見るべき不足
 
