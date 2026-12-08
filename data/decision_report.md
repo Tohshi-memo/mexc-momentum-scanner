@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-08T15:26:16.371514+00:00
+- generated_at: 2026-12-08T15:31:23.355177+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20735**
 
@@ -70,31 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-08T15:26:04.727965+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.12% price=46615.5
-- Funnel: target 1107 → liquid 133 → pre 50 → checked 50 → surge 1 → strict 1
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-08T15:31:11.292473+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.17% price=46750.1
+- Funnel: target 1107 → liquid 134 → pre 50 → checked 49 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=48, below_relative_strength=1, invalid_ohlcv=0, errors=1
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| EDEN/USDT:USDT | +84.39% | $3,992,550.64 |
-| ZETA/USDT:USDT | +74.88% | $66,101,833.12 |
-| PORTAL/USDT:USDT | +35.09% | $1,130,796.90 |
-| RIVER/USDT:USDT | +34.26% | $11,140,536.49 |
-| INIT/USDT:USDT | +23.52% | $1,401,398.54 |
+| EDEN/USDT:USDT | +83.23% | $4,027,168.45 |
+| ZETA/USDT:USDT | +76.13% | $66,275,189.13 |
+| AGT/USDT:USDT | +36.48% | $1,007,051.53 |
+| RIVER/USDT:USDT | +36.34% | $11,407,646.21 |
+| PORTAL/USDT:USDT | +35.61% | $1,131,366.29 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| EDEN/USDT:USDT | below_1h_threshold | +4.43% | +4.55% |
-| PLTRSTOCK/USDT:USDT | below_1h_threshold | +3.47% | +3.59% |
-| MSFTSTOCK/USDT:USDT | below_1h_threshold | +3.20% | +3.32% |
-| PIEVERSE/USDT:USDT | below_1h_threshold | +2.89% | +3.01% |
-| PORTAL/USDT:USDT | below_1h_threshold | +2.85% | +2.97% |
+| SOXS/USDT:USDT | below_relative_strength | +5.01% | +4.84% |
+| AKE/USDT:USDT | below_1h_threshold | +4.44% | +4.28% |
+| EDEN/USDT:USDT | below_1h_threshold | +3.77% | +3.60% |
+| PLTRSTOCK/USDT:USDT | below_1h_threshold | +3.47% | +3.30% |
+| PORTAL/USDT:USDT | below_1h_threshold | +3.24% | +3.07% |
 
 ## 7. 次に見るべき不足
 
