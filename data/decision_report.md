@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-08T11:46:25.453553+00:00
+- generated_at: 2026-12-08T11:51:24.186575+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20719**
 
@@ -70,30 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-08T11:46:14.896153+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.62% price=47838.5
-- Funnel: target 1107 → liquid 130 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=1, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-08T11:51:10.343680+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.64% price=47846.3
+- Funnel: target 1107 → liquid 130 → pre 50 → checked 50 → surge 1 → strict 0
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 91.3 >= 65=1
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| EDEN/USDT:USDT | +75.11% | $2,102,341.23 |
-| ZETA/USDT:USDT | +71.65% | $52,745,611.93 |
-| TAKE/USDT:USDT | +38.84% | $1,362,210.46 |
-| RIVER/USDT:USDT | +26.26% | $5,183,521.97 |
-| APE/USDT:USDT | +21.13% | $3,984,237.42 |
+| EDEN/USDT:USDT | +76.42% | $2,142,756.76 |
+| ZETA/USDT:USDT | +74.24% | $53,268,521.86 |
+| TAKE/USDT:USDT | +38.36% | $1,362,984.05 |
+| RIVER/USDT:USDT | +26.66% | $5,309,267.66 |
+| APE/USDT:USDT | +20.59% | $3,991,396.48 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| EDEN/USDT:USDT | below_relative_strength | +5.23% | +4.61% |
-| FIGHT/USDT:USDT | below_1h_threshold | +3.40% | +2.78% |
-| PUMPFUN/USDT:USDT | below_1h_threshold | +1.66% | +1.04% |
-| AAVE/USDT:USDT | below_1h_threshold | +1.61% | +0.99% |
-| USELESS/USDT:USDT | below_1h_threshold | +1.50% | +0.88% |
+| FIGHT/USDT:USDT | below_1h_threshold | +4.24% | +3.60% |
+| AAVE/USDT:USDT | below_1h_threshold | +2.16% | +1.52% |
+| USELESS/USDT:USDT | below_1h_threshold | +1.80% | +1.16% |
+| PUMPFUN/USDT:USDT | below_1h_threshold | +1.37% | +0.73% |
+| APE/USDT:USDT | below_1h_threshold | +1.36% | +0.73% |
 
 ## 7. 次に見るべき不足
 
