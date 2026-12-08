@@ -4,7 +4,7 @@
   "initial_capital": 100.0,
   "balance": 117.6114169450822,
   "started_at": "2026-07-11T08:56:50.346675+00:00",
-  "updated_at": "2026-12-08T03:36:33.262346+00:00",
+  "updated_at": "2026-12-08T03:41:26.305517+00:00",
   "high_watermark": 128.08262302711162,
   "max_drawdown_pct": 8.205992703625467,
   "loss_streak": 0,
@@ -225175,107 +225175,6 @@
   ],
   "skipped": [
     {
-      "key": "CLAUDIA/USDT:USDT|2026-12-02T02:56:25.819190+00:00",
-      "symbol": "CLAUDIA/USDT:USDT",
-      "detected_at": "2026-12-02T02:56:25.819190+00:00",
-      "reason": "portfolio_drawdown_stop",
-      "decision": {
-        "strategy": "LIMIT_2PCT_LONG",
-        "direction": "long",
-        "reason": "selected_by_causal_log_growth",
-        "causal_score": 0.00030192867686706167,
-        "robust_score": 0.00030192867686706167,
-        "causal_history_count": 20190,
-        "fast": {
-          "strategy": "LIMIT_2PCT_LONG",
-          "direction": "long",
-          "total": 50,
-          "filled": 40,
-          "fill_rate": 0.8,
-          "avg_pnl_pct": 0.888996638744095,
-          "effective_ev_pct": 0.711197310995276,
-          "avg_log_return": 0.00031777948255691036,
-          "geometric_return_pct": 0.03178299798054507,
-          "avg_account_return_pct": 0.03200536198740064,
-          "max_drawdown_pct": 1.570783771637685,
-          "max_loss_streak": 8
-        },
-        "recent": {
-          "strategy": "LIMIT_2PCT_LONG",
-          "direction": "long",
-          "total": 50,
-          "filled": 40,
-          "fill_rate": 0.8,
-          "avg_pnl_pct": 0.888996638744095,
-          "effective_ev_pct": 0.711197310995276,
-          "avg_log_return": 0.00031777948255691036,
-          "geometric_return_pct": 0.03178299798054507,
-          "avg_account_return_pct": 0.03200536198740064,
-          "max_drawdown_pct": 1.570783771637685,
-          "max_loss_streak": 8
-        },
-        "mid": {
-          "strategy": "LIMIT_2PCT_LONG",
-          "direction": "long",
-          "total": 200,
-          "filled": 152,
-          "fill_rate": 0.76,
-          "avg_pnl_pct": 0.8933766921425219,
-          "effective_ev_pct": 0.6789662860283167,
-          "avg_log_return": 0.00031975842765809883,
-          "geometric_return_pct": 0.031980955583343906,
-          "avg_account_return_pct": 0.03219626159497433,
-          "max_drawdown_pct": 2.1121618127125217,
-          "max_loss_streak": 8
-        },
-        "long": {
-          "strategy": "LIMIT_2PCT_LONG",
-          "direction": "long",
-          "total": 1000,
-          "filled": 720,
-          "fill_rate": 0.72,
-          "avg_pnl_pct": 0.577297600936684,
-          "effective_ev_pct": 0.41565427267441246,
-          "avg_log_return": 0.00020814955442220867,
-          "geometric_return_pct": 0.020817121904381786,
-          "avg_account_return_pct": 0.02100637426016142,
-          "max_drawdown_pct": 3.794370095329998,
-          "max_loss_streak": 14
-        },
-        "all": {
-          "strategy": "LIMIT_2PCT_LONG",
-          "direction": "long",
-          "total": 1000,
-          "filled": 720,
-          "fill_rate": 0.72,
-          "avg_pnl_pct": 0.577297600936684,
-          "effective_ev_pct": 0.41565427267441246,
-          "avg_log_return": 0.00020814955442220867,
-          "geometric_return_pct": 0.020817121904381786,
-          "avg_account_return_pct": 0.02100637426016142,
-          "max_drawdown_pct": 3.794370095329998,
-          "max_loss_streak": 14
-        },
-        "alternatives": [
-          {
-            "strategy": "MARKET",
-            "direction": "short",
-            "causal_score": 0.00014361273903942527
-          },
-          {
-            "strategy": "LIMIT_5PCT",
-            "direction": "short",
-            "causal_score": 7.218952111018783e-05
-          },
-          {
-            "strategy": "MARKET_LONG",
-            "direction": "long",
-            "causal_score": 3.1882220540774584e-05
-          }
-        ]
-      }
-    },
-    {
       "key": "CLAUDIA/USDT:USDT|2026-12-02T03:21:19.788136+00:00",
       "symbol": "CLAUDIA/USDT:USDT",
       "detected_at": "2026-12-02T03:21:19.788136+00:00",
@@ -273248,9 +273147,100 @@
           }
         ]
       }
+    },
+    {
+      "key": "ZETA/USDT:USDT|2026-12-08T03:41:17.343205+00:00",
+      "symbol": "ZETA/USDT:USDT",
+      "detected_at": "2026-12-08T03:41:17.343205+00:00",
+      "reason": "portfolio_drawdown_stop",
+      "decision": {
+        "strategy": "LIMIT_9PCT_LONG",
+        "direction": "long",
+        "reason": "selected_by_causal_log_growth",
+        "causal_score": 7.130824575624243e-05,
+        "robust_score": 7.130824575624243e-05,
+        "causal_history_count": 20690,
+        "fast": {
+          "strategy": "LIMIT_9PCT_LONG",
+          "direction": "long",
+          "total": 50,
+          "filled": 9,
+          "fill_rate": 0.18,
+          "avg_pnl_pct": 1.1491452991452982,
+          "effective_ev_pct": 0.20684615384615365,
+          "avg_log_return": 9.164729078284318e-05,
+          "geometric_return_pct": 0.00916514905240362,
+          "avg_account_return_pct": 0.009180769230769223,
+          "max_drawdown_pct": 0.17500000000000357,
+          "max_loss_streak": 1
+        },
+        "recent": {
+          "strategy": "LIMIT_9PCT_LONG",
+          "direction": "long",
+          "total": 50,
+          "filled": 9,
+          "fill_rate": 0.18,
+          "avg_pnl_pct": 1.1491452991452982,
+          "effective_ev_pct": 0.20684615384615365,
+          "avg_log_return": 9.164729078284318e-05,
+          "geometric_return_pct": 0.00916514905240362,
+          "avg_account_return_pct": 0.009180769230769223,
+          "max_drawdown_pct": 0.17500000000000357,
+          "max_loss_streak": 1
+        },
+        "mid": {
+          "strategy": "LIMIT_9PCT_LONG",
+          "direction": "long",
+          "total": 200,
+          "filled": 32,
+          "fill_rate": 0.16,
+          "avg_pnl_pct": 1.343131868131869,
+          "effective_ev_pct": 0.21490109890109904,
+          "avg_log_return": 9.604875612202017e-05,
+          "geometric_return_pct": 0.009605336895157635,
+          "avg_account_return_pct": 0.009631610576923086,
+          "max_drawdown_pct": 0.34969375000000275,
+          "max_loss_streak": 2
+        },
+        "long": {
+          "strategy": "LIMIT_9PCT_LONG",
+          "direction": "long",
+          "total": 1000,
+          "filled": 165,
+          "fill_rate": 0.165,
+          "avg_pnl_pct": 1.7403376936216282,
+          "effective_ev_pct": 0.2871557194475687,
+          "avg_log_return": 0.00012757042850615466,
+          "geometric_return_pct": 0.012757856595935202,
+          "avg_account_return_pct": 0.012788902088930708,
+          "max_drawdown_pct": 0.5240817859375202,
+          "max_loss_streak": 3
+        },
+        "all": {
+          "strategy": "LIMIT_9PCT_LONG",
+          "direction": "long",
+          "total": 1000,
+          "filled": 165,
+          "fill_rate": 0.165,
+          "avg_pnl_pct": 1.7403376936216282,
+          "effective_ev_pct": 0.2871557194475687,
+          "avg_log_return": 0.00012757042850615466,
+          "geometric_return_pct": 0.012757856595935202,
+          "avg_account_return_pct": 0.012788902088930708,
+          "max_drawdown_pct": 0.5240817859375202,
+          "max_loss_streak": 3
+        },
+        "alternatives": [
+          {
+            "strategy": "LIMIT_5PCT",
+            "direction": "short",
+            "causal_score": 5.501086557076349e-05
+          }
+        ]
+      }
     }
   ],
-  "skipped_count": 8852,
+  "skipped_count": 8853,
   "applied_keys": [
     "0G/USDT:USDT|2026-07-15T11:56:14.447509+00:00",
     "0G/USDT:USDT|2026-07-15T12:06:12.763179+00:00",
@@ -285317,6 +285307,7 @@
     "ZETA/USDT:USDT|2026-12-08T01:21:15.254436+00:00",
     "ZETA/USDT:USDT|2026-12-08T01:41:13.124725+00:00",
     "ZETA/USDT:USDT|2026-12-08T01:51:16.132144+00:00",
+    "ZETA/USDT:USDT|2026-12-08T03:41:17.343205+00:00",
     "ZHIPUSTOCK/USDT:USDT|2026-07-21T02:01:06.839743+00:00",
     "ZHIPUSTOCK/USDT:USDT|2026-07-21T02:56:19.727235+00:00",
     "ZHIPUSTOCK/USDT:USDT|2026-07-21T03:11:13.806805+00:00",
