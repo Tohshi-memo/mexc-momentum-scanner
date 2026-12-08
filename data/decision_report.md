@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-08T05:06:13.303518+00:00
+- generated_at: 2026-12-08T05:11:15.686001+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20694**
 
@@ -70,30 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-08T05:06:02.604868+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.15% price=47228.1
-- Funnel: target 1111 → liquid 126 → pre 50 → checked 50 → surge 0 → strict 0
+- 更新: 2026-12-08T05:11:03.927236+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.24% price=47185.6
+- Funnel: target 1111 → liquid 127 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ZETA/USDT:USDT | +46.47% | $26,539,061.84 |
-| BB/USDT:USDT | +25.88% | $5,933,518.99 |
-| BTW/USDT:USDT | +14.54% | $12,454,767.77 |
-| ZHIPUSTOCK/USDT:USDT | +12.60% | $4,565,041.67 |
-| PIEVERSE/USDT:USDT | +12.29% | $9,474,137.49 |
+| ZETA/USDT:USDT | +49.00% | $26,777,643.57 |
+| BB/USDT:USDT | +24.24% | $5,952,013.18 |
+| BTW/USDT:USDT | +14.19% | $12,468,338.15 |
+| PIEVERSE/USDT:USDT | +12.16% | $9,494,331.16 |
+| ZHIPUSTOCK/USDT:USDT | +12.12% | $4,634,780.23 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| STRK/USDT:USDT | below_1h_threshold | +2.88% | +3.02% |
-| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +1.82% | +1.96% |
-| PIEVERSE/USDT:USDT | below_1h_threshold | +1.71% | +1.85% |
-| EVAA/USDT:USDT | below_1h_threshold | +1.48% | +1.63% |
-| KORU/USDT:USDT | below_1h_threshold | +1.25% | +1.40% |
+| ZETA/USDT:USDT | below_1h_threshold | +3.08% | +3.31% |
+| STRK/USDT:USDT | below_1h_threshold | +1.99% | +2.22% |
+| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +1.82% | +2.05% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +1.58% | +1.81% |
+| KORU/USDT:USDT | below_1h_threshold | +1.25% | +1.49% |
 
 ## 7. 次に見るべき不足
 
