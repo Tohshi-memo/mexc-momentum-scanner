@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-08T10:36:29.320173+00:00
+- generated_at: 2026-12-08T10:41:35.305274+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20713**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-08T10:36:17.280075+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.00% price=47508.1
+- 更新: 2026-12-08T10:41:23.206639+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.01% price=47504.5
 - Funnel: target 1105 → liquid 131 → pre 50 → checked 50 → surge 1 → strict 0
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 68.9 >= 65=1
+- Strict後reject: 4h RSI 70.3 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ZETA/USDT:USDT | +103.53% | $46,692,753.61 |
-| EDEN/USDT:USDT | +62.95% | $1,694,710.72 |
-| TAKE/USDT:USDT | +39.45% | $1,487,733.21 |
-| H/USDT:USDT | +31.53% | $1,126,465.49 |
-| RIVER/USDT:USDT | +25.68% | $4,572,419.42 |
+| ZETA/USDT:USDT | +103.30% | $46,941,538.67 |
+| EDEN/USDT:USDT | +64.33% | $1,713,340.01 |
+| TAKE/USDT:USDT | +38.84% | $1,495,134.92 |
+| H/USDT:USDT | +34.48% | $1,157,179.14 |
+| RIVER/USDT:USDT | +24.86% | $4,604,653.75 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| RIVER/USDT:USDT | below_1h_threshold | +2.43% | +2.43% |
-| PUMPFUN/USDT:USDT | below_1h_threshold | +2.24% | +2.24% |
-| AKE/USDT:USDT | below_1h_threshold | +2.20% | +2.20% |
-| PONS/USDT:USDT | below_1h_threshold | +2.07% | +2.06% |
-| PIEVERSE/USDT:USDT | below_1h_threshold | +1.56% | +1.56% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +2.53% | +2.54% |
+| AKE/USDT:USDT | below_1h_threshold | +2.20% | +2.21% |
+| RIVER/USDT:USDT | below_1h_threshold | +1.88% | +1.89% |
+| FIGHT/USDT:USDT | below_1h_threshold | +1.68% | +1.69% |
+| OP/USDT:USDT | below_1h_threshold | +1.09% | +1.09% |
 
 ## 7. 次に見るべき不足
 
