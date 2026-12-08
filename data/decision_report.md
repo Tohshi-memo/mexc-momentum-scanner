@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-08T13:06:31.087476+00:00
+- generated_at: 2026-12-08T13:11:21.883525+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20722**
 
@@ -70,31 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-08T13:06:11.360487+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.09% price=47560.9
-- Funnel: target 1107 → liquid 129 → pre 50 → checked 50 → surge 1 → strict 1
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-08T13:11:08.558097+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.17% price=47525.9
+- Funnel: target 1107 → liquid 129 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| EDEN/USDT:USDT | +69.86% | $2,624,242.89 |
-| ZETA/USDT:USDT | +51.13% | $56,910,383.33 |
-| TAKE/USDT:USDT | +39.45% | $1,282,000.80 |
-| RIVER/USDT:USDT | +32.69% | $6,915,946.07 |
-| H/USDT:USDT | +16.86% | $1,326,047.04 |
+| EDEN/USDT:USDT | +68.55% | $2,655,672.77 |
+| ZETA/USDT:USDT | +47.54% | $57,328,958.53 |
+| TAKE/USDT:USDT | +40.66% | $1,282,587.98 |
+| RIVER/USDT:USDT | +34.82% | $6,990,473.31 |
+| H/USDT:USDT | +18.37% | $1,327,749.54 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| FIGHT/USDT:USDT | below_1h_threshold | +2.58% | +2.68% |
-| PIEVERSE/USDT:USDT | below_1h_threshold | +1.87% | +1.97% |
-| EVAA/USDT:USDT | below_1h_threshold | +1.74% | +1.84% |
-| METASTOCK/USDT:USDT | below_1h_threshold | +0.92% | +1.01% |
-| KAS/USDT:USDT | below_1h_threshold | +0.63% | +0.72% |
+| ENA/USDT:USDT | below_1h_threshold | +4.29% | +4.45% |
+| FIGHT/USDT:USDT | below_1h_threshold | +2.50% | +2.66% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +2.43% | +2.60% |
+| EVAA/USDT:USDT | below_1h_threshold | +1.98% | +2.15% |
+| AKE/USDT:USDT | below_1h_threshold | +1.50% | +1.67% |
 
 ## 7. 次に見るべき不足
 
