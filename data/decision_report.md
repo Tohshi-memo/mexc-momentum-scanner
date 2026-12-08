@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-08T07:31:20.288061+00:00
+- generated_at: 2026-12-08T07:36:41.205783+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20703**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-08T07:31:08.156850+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.13% price=47526.0
+- 更新: 2026-12-08T07:36:24.306353+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.24% price=47476.0
 - Funnel: target 1111 → liquid 131 → pre 50 → checked 50 → surge 2 → strict 1
 - Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 81.7 >= 65=1
+- Strict後reject: 4h RSI 82.5 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ZETA/USDT:USDT | +91.77% | $33,447,919.28 |
-| TAKE/USDT:USDT | +45.62% | $1,295,385.53 |
-| BB/USDT:USDT | +24.32% | $6,394,702.18 |
-| APE/USDT:USDT | +21.68% | $3,055,652.18 |
-| BTW/USDT:USDT | +17.55% | $12,772,170.01 |
+| ZETA/USDT:USDT | +96.12% | $33,684,977.08 |
+| TAKE/USDT:USDT | +47.25% | $1,307,881.08 |
+| APE/USDT:USDT | +22.22% | $3,065,134.11 |
+| BB/USDT:USDT | +20.71% | $6,401,708.45 |
+| BTW/USDT:USDT | +18.64% | $12,794,931.72 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| AVAAI/USDT:USDT | below_1h_threshold | +3.87% | +4.00% |
-| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +3.20% | +3.33% |
-| SNXX/USDT:USDT | below_1h_threshold | +1.85% | +1.99% |
-| KORU/USDT:USDT | below_1h_threshold | +1.18% | +1.31% |
-| SKHYNIXSTOCK/USDT:USDT | below_1h_threshold | +1.03% | +1.16% |
+| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +3.20% | +3.44% |
+| SNXX/USDT:USDT | below_1h_threshold | +1.85% | +2.09% |
+| KORU/USDT:USDT | below_1h_threshold | +1.18% | +1.42% |
+| SKHYNIXSTOCK/USDT:USDT | below_1h_threshold | +1.03% | +1.27% |
+| NVDL/USDT:USDT | below_1h_threshold | +1.03% | +1.27% |
 
 ## 7. 次に見るべき不足
 
