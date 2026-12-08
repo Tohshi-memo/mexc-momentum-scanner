@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-08T18:06:15.295826+00:00
+- generated_at: 2026-12-08T18:11:21.286994+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20750**
 
@@ -70,30 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-08T18:06:03.917172+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.47% price=47123.5
-- Funnel: target 1107 → liquid 127 → pre 50 → checked 50 → surge 0 → strict 0
+- 更新: 2026-12-08T18:11:07.972195+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +1.52% price=47614.3
+- Funnel: target 1107 → liquid 128 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| PORTAL/USDT:USDT | +33.66% | $2,000,825.79 |
-| EDEN/USDT:USDT | +12.29% | $6,104,413.47 |
-| ENA/USDT:USDT | +10.43% | $11,400,104.56 |
-| BLESS/USDT:USDT | +6.58% | $21,167,225.54 |
-| MOVR/USDT:USDT | +6.06% | $1,931,755.53 |
+| PORTAL/USDT:USDT | +32.04% | $2,061,295.49 |
+| ENA/USDT:USDT | +12.13% | $11,693,446.68 |
+| EDEN/USDT:USDT | +11.53% | $6,210,985.19 |
+| MOVR/USDT:USDT | +7.58% | $1,938,462.68 |
+| BLESS/USDT:USDT | +6.80% | $21,243,239.16 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| ANTHROPIC/USDT:USDT | below_1h_threshold | +3.40% | +2.93% |
-| EDEN/USDT:USDT | below_1h_threshold | +2.99% | +2.52% |
-| FF/USDT:USDT | below_1h_threshold | +2.89% | +2.41% |
-| MSTRSTOCK/USDT:USDT | below_1h_threshold | +2.83% | +2.36% |
-| AAOISTOCK/USDT:USDT | below_1h_threshold | +2.37% | +1.90% |
+| ANTHROPIC/USDT:USDT | below_1h_threshold | +3.40% | +1.88% |
+| ENA/USDT:USDT | below_1h_threshold | +3.07% | +1.55% |
+| ZRO/USDT:USDT | below_1h_threshold | +2.91% | +1.39% |
+| MSTRSTOCK/USDT:USDT | below_1h_threshold | +2.83% | +1.31% |
+| FF/USDT:USDT | below_1h_threshold | +2.67% | +1.15% |
 
 ## 7. 次に見るべき不足
 
