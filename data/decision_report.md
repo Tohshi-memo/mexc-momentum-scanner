@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-08T02:21:20.701375+00:00
+- generated_at: 2026-12-08T02:26:12.619351+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20686**
 
@@ -63,37 +63,38 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8846件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8847件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `LIMIT_9PCT_LONG` (selected_by_causal_log_growth) / causal_score +0.000071 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-08T02:21:06.255073+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.53% price=47096.5
-- Funnel: target 1111 → liquid 131 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-08T02:26:01.107781+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.29% price=46987.0
+- Funnel: target 1111 → liquid 131 → pre 50 → checked 50 → surge 1 → strict 1
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| SNXX/USDT:USDT | +692.17% | $34,260,804.81 |
-| ZETA/USDT:USDT | +33.14% | $23,040,043.92 |
-| BB/USDT:USDT | +31.83% | $5,436,134.45 |
-| BTW/USDT:USDT | +14.65% | $12,847,182.48 |
-| PIEVERSE/USDT:USDT | +8.26% | $9,373,008.62 |
+| SNXX/USDT:USDT | +693.78% | $34,284,472.27 |
+| ZETA/USDT:USDT | +30.87% | $23,135,200.40 |
+| BB/USDT:USDT | +30.21% | $5,451,707.59 |
+| BTW/USDT:USDT | +15.16% | $12,872,216.15 |
+| EVAA/USDT:USDT | +9.59% | $13,429,622.54 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| AZTEC/USDT:USDT | below_1h_threshold | +4.18% | +3.65% |
-| SKYAI/USDT:USDT | below_1h_threshold | +3.94% | +3.42% |
-| EVAA/USDT:USDT | below_1h_threshold | +2.62% | +2.09% |
-| AVAAI/USDT:USDT | below_1h_threshold | +2.21% | +1.69% |
-| ZETA/USDT:USDT | below_1h_threshold | +2.20% | +1.68% |
+| EVAA/USDT:USDT | below_1h_threshold | +4.48% | +4.19% |
+| AZTEC/USDT:USDT | below_1h_threshold | +3.72% | +3.43% |
+| AVAAI/USDT:USDT | below_1h_threshold | +2.50% | +2.21% |
+| RIVER/USDT:USDT | below_1h_threshold | +2.34% | +2.05% |
+| SKYAI/USDT:USDT | below_1h_threshold | +2.06% | +1.77% |
 
 ## 7. 次に見るべき不足
 
