@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-08T23:06:33.467452+00:00
+- generated_at: 2026-12-08T23:11:22.626074+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20753**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-08T23:06:21.111556+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.12% price=47484.0
+- 更新: 2026-12-08T23:11:11.934630+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.13% price=47478.9
 - Funnel: target 1107 → liquid 127 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| PORTAL/USDT:USDT | +28.95% | $2,428,704.89 |
-| ICNT/USDT:USDT | +27.27% | $1,168,231.41 |
-| ENA/USDT:USDT | +22.74% | $26,459,186.85 |
-| FF/USDT:USDT | +8.26% | $2,050,224.50 |
-| MUBARAK/USDT:USDT | +5.98% | $1,818,963.66 |
+| ICNT/USDT:USDT | +27.41% | $1,178,160.78 |
+| PORTAL/USDT:USDT | +27.02% | $2,435,148.31 |
+| ENA/USDT:USDT | +21.99% | $26,726,087.50 |
+| FF/USDT:USDT | +8.91% | $2,052,838.56 |
+| TAKE/USDT:USDT | +6.05% | $1,097,535.13 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| EDEN/USDT:USDT | below_1h_threshold | +0.79% | +0.92% |
-| TAKE/USDT:USDT | below_1h_threshold | +0.50% | +0.62% |
-| PORTAL/USDT:USDT | below_1h_threshold | +0.24% | +0.36% |
-| MSTRSTOCK/USDT:USDT | below_1h_threshold | +0.22% | +0.34% |
-| CRCLSTOCK/USDT:USDT | below_1h_threshold | +0.13% | +0.25% |
+| FF/USDT:USDT | below_1h_threshold | +0.64% | +0.77% |
+| EVAA/USDT:USDT | below_1h_threshold | +0.45% | +0.58% |
+| OPENAI/USDT:USDT | below_1h_threshold | +0.38% | +0.52% |
+| AGT/USDT:USDT | below_1h_threshold | +0.38% | +0.51% |
+| MSTRSTOCK/USDT:USDT | below_1h_threshold | +0.22% | +0.35% |
 
 ## 7. 次に見るべき不足
 
