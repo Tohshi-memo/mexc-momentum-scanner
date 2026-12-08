@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-08T11:36:17.578335+00:00
+- generated_at: 2026-12-08T11:41:20.372425+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20719**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-08T11:36:06.984439+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.63% price=47844.1
-- Funnel: target 1107 → liquid 130 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 90.9 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-08T11:41:08.693263+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.66% price=47855.3
+- Funnel: target 1107 → liquid 130 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| EDEN/USDT:USDT | +76.65% | $2,054,053.34 |
-| ZETA/USDT:USDT | +58.55% | $51,482,240.06 |
-| TAKE/USDT:USDT | +38.44% | $1,353,180.25 |
-| RIVER/USDT:USDT | +25.55% | $5,036,840.52 |
-| APE/USDT:USDT | +20.59% | $3,973,262.95 |
+| EDEN/USDT:USDT | +70.52% | $2,084,194.21 |
+| ZETA/USDT:USDT | +68.35% | $52,162,440.86 |
+| TAKE/USDT:USDT | +37.77% | $1,360,602.26 |
+| RIVER/USDT:USDT | +22.99% | $5,153,285.00 |
+| APE/USDT:USDT | +21.95% | $3,974,394.65 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| PUMPFUN/USDT:USDT | below_1h_threshold | +2.53% | +1.90% |
-| KAS/USDT:USDT | below_1h_threshold | +2.10% | +1.47% |
-| AAVE/USDT:USDT | below_1h_threshold | +1.76% | +1.13% |
-| USELESS/USDT:USDT | below_1h_threshold | +1.74% | +1.11% |
-| APE/USDT:USDT | below_1h_threshold | +0.91% | +0.28% |
+| EDEN/USDT:USDT | below_1h_threshold | +3.08% | +2.42% |
+| APE/USDT:USDT | below_1h_threshold | +2.50% | +1.84% |
+| USELESS/USDT:USDT | below_1h_threshold | +2.10% | +1.45% |
+| KAS/USDT:USDT | below_1h_threshold | +2.03% | +1.37% |
+| PUMPFUN/USDT:USDT | below_1h_threshold | +1.78% | +1.13% |
 
 ## 7. 次に見るべき不足
 
