@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-08T12:26:18.617830+00:00
+- generated_at: 2026-12-08T12:31:26.271357+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20720**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-08T12:26:08.857797+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.06% price=47818.0
+- 更新: 2026-12-08T12:31:14.442582+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.09% price=47807.9
 - Funnel: target 1107 → liquid 129 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| EDEN/USDT:USDT | +69.91% | $2,347,515.60 |
-| ZETA/USDT:USDT | +67.87% | $55,459,786.94 |
-| TAKE/USDT:USDT | +40.04% | $1,303,515.78 |
-| RIVER/USDT:USDT | +31.36% | $6,112,662.51 |
-| NMR/USDT:USDT | +21.61% | $1,450,754.90 |
+| EDEN/USDT:USDT | +67.88% | $2,386,098.77 |
+| ZETA/USDT:USDT | +63.86% | $55,797,545.32 |
+| TAKE/USDT:USDT | +39.27% | $1,309,241.83 |
+| RIVER/USDT:USDT | +31.40% | $6,203,897.06 |
+| NMR/USDT:USDT | +21.11% | $1,452,420.65 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| ZETA/USDT:USDT | below_1h_threshold | +2.58% | +2.65% |
-| SNXX/USDT:USDT | below_1h_threshold | +2.14% | +2.21% |
-| SOXL/USDT:USDT | below_1h_threshold | +1.78% | +1.84% |
-| KORU/USDT:USDT | below_1h_threshold | +1.68% | +1.75% |
-| MVLL/USDT:USDT | below_1h_threshold | +1.67% | +1.74% |
+| SNXX/USDT:USDT | below_1h_threshold | +2.14% | +2.23% |
+| SOXL/USDT:USDT | below_1h_threshold | +1.78% | +1.86% |
+| KORU/USDT:USDT | below_1h_threshold | +1.68% | +1.77% |
+| MVLL/USDT:USDT | below_1h_threshold | +1.67% | +1.76% |
+| MUU/USDT:USDT | below_1h_threshold | +1.50% | +1.58% |
 
 ## 7. 次に見るべき不足
 
