@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-08T07:56:26.529547+00:00
+- generated_at: 2026-12-08T08:01:20.007488+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20704**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-08T07:56:12.138874+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.06% price=47618.4
-- Funnel: target 1111 → liquid 133 → pre 50 → checked 50 → surge 2 → strict 1
-- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 82.8 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-08T08:01:06.644345+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.07% price=47558.0
+- Funnel: target 1111 → liquid 130 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ZETA/USDT:USDT | +102.65% | $34,658,157.53 |
-| EDEN/USDT:USDT | +55.61% | $1,025,134.63 |
-| TAKE/USDT:USDT | +47.73% | $1,334,161.07 |
-| APE/USDT:USDT | +25.74% | $3,191,715.08 |
-| BB/USDT:USDT | +22.09% | $6,435,372.93 |
+| ZETA/USDT:USDT | +106.88% | $34,715,287.92 |
+| EDEN/USDT:USDT | +55.71% | $1,042,079.15 |
+| TAKE/USDT:USDT | +48.16% | $1,334,680.70 |
+| APE/USDT:USDT | +24.93% | $3,246,858.99 |
+| BB/USDT:USDT | +21.64% | $6,433,926.33 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| SKYAI/USDT:USDT | below_1h_threshold | +3.96% | +3.89% |
-| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +3.20% | +3.14% |
-| SNXX/USDT:USDT | below_1h_threshold | +1.85% | +1.79% |
-| XPL/USDT:USDT | below_1h_threshold | +1.34% | +1.28% |
-| KORU/USDT:USDT | below_1h_threshold | +1.18% | +1.12% |
+| ZETA/USDT:USDT | below_1h_threshold | +1.11% | +1.18% |
+| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +0.91% | +0.98% |
+| TAKE/USDT:USDT | below_1h_threshold | +0.86% | +0.93% |
+| AKE/USDT:USDT | below_1h_threshold | +0.53% | +0.60% |
+| INTCSTOCK/USDT:USDT | below_1h_threshold | +0.38% | +0.46% |
 
 ## 7. 次に見るべき不足
 
