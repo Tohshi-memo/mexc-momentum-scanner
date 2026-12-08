@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-08T06:36:29.210555+00:00
+- generated_at: 2026-12-08T06:41:26.142207+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20699**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-08T06:36:18.777870+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.14% price=47600.0
+- 更新: 2026-12-08T06:41:12.623686+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.07% price=47564.3
 - Funnel: target 1111 → liquid 130 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ZETA/USDT:USDT | +79.43% | $30,574,068.31 |
-| APE/USDT:USDT | +27.37% | $2,093,062.97 |
-| BB/USDT:USDT | +23.52% | $6,188,717.29 |
-| BTW/USDT:USDT | +21.67% | $12,741,316.80 |
-| ZKSYNC/USDT:USDT | +15.43% | $1,043,725.04 |
+| ZETA/USDT:USDT | +80.98% | $30,745,960.37 |
+| APE/USDT:USDT | +26.82% | $2,192,376.44 |
+| BB/USDT:USDT | +26.39% | $6,219,666.62 |
+| BTW/USDT:USDT | +22.73% | $12,761,463.87 |
+| ZKSYNC/USDT:USDT | +16.69% | $1,046,998.70 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| EVAA/USDT:USDT | below_1h_threshold | +3.45% | +3.31% |
-| APE/USDT:USDT | below_1h_threshold | +2.84% | +2.70% |
-| BTW/USDT:USDT | below_1h_threshold | +2.74% | +2.59% |
-| ZETA/USDT:USDT | below_1h_threshold | +2.66% | +2.52% |
-| SOXL/USDT:USDT | below_1h_threshold | +1.36% | +1.22% |
+| ZETA/USDT:USDT | below_1h_threshold | +3.74% | +3.67% |
+| BTW/USDT:USDT | below_1h_threshold | +3.60% | +3.54% |
+| EVAA/USDT:USDT | below_1h_threshold | +2.57% | +2.50% |
+| APE/USDT:USDT | below_1h_threshold | +2.41% | +2.34% |
+| RIVER/USDT:USDT | below_1h_threshold | +1.94% | +1.87% |
 
 ## 7. 次に見るべき不足
 
