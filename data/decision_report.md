@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-08T10:56:24.296755+00:00
+- generated_at: 2026-12-08T11:01:32.172180+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20715**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-08T10:56:11.447799+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.06% price=47479.1
-- Funnel: target 1107 → liquid 131 → pre 50 → checked 50 → surge 2 → strict 1
-- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 68.9 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-08T11:01:21.560722+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.21% price=47642.1
+- Funnel: target 1107 → liquid 130 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ZETA/USDT:USDT | +107.29% | $47,939,768.80 |
-| EDEN/USDT:USDT | +67.00% | $1,734,188.57 |
-| TAKE/USDT:USDT | +37.69% | $1,496,678.53 |
-| H/USDT:USDT | +32.01% | $1,208,075.32 |
-| RIVER/USDT:USDT | +29.01% | $4,775,879.21 |
+| ZETA/USDT:USDT | +109.13% | $47,978,170.04 |
+| EDEN/USDT:USDT | +66.70% | $1,766,048.45 |
+| TAKE/USDT:USDT | +38.62% | $1,330,755.97 |
+| RIVER/USDT:USDT | +29.78% | $4,450,274.64 |
+| H/USDT:USDT | +28.08% | $1,200,985.64 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| FIGHT/USDT:USDT | below_1h_threshold | +2.89% | +2.95% |
-| AKE/USDT:USDT | below_1h_threshold | +2.88% | +2.94% |
-| PUMPFUN/USDT:USDT | below_1h_threshold | +2.07% | +2.13% |
-| PIEVERSE/USDT:USDT | below_1h_threshold | +1.61% | +1.67% |
-| EDEN/USDT:USDT | below_1h_threshold | +1.47% | +1.52% |
+| ZETA/USDT:USDT | below_1h_threshold | +2.20% | +1.99% |
+| AAVE/USDT:USDT | below_1h_threshold | +0.55% | +0.34% |
+| EDEN/USDT:USDT | below_1h_threshold | +0.52% | +0.31% |
+| PUMPFUN/USDT:USDT | below_1h_threshold | +0.41% | +0.21% |
+| TRUMPOFFICIAL/USDT:USDT | below_1h_threshold | +0.39% | +0.18% |
 
 ## 7. 次に見るべき不足
 
