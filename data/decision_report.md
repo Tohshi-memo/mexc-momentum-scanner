@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-08T13:56:42.853143+00:00
+- generated_at: 2026-12-08T14:01:16.996710+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20731**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-08T13:56:21.799499+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.14% price=47673.5
-- Funnel: target 1107 → liquid 132 → pre 50 → checked 50 → surge 2 → strict 0
-- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 71.8 >= 65=1, 4h RSI 93.5 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-08T14:01:06.898284+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.05% price=47584.6
+- Funnel: target 1107 → liquid 131 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| EDEN/USDT:USDT | +103.69% | $3,148,972.13 |
-| ZETA/USDT:USDT | +99.80% | $62,855,955.04 |
-| TAKE/USDT:USDT | +37.18% | $1,312,244.05 |
-| PORTAL/USDT:USDT | +36.76% | $1,019,805.50 |
-| RIVER/USDT:USDT | +35.77% | $8,755,345.06 |
+| ZETA/USDT:USDT | +103.32% | $61,249,863.18 |
+| EDEN/USDT:USDT | +94.29% | $3,212,679.71 |
+| RIVER/USDT:USDT | +36.96% | $8,729,218.92 |
+| PORTAL/USDT:USDT | +36.65% | $1,014,730.93 |
+| TAKE/USDT:USDT | +35.68% | $1,164,871.98 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| PIEVERSE/USDT:USDT | below_1h_threshold | +4.40% | +4.26% |
-| ENA/USDT:USDT | below_1h_threshold | +3.13% | +2.99% |
-| NMR/USDT:USDT | below_1h_threshold | +3.07% | +2.93% |
-| RIVER/USDT:USDT | below_1h_threshold | +1.90% | +1.75% |
-| BB/USDT:USDT | below_1h_threshold | +0.97% | +0.83% |
+| ZETA/USDT:USDT | below_1h_threshold | +1.73% | +1.78% |
+| AKE/USDT:USDT | below_1h_threshold | +1.00% | +1.05% |
+| NMR/USDT:USDT | below_1h_threshold | +0.91% | +0.96% |
+| FIGHT/USDT:USDT | below_1h_threshold | +0.69% | +0.75% |
+| PORTAL/USDT:USDT | below_1h_threshold | +0.46% | +0.51% |
 
 ## 7. 次に見るべき不足
 
