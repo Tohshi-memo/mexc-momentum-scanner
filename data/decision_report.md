@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-08T16:57:57.037574+00:00
+- generated_at: 2026-12-08T17:01:34.369475+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20742**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-08T16:56:17.880516+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.02% price=46350.1
-- Funnel: target 1107 → liquid 132 → pre 50 → checked 50 → surge 3 → strict 1
-- Surge前reject: below_1h_threshold=47, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 82.2 >= 65=1, 4h RSI 94.0 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-08T17:01:23.682336+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.13% price=46327.1
+- Funnel: target 1107 → liquid 126 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| PORTAL/USDT:USDT | +37.52% | $1,425,301.40 |
-| EDEN/USDT:USDT | +6.76% | $5,241,367.79 |
-| MOVR/USDT:USDT | +5.32% | $1,771,817.92 |
-| ZETA/USDT:USDT | +4.05% | $72,141,594.24 |
-| BLESS/USDT:USDT | +3.77% | $22,124,725.29 |
+| PORTAL/USDT:USDT | +34.13% | $1,559,550.16 |
+| EDEN/USDT:USDT | +6.93% | $5,264,646.98 |
+| MOVR/USDT:USDT | +4.52% | $1,784,318.38 |
+| ZETA/USDT:USDT | +3.82% | $71,638,316.35 |
+| BLESS/USDT:USDT | +3.42% | $21,431,066.79 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| ZETA/USDT:USDT | below_1h_threshold | +4.08% | +4.10% |
-| BLESS/USDT:USDT | below_1h_threshold | +3.89% | +3.90% |
-| APE/USDT:USDT | below_1h_threshold | +1.46% | +1.48% |
-| ENA/USDT:USDT | below_1h_threshold | +1.41% | +1.43% |
-| ANTHROPIC/USDT:USDT | below_1h_threshold | +1.30% | +1.32% |
+| ZETA/USDT:USDT | below_1h_threshold | +1.45% | +1.32% |
+| ANTHROPIC/USDT:USDT | below_1h_threshold | +1.37% | +1.25% |
+| KORU/USDT:USDT | below_1h_threshold | +1.17% | +1.05% |
+| NMR/USDT:USDT | below_1h_threshold | +0.88% | +0.75% |
+| SOXL/USDT:USDT | below_1h_threshold | +0.87% | +0.74% |
 
 ## 7. 次に見るべき不足
 
