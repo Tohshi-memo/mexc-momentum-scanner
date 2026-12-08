@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-08T21:41:26.372736+00:00
+- generated_at: 2026-12-08T21:46:34.625137+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20752**
 
@@ -63,37 +63,38 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8913件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8914件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `LIMIT_9PCT_LONG` (selected_by_causal_log_growth) / causal_score +0.000149 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-08T21:41:11.791555+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.12% price=47427.0
-- Funnel: target 1107 → liquid 129 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-08T21:46:16.980315+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.05% price=47505.7
+- Funnel: target 1107 → liquid 129 → pre 50 → checked 50 → surge 1 → strict 1
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| PORTAL/USDT:USDT | +26.02% | $2,506,778.23 |
-| ENA/USDT:USDT | +22.89% | $23,353,970.37 |
-| EDEN/USDT:USDT | +7.47% | $7,266,493.58 |
-| MUBARAK/USDT:USDT | +6.44% | $1,690,331.73 |
-| SNXX/USDT:USDT | +5.54% | $45,161,260.69 |
+| PORTAL/USDT:USDT | +26.40% | $2,508,715.19 |
+| ENA/USDT:USDT | +23.29% | $23,555,396.90 |
+| FF/USDT:USDT | +7.23% | $2,213,841.97 |
+| EDEN/USDT:USDT | +7.01% | $7,305,675.74 |
+| MUBARAK/USDT:USDT | +6.61% | $1,691,188.35 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| EDEN/USDT:USDT | below_1h_threshold | +3.65% | +3.77% |
-| FF/USDT:USDT | below_1h_threshold | +3.28% | +3.40% |
-| MRNASTOCK/USDT:USDT | below_1h_threshold | +2.23% | +2.35% |
-| AVGOSTOCK/USDT:USDT | below_1h_threshold | +1.13% | +1.25% |
-| ENA/USDT:USDT | below_1h_threshold | +1.00% | +1.12% |
+| EDEN/USDT:USDT | below_1h_threshold | +3.20% | +3.16% |
+| MRNASTOCK/USDT:USDT | below_1h_threshold | +2.23% | +2.18% |
+| ENA/USDT:USDT | below_1h_threshold | +1.33% | +1.29% |
+| ZEC/USDT:USDT | below_1h_threshold | +1.25% | +1.20% |
+| AVGOSTOCK/USDT:USDT | below_1h_threshold | +1.13% | +1.09% |
 
 ## 7. 次に見るべき不足
 
