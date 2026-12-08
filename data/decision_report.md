@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-08T17:21:30.628782+00:00
+- generated_at: 2026-12-08T17:26:23.105551+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20744**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-08T17:21:15.988845+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.46% price=46480.5
-- Funnel: target 1107 → liquid 127 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 70.0 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-08T17:26:11.131945+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.64% price=46565.0
+- Funnel: target 1107 → liquid 127 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| PORTAL/USDT:USDT | +32.66% | $1,728,090.20 |
-| EDEN/USDT:USDT | +9.83% | $5,638,790.35 |
-| ZETA/USDT:USDT | +9.45% | $72,791,134.39 |
-| MOVR/USDT:USDT | +6.50% | $1,826,057.00 |
-| ENA/USDT:USDT | +3.02% | $10,257,939.76 |
+| PORTAL/USDT:USDT | +31.50% | $1,746,593.88 |
+| EDEN/USDT:USDT | +10.42% | $5,702,473.80 |
+| ZETA/USDT:USDT | +7.21% | $73,001,251.69 |
+| MOVR/USDT:USDT | +6.04% | $1,836,799.35 |
+| BLESS/USDT:USDT | +3.48% | $21,579,405.40 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| EDEN/USDT:USDT | below_1h_threshold | +3.58% | +3.12% |
-| OPENAI/USDT:USDT | below_1h_threshold | +2.46% | +2.00% |
-| ENA/USDT:USDT | below_1h_threshold | +2.14% | +1.69% |
-| MOVR/USDT:USDT | below_1h_threshold | +1.98% | +1.52% |
-| FIGHT/USDT:USDT | below_1h_threshold | +1.84% | +1.38% |
+| ZETA/USDT:USDT | below_1h_threshold | +4.70% | +4.06% |
+| EDEN/USDT:USDT | below_1h_threshold | +3.58% | +2.94% |
+| OPENAI/USDT:USDT | below_1h_threshold | +3.04% | +2.40% |
+| ENA/USDT:USDT | below_1h_threshold | +2.30% | +1.66% |
+| MOVR/USDT:USDT | below_1h_threshold | +1.54% | +0.90% |
 
 ## 7. 次に見るべき不足
 
