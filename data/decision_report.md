@@ -1,13 +1,13 @@
 # Decision Report
 
-- generated_at: 2026-12-08T04:56:11.442714+00:00
+- generated_at: 2026-12-08T05:01:17.060980+00:00
 - source: `data/experiments.json` + archive=True
-- closed shadow trades: **20693**
+- closed shadow trades: **20694**
 
 ## 1. 今日の判断
 
 - 結論: **実行可能なMARKET SHORTは安全条件未達。LIMIT/LONGはシャドウで測り、実行側対応まではlive portfolioへ流さない。**
-- 全期間 MARKET基準: n=20693, expectancy=+0.02%
+- 全期間 MARKET基準: n=20694, expectancy=+0.02%
 - 直近20件 MARKET基準: n=20, expectancy=-0.73%
 - live採用条件: `MARKET`のみ / EV >= +0.20% / filled >= 10
 
@@ -21,11 +21,11 @@
 
 | strategy | filled/total | fill率 | avg PnL | 実質EV |
 |---|---:|---:|---:|---:|
-| LIMIT_BB3S | 4/20 | 20.0% | +5.22% | **+1.04%** |
-| LIMIT_8PCT | 3/20 | 15.0% | +6.57% | **+0.99%** |
-| LIMIT_9PCT | 2/20 | 10.0% | +8.00% | **+0.80%** |
 | LIMIT_7PCT | 3/20 | 15.0% | +4.54% | **+0.68%** |
+| LIMIT_BB3S | 3/20 | 15.0% | +4.29% | **+0.64%** |
+| LIMIT_8PCT | 2/20 | 10.0% | +5.85% | **+0.59%** |
 | LIMIT_FIB1618 | 5/20 | 25.0% | +1.68% | **+0.42%** |
+| LIMIT_5PCT | 10/20 | 50.0% | +0.54% | **+0.27%** |
 
 ### シャドウ上位 LONG
 
@@ -47,15 +47,15 @@
 ## 3. Safe Adaptive DryRun ($100)
 
 - 残高: **$2,449.41** / 初期 $100.00 (+2349.41%)
-- 確定: 8208件 (Win 2343 / Loss 2623 / Flat 3242) / skip 9046件
+- 確定: 8209件 (Win 2343 / Loss 2623 / Flat 3243) / skip 9046件
 - 成長率目線: 平均log +0.000390 / 幾何平均 +0.039% per trade / maxDD +9.04%
-- 次の候補: `LIMIT_FIB1272_LONG` (selected_by_recent_avg_log_return) / risk 0.50% / daily stop 2.0% / DD stop 10.0%
+- 次の候補: `LIMIT_BB3S` (selected_by_recent_avg_log_return) / risk 0.50% / daily stop 2.0% / DD stop 10.0%
 - 最新: ZETA/USDT:USDT `LIMIT_BB3S` EXPIRED account +0.00% 残高後 $2,449.41
 
 ## 4. Robust Adaptive DryRun ($100)
 
 - 残高: **$535.56** / 初期 $100.00 (+435.56%)
-- 確定: 5692件 (Win 1510 / Loss 1194 / Flat 2988) / skip 8412件
+- 確定: 5692件 (Win 1510 / Loss 1194 / Flat 2988) / skip 8413件
 - 成長率目線: 平均log +0.000295 / 幾何平均 +0.029% per trade / maxDD +4.29%
 - 次の候補: `見送り` (no_strategy_passed_robust_filters) / robust_score n/a / risk 0.35% / cost 0.15% / daily stop 1.5% / DD stop 8.0%
 - 最新: ZETA/USDT:USDT `LIMIT_6PCT` EXPIRED account +0.00% 残高後 $535.56
@@ -65,35 +65,35 @@
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
 - 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8856件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
-- 次の候補: `LIMIT_9PCT_LONG` (selected_by_causal_log_growth) / causal_score +0.000072 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
+- 次の候補: `LIMIT_2PCT_LONG` (selected_by_causal_log_growth) / causal_score +0.000113 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-08T04:56:01.640674+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.43% price=47245.8
-- Funnel: target 1111 → liquid 129 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=1, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-08T05:01:03.255737+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.05% price=47320.8
+- Funnel: target 1111 → liquid 126 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ZETA/USDT:USDT | +37.47% | $26,182,377.22 |
-| BB/USDT:USDT | +23.02% | $5,872,258.33 |
-| BTW/USDT:USDT | +15.49% | $12,711,247.53 |
-| ZHIPUSTOCK/USDT:USDT | +14.18% | $4,399,590.72 |
-| PIEVERSE/USDT:USDT | +9.69% | $9,529,304.56 |
+| ZETA/USDT:USDT | +45.82% | $26,338,100.44 |
+| BB/USDT:USDT | +25.33% | $5,896,966.29 |
+| BTW/USDT:USDT | +15.39% | $12,429,780.29 |
+| ZHIPUSTOCK/USDT:USDT | +12.58% | $4,400,430.28 |
+| PIEVERSE/USDT:USDT | +10.41% | $9,459,764.65 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| SNXX/USDT:USDT | below_relative_strength | +5.20% | +4.77% |
-| ZETA/USDT:USDT | below_1h_threshold | +4.62% | +4.19% |
-| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +3.11% | +2.68% |
-| FIGHT/USDT:USDT | below_1h_threshold | +2.67% | +2.24% |
-| USELESS/USDT:USDT | below_1h_threshold | +2.28% | +1.85% |
+| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +1.82% | +1.77% |
+| KORU/USDT:USDT | below_1h_threshold | +1.25% | +1.20% |
+| MUU/USDT:USDT | below_1h_threshold | +1.08% | +1.03% |
+| BLESS/USDT:USDT | below_1h_threshold | +1.07% | +1.02% |
+| SKHYNIXSTOCK/USDT:USDT | below_1h_threshold | +1.06% | +1.01% |
 
 ## 7. 次に見るべき不足
 
