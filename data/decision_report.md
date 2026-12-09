@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-09T02:56:28.381804+00:00
+- generated_at: 2026-12-09T03:01:29.426182+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20759**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-09T02:56:15.906625+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -1.19% price=47135.9
-- Funnel: target 1107 → liquid 131 → pre 50 → checked 50 → surge 2 → strict 1
-- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 82.6 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-09T03:01:18.856843+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.06% price=47045.9
+- Funnel: target 1107 → liquid 129 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| PORTAL/USDT:USDT | +31.81% | $2,961,108.85 |
-| ICNT/USDT:USDT | +28.46% | $1,375,906.82 |
-| FF/USDT:USDT | +22.25% | $1,924,174.46 |
-| ENA/USDT:USDT | +19.28% | $33,180,389.65 |
-| AGT/USDT:USDT | +13.64% | $1,476,715.08 |
+| PORTAL/USDT:USDT | +32.58% | $2,960,224.58 |
+| ICNT/USDT:USDT | +27.68% | $1,362,804.58 |
+| FF/USDT:USDT | +21.54% | $1,866,986.67 |
+| ENA/USDT:USDT | +18.57% | $32,863,197.70 |
+| EDEN/USDT:USDT | +13.15% | $8,512,405.10 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| EDEN/USDT:USDT | below_1h_threshold | +2.25% | +3.44% |
-| MOVR/USDT:USDT | below_1h_threshold | +1.67% | +2.86% |
-| KORU/USDT:USDT | below_1h_threshold | +1.48% | +2.67% |
-| FF/USDT:USDT | below_1h_threshold | +1.16% | +2.35% |
-| SKHYNIXSTOCK/USDT:USDT | below_1h_threshold | +0.96% | +2.15% |
+| SOXS/USDT:USDT | below_1h_threshold | +4.47% | +4.41% |
+| SQQQ/USDT:USDT | below_1h_threshold | +2.23% | +2.17% |
+| MOVR/USDT:USDT | below_1h_threshold | +0.53% | +0.47% |
+| NMR/USDT:USDT | below_1h_threshold | +0.48% | +0.41% |
+| EDEN/USDT:USDT | below_1h_threshold | +0.47% | +0.41% |
 
 ## 7. 次に見るべき不足
 
