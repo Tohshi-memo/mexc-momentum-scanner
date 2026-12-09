@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-09T22:01:26.333349+00:00
+- generated_at: 2026-12-09T22:06:14.989178+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20814**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-09T22:01:14.557664+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.01% price=49990.2
+- 更新: 2026-12-09T22:06:05.699938+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.06% price=50023.9
 - Funnel: target 1110 → liquid 146 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ALLO/USDT:USDT | +12.99% | $6,900,526.94 |
-| POWER/USDT:USDT | +12.67% | $5,033,198.36 |
-| SKYAI/USDT:USDT | +9.52% | $1,051,236.94 |
-| KAT/USDT:USDT | +7.78% | $1,172,133.60 |
-| BTW/USDT:USDT | +5.89% | $8,239,342.86 |
+| POWER/USDT:USDT | +14.34% | $5,044,731.18 |
+| ALLO/USDT:USDT | +11.07% | $6,982,587.72 |
+| SKYAI/USDT:USDT | +9.17% | $1,052,451.86 |
+| KAT/USDT:USDT | +7.34% | $1,172,673.63 |
+| BTW/USDT:USDT | +6.87% | $8,265,015.17 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| MVLL/USDT:USDT | below_1h_threshold | +2.32% | +2.33% |
-| AAOISTOCK/USDT:USDT | below_1h_threshold | +2.27% | +2.27% |
-| AXTISTOCK/USDT:USDT | below_1h_threshold | +2.08% | +2.08% |
-| CBRSSTOCK/USDT:USDT | below_1h_threshold | +1.97% | +1.97% |
-| NBISSTOCK/USDT:USDT | below_1h_threshold | +1.72% | +1.72% |
+| MVLL/USDT:USDT | below_1h_threshold | +2.32% | +2.26% |
+| AAOISTOCK/USDT:USDT | below_1h_threshold | +2.27% | +2.21% |
+| AXTISTOCK/USDT:USDT | below_1h_threshold | +2.08% | +2.02% |
+| CBRSSTOCK/USDT:USDT | below_1h_threshold | +1.97% | +1.91% |
+| NBISSTOCK/USDT:USDT | below_1h_threshold | +1.72% | +1.66% |
 
 ## 7. 次に見るべき不足
 
