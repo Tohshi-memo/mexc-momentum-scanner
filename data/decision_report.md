@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-09T17:26:15.361101+00:00
+- generated_at: 2026-12-09T17:31:30.847045+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20804**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-09T17:26:05.488309+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.24% price=50781.8
+- 更新: 2026-12-09T17:31:16.197684+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.09% price=50616.0
 - Funnel: target 1110 → liquid 134 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ALLO/USDT:USDT | +19.58% | $2,119,196.67 |
-| BTW/USDT:USDT | +6.37% | $8,506,309.42 |
-| POWER/USDT:USDT | +3.55% | $4,622,137.23 |
-| APE/USDT:USDT | +2.63% | $1,696,720.38 |
-| WLFI/USDT:USDT | +2.12% | $1,512,191.37 |
+| ALLO/USDT:USDT | +19.95% | $2,200,253.40 |
+| POWER/USDT:USDT | +3.85% | $4,629,732.65 |
+| BTW/USDT:USDT | +3.36% | $8,535,150.76 |
+| KAT/USDT:USDT | +2.87% | $1,131,304.92 |
+| WLFI/USDT:USDT | +2.51% | $1,514,333.52 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| ALLO/USDT:USDT | below_1h_threshold | +4.43% | +4.19% |
-| VVV/USDT:USDT | below_1h_threshold | +4.19% | +3.95% |
-| BTW/USDT:USDT | below_1h_threshold | +4.11% | +3.87% |
-| SOXS/USDT:USDT | below_1h_threshold | +3.06% | +2.82% |
-| APE/USDT:USDT | below_1h_threshold | +2.63% | +2.39% |
+| ALLO/USDT:USDT | below_1h_threshold | +4.65% | +4.74% |
+| VVV/USDT:USDT | below_1h_threshold | +3.11% | +3.19% |
+| SOXS/USDT:USDT | below_1h_threshold | +3.06% | +3.14% |
+| APE/USDT:USDT | below_1h_threshold | +2.19% | +2.28% |
+| PIEVERSE/USDT:USDT | below_1h_threshold | +1.57% | +1.65% |
 
 ## 7. 次に見るべき不足
 
