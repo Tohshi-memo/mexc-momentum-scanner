@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-09T19:06:31.156678+00:00
+- generated_at: 2026-12-09T19:11:31.429274+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20807**
 
@@ -70,30 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-09T19:06:17.245571+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -1.88% price=49938.7
-- Funnel: target 1110 → liquid 136 → pre 50 → checked 50 → surge 0 → strict 0
+- 更新: 2026-12-09T19:11:19.272940+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -2.29% price=49732.3
+- Funnel: target 1110 → liquid 137 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ALLO/USDT:USDT | +28.77% | $4,443,124.22 |
-| NIL/USDT:USDT | +11.68% | $1,013,384.06 |
-| BTW/USDT:USDT | +7.17% | $8,064,227.71 |
-| SOXS/USDT:USDT | +3.74% | $53,524,427.64 |
-| SQQQ/USDT:USDT | +2.26% | $2,411,576.57 |
+| ALLO/USDT:USDT | +29.44% | $4,540,475.51 |
+| NIL/USDT:USDT | +11.61% | $1,062,504.07 |
+| BTW/USDT:USDT | +6.23% | $8,084,995.20 |
+| POWER/USDT:USDT | +5.16% | $4,518,819.58 |
+| UVXY/USDT:USDT | +4.73% | $24,324,508.94 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| NBISSTOCK/USDT:USDT | below_1h_threshold | +2.59% | +4.47% |
-| CRWVSTOCK/USDT:USDT | below_1h_threshold | +2.09% | +3.98% |
-| CBRSSTOCK/USDT:USDT | below_1h_threshold | +1.91% | +3.80% |
-| MSTRSTOCK/USDT:USDT | below_1h_threshold | +1.89% | +3.77% |
-| SNDKSTOCK/USDT:USDT | below_1h_threshold | +1.75% | +3.64% |
+| IOTX/USDT:USDT | below_1h_threshold | +3.89% | +6.18% |
+| NBISSTOCK/USDT:USDT | below_1h_threshold | +2.59% | +4.88% |
+| CRWVSTOCK/USDT:USDT | below_1h_threshold | +2.09% | +4.38% |
+| CBRSSTOCK/USDT:USDT | below_1h_threshold | +1.91% | +4.20% |
+| SNDKSTOCK/USDT:USDT | below_1h_threshold | +1.75% | +4.04% |
 
 ## 7. 次に見るべき不足
 
