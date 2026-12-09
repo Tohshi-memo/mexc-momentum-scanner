@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-09T15:52:10.527592+00:00
+- generated_at: 2026-12-09T15:57:01.439226+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20797**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-09T15:51:42.190244+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.04% price=50575.2
-- Funnel: target 1110 → liquid 136 → pre 50 → checked 50 → surge 9 → strict 7
-- Surge前reject: below_1h_threshold=41, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 76.4 >= 65=1, 4h RSI 69.3 >= 65=1
+- 更新: 2026-12-09T15:56:35.714515+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.03% price=50567.7
+- Funnel: target 1110 → liquid 137 → pre 50 → checked 50 → surge 8 → strict 7
+- Surge前reject: below_1h_threshold=42, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 69.0 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| IOTX/USDT:USDT | +129.53% | $2,961,630.49 |
-| EDEN/USDT:USDT | +40.66% | $17,506,506.30 |
-| PORTAL/USDT:USDT | +37.60% | $4,422,906.37 |
-| MSTU/USDT:USDT | +29.92% | $4,065,710.49 |
-| FIGHT/USDT:USDT | +24.51% | $4,420,133.58 |
+| IOTX/USDT:USDT | +130.22% | $2,980,086.28 |
+| EDEN/USDT:USDT | +40.66% | $17,552,140.05 |
+| PORTAL/USDT:USDT | +36.37% | $4,435,153.16 |
+| MSTU/USDT:USDT | +30.05% | $4,067,893.52 |
+| FIGHT/USDT:USDT | +24.48% | $4,438,353.45 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| CRWVSTOCK/USDT:USDT | below_1h_threshold | +4.53% | +4.49% |
-| MRNASTOCK/USDT:USDT | below_1h_threshold | +4.19% | +4.15% |
-| NBISSTOCK/USDT:USDT | below_1h_threshold | +3.90% | +3.86% |
-| KORU/USDT:USDT | below_1h_threshold | +3.72% | +3.68% |
-| DRAM/USDT:USDT | below_1h_threshold | +3.56% | +3.52% |
+| CRWVSTOCK/USDT:USDT | below_1h_threshold | +4.53% | +4.51% |
+| MRNASTOCK/USDT:USDT | below_1h_threshold | +4.19% | +4.16% |
+| NBISSTOCK/USDT:USDT | below_1h_threshold | +3.90% | +3.87% |
+| KORU/USDT:USDT | below_1h_threshold | +3.72% | +3.69% |
+| DRAM/USDT:USDT | below_1h_threshold | +3.56% | +3.53% |
 
 ## 7. 次に見るべき不足
 
