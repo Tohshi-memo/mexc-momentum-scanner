@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-09T04:51:34.171840+00:00
+- generated_at: 2026-12-09T04:56:30.043958+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20764**
 
@@ -70,31 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-09T04:51:17.479988+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.24% price=47538.0
-- Funnel: target 1107 → liquid 131 → pre 50 → checked 50 → surge 1 → strict 1
+- 更新: 2026-12-09T04:56:19.509515+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.24% price=47538.1
+- Funnel: target 1107 → liquid 131 → pre 50 → checked 50 → surge 1 → strict 0
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 95.3 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| PORTAL/USDT:USDT | +37.52% | $3,203,284.52 |
-| ICNT/USDT:USDT | +21.80% | $1,452,339.36 |
-| AGT/USDT:USDT | +19.05% | $1,629,075.27 |
-| ENA/USDT:USDT | +17.56% | $35,380,413.40 |
-| FF/USDT:USDT | +14.98% | $1,951,447.37 |
+| PORTAL/USDT:USDT | +37.68% | $3,215,909.28 |
+| AGT/USDT:USDT | +20.05% | $1,636,979.42 |
+| ICNT/USDT:USDT | +19.42% | $1,458,612.39 |
+| ENA/USDT:USDT | +17.77% | $35,420,622.70 |
+| EDEN/USDT:USDT | +17.76% | $9,715,461.06 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| EDEN/USDT:USDT | below_1h_threshold | +3.73% | +3.49% |
-| APE/USDT:USDT | below_1h_threshold | +1.43% | +1.18% |
-| PEPE/USDT:USDT | below_1h_threshold | +1.25% | +1.01% |
+| APE/USDT:USDT | below_1h_threshold | +1.90% | +1.66% |
+| AGT/USDT:USDT | below_1h_threshold | +1.87% | +1.62% |
+| INIT/USDT:USDT | below_1h_threshold | +1.32% | +1.08% |
+| SNXX/USDT:USDT | below_1h_threshold | +1.19% | +0.94% |
 | MSTRSTOCK/USDT:USDT | below_1h_threshold | +1.16% | +0.91% |
-| KORU/USDT:USDT | below_1h_threshold | +1.05% | +0.81% |
 
 ## 7. 次に見るべき不足
 
