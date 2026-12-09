@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-09T03:31:30.830713+00:00
+- generated_at: 2026-12-09T03:36:24.023158+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20760**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-09T03:31:19.202225+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.20% price=46921.2
-- Funnel: target 1107 → liquid 130 → pre 50 → checked 50 → surge 2 → strict 0
-- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 66.1 >= 65=1, 4h RSI 95.4 >= 65=1
+- 更新: 2026-12-09T03:36:12.078269+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.02% price=47005.7
+- Funnel: target 1107 → liquid 130 → pre 50 → checked 50 → surge 1 → strict 0
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 95.3 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| PORTAL/USDT:USDT | +33.59% | $3,064,576.70 |
-| ICNT/USDT:USDT | +27.64% | $1,384,713.08 |
-| FF/USDT:USDT | +23.70% | $1,906,434.34 |
-| EDEN/USDT:USDT | +21.16% | $8,886,391.62 |
-| FIGHT/USDT:USDT | +20.67% | $2,466,119.12 |
+| PORTAL/USDT:USDT | +34.13% | $3,108,297.97 |
+| ICNT/USDT:USDT | +27.73% | $1,385,072.66 |
+| FF/USDT:USDT | +22.53% | $1,910,979.74 |
+| EDEN/USDT:USDT | +21.25% | $8,916,070.42 |
+| ENA/USDT:USDT | +18.53% | $33,561,644.41 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| SOXS/USDT:USDT | below_1h_threshold | +4.47% | +4.67% |
-| NMR/USDT:USDT | below_1h_threshold | +2.31% | +2.51% |
-| SQQQ/USDT:USDT | below_1h_threshold | +2.23% | +2.43% |
-| FF/USDT:USDT | below_1h_threshold | +1.47% | +1.67% |
-| MOVR/USDT:USDT | below_1h_threshold | +1.13% | +1.33% |
+| SOXS/USDT:USDT | below_1h_threshold | +4.47% | +4.49% |
+| FIGHT/USDT:USDT | below_1h_threshold | +3.75% | +3.77% |
+| NMR/USDT:USDT | below_1h_threshold | +2.35% | +2.37% |
+| SQQQ/USDT:USDT | below_1h_threshold | +2.23% | +2.25% |
+| MOVR/USDT:USDT | below_1h_threshold | +1.79% | +1.81% |
 
 ## 7. 次に見るべき不足
 
