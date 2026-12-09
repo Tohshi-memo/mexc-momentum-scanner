@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-09T18:36:30.518445+00:00
+- generated_at: 2026-12-09T18:41:18.886103+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20806**
 
@@ -63,37 +63,39 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8971件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8972件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `LIMIT_5PCT` (selected_by_causal_log_growth) / causal_score +0.000104 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-09T18:36:15.743744+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.15% price=50848.1
-- Funnel: target 1110 → liquid 134 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-09T18:41:08.885875+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.06% price=50743.8
+- Funnel: target 1110 → liquid 134 → pre 50 → checked 50 → surge 1 → strict 0
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 93.2 >= 65=1
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ALLO/USDT:USDT | +32.61% | $3,614,648.31 |
-| POWER/USDT:USDT | +9.54% | $4,570,913.29 |
-| BTW/USDT:USDT | +6.21% | $8,240,930.58 |
-| WLFI/USDT:USDT | +2.51% | $1,561,796.75 |
-| CBRSSTOCK/USDT:USDT | +1.89% | $1,201,731.59 |
+| ALLO/USDT:USDT | +34.63% | $3,799,944.04 |
+| POWER/USDT:USDT | +8.49% | $4,598,589.70 |
+| BTW/USDT:USDT | +6.74% | $8,268,541.76 |
+| WLFI/USDT:USDT | +2.51% | $1,570,906.44 |
+| SOXS/USDT:USDT | +1.57% | $53,862,433.53 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| ALLO/USDT:USDT | below_1h_threshold | +4.91% | +4.77% |
-| BTW/USDT:USDT | below_1h_threshold | +2.76% | +2.61% |
-| POWER/USDT:USDT | below_1h_threshold | +1.63% | +1.48% |
-| WIF/USDT:USDT | below_1h_threshold | +1.58% | +1.43% |
-| FET/USDT:USDT | below_1h_threshold | +1.57% | +1.42% |
+| BTW/USDT:USDT | below_1h_threshold | +3.27% | +3.33% |
+| FET/USDT:USDT | below_1h_threshold | +1.45% | +1.50% |
+| WIF/USDT:USDT | below_1h_threshold | +1.23% | +1.29% |
+| USELESS/USDT:USDT | below_1h_threshold | +0.94% | +1.00% |
+| KAT/USDT:USDT | below_1h_threshold | +0.84% | +0.89% |
 
 ## 7. 次に見るべき不足
 
