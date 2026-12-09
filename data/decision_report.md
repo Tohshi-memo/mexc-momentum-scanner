@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-09T15:31:57.777235+00:00
+- generated_at: 2026-12-09T15:37:00.472874+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20796**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-09T15:31:32.778579+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.16% price=50635.2
+- 更新: 2026-12-09T15:36:35.257205+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.31% price=50713.3
 - Funnel: target 1110 → liquid 136 → pre 50 → checked 50 → surge 6 → strict 5
 - Surge前reject: below_1h_threshold=42, below_relative_strength=2, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 77.6 >= 65=1
+- Strict後reject: 4h RSI 77.9 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| IOTX/USDT:USDT | +133.47% | $2,858,576.84 |
-| EDEN/USDT:USDT | +36.13% | $17,278,083.66 |
-| PORTAL/USDT:USDT | +35.75% | $4,378,396.53 |
-| MSTU/USDT:USDT | +28.47% | $2,849,066.22 |
-| ICNT/USDT:USDT | +23.14% | $2,548,450.58 |
+| IOTX/USDT:USDT | +135.04% | $2,874,336.47 |
+| PORTAL/USDT:USDT | +36.91% | $4,381,566.95 |
+| EDEN/USDT:USDT | +36.08% | $17,351,831.64 |
+| MSTU/USDT:USDT | +28.70% | $2,852,765.03 |
+| ICNT/USDT:USDT | +23.96% | $2,556,026.65 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| SNXX/USDT:USDT | below_relative_strength | +5.07% | +4.92% |
-| CRCLSTOCK/USDT:USDT | below_relative_strength | +5.05% | +4.89% |
-| CRWVSTOCK/USDT:USDT | below_1h_threshold | +4.53% | +4.38% |
-| MRNASTOCK/USDT:USDT | below_1h_threshold | +4.19% | +4.03% |
-| NBISSTOCK/USDT:USDT | below_1h_threshold | +3.90% | +3.74% |
+| SNXX/USDT:USDT | below_relative_strength | +5.07% | +4.76% |
+| CRCLSTOCK/USDT:USDT | below_relative_strength | +5.05% | +4.74% |
+| CRWVSTOCK/USDT:USDT | below_1h_threshold | +4.53% | +4.22% |
+| MRNASTOCK/USDT:USDT | below_1h_threshold | +4.19% | +3.87% |
+| NBISSTOCK/USDT:USDT | below_1h_threshold | +3.90% | +3.58% |
 
 ## 7. 次に見るべき不足
 
