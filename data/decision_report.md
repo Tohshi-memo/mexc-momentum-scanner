@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-09T11:46:28.788374+00:00
+- generated_at: 2026-12-09T11:51:29.355123+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20782**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-09T11:46:14.885231+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.10% price=48501.9
+- 更新: 2026-12-09T11:51:14.614131+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.05% price=48574.0
 - Funnel: target 1110 → liquid 131 → pre 50 → checked 50 → surge 1 → strict 0
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 97.5 >= 65=1
+- Strict後reject: 4h RSI 97.6 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| EDEN/USDT:USDT | +66.78% | $14,671,317.73 |
-| PORTAL/USDT:USDT | +38.06% | $4,231,707.73 |
-| FF/USDT:USDT | +32.51% | $2,842,520.38 |
-| ICNT/USDT:USDT | +32.41% | $2,427,158.14 |
-| TRUST/USDT:USDT | +21.79% | $1,007,854.20 |
+| EDEN/USDT:USDT | +70.92% | $14,818,528.12 |
+| PORTAL/USDT:USDT | +38.22% | $4,234,611.97 |
+| ICNT/USDT:USDT | +33.01% | $2,431,903.01 |
+| FF/USDT:USDT | +32.96% | $2,859,249.55 |
+| TRUST/USDT:USDT | +21.94% | $1,009,178.75 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| INIT/USDT:USDT | below_1h_threshold | +3.42% | +3.52% |
-| MSTU/USDT:USDT | below_1h_threshold | +2.55% | +2.64% |
-| PORTAL/USDT:USDT | below_1h_threshold | +1.94% | +2.03% |
-| MSTRSTOCK/USDT:USDT | below_1h_threshold | +1.24% | +1.34% |
-| CRCLSTOCK/USDT:USDT | below_1h_threshold | +0.98% | +1.08% |
+| INIT/USDT:USDT | below_1h_threshold | +3.61% | +3.56% |
+| MSTU/USDT:USDT | below_1h_threshold | +2.55% | +2.50% |
+| PORTAL/USDT:USDT | below_1h_threshold | +2.00% | +1.94% |
+| BLESS/USDT:USDT | below_1h_threshold | +1.30% | +1.24% |
+| MSTRSTOCK/USDT:USDT | below_1h_threshold | +1.24% | +1.19% |
 
 ## 7. 次に見るべき不足
 
