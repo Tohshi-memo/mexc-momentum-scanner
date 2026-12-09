@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-09T19:51:31.618582+00:00
+- generated_at: 2026-12-09T19:56:39.888086+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20808**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-09T19:51:20.340458+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -2.31% price=49721.2
-- Funnel: target 1110 → liquid 141 → pre 50 → checked 50 → surge 2 → strict 1
+- 更新: 2026-12-09T19:56:25.535980+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -1.77% price=49999.7
+- Funnel: target 1110 → liquid 142 → pre 50 → checked 50 → surge 2 → strict 1
 - Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 67.0 >= 65=1
+- Strict後reject: 4h RSI 67.3 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ALLO/USDT:USDT | +14.79% | $5,308,141.00 |
-| POWER/USDT:USDT | +14.16% | $4,876,964.19 |
-| NIL/USDT:USDT | +9.32% | $1,519,124.05 |
-| BTW/USDT:USDT | +7.47% | $8,323,212.59 |
-| SOXS/USDT:USDT | +3.72% | $60,558,210.18 |
+| ALLO/USDT:USDT | +15.09% | $5,373,316.51 |
+| POWER/USDT:USDT | +14.30% | $4,901,792.04 |
+| NIL/USDT:USDT | +9.19% | $1,528,044.53 |
+| BTW/USDT:USDT | +7.84% | $8,339,927.79 |
+| FIGHT/USDT:USDT | +4.52% | $5,877,929.18 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| PORTAL/USDT:USDT | below_1h_threshold | +2.90% | +5.21% |
-| NBISSTOCK/USDT:USDT | below_1h_threshold | +2.59% | +4.90% |
-| CBRSSTOCK/USDT:USDT | below_1h_threshold | +1.91% | +4.22% |
-| AAOISTOCK/USDT:USDT | below_1h_threshold | +1.45% | +3.76% |
-| KAT/USDT:USDT | below_1h_threshold | +0.99% | +3.30% |
+| SNXX/USDT:USDT | below_1h_threshold | +3.38% | +5.14% |
+| NBISSTOCK/USDT:USDT | below_1h_threshold | +2.59% | +4.35% |
+| PORTAL/USDT:USDT | below_1h_threshold | +2.55% | +4.31% |
+| CRWVSTOCK/USDT:USDT | below_1h_threshold | +2.09% | +3.86% |
+| CBRSSTOCK/USDT:USDT | below_1h_threshold | +1.91% | +3.68% |
 
 ## 7. 次に見るべき不足
 
