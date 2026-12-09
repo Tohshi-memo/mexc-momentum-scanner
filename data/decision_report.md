@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-09T09:46:22.991342+00:00
+- generated_at: 2026-12-09T09:51:25.502915+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20775**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-09T09:46:11.007074+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -0.75% price=48149.8
+- 更新: 2026-12-09T09:51:13.427251+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -0.78% price=48134.6
 - Funnel: target 1107 → liquid 133 → pre 50 → checked 50 → surge 1 → strict 0
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 96.0 >= 65=1
+- Strict後reject: 4h RSI 96.1 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ICNT/USDT:USDT | +38.79% | $2,168,230.13 |
-| PORTAL/USDT:USDT | +36.98% | $4,087,466.95 |
-| FF/USDT:USDT | +34.47% | $2,470,065.42 |
-| EDEN/USDT:USDT | +28.15% | $11,800,988.35 |
-| FIGHT/USDT:USDT | +25.93% | $3,958,777.92 |
+| PORTAL/USDT:USDT | +37.60% | $4,095,507.30 |
+| ICNT/USDT:USDT | +37.00% | $2,183,714.76 |
+| FF/USDT:USDT | +32.85% | $2,485,473.67 |
+| EDEN/USDT:USDT | +28.50% | $11,838,893.55 |
+| FIGHT/USDT:USDT | +25.74% | $3,997,653.82 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| FF/USDT:USDT | below_1h_threshold | +4.18% | +4.93% |
-| ICNT/USDT:USDT | below_1h_threshold | +3.95% | +4.70% |
-| MUBARAK/USDT:USDT | below_1h_threshold | +3.93% | +4.67% |
-| FIGHT/USDT:USDT | below_1h_threshold | +3.85% | +4.60% |
-| BLESS/USDT:USDT | below_1h_threshold | +2.39% | +3.13% |
+| MUBARAK/USDT:USDT | below_1h_threshold | +4.28% | +5.06% |
+| FIGHT/USDT:USDT | below_1h_threshold | +3.50% | +4.28% |
+| BLESS/USDT:USDT | below_1h_threshold | +3.07% | +3.85% |
+| FF/USDT:USDT | below_1h_threshold | +2.93% | +3.70% |
+| ICNT/USDT:USDT | below_1h_threshold | +2.61% | +3.39% |
 
 ## 7. 次に見るべき不足
 
