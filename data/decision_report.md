@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-09T17:56:29.131787+00:00
+- generated_at: 2026-12-09T18:01:26.373890+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20805**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-09T17:56:18.891901+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.25% price=50785.9
-- Funnel: target 1110 → liquid 134 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 92.3 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-09T18:01:15.752356+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.06% price=50801.9
+- Funnel: target 1110 → liquid 134 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ALLO/USDT:USDT | +26.29% | $2,787,068.16 |
-| POWER/USDT:USDT | +7.93% | $4,691,386.23 |
-| BTW/USDT:USDT | +2.75% | $8,676,363.09 |
-| WLFI/USDT:USDT | +2.51% | $1,587,991.40 |
-| SOXS/USDT:USDT | +2.32% | $56,789,480.17 |
+| ALLO/USDT:USDT | +25.59% | $2,923,301.12 |
+| POWER/USDT:USDT | +8.76% | $4,473,506.42 |
+| BTW/USDT:USDT | +3.48% | $8,095,648.57 |
+| WLFI/USDT:USDT | +3.05% | $1,466,034.66 |
+| SOXS/USDT:USDT | +2.47% | $53,408,864.83 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| POWER/USDT:USDT | below_1h_threshold | +3.75% | +3.50% |
-| SOXS/USDT:USDT | below_1h_threshold | +3.06% | +2.81% |
-| SQQQ/USDT:USDT | below_1h_threshold | +1.53% | +1.29% |
-| VLOSTOCK/USDT:USDT | below_1h_threshold | +1.49% | +1.24% |
-| WLFI/USDT:USDT | below_1h_threshold | +1.05% | +0.80% |
+| POWER/USDT:USDT | below_1h_threshold | +0.68% | +0.63% |
+| BTW/USDT:USDT | below_1h_threshold | +0.49% | +0.44% |
+| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +0.49% | +0.44% |
+| INTCSTOCK/USDT:USDT | below_1h_threshold | +0.32% | +0.27% |
+| WLFI/USDT:USDT | below_1h_threshold | +0.26% | +0.20% |
 
 ## 7. 次に見るべき不足
 
