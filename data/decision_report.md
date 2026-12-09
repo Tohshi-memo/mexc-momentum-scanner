@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-09T18:31:29.737332+00:00
+- generated_at: 2026-12-09T18:36:30.518445+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20806**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-09T18:31:13.010011+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.10% price=50826.3
+- 更新: 2026-12-09T18:36:15.743744+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.15% price=50848.1
 - Funnel: target 1110 → liquid 134 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ALLO/USDT:USDT | +30.08% | $3,454,614.07 |
-| POWER/USDT:USDT | +8.35% | $4,562,269.19 |
-| BTW/USDT:USDT | +4.76% | $8,211,061.42 |
-| WLFI/USDT:USDT | +2.65% | $1,546,488.02 |
-| KAT/USDT:USDT | +2.43% | $1,139,212.64 |
+| ALLO/USDT:USDT | +32.61% | $3,614,648.31 |
+| POWER/USDT:USDT | +9.54% | $4,570,913.29 |
+| BTW/USDT:USDT | +6.21% | $8,240,930.58 |
+| WLFI/USDT:USDT | +2.51% | $1,561,796.75 |
+| CBRSSTOCK/USDT:USDT | +1.89% | $1,201,731.59 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| ALLO/USDT:USDT | below_1h_threshold | +2.77% | +2.66% |
-| KAT/USDT:USDT | below_1h_threshold | +2.23% | +2.13% |
-| WIF/USDT:USDT | below_1h_threshold | +1.84% | +1.74% |
-| KAS/USDT:USDT | below_1h_threshold | +1.83% | +1.73% |
-| FET/USDT:USDT | below_1h_threshold | +1.69% | +1.58% |
+| ALLO/USDT:USDT | below_1h_threshold | +4.91% | +4.77% |
+| BTW/USDT:USDT | below_1h_threshold | +2.76% | +2.61% |
+| POWER/USDT:USDT | below_1h_threshold | +1.63% | +1.48% |
+| WIF/USDT:USDT | below_1h_threshold | +1.58% | +1.43% |
+| FET/USDT:USDT | below_1h_threshold | +1.57% | +1.42% |
 
 ## 7. 次に見るべき不足
 
