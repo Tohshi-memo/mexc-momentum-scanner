@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-09T21:46:19.528089+00:00
+- generated_at: 2026-12-09T21:51:17.601708+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20814**
 
@@ -70,9 +70,9 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-09T21:46:06.822891+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h -0.21% price=50022.3
-- Funnel: target 1110 → liquid 147 → pre 50 → checked 50 → surge 1 → strict 1
+- 更新: 2026-12-09T21:51:06.283796+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.41% price=49919.8
+- Funnel: target 1110 → liquid 148 → pre 50 → checked 50 → surge 1 → strict 1
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
@@ -80,21 +80,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ALLO/USDT:USDT | +16.30% | $6,815,757.42 |
-| POWER/USDT:USDT | +12.67% | $5,070,054.53 |
-| SKYAI/USDT:USDT | +8.96% | $1,053,518.22 |
-| BTW/USDT:USDT | +7.52% | $8,375,798.28 |
-| NBISSTOCK/USDT:USDT | +7.14% | $15,734,153.63 |
+| ALLO/USDT:USDT | +15.78% | $6,833,797.87 |
+| POWER/USDT:USDT | +11.89% | $5,084,441.50 |
+| SKYAI/USDT:USDT | +8.75% | $1,054,329.72 |
+| BTW/USDT:USDT | +7.43% | $8,392,446.15 |
+| KAT/USDT:USDT | +6.14% | $1,174,092.06 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| SOXL/USDT:USDT | below_1h_threshold | +4.45% | +4.66% |
-| PORTAL/USDT:USDT | below_1h_threshold | +3.73% | +3.94% |
-| KORU/USDT:USDT | below_1h_threshold | +3.49% | +3.70% |
-| IRENSTOCK/USDT:USDT | below_1h_threshold | +3.32% | +3.53% |
-| MVLL/USDT:USDT | below_1h_threshold | +2.87% | +3.08% |
+| PORTAL/USDT:USDT | below_1h_threshold | +4.63% | +5.04% |
+| SOXL/USDT:USDT | below_1h_threshold | +4.45% | +4.86% |
+| KORU/USDT:USDT | below_1h_threshold | +3.49% | +3.91% |
+| IRENSTOCK/USDT:USDT | below_1h_threshold | +3.32% | +3.74% |
+| KAT/USDT:USDT | below_1h_threshold | +3.18% | +3.60% |
 
 ## 7. 次に見るべき不足
 
