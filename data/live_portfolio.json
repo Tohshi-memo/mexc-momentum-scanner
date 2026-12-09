@@ -1,6 +1,6 @@
 {
   "initial_capital": 100.0,
-  "balance": 122.37186045288074,
+  "balance": 122.6166041737865,
   "started_at": "2026-06-13T15:13:45.269640+00:00",
   "trades": [
     {
@@ -6252,6 +6252,28 @@
       "strategy_boosters": [
         "daily_RED",
         "1h_green=3",
+        "fundamental_HIGH"
+      ],
+      "strategy_score": 0.0
+    },
+    {
+      "symbol": "USELESS/USDT:USDT",
+      "detected_at": "2026-12-09T07:41:15.738191+00:00",
+      "closed_at": "2026-12-09T13:15:42.659855+00:00",
+      "outcome": "TP_HIT",
+      "pnl_pct": 7.056190159640456,
+      "sl_pct": 3.528095079820244,
+      "risk_pct": 0.1,
+      "notional_usdt": 3.4684966726893194,
+      "pnl_usdt": 0.2447437209057604,
+      "balance_before": 122.37186045288074,
+      "balance_after": 122.6166041737865,
+      "strategy_tier": "S",
+      "strategy_direction": "short",
+      "strategy_entry_style": "MARKET",
+      "strategy_boosters": [
+        "daily_RED",
+        "1h_green=4",
         "fundamental_HIGH"
       ],
       "strategy_score": 0.0
