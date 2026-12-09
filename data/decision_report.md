@@ -1,13 +1,13 @@
 # Decision Report
 
-- generated_at: 2026-12-09T18:26:32.097280+00:00
+- generated_at: 2026-12-09T18:31:29.737332+00:00
 - source: `data/experiments.json` + archive=True
-- closed shadow trades: **20805**
+- closed shadow trades: **20806**
 
 ## 1. 今日の判断
 
 - 結論: **実行可能なMARKET SHORTは安全条件未達。LIMIT/LONGはシャドウで測り、実行側対応まではlive portfolioへ流さない。**
-- 全期間 MARKET基準: n=20805, expectancy=+0.02%
+- 全期間 MARKET基準: n=20806, expectancy=+0.02%
 - 直近20件 MARKET基準: n=20, expectancy=-1.74%
 - live採用条件: `MARKET`のみ / EV >= +0.20% / filled >= 10
 
@@ -31,11 +31,11 @@
 
 | strategy | filled/total | fill率 | avg PnL | 実質EV |
 |---|---:|---:|---:|---:|
-| MARKET_LONG | 20/20 | 100.0% | +1.23% | **+1.23%** |
+| MARKET_LONG | 20/20 | 100.0% | +1.63% | **+1.63%** |
 | LIMIT_1PCT_LONG | 15/20 | 75.0% | +1.58% | **+1.19%** |
-| LIMIT_4PCT_LONG | 7/20 | 35.0% | +1.72% | **+0.60%** |
-| LIMIT_2PCT_LONG | 9/20 | 45.0% | +1.17% | **+0.53%** |
 | LIMIT_5PCT_LONG | 5/20 | 25.0% | +1.17% | **+0.29%** |
+| LIMIT_7PCT_LONG | 4/20 | 20.0% | +1.45% | **+0.29%** |
+| LIMIT_2PCT_LONG | 8/20 | 40.0% | +0.55% | **+0.22%** |
 
 ## 2. $100 Live Portfolio
 
@@ -47,7 +47,7 @@
 ## 3. Safe Adaptive DryRun ($100)
 
 - 残高: **$2,453.64** / 初期 $100.00 (+2353.64%)
-- 確定: 8292件 (Win 2361 / Loss 2658 / Flat 3273) / skip 9074件
+- 確定: 8292件 (Win 2361 / Loss 2658 / Flat 3273) / skip 9075件
 - 成長率目線: 平均log +0.000386 / 幾何平均 +0.039% per trade / maxDD +9.04%
 - 次の候補: `LIMIT_5PCT` (selected_by_recent_avg_log_return) / risk 0.50% / daily stop 2.0% / DD stop 10.0%
 - 最新: MSTU/USDT:USDT `MARKET` SL_HIT account -0.50% 残高後 $2,453.64
@@ -55,9 +55,9 @@
 ## 4. Robust Adaptive DryRun ($100)
 
 - 残高: **$538.08** / 初期 $100.00 (+438.08%)
-- 確定: 5719件 (Win 1517 / Loss 1204 / Flat 2998) / skip 8497件
+- 確定: 5719件 (Win 1517 / Loss 1204 / Flat 2998) / skip 8498件
 - 成長率目線: 平均log +0.000294 / 幾何平均 +0.029% per trade / maxDD +4.29%
-- 次の候補: `LIMIT_5PCT` (selected_by_robust_growth_score) / robust_score +0.0084 / risk 0.35% / cost 0.15% / daily stop 1.5% / DD stop 8.0%
+- 次の候補: `LIMIT_5PCT` (selected_by_robust_growth_score) / robust_score +0.0064 / risk 0.35% / cost 0.15% / daily stop 1.5% / DD stop 8.0%
 - 最新: EDEN/USDT:USDT `LIMIT_FIB1272` EXPIRED account +0.00% 残高後 $538.08
 
 ## 5. Causal Adaptive DryRun ($100)
@@ -65,13 +65,13 @@
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
 - 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8971件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
-- 次の候補: `LIMIT_5PCT` (selected_by_causal_log_growth) / causal_score +0.000109 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
+- 次の候補: `LIMIT_5PCT` (selected_by_causal_log_growth) / causal_score +0.000104 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-09T18:26:17.100556+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.16% price=50693.1
+- 更新: 2026-12-09T18:31:13.010011+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.10% price=50826.3
 - Funnel: target 1110 → liquid 134 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ALLO/USDT:USDT | +28.53% | $3,329,029.27 |
-| POWER/USDT:USDT | +9.27% | $4,551,717.32 |
-| BTW/USDT:USDT | +4.60% | $8,200,690.87 |
-| WLFI/USDT:USDT | +2.78% | $1,541,834.05 |
-| KAT/USDT:USDT | +2.39% | $1,138,877.76 |
+| ALLO/USDT:USDT | +30.08% | $3,454,614.07 |
+| POWER/USDT:USDT | +8.35% | $4,562,269.19 |
+| BTW/USDT:USDT | +4.76% | $8,211,061.42 |
+| WLFI/USDT:USDT | +2.65% | $1,546,488.02 |
+| KAT/USDT:USDT | +2.43% | $1,139,212.64 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| KAT/USDT:USDT | below_1h_threshold | +2.15% | +2.31% |
-| ALLO/USDT:USDT | below_1h_threshold | +1.53% | +1.69% |
-| KAS/USDT:USDT | below_1h_threshold | +1.28% | +1.44% |
-| BTW/USDT:USDT | below_1h_threshold | +1.20% | +1.36% |
-| POWER/USDT:USDT | below_1h_threshold | +1.16% | +1.32% |
+| ALLO/USDT:USDT | below_1h_threshold | +2.77% | +2.66% |
+| KAT/USDT:USDT | below_1h_threshold | +2.23% | +2.13% |
+| WIF/USDT:USDT | below_1h_threshold | +1.84% | +1.74% |
+| KAS/USDT:USDT | below_1h_threshold | +1.83% | +1.73% |
+| FET/USDT:USDT | below_1h_threshold | +1.69% | +1.58% |
 
 ## 7. 次に見るべき不足
 
