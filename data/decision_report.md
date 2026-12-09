@@ -1,13 +1,13 @@
 # Decision Report
 
-- generated_at: 2026-12-09T01:51:37.082118+00:00
+- generated_at: 2026-12-09T01:56:43.247725+00:00
 - source: `data/experiments.json` + archive=True
-- closed shadow trades: **20757**
+- closed shadow trades: **20758**
 
 ## 1. 今日の判断
 
 - 結論: **MARKET SHORTは実行候補。直近EV +1.91% / filled 20/20。**
-- 全期間 MARKET基準: n=20757, expectancy=+0.02%
+- 全期間 MARKET基準: n=20758, expectancy=+0.02%
 - 直近20件 MARKET基準: n=20, expectancy=+1.91%
 - live採用条件: `MARKET`のみ / EV >= +0.20% / filled >= 10
 
@@ -21,9 +21,9 @@
 
 | strategy | filled/total | fill率 | avg PnL | 実質EV |
 |---|---:|---:|---:|---:|
-| LIMIT_1PCT | 18/20 | 90.0% | +2.49% | **+2.24%** |
+| LIMIT_1PCT | 18/20 | 90.0% | +2.43% | **+2.19%** |
 | MARKET | 20/20 | 100.0% | +1.91% | **+1.91%** |
-| LIMIT_2PCT | 14/20 | 70.0% | +1.28% | **+0.89%** |
+| LIMIT_2PCT | 14/20 | 70.0% | +1.13% | **+0.79%** |
 | LIMIT_10PCT | 2/20 | 10.0% | +2.00% | **+0.20%** |
 | LIMIT_9PCT | 2/20 | 10.0% | +2.00% | **+0.20%** |
 
@@ -47,7 +47,7 @@
 ## 3. Safe Adaptive DryRun ($100)
 
 - 残高: **$2,430.80** / 初期 $100.00 (+2330.80%)
-- 確定: 8267件 (Win 2352 / Loss 2642 / Flat 3273) / skip 9051件
+- 確定: 8267件 (Win 2352 / Loss 2642 / Flat 3273) / skip 9052件
 - 成長率目線: 平均log +0.000386 / 幾何平均 +0.039% per trade / maxDD +9.04%
 - 次の候補: `LIMIT_9PCT_LONG` (selected_by_recent_avg_log_return) / risk 0.50% / daily stop 2.0% / DD stop 10.0%
 - 最新: EVAA/USDT:USDT `LIMIT_3PCT_LONG` SL_HIT account -0.50% 残高後 $2,430.80
@@ -55,7 +55,7 @@
 ## 4. Robust Adaptive DryRun ($100)
 
 - 残高: **$538.08** / 初期 $100.00 (+438.08%)
-- 確定: 5718件 (Win 1517 / Loss 1204 / Flat 2997) / skip 8450件
+- 確定: 5718件 (Win 1517 / Loss 1204 / Flat 2997) / skip 8451件
 - 成長率目線: 平均log +0.000294 / 幾何平均 +0.029% per trade / maxDD +4.29%
 - 次の候補: `LIMIT_9PCT_LONG` (selected_by_robust_growth_score) / robust_score +0.0646 / risk 0.35% / cost 0.15% / daily stop 1.5% / DD stop 8.0%
 - 最新: EVAA/USDT:USDT `LIMIT_2PCT_LONG` SL_HIT account -0.35% 残高後 $538.08
@@ -63,15 +63,15 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8919件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8920件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
-- 次の候補: `MARKET` (selected_by_causal_log_growth) / causal_score +0.000173 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
+- 次の候補: `MARKET` (selected_by_causal_log_growth) / causal_score +0.000172 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-09T01:51:25.275562+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.70% price=47683.1
+- 更新: 2026-12-09T01:56:23.512313+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.69% price=47676.8
 - Funnel: target 1107 → liquid 132 → pre 50 → checked 50 → surge 1 → strict 1
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
@@ -80,21 +80,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| PORTAL/USDT:USDT | +31.81% | $2,775,818.20 |
-| ICNT/USDT:USDT | +29.47% | $1,349,203.58 |
-| ENA/USDT:USDT | +20.34% | $31,664,394.61 |
-| FF/USDT:USDT | +18.22% | $1,732,608.28 |
-| BSV/USDT:USDT | +12.08% | $1,166,699.66 |
+| PORTAL/USDT:USDT | +31.58% | $2,795,998.18 |
+| ICNT/USDT:USDT | +28.74% | $1,363,538.57 |
+| FF/USDT:USDT | +23.38% | $1,778,114.15 |
+| ENA/USDT:USDT | +20.20% | $31,761,450.73 |
+| BSV/USDT:USDT | +12.08% | $1,182,661.70 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| AGT/USDT:USDT | below_1h_threshold | +2.52% | +1.81% |
-| ANTHROPIC/USDT:USDT | below_1h_threshold | +1.55% | +0.85% |
-| ICNT/USDT:USDT | below_1h_threshold | +1.52% | +0.81% |
-| KORU/USDT:USDT | below_1h_threshold | +1.48% | +0.78% |
-| MUBARAK/USDT:USDT | below_1h_threshold | +1.29% | +0.58% |
+| AGT/USDT:USDT | below_1h_threshold | +3.02% | +2.33% |
+| APE/USDT:USDT | below_1h_threshold | +2.46% | +1.77% |
+| NMR/USDT:USDT | below_1h_threshold | +1.64% | +0.95% |
+| ANTHROPIC/USDT:USDT | below_1h_threshold | +1.55% | +0.87% |
+| EDEN/USDT:USDT | below_1h_threshold | +1.55% | +0.86% |
 
 ## 7. 次に見るべき不足
 
