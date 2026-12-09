@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-09T18:41:18.886103+00:00
+- generated_at: 2026-12-09T18:46:41.182388+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20806**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-09T18:41:08.885875+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.06% price=50743.8
+- 更新: 2026-12-09T18:46:25.903994+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.14% price=50701.6
 - Funnel: target 1110 → liquid 134 → pre 50 → checked 50 → surge 1 → strict 0
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
 - Strict後reject: 4h RSI 93.2 >= 65=1
@@ -81,21 +81,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ALLO/USDT:USDT | +34.63% | $3,799,944.04 |
-| POWER/USDT:USDT | +8.49% | $4,598,589.70 |
-| BTW/USDT:USDT | +6.74% | $8,268,541.76 |
-| WLFI/USDT:USDT | +2.51% | $1,570,906.44 |
-| SOXS/USDT:USDT | +1.57% | $53,862,433.53 |
+| ALLO/USDT:USDT | +34.13% | $3,904,674.52 |
+| BTW/USDT:USDT | +7.73% | $8,292,757.52 |
+| POWER/USDT:USDT | +7.51% | $4,623,538.25 |
+| WLFI/USDT:USDT | +2.25% | $1,574,377.91 |
+| SOXS/USDT:USDT | +1.92% | $54,352,797.59 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| BTW/USDT:USDT | below_1h_threshold | +3.27% | +3.33% |
-| FET/USDT:USDT | below_1h_threshold | +1.45% | +1.50% |
-| WIF/USDT:USDT | below_1h_threshold | +1.23% | +1.29% |
-| USELESS/USDT:USDT | below_1h_threshold | +0.94% | +1.00% |
-| KAT/USDT:USDT | below_1h_threshold | +0.84% | +0.89% |
+| BTW/USDT:USDT | below_1h_threshold | +4.27% | +4.41% |
+| FET/USDT:USDT | below_1h_threshold | +1.69% | +1.83% |
+| WIF/USDT:USDT | below_1h_threshold | +1.32% | +1.46% |
+| USELESS/USDT:USDT | below_1h_threshold | +1.26% | +1.40% |
+| TRUMPOFFICIAL/USDT:USDT | below_1h_threshold | +0.81% | +0.95% |
 
 ## 7. 次に見るべき不足
 
