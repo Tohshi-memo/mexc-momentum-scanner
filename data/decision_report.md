@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-09T05:11:26.836466+00:00
+- generated_at: 2026-12-09T05:16:22.406095+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20766**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-09T05:11:11.836403+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.18% price=47452.3
+- 更新: 2026-12-09T05:16:10.661607+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.12% price=47477.4
 - Funnel: target 1107 → liquid 130 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| PORTAL/USDT:USDT | +38.22% | $3,226,495.77 |
-| FF/USDT:USDT | +20.98% | $1,951,448.49 |
-| ICNT/USDT:USDT | +19.92% | $1,467,011.33 |
-| EDEN/USDT:USDT | +19.79% | $9,731,887.49 |
-| ENA/USDT:USDT | +17.25% | $36,702,828.03 |
+| PORTAL/USDT:USDT | +38.61% | $3,263,863.26 |
+| FF/USDT:USDT | +22.08% | $1,952,815.92 |
+| ICNT/USDT:USDT | +21.12% | $1,475,137.40 |
+| EDEN/USDT:USDT | +19.84% | $9,754,631.98 |
+| AGT/USDT:USDT | +18.83% | $1,706,949.63 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| FF/USDT:USDT | below_1h_threshold | +2.51% | +2.68% |
-| FIGHT/USDT:USDT | below_1h_threshold | +1.76% | +1.94% |
-| APE/USDT:USDT | below_1h_threshold | +0.70% | +0.88% |
-| PORTAL/USDT:USDT | below_1h_threshold | +0.62% | +0.79% |
-| ICNT/USDT:USDT | below_1h_threshold | +0.54% | +0.72% |
+| FF/USDT:USDT | below_1h_threshold | +3.44% | +3.56% |
+| ICNT/USDT:USDT | below_1h_threshold | +1.54% | +1.66% |
+| PORTAL/USDT:USDT | below_1h_threshold | +0.96% | +1.08% |
+| SQQQ/USDT:USDT | below_1h_threshold | +0.28% | +0.40% |
+| APE/USDT:USDT | below_1h_threshold | +0.23% | +0.36% |
 
 ## 7. 次に見るべき不足
 
