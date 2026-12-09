@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-09T01:36:10.077901+00:00
+- generated_at: 2026-12-09T01:41:32.376959+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20757**
 
@@ -63,37 +63,38 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8918件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8919件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `MARKET` (selected_by_causal_log_growth) / causal_score +0.000173 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-09T01:36:01.197799+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.29% price=47486.5
-- Funnel: target 1107 → liquid 132 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-09T01:41:20.202956+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.07% price=47384.4
+- Funnel: target 1107 → liquid 132 → pre 50 → checked 50 → surge 1 → strict 1
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| PORTAL/USDT:USDT | +30.96% | $2,749,263.59 |
-| ICNT/USDT:USDT | +26.81% | $1,312,244.89 |
-| ENA/USDT:USDT | +22.04% | $30,929,982.13 |
-| FF/USDT:USDT | +15.30% | $1,716,603.19 |
-| BSV/USDT:USDT | +11.72% | $1,165,189.85 |
+| PORTAL/USDT:USDT | +31.42% | $2,763,481.71 |
+| ICNT/USDT:USDT | +27.04% | $1,324,280.48 |
+| ENA/USDT:USDT | +21.93% | $30,982,938.35 |
+| FF/USDT:USDT | +16.86% | $1,721,301.33 |
+| BSV/USDT:USDT | +11.36% | $1,166,069.58 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| FF/USDT:USDT | below_1h_threshold | +3.85% | +3.56% |
-| EDEN/USDT:USDT | below_1h_threshold | +2.45% | +2.16% |
-| NMR/USDT:USDT | below_1h_threshold | +2.25% | +1.96% |
-| MOVR/USDT:USDT | below_1h_threshold | +1.58% | +1.29% |
-| ANTHROPIC/USDT:USDT | below_1h_threshold | +1.55% | +1.27% |
+| EDEN/USDT:USDT | below_1h_threshold | +3.89% | +3.82% |
+| ANTHROPIC/USDT:USDT | below_1h_threshold | +1.55% | +1.48% |
+| KORU/USDT:USDT | below_1h_threshold | +1.48% | +1.41% |
+| MUBARAK/USDT:USDT | below_1h_threshold | +1.20% | +1.13% |
+| AGT/USDT:USDT | below_1h_threshold | +0.91% | +0.84% |
 
 ## 7. 次に見るべき不足
 
