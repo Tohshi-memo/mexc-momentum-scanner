@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-09T14:21:33.460408+00:00
+- generated_at: 2026-12-09T14:26:26.015503+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20792**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-09T14:21:15.857184+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.18% price=49499.9
-- Funnel: target 1110 → liquid 132 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 93.3 >= 65=1
+- 更新: 2026-12-09T14:26:13.039898+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.20% price=49490.8
+- Funnel: target 1110 → liquid 133 → pre 50 → checked 50 → surge 2 → strict 1
+- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 93.7 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| IOTX/USDT:USDT | +132.73% | $2,400,960.84 |
-| EDEN/USDT:USDT | +49.46% | $16,715,041.99 |
-| PORTAL/USDT:USDT | +38.45% | $4,330,855.28 |
-| ICNT/USDT:USDT | +26.40% | $2,564,942.70 |
-| MSTU/USDT:USDT | +21.16% | $2,263,731.27 |
+| IOTX/USDT:USDT | +139.92% | $2,466,421.61 |
+| EDEN/USDT:USDT | +47.36% | $16,786,602.38 |
+| PORTAL/USDT:USDT | +37.83% | $4,342,617.40 |
+| ICNT/USDT:USDT | +26.90% | $2,566,061.55 |
+| MSTU/USDT:USDT | +20.56% | $2,264,548.34 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| AGT/USDT:USDT | below_1h_threshold | +4.96% | +5.14% |
-| ZRO/USDT:USDT | below_1h_threshold | +3.05% | +3.23% |
-| MUU/USDT:USDT | below_1h_threshold | +1.98% | +2.16% |
-| LIT/USDT:USDT | below_1h_threshold | +1.77% | +1.95% |
-| SNXX/USDT:USDT | below_1h_threshold | +1.30% | +1.48% |
+| ZRO/USDT:USDT | below_1h_threshold | +2.62% | +2.81% |
+| FIGHT/USDT:USDT | below_1h_threshold | +2.28% | +2.48% |
+| ENA/USDT:USDT | below_1h_threshold | +1.94% | +2.14% |
+| LIT/USDT:USDT | below_1h_threshold | +1.63% | +1.83% |
+| INIT/USDT:USDT | below_1h_threshold | +1.46% | +1.65% |
 
 ## 7. 次に見るべき不足
 
