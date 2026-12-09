@@ -1,13 +1,13 @@
 # Decision Report
 
-- generated_at: 2026-12-09T11:06:26.580132+00:00
+- generated_at: 2026-12-09T11:11:16.393352+00:00
 - source: `data/experiments.json` + archive=True
-- closed shadow trades: **20778**
+- closed shadow trades: **20779**
 
 ## 1. 今日の判断
 
 - 結論: **MARKET SHORTは実行候補。直近EV +1.13% / filled 20/20。**
-- 全期間 MARKET基準: n=20778, expectancy=+0.02%
+- 全期間 MARKET基準: n=20779, expectancy=+0.02%
 - 直近20件 MARKET基準: n=20, expectancy=+1.13%
 - live採用条件: `MARKET`のみ / EV >= +0.20% / filled >= 10
 
@@ -35,7 +35,7 @@
 | LIMIT_9PCT_LONG | 4/20 | 20.0% | +4.55% | **+0.91%** |
 | LIMIT_FIB1618_LONG | 2/20 | 10.0% | +3.33% | **+0.33%** |
 | LIMIT_FIB1272_LONG | 10/20 | 50.0% | +0.45% | **+0.23%** |
-| LIMIT_5PCT_LONG | 13/20 | 65.0% | +0.27% | **+0.18%** |
+| LIMIT_8PCT_LONG | 8/20 | 40.0% | -0.50% | **-0.20%** |
 
 ## 2. $100 Live Portfolio
 
@@ -46,16 +46,16 @@
 
 ## 3. Safe Adaptive DryRun ($100)
 
-- 残高: **$2,466.89** / 初期 $100.00 (+2366.89%)
-- 確定: 8276件 (Win 2356 / Loss 2647 / Flat 3273) / skip 9063件
+- 残高: **$2,454.56** / 初期 $100.00 (+2354.56%)
+- 確定: 8277件 (Win 2356 / Loss 2648 / Flat 3273) / skip 9063件
 - 成長率目線: 平均log +0.000387 / 幾何平均 +0.039% per trade / maxDD +9.04%
 - 次の候補: `MARKET` (selected_by_recent_avg_log_return) / risk 0.50% / daily stop 2.0% / DD stop 10.0%
-- 最新: EDEN/USDT:USDT `MARKET` SL_HIT account -0.50% 残高後 $2,466.89
+- 最新: EDEN/USDT:USDT `MARKET` SL_HIT account -0.50% 残高後 $2,454.56
 
 ## 4. Robust Adaptive DryRun ($100)
 
 - 残高: **$538.08** / 初期 $100.00 (+438.08%)
-- 確定: 5719件 (Win 1517 / Loss 1204 / Flat 2998) / skip 8470件
+- 確定: 5719件 (Win 1517 / Loss 1204 / Flat 2998) / skip 8471件
 - 成長率目線: 平均log +0.000294 / 幾何平均 +0.029% per trade / maxDD +4.29%
 - 次の候補: `見送り` (no_strategy_passed_robust_filters) / robust_score n/a / risk 0.35% / cost 0.15% / daily stop 1.5% / DD stop 8.0%
 - 最新: EDEN/USDT:USDT `LIMIT_FIB1272` EXPIRED account +0.00% 残高後 $538.08
@@ -65,13 +65,13 @@
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
 - 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8939件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
-- 次の候補: `MARKET` (selected_by_causal_log_growth) / causal_score +0.000298 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
+- 次の候補: `MARKET` (selected_by_causal_log_growth) / causal_score +0.000290 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-09T11:06:11.975323+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.07% price=48516.2
+- 更新: 2026-12-09T11:11:04.329018+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.04% price=48570.0
 - Funnel: target 1110 → liquid 130 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| EDEN/USDT:USDT | +54.98% | $13,021,327.83 |
-| PORTAL/USDT:USDT | +35.21% | $4,162,717.48 |
-| ICNT/USDT:USDT | +34.84% | $2,384,868.39 |
-| FF/USDT:USDT | +34.30% | $2,674,233.25 |
-| FIGHT/USDT:USDT | +19.80% | $4,257,859.90 |
+| EDEN/USDT:USDT | +55.53% | $13,107,255.23 |
+| FF/USDT:USDT | +36.63% | $2,710,581.86 |
+| PORTAL/USDT:USDT | +34.59% | $4,169,335.40 |
+| ICNT/USDT:USDT | +34.29% | $2,400,328.36 |
+| FIGHT/USDT:USDT | +18.53% | $4,269,160.25 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| MSTU/USDT:USDT | below_1h_threshold | +2.55% | +2.62% |
-| FIGHT/USDT:USDT | below_1h_threshold | +1.29% | +1.36% |
-| MSTRSTOCK/USDT:USDT | below_1h_threshold | +1.24% | +1.31% |
-| BLESS/USDT:USDT | below_1h_threshold | +1.14% | +1.21% |
-| ICNT/USDT:USDT | below_1h_threshold | +1.07% | +1.13% |
+| BLESS/USDT:USDT | below_1h_threshold | +2.77% | +2.73% |
+| MSTU/USDT:USDT | below_1h_threshold | +2.55% | +2.50% |
+| EDEN/USDT:USDT | below_1h_threshold | +1.81% | +1.77% |
+| MSTRSTOCK/USDT:USDT | below_1h_threshold | +1.24% | +1.20% |
+| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +1.06% | +1.02% |
 
 ## 7. 次に見るべき不足
 
