@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-09T16:51:24.463384+00:00
+- generated_at: 2026-12-09T16:56:31.356771+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20802**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-09T16:51:13.917024+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.64% price=50874.6
-- Funnel: target 1110 → liquid 137 → pre 50 → checked 50 → surge 2 → strict 1
-- Surge前reject: below_1h_threshold=47, below_relative_strength=1, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 89.8 >= 65=1
+- 更新: 2026-12-09T16:56:16.234061+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.25% price=50677.9
+- Funnel: target 1110 → liquid 137 → pre 50 → checked 50 → surge 1 → strict 0
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 90.1 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ALLO/USDT:USDT | +10.59% | $1,475,825.16 |
-| BTW/USDT:USDT | +7.34% | $8,857,051.34 |
-| POWER/USDT:USDT | +5.34% | $4,666,578.39 |
-| KAT/USDT:USDT | +2.35% | $1,126,392.95 |
-| FIGHT/USDT:USDT | +2.24% | $5,017,663.15 |
+| ALLO/USDT:USDT | +12.89% | $1,518,086.96 |
+| POWER/USDT:USDT | +4.98% | $4,688,137.48 |
+| BTW/USDT:USDT | +3.81% | $8,914,913.78 |
+| KAT/USDT:USDT | +1.95% | $1,127,088.85 |
+| SOXS/USDT:USDT | +1.92% | $59,816,094.31 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| POWER/USDT:USDT | below_relative_strength | +5.02% | +4.39% |
-| CBRSSTOCK/USDT:USDT | below_1h_threshold | +3.91% | +3.27% |
-| MUU/USDT:USDT | below_1h_threshold | +3.85% | +3.21% |
-| KAT/USDT:USDT | below_1h_threshold | +2.48% | +1.84% |
-| AMDSTOCK/USDT:USDT | below_1h_threshold | +2.36% | +1.72% |
+| POWER/USDT:USDT | below_1h_threshold | +4.99% | +4.74% |
+| CBRSSTOCK/USDT:USDT | below_1h_threshold | +3.91% | +3.66% |
+| MUU/USDT:USDT | below_1h_threshold | +3.85% | +3.60% |
+| BTW/USDT:USDT | below_1h_threshold | +3.61% | +3.36% |
+| AMDSTOCK/USDT:USDT | below_1h_threshold | +2.36% | +2.11% |
 
 ## 7. 次に見るべき不足
 
