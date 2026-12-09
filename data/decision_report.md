@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-09T19:36:42.346970+00:00
+- generated_at: 2026-12-09T19:41:30.923485+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20808**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-09T19:36:29.186897+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -3.24% price=49247.2
-- Funnel: target 1110 → liquid 139 → pre 50 → checked 50 → surge 2 → strict 1
+- 更新: 2026-12-09T19:41:18.185507+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -2.19% price=49783.5
+- Funnel: target 1110 → liquid 140 → pre 50 → checked 50 → surge 2 → strict 1
 - Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 65.5 >= 65=1
+- Strict後reject: 4h RSI 66.3 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ALLO/USDT:USDT | +16.16% | $5,092,321.01 |
-| POWER/USDT:USDT | +12.56% | $4,688,582.43 |
-| NIL/USDT:USDT | +11.84% | $1,371,759.85 |
-| SOXS/USDT:USDT | +6.15% | $58,719,595.04 |
-| BTW/USDT:USDT | +6.10% | $8,247,476.84 |
+| ALLO/USDT:USDT | +14.40% | $5,187,081.96 |
+| POWER/USDT:USDT | +13.54% | $4,734,993.73 |
+| NIL/USDT:USDT | +10.80% | $1,423,665.87 |
+| BTW/USDT:USDT | +6.20% | $8,268,558.75 |
+| FIGHT/USDT:USDT | +2.42% | $5,711,355.57 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| IOTX/USDT:USDT | below_1h_threshold | +3.31% | +6.56% |
-| PORTAL/USDT:USDT | below_1h_threshold | +2.72% | +5.97% |
-| NBISSTOCK/USDT:USDT | below_1h_threshold | +2.59% | +5.83% |
-| CBRSSTOCK/USDT:USDT | below_1h_threshold | +1.91% | +5.16% |
-| PLTRSTOCK/USDT:USDT | below_1h_threshold | +0.98% | +4.22% |
+| PORTAL/USDT:USDT | below_1h_threshold | +2.78% | +4.97% |
+| NBISSTOCK/USDT:USDT | below_1h_threshold | +2.59% | +4.78% |
+| CRWVSTOCK/USDT:USDT | below_1h_threshold | +2.09% | +4.28% |
+| CBRSSTOCK/USDT:USDT | below_1h_threshold | +1.91% | +4.10% |
+| SNDKSTOCK/USDT:USDT | below_1h_threshold | +1.75% | +3.94% |
 
 ## 7. 次に見るべき不足
 
