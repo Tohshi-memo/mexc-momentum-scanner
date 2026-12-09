@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-09T20:51:36.473913+00:00
+- generated_at: 2026-12-09T20:56:23.394700+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20810**
 
@@ -63,37 +63,39 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8976件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8977件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `MARKET` (selected_by_causal_log_growth) / causal_score +0.000114 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-09T20:51:24.035447+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.01% price=49899.2
-- Funnel: target 1110 → liquid 143 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-09T20:56:11.078584+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.13% price=49967.5
+- Funnel: target 1110 → liquid 144 → pre 50 → checked 50 → surge 1 → strict 0
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 66.0 >= 65=1
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ALLO/USDT:USDT | +18.96% | $6,242,301.12 |
-| POWER/USDT:USDT | +11.80% | $4,998,283.16 |
-| BTW/USDT:USDT | +8.22% | $8,336,886.07 |
-| NIL/USDT:USDT | +6.41% | $1,791,907.59 |
-| SOXS/USDT:USDT | +3.88% | $66,233,151.78 |
+| ALLO/USDT:USDT | +18.64% | $6,269,088.42 |
+| POWER/USDT:USDT | +12.76% | $5,034,213.92 |
+| BTW/USDT:USDT | +8.67% | $8,367,630.36 |
+| NIL/USDT:USDT | +6.67% | $1,800,536.24 |
+| APE/USDT:USDT | +5.26% | $1,875,535.59 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| APE/USDT:USDT | below_1h_threshold | +3.30% | +3.30% |
-| ALLO/USDT:USDT | below_1h_threshold | +2.76% | +2.77% |
-| UVXY/USDT:USDT | below_1h_threshold | +2.22% | +2.23% |
-| SILVER/USDT:USDT | below_1h_threshold | +1.91% | +1.91% |
-| XAU/USDT:USDT | below_1h_threshold | +1.34% | +1.35% |
+| ALLO/USDT:USDT | below_1h_threshold | +2.31% | +2.18% |
+| SILVER/USDT:USDT | below_1h_threshold | +1.99% | +1.86% |
+| XPD/USDT:USDT | below_1h_threshold | +1.51% | +1.38% |
+| XPT/USDT:USDT | below_1h_threshold | +1.35% | +1.22% |
+| XAU/USDT:USDT | below_1h_threshold | +1.35% | +1.22% |
 
 ## 7. 次に見るべき不足
 
