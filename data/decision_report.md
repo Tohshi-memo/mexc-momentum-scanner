@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-09T08:51:34.005389+00:00
+- generated_at: 2026-12-09T08:56:26.696100+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20774**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-09T08:51:21.441839+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.33% price=48408.2
-- Funnel: target 1107 → liquid 134 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=48, below_relative_strength=1, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 81.9 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-09T08:56:14.669517+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.49% price=48488.4
+- Funnel: target 1107 → liquid 134 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=49, below_relative_strength=1, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| PORTAL/USDT:USDT | +36.52% | $3,994,630.45 |
-| ICNT/USDT:USDT | +35.03% | $1,996,397.25 |
-| FF/USDT:USDT | +27.61% | $2,423,828.55 |
-| EDEN/USDT:USDT | +24.59% | $11,590,359.82 |
-| AGT/USDT:USDT | +21.31% | $2,061,998.98 |
+| PORTAL/USDT:USDT | +35.36% | $4,002,082.01 |
+| ICNT/USDT:USDT | +33.28% | $2,001,623.86 |
+| FF/USDT:USDT | +27.82% | $2,425,847.83 |
+| EDEN/USDT:USDT | +24.07% | $11,630,427.76 |
+| AGT/USDT:USDT | +21.31% | $2,076,842.55 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| EDEN/USDT:USDT | below_relative_strength | +5.08% | +4.76% |
-| MSTU/USDT:USDT | below_1h_threshold | +4.63% | +4.30% |
-| ONDO/USDT:USDT | below_1h_threshold | +3.39% | +3.06% |
-| MSTRSTOCK/USDT:USDT | below_1h_threshold | +2.22% | +1.89% |
-| CRCLSTOCK/USDT:USDT | below_1h_threshold | +1.49% | +1.17% |
+| AGT/USDT:USDT | below_relative_strength | +5.46% | +4.97% |
+| MSTU/USDT:USDT | below_1h_threshold | +4.63% | +4.13% |
+| EDEN/USDT:USDT | below_1h_threshold | +4.50% | +4.00% |
+| BLESS/USDT:USDT | below_1h_threshold | +3.30% | +2.80% |
+| ONDO/USDT:USDT | below_1h_threshold | +2.82% | +2.32% |
 
 ## 7. 次に見るべき不足
 
