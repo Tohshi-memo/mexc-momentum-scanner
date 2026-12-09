@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-09T22:46:16.996369+00:00
+- generated_at: 2026-12-09T22:51:28.667292+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20815**
 
@@ -70,30 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-09T22:46:07.544337+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.49% price=50239.7
-- Funnel: target 1110 → liquid 146 → pre 50 → checked 50 → surge 0 → strict 0
+- 更新: 2026-12-09T22:51:13.736166+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.63% price=50306.9
+- Funnel: target 1110 → liquid 147 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ALLO/USDT:USDT | +13.76% | $7,214,298.64 |
-| KAT/USDT:USDT | +11.49% | $1,211,832.32 |
-| SKYAI/USDT:USDT | +9.80% | $1,078,269.47 |
-| POWER/USDT:USDT | +9.45% | $5,108,182.68 |
-| SOXL/USDT:USDT | +7.95% | $881,896,345.88 |
+| ALLO/USDT:USDT | +15.51% | $7,246,256.36 |
+| KAT/USDT:USDT | +12.33% | $1,214,327.77 |
+| SKYAI/USDT:USDT | +11.10% | $1,079,164.66 |
+| POWER/USDT:USDT | +10.54% | $5,116,289.88 |
+| SOXL/USDT:USDT | +8.83% | $882,428,309.90 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| APE/USDT:USDT | below_1h_threshold | +4.13% | +3.64% |
-| KAT/USDT:USDT | below_1h_threshold | +3.64% | +3.14% |
-| LIT/USDT:USDT | below_1h_threshold | +2.58% | +2.09% |
-| MVLL/USDT:USDT | below_1h_threshold | +2.32% | +1.83% |
-| AAOISTOCK/USDT:USDT | below_1h_threshold | +2.27% | +1.77% |
+| KAT/USDT:USDT | below_1h_threshold | +4.45% | +3.83% |
+| APE/USDT:USDT | below_1h_threshold | +4.35% | +3.72% |
+| LIT/USDT:USDT | below_1h_threshold | +3.50% | +2.88% |
+| MVLL/USDT:USDT | below_1h_threshold | +2.32% | +1.69% |
+| AAOISTOCK/USDT:USDT | below_1h_threshold | +2.27% | +1.64% |
 
 ## 7. 次に見るべき不足
 
