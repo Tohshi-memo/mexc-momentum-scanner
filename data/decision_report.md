@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-09T20:11:32.464391+00:00
+- generated_at: 2026-12-09T20:16:34.824992+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20808**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-09T20:11:21.758981+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.09% price=49946.4
+- 更新: 2026-12-09T20:16:23.982326+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.30% price=49753.6
 - Funnel: target 1110 → liquid 141 → pre 50 → checked 50 → surge 1 → strict 0
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 92.1 >= 65=1
+- Strict後reject: 4h RSI 91.8 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ALLO/USDT:USDT | +23.84% | $5,594,660.90 |
-| POWER/USDT:USDT | +14.56% | $4,839,015.89 |
-| BTW/USDT:USDT | +7.61% | $8,106,173.98 |
-| NIL/USDT:USDT | +6.10% | $1,693,692.26 |
-| FIGHT/USDT:USDT | +4.26% | $5,933,797.37 |
+| ALLO/USDT:USDT | +23.10% | $5,731,465.91 |
+| POWER/USDT:USDT | +15.33% | $4,861,581.68 |
+| BTW/USDT:USDT | +7.37% | $8,127,047.07 |
+| NIL/USDT:USDT | +5.68% | $1,714,329.64 |
+| SOXS/USDT:USDT | +5.02% | $60,040,884.62 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| UVXY/USDT:USDT | below_1h_threshold | +2.22% | +2.13% |
-| POWER/USDT:USDT | below_1h_threshold | +1.66% | +1.57% |
-| SOXS/USDT:USDT | below_1h_threshold | +1.31% | +1.22% |
-| APE/USDT:USDT | below_1h_threshold | +1.10% | +1.01% |
-| SQQQ/USDT:USDT | below_1h_threshold | +0.99% | +0.91% |
+| POWER/USDT:USDT | below_1h_threshold | +2.31% | +2.61% |
+| UVXY/USDT:USDT | below_1h_threshold | +2.22% | +2.52% |
+| SOXS/USDT:USDT | below_1h_threshold | +1.31% | +1.61% |
+| SQQQ/USDT:USDT | below_1h_threshold | +0.99% | +1.29% |
+| SPCXSTOCK/USDT:USDT | below_1h_threshold | +0.76% | +1.06% |
 
 ## 7. 次に見るべき不足
 
