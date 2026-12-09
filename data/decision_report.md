@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-09T04:46:17.894653+00:00
+- generated_at: 2026-12-09T04:51:34.171840+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20764**
 
@@ -63,39 +63,38 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8926件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8927件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `LIMIT_9PCT_LONG` (selected_by_causal_log_growth) / causal_score +0.000154 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-09T04:46:06.295702+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.11% price=47476.8
-- Funnel: target 1107 → liquid 131 → pre 50 → checked 50 → surge 1 → strict 0
+- 更新: 2026-12-09T04:51:17.479988+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.24% price=47538.0
+- Funnel: target 1107 → liquid 131 → pre 50 → checked 50 → surge 1 → strict 1
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 95.1 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| PORTAL/USDT:USDT | +37.45% | $3,186,837.89 |
-| ICNT/USDT:USDT | +21.99% | $1,450,815.89 |
-| AGT/USDT:USDT | +17.88% | $1,623,009.95 |
-| ENA/USDT:USDT | +16.98% | $35,225,802.91 |
-| EDEN/USDT:USDT | +16.79% | $9,644,753.22 |
+| PORTAL/USDT:USDT | +37.52% | $3,203,284.52 |
+| ICNT/USDT:USDT | +21.80% | $1,452,339.36 |
+| AGT/USDT:USDT | +19.05% | $1,629,075.27 |
+| ENA/USDT:USDT | +17.56% | $35,380,413.40 |
+| FF/USDT:USDT | +14.98% | $1,951,447.37 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| APE/USDT:USDT | below_1h_threshold | +1.19% | +1.07% |
-| MSTRSTOCK/USDT:USDT | below_1h_threshold | +1.16% | +1.04% |
-| KORU/USDT:USDT | below_1h_threshold | +1.05% | +0.94% |
-| SKHYNIXSTOCK/USDT:USDT | below_1h_threshold | +0.98% | +0.87% |
-| ANTHROPIC/USDT:USDT | below_1h_threshold | +0.94% | +0.83% |
+| EDEN/USDT:USDT | below_1h_threshold | +3.73% | +3.49% |
+| APE/USDT:USDT | below_1h_threshold | +1.43% | +1.18% |
+| PEPE/USDT:USDT | below_1h_threshold | +1.25% | +1.01% |
+| MSTRSTOCK/USDT:USDT | below_1h_threshold | +1.16% | +0.91% |
+| KORU/USDT:USDT | below_1h_threshold | +1.05% | +0.81% |
 
 ## 7. 次に見るべき不足
 
