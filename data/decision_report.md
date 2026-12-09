@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-09T16:11:34.449204+00:00
+- generated_at: 2026-12-09T16:16:27.180511+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20800**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-09T16:11:19.759952+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.11% price=50605.2
+- 更新: 2026-12-09T16:16:15.034065+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.06% price=50582.9
 - Funnel: target 1110 → liquid 135 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| POWER/USDT:USDT | +3.49% | $4,606,052.84 |
-| ZETA/USDT:USDT | +3.28% | $65,475,701.47 |
-| CBRSSTOCK/USDT:USDT | +1.35% | $1,292,080.76 |
-| MUU/USDT:USDT | +1.33% | $16,428,845.19 |
-| MUBARAK/USDT:USDT | +1.14% | $1,863,621.94 |
+| BTW/USDT:USDT | +3.49% | $8,571,132.57 |
+| POWER/USDT:USDT | +2.35% | $4,621,802.79 |
+| WLFI/USDT:USDT | +1.98% | $1,244,351.91 |
+| ZETA/USDT:USDT | +1.68% | $65,521,649.73 |
+| PIEVERSE/USDT:USDT | +1.15% | $2,271,978.26 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| CBRSSTOCK/USDT:USDT | below_1h_threshold | +3.91% | +3.80% |
-| MUU/USDT:USDT | below_1h_threshold | +3.85% | +3.74% |
-| POWER/USDT:USDT | below_1h_threshold | +3.50% | +3.39% |
-| ZETA/USDT:USDT | below_1h_threshold | +3.04% | +2.93% |
-| MUSTOCK/USDT:USDT | below_1h_threshold | +2.17% | +2.07% |
+| CBRSSTOCK/USDT:USDT | below_1h_threshold | +3.91% | +3.85% |
+| MUU/USDT:USDT | below_1h_threshold | +3.85% | +3.79% |
+| BTW/USDT:USDT | below_1h_threshold | +3.17% | +3.11% |
+| POWER/USDT:USDT | below_1h_threshold | +2.44% | +2.38% |
+| MUSTOCK/USDT:USDT | below_1h_threshold | +2.17% | +2.11% |
 
 ## 7. 次に見るべき不足
 
