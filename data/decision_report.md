@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-09T13:36:30.309949+00:00
+- generated_at: 2026-12-09T13:41:40.609640+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20790**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-09T13:36:16.624932+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.22% price=49706.2
-- Funnel: target 1110 → liquid 132 → pre 50 → checked 50 → surge 4 → strict 1
-- Surge前reject: below_1h_threshold=46, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 92.6 >= 65=1, 4h RSI 80.1 >= 65=1, 4h RSI 77.5 >= 65=1
+- 更新: 2026-12-09T13:41:23.355848+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.28% price=49733.4
+- Funnel: target 1110 → liquid 132 → pre 50 → checked 50 → surge 5 → strict 2
+- Surge前reject: below_1h_threshold=45, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 90.6 >= 65=1, 4h RSI 79.5 >= 65=1, 4h RSI 77.5 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| IOTX/USDT:USDT | +120.14% | $2,142,840.60 |
-| EDEN/USDT:USDT | +41.97% | $16,524,932.10 |
-| PORTAL/USDT:USDT | +35.44% | $4,239,341.33 |
-| PONS/USDT:USDT | +27.23% | $1,198,165.70 |
-| ICNT/USDT:USDT | +25.61% | $2,541,368.19 |
+| IOTX/USDT:USDT | +113.27% | $2,177,016.31 |
+| EDEN/USDT:USDT | +42.97% | $16,575,543.89 |
+| PORTAL/USDT:USDT | +36.60% | $4,245,480.87 |
+| ICNT/USDT:USDT | +26.44% | $2,547,483.09 |
+| PONS/USDT:USDT | +25.85% | $1,243,438.47 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| FIGHT/USDT:USDT | below_1h_threshold | +4.35% | +4.13% |
-| MSTRSTOCK/USDT:USDT | below_1h_threshold | +3.54% | +3.32% |
-| HYPE/USDT:USDT | below_1h_threshold | +3.14% | +2.92% |
-| KORU/USDT:USDT | below_1h_threshold | +2.93% | +2.71% |
-| CRCLSTOCK/USDT:USDT | below_1h_threshold | +2.50% | +2.28% |
+| MSTRSTOCK/USDT:USDT | below_1h_threshold | +3.54% | +3.26% |
+| HYPE/USDT:USDT | below_1h_threshold | +2.98% | +2.70% |
+| KORU/USDT:USDT | below_1h_threshold | +2.93% | +2.65% |
+| CRCLSTOCK/USDT:USDT | below_1h_threshold | +2.50% | +2.23% |
+| NBISSTOCK/USDT:USDT | below_1h_threshold | +2.30% | +2.02% |
 
 ## 7. 次に見るべき不足
 
