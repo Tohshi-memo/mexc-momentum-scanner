@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-09T19:26:33.568561+00:00
+- generated_at: 2026-12-09T19:31:18.987461+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20807**
 
@@ -63,37 +63,38 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8972件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8973件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `LIMIT_5PCT` (selected_by_causal_log_growth) / causal_score +0.000104 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-09T19:26:23.007876+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -2.62% price=49564.6
-- Funnel: target 1110 → liquid 137 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-09T19:31:09.184019+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -2.64% price=49555.0
+- Funnel: target 1110 → liquid 138 → pre 50 → checked 50 → surge 1 → strict 1
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ALLO/USDT:USDT | +26.89% | $4,809,055.14 |
-| NIL/USDT:USDT | +13.92% | $1,197,976.52 |
-| POWER/USDT:USDT | +8.48% | $4,612,592.38 |
-| BTW/USDT:USDT | +6.06% | $8,194,774.03 |
-| SOXS/USDT:USDT | +5.08% | $56,607,980.79 |
+| ALLO/USDT:USDT | +18.68% | $4,954,514.10 |
+| NIL/USDT:USDT | +16.12% | $1,239,706.73 |
+| POWER/USDT:USDT | +9.78% | $4,623,856.20 |
+| SOXS/USDT:USDT | +6.11% | $58,117,440.76 |
+| BTW/USDT:USDT | +5.66% | $8,216,205.45 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| FIGHT/USDT:USDT | below_1h_threshold | +4.59% | +7.21% |
-| POWER/USDT:USDT | below_1h_threshold | +4.44% | +7.06% |
-| PORTAL/USDT:USDT | below_1h_threshold | +2.67% | +5.29% |
-| NBISSTOCK/USDT:USDT | below_1h_threshold | +2.59% | +5.21% |
-| CBRSSTOCK/USDT:USDT | below_1h_threshold | +1.91% | +4.53% |
+| FIGHT/USDT:USDT | below_1h_threshold | +4.78% | +7.42% |
+| PORTAL/USDT:USDT | below_1h_threshold | +2.72% | +5.36% |
+| NBISSTOCK/USDT:USDT | below_1h_threshold | +2.59% | +5.23% |
+| CBRSSTOCK/USDT:USDT | below_1h_threshold | +1.91% | +4.55% |
+| NIL/USDT:USDT | below_1h_threshold | +1.11% | +3.75% |
 
 ## 7. 次に見るべき不足
 
