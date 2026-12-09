@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-09T17:11:24.803399+00:00
+- generated_at: 2026-12-09T17:16:27.291289+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20802**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-09T17:11:12.964818+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.37% price=50848.5
+- 更新: 2026-12-09T17:16:12.980994+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.48% price=50904.0
 - Funnel: target 1110 → liquid 134 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ALLO/USDT:USDT | +11.41% | $1,820,659.89 |
-| POWER/USDT:USDT | +5.07% | $4,575,828.83 |
-| KAT/USDT:USDT | +3.27% | $1,127,066.61 |
-| SOXS/USDT:USDT | +2.63% | $55,967,494.44 |
-| BTW/USDT:USDT | +2.06% | $8,398,307.73 |
+| ALLO/USDT:USDT | +13.11% | $1,871,661.75 |
+| POWER/USDT:USDT | +5.47% | $4,586,147.81 |
+| BTW/USDT:USDT | +4.60% | $8,431,438.73 |
+| KAT/USDT:USDT | +3.47% | $1,128,190.61 |
+| APE/USDT:USDT | +2.85% | $1,675,384.09 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| SOXS/USDT:USDT | below_1h_threshold | +3.06% | +2.69% |
-| PORTAL/USDT:USDT | below_1h_threshold | +1.74% | +1.36% |
-| AAVE/USDT:USDT | below_1h_threshold | +1.60% | +1.23% |
-| SQQQ/USDT:USDT | below_1h_threshold | +1.53% | +1.16% |
-| VLOSTOCK/USDT:USDT | below_1h_threshold | +1.49% | +1.12% |
+| SOXS/USDT:USDT | below_1h_threshold | +3.06% | +2.58% |
+| VVV/USDT:USDT | below_1h_threshold | +2.63% | +2.15% |
+| APE/USDT:USDT | below_1h_threshold | +2.63% | +2.15% |
+| BTW/USDT:USDT | below_1h_threshold | +2.38% | +1.89% |
+| KAT/USDT:USDT | below_1h_threshold | +1.61% | +1.12% |
 
 ## 7. 次に見るべき不足
 
