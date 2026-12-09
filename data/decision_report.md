@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-09T18:51:33.774058+00:00
+- generated_at: 2026-12-09T18:56:31.900214+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20806**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-09T18:51:21.521539+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.04% price=50751.3
-- Funnel: target 1110 → liquid 134 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 93.2 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-09T18:56:17.272820+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.31% price=50933.3
+- Funnel: target 1110 → liquid 134 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| ALLO/USDT:USDT | +34.09% | $3,949,843.12 |
-| BTW/USDT:USDT | +7.36% | $8,327,730.71 |
-| POWER/USDT:USDT | +6.36% | $4,633,218.21 |
-| SOXS/USDT:USDT | +1.39% | $54,360,126.08 |
-| CBRSSTOCK/USDT:USDT | +1.35% | $1,207,530.61 |
+| ALLO/USDT:USDT | +29.38% | $4,136,635.05 |
+| BTW/USDT:USDT | +7.76% | $8,349,164.94 |
+| POWER/USDT:USDT | +4.26% | $4,658,517.17 |
+| CBRSSTOCK/USDT:USDT | +1.81% | $1,209,067.73 |
+| KAT/USDT:USDT | +1.47% | $1,141,267.44 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| BTW/USDT:USDT | below_1h_threshold | +3.88% | +3.92% |
-| FET/USDT:USDT | below_1h_threshold | +1.45% | +1.49% |
-| VVV/USDT:USDT | below_1h_threshold | +1.01% | +1.06% |
-| USELESS/USDT:USDT | below_1h_threshold | +0.82% | +0.86% |
-| KAT/USDT:USDT | below_1h_threshold | +0.52% | +0.56% |
+| BTW/USDT:USDT | below_1h_threshold | +4.25% | +3.94% |
+| ALLO/USDT:USDT | below_1h_threshold | +2.48% | +2.16% |
+| FET/USDT:USDT | below_1h_threshold | +2.41% | +2.09% |
+| USELESS/USDT:USDT | below_1h_threshold | +1.96% | +1.64% |
+| FARTCOIN/USDT:USDT | below_1h_threshold | +1.92% | +1.60% |
 
 ## 7. 次に見るべき不足
 
