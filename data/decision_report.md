@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-09T11:31:24.930171+00:00
+- generated_at: 2026-12-09T11:36:30.023182+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20781**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-09T11:31:13.028120+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.25% price=48668.4
-- Funnel: target 1110 → liquid 130 → pre 50 → checked 50 → surge 1 → strict 0
+- 更新: 2026-12-09T11:36:17.766355+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.31% price=48700.7
+- Funnel: target 1110 → liquid 131 → pre 50 → checked 50 → surge 1 → strict 0
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 97.6 >= 65=1
+- Strict後reject: 4h RSI 97.5 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| EDEN/USDT:USDT | +70.38% | $14,280,395.93 |
-| PORTAL/USDT:USDT | +38.30% | $4,204,168.83 |
-| FF/USDT:USDT | +36.98% | $2,764,470.95 |
-| ICNT/USDT:USDT | +31.58% | $2,414,827.53 |
-| MSTU/USDT:USDT | +15.60% | $1,538,009.25 |
+| EDEN/USDT:USDT | +69.14% | $14,419,021.52 |
+| PORTAL/USDT:USDT | +38.06% | $4,208,712.13 |
+| FF/USDT:USDT | +36.26% | $2,782,876.72 |
+| ICNT/USDT:USDT | +32.50% | $2,418,279.40 |
+| TRUST/USDT:USDT | +19.88% | $1,001,513.08 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| MSTU/USDT:USDT | below_1h_threshold | +2.55% | +2.30% |
-| PORTAL/USDT:USDT | below_1h_threshold | +2.05% | +1.81% |
-| INIT/USDT:USDT | below_1h_threshold | +1.93% | +1.68% |
-| BLESS/USDT:USDT | below_1h_threshold | +1.86% | +1.61% |
-| MSTRSTOCK/USDT:USDT | below_1h_threshold | +1.24% | +1.00% |
+| MSTU/USDT:USDT | below_1h_threshold | +2.55% | +2.24% |
+| INIT/USDT:USDT | below_1h_threshold | +2.42% | +2.11% |
+| BLESS/USDT:USDT | below_1h_threshold | +1.97% | +1.66% |
+| PORTAL/USDT:USDT | below_1h_threshold | +1.94% | +1.62% |
+| MSTRSTOCK/USDT:USDT | below_1h_threshold | +1.24% | +0.93% |
 
 ## 7. 次に見るべき不足
 
