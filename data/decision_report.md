@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-09T15:26:55.383371+00:00
+- generated_at: 2026-12-09T15:31:57.777235+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20796**
 
@@ -63,38 +63,39 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8963件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8964件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `MARKET` (selected_by_causal_log_growth) / causal_score +0.000154 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-09T15:26:31.222519+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.24% price=50674.5
-- Funnel: target 1110 → liquid 136 → pre 50 → checked 50 → surge 5 → strict 5
-- Surge前reject: below_1h_threshold=43, below_relative_strength=2, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-09T15:31:32.778579+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.16% price=50635.2
+- Funnel: target 1110 → liquid 136 → pre 50 → checked 50 → surge 6 → strict 5
+- Surge前reject: below_1h_threshold=42, below_relative_strength=2, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 77.6 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| IOTX/USDT:USDT | +130.64% | $2,843,742.03 |
-| EDEN/USDT:USDT | +37.50% | $17,237,526.92 |
-| PORTAL/USDT:USDT | +37.22% | $4,366,323.90 |
-| MSTU/USDT:USDT | +28.89% | $2,842,869.35 |
-| ICNT/USDT:USDT | +23.27% | $2,540,968.31 |
+| IOTX/USDT:USDT | +133.47% | $2,858,576.84 |
+| EDEN/USDT:USDT | +36.13% | $17,278,083.66 |
+| PORTAL/USDT:USDT | +35.75% | $4,378,396.53 |
+| MSTU/USDT:USDT | +28.47% | $2,849,066.22 |
+| ICNT/USDT:USDT | +23.14% | $2,548,450.58 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| SNXX/USDT:USDT | below_relative_strength | +5.07% | +4.84% |
-| CRCLSTOCK/USDT:USDT | below_relative_strength | +5.05% | +4.81% |
-| CRWVSTOCK/USDT:USDT | below_1h_threshold | +4.53% | +4.30% |
-| MRNASTOCK/USDT:USDT | below_1h_threshold | +4.19% | +3.95% |
-| NBISSTOCK/USDT:USDT | below_1h_threshold | +3.90% | +3.66% |
+| SNXX/USDT:USDT | below_relative_strength | +5.07% | +4.92% |
+| CRCLSTOCK/USDT:USDT | below_relative_strength | +5.05% | +4.89% |
+| CRWVSTOCK/USDT:USDT | below_1h_threshold | +4.53% | +4.38% |
+| MRNASTOCK/USDT:USDT | below_1h_threshold | +4.19% | +4.03% |
+| NBISSTOCK/USDT:USDT | below_1h_threshold | +3.90% | +3.74% |
 
 ## 7. 次に見るべき不足
 
