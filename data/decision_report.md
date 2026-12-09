@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-09T02:01:33.913869+00:00
+- generated_at: 2026-12-09T02:06:30.518909+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20758**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-09T02:01:23.492026+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.02% price=47711.9
+- 更新: 2026-12-09T02:06:15.765342+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.08% price=47663.6
 - Funnel: target 1107 → liquid 130 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| PORTAL/USDT:USDT | +31.50% | $2,779,220.44 |
-| ICNT/USDT:USDT | +28.46% | $1,334,982.66 |
-| FF/USDT:USDT | +21.39% | $1,792,693.97 |
-| ENA/USDT:USDT | +19.92% | $31,189,069.13 |
-| BSV/USDT:USDT | +12.79% | $1,180,686.12 |
+| PORTAL/USDT:USDT | +31.58% | $2,817,358.89 |
+| ICNT/USDT:USDT | +28.87% | $1,340,086.91 |
+| FF/USDT:USDT | +22.32% | $1,834,873.68 |
+| ENA/USDT:USDT | +19.23% | $31,584,605.06 |
+| BSV/USDT:USDT | +13.15% | $1,186,068.03 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +2.33% | +2.31% |
-| KORU/USDT:USDT | below_1h_threshold | +1.48% | +1.46% |
-| SKHYNIXSTOCK/USDT:USDT | below_1h_threshold | +0.96% | +0.94% |
-| SNXX/USDT:USDT | below_1h_threshold | +0.80% | +0.78% |
-| SAMSUNGSTOCK/USDT:USDT | below_1h_threshold | +0.78% | +0.76% |
+| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +2.33% | +2.41% |
+| KORU/USDT:USDT | below_1h_threshold | +1.48% | +1.56% |
+| FIGHT/USDT:USDT | below_1h_threshold | +1.40% | +1.48% |
+| NMR/USDT:USDT | below_1h_threshold | +1.35% | +1.43% |
+| FF/USDT:USDT | below_1h_threshold | +1.02% | +1.10% |
 
 ## 7. 次に見るべき不足
 
