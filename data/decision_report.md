@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-09T07:51:36.448640+00:00
+- generated_at: 2026-12-09T07:56:19.571380+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20771**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-09T07:51:18.984868+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +1.51% price=48314.8
-- Funnel: target 1107 → liquid 132 → pre 50 → checked 50 → surge 2 → strict 1
-- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 68.4 >= 65=1
+- 更新: 2026-12-09T07:56:07.149233+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +1.53% price=48326.0
+- Funnel: target 1107 → liquid 134 → pre 50 → checked 50 → surge 2 → strict 1
+- Surge前reject: below_1h_threshold=47, below_relative_strength=1, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 68.2 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| PORTAL/USDT:USDT | +37.14% | $3,836,571.22 |
-| ICNT/USDT:USDT | +31.91% | $1,887,418.94 |
-| FF/USDT:USDT | +30.18% | $2,306,303.96 |
-| FIGHT/USDT:USDT | +23.24% | $3,029,309.68 |
-| EDEN/USDT:USDT | +21.95% | $11,152,431.54 |
+| PORTAL/USDT:USDT | +36.21% | $3,872,767.10 |
+| ICNT/USDT:USDT | +34.38% | $1,897,914.15 |
+| FF/USDT:USDT | +31.17% | $2,312,124.72 |
+| FIGHT/USDT:USDT | +22.92% | $3,070,574.70 |
+| EDEN/USDT:USDT | +19.00% | $11,171,987.19 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| ZRO/USDT:USDT | below_1h_threshold | +4.04% | +2.53% |
-| MOVR/USDT:USDT | below_1h_threshold | +3.77% | +2.25% |
-| HYPE/USDT:USDT | below_1h_threshold | +3.21% | +1.70% |
-| VVV/USDT:USDT | below_1h_threshold | +2.88% | +1.37% |
-| MUBARAK/USDT:USDT | below_1h_threshold | +2.32% | +0.81% |
+| MOVR/USDT:USDT | below_relative_strength | +6.22% | +4.68% |
+| ZRO/USDT:USDT | below_1h_threshold | +3.45% | +1.92% |
+| VVV/USDT:USDT | below_1h_threshold | +2.95% | +1.41% |
+| HYPE/USDT:USDT | below_1h_threshold | +2.62% | +1.09% |
+| MUBARAK/USDT:USDT | below_1h_threshold | +2.48% | +0.95% |
 
 ## 7. 次に見るべき不足
 
