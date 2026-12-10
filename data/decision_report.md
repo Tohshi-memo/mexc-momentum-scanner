@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-10T02:26:46.504243+00:00
+- generated_at: 2026-12-10T02:31:03.220525+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20819**
 
