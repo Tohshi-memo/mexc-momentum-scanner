@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-10T04:21:24.900679+00:00
+- generated_at: 2026-12-10T04:26:25.252678+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20829**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-10T04:21:10.808863+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.14% price=48942.1
+- 更新: 2026-12-10T04:26:10.634056+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.02% price=48864.3
 - Funnel: target 1111 → liquid 148 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BTW/USDT:USDT | +17.31% | $8,018,469.57 |
-| EDEN/USDT:USDT | +11.77% | $16,190,175.63 |
-| SKYAI/USDT:USDT | +10.93% | $1,309,891.63 |
-| VVV/USDT:USDT | +6.17% | $2,588,406.47 |
-| LIT/USDT:USDT | +5.45% | $4,132,547.32 |
+| BTW/USDT:USDT | +20.58% | $8,115,715.34 |
+| SKYAI/USDT:USDT | +11.57% | $1,312,099.94 |
+| EDEN/USDT:USDT | +11.32% | $16,251,927.75 |
+| VVV/USDT:USDT | +6.16% | $2,593,932.65 |
+| LIT/USDT:USDT | +4.82% | $4,139,621.32 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| EDEN/USDT:USDT | below_1h_threshold | +1.73% | +1.59% |
-| INJ/USDT:USDT | below_1h_threshold | +1.51% | +1.37% |
-| FARTCOIN/USDT:USDT | below_1h_threshold | +1.32% | +1.18% |
-| ARB/USDT:USDT | below_1h_threshold | +1.30% | +1.16% |
-| PENGU/USDT:USDT | below_1h_threshold | +1.22% | +1.08% |
+| BTW/USDT:USDT | below_1h_threshold | +2.04% | +2.06% |
+| USELESS/USDT:USDT | below_1h_threshold | +1.45% | +1.47% |
+| EDEN/USDT:USDT | below_1h_threshold | +1.32% | +1.34% |
+| ALLO/USDT:USDT | below_1h_threshold | +1.16% | +1.17% |
+| SKYAI/USDT:USDT | below_1h_threshold | +1.15% | +1.17% |
 
 ## 7. 次に見るべき不足
 
