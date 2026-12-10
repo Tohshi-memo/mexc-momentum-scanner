@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-10T04:26:25.252678+00:00
+- generated_at: 2026-12-10T04:31:20.184834+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20829**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-10T04:26:10.634056+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.02% price=48864.3
+- 更新: 2026-12-10T04:31:08.183142+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.12% price=48817.1
 - Funnel: target 1111 → liquid 148 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BTW/USDT:USDT | +20.58% | $8,115,715.34 |
-| SKYAI/USDT:USDT | +11.57% | $1,312,099.94 |
-| EDEN/USDT:USDT | +11.32% | $16,251,927.75 |
-| VVV/USDT:USDT | +6.16% | $2,593,932.65 |
-| LIT/USDT:USDT | +4.82% | $4,139,621.32 |
+| BTW/USDT:USDT | +19.39% | $8,160,351.21 |
+| EDEN/USDT:USDT | +14.26% | $16,292,167.55 |
+| SKYAI/USDT:USDT | +11.71% | $1,313,192.81 |
+| FET/USDT:USDT | +5.21% | $4,911,331.91 |
+| VVV/USDT:USDT | +5.06% | $2,596,590.95 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| BTW/USDT:USDT | below_1h_threshold | +2.04% | +2.06% |
-| USELESS/USDT:USDT | below_1h_threshold | +1.45% | +1.47% |
-| EDEN/USDT:USDT | below_1h_threshold | +1.32% | +1.34% |
-| ALLO/USDT:USDT | below_1h_threshold | +1.16% | +1.17% |
-| SKYAI/USDT:USDT | below_1h_threshold | +1.15% | +1.17% |
+| EDEN/USDT:USDT | below_1h_threshold | +4.03% | +4.15% |
+| USELESS/USDT:USDT | below_1h_threshold | +1.61% | +1.72% |
+| WIF/USDT:USDT | below_1h_threshold | +1.38% | +1.49% |
+| SKYAI/USDT:USDT | below_1h_threshold | +1.28% | +1.39% |
+| BTW/USDT:USDT | below_1h_threshold | +1.17% | +1.28% |
 
 ## 7. 次に見るべき不足
 
