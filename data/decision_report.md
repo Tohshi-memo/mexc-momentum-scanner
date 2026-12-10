@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-10T03:01:24.907386+00:00
+- generated_at: 2026-12-10T03:06:28.651813+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20820**
 
@@ -63,37 +63,39 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8983件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8984件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `MARKET` (selected_by_causal_log_growth) / causal_score +0.000127 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-10T03:01:10.150377+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.12% price=48963.5
-- Funnel: target 1110 → liquid 147 → pre 50 → checked 50 → surge 0 → strict 0
-- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- 更新: 2026-12-10T03:06:13.189157+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.11% price=48954.1
+- Funnel: target 1110 → liquid 147 → pre 50 → checked 50 → surge 1 → strict 0
+- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 75.8 >= 65=1
+- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BTW/USDT:USDT | +10.85% | $7,739,705.97 |
-| SKYAI/USDT:USDT | +10.20% | $1,248,131.07 |
-| POWER/USDT:USDT | +10.04% | $5,146,124.45 |
-| KAT/USDT:USDT | +5.78% | $1,709,880.33 |
-| LIT/USDT:USDT | +4.55% | $4,142,859.81 |
+| BTW/USDT:USDT | +10.66% | $7,778,732.79 |
+| SKYAI/USDT:USDT | +10.25% | $1,253,840.12 |
+| POWER/USDT:USDT | +9.12% | $5,154,579.44 |
+| PONS/USDT:USDT | +4.42% | $2,873,675.71 |
+| KAT/USDT:USDT | +4.27% | $1,713,367.58 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +2.41% | +2.29% |
-| BTW/USDT:USDT | below_1h_threshold | +1.46% | +1.33% |
-| ORCLSTOCK/USDT:USDT | below_1h_threshold | +1.09% | +0.97% |
-| CBRSSTOCK/USDT:USDT | below_1h_threshold | +1.09% | +0.97% |
-| AVGOSTOCK/USDT:USDT | below_1h_threshold | +1.01% | +0.88% |
+| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +2.41% | +2.31% |
+| ORCLSTOCK/USDT:USDT | below_1h_threshold | +1.09% | +0.99% |
+| CBRSSTOCK/USDT:USDT | below_1h_threshold | +1.09% | +0.99% |
+| BTW/USDT:USDT | below_1h_threshold | +1.02% | +0.92% |
+| PONS/USDT:USDT | below_1h_threshold | +1.02% | +0.91% |
 
 ## 7. 次に見るべき不足
 
