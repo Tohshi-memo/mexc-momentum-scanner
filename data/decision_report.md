@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-10T05:01:24.009428+00:00
+- generated_at: 2026-12-10T05:06:12.653128+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20831**
 
@@ -70,30 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-10T05:01:08.115196+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.08% price=48754.3
-- Funnel: target 1111 → liquid 147 → pre 50 → checked 50 → surge 0 → strict 0
+- 更新: 2026-12-10T05:06:03.224020+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.09% price=48748.9
+- Funnel: target 1111 → liquid 148 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BTW/USDT:USDT | +14.66% | $8,035,114.73 |
-| SKYAI/USDT:USDT | +11.00% | $1,323,146.82 |
-| EDEN/USDT:USDT | +9.21% | $16,236,352.71 |
-| POWER/USDT:USDT | +6.68% | $4,899,651.82 |
-| FET/USDT:USDT | +4.86% | $4,925,830.63 |
+| BTW/USDT:USDT | +16.40% | $8,072,810.80 |
+| SKYAI/USDT:USDT | +11.19% | $1,327,389.06 |
+| EDEN/USDT:USDT | +10.33% | $16,382,114.18 |
+| POWER/USDT:USDT | +6.97% | $4,914,835.66 |
+| FET/USDT:USDT | +4.86% | $4,945,934.70 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| ALLO/USDT:USDT | below_1h_threshold | +1.20% | +1.28% |
-| SKHYSTOCK/USDT:USDT | below_1h_threshold | +0.55% | +0.63% |
-| APE/USDT:USDT | below_1h_threshold | +0.44% | +0.52% |
-| TSMSTOCK/USDT:USDT | below_1h_threshold | +0.42% | +0.50% |
-| NVIDIA/USDT:USDT | below_1h_threshold | +0.41% | +0.49% |
+| APE/USDT:USDT | below_1h_threshold | +0.88% | +0.97% |
+| PONS/USDT:USDT | below_1h_threshold | +0.80% | +0.89% |
+| XPL/USDT:USDT | below_1h_threshold | +0.69% | +0.78% |
+| RENDER/USDT:USDT | below_1h_threshold | +0.62% | +0.71% |
+| NIL/USDT:USDT | below_1h_threshold | +0.48% | +0.57% |
 
 ## 7. 次に見るべき不足
 
