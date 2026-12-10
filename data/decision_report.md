@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-10T04:06:26.477651+00:00
+- generated_at: 2026-12-10T04:11:23.325660+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20828**
 
@@ -70,30 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-10T04:06:11.796293+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.00% price=48873.2
-- Funnel: target 1111 → liquid 146 → pre 50 → checked 50 → surge 0 → strict 0
+- 更新: 2026-12-10T04:11:08.849974+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h -0.21% price=48770.0
+- Funnel: target 1111 → liquid 148 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BTW/USDT:USDT | +16.35% | $7,876,084.37 |
-| EDEN/USDT:USDT | +10.85% | $15,857,412.43 |
-| SKYAI/USDT:USDT | +10.63% | $1,294,234.40 |
-| VVV/USDT:USDT | +5.83% | $2,561,236.98 |
-| FET/USDT:USDT | +5.21% | $4,845,454.20 |
+| BTW/USDT:USDT | +17.67% | $7,939,981.89 |
+| EDEN/USDT:USDT | +13.77% | $15,983,504.78 |
+| SKYAI/USDT:USDT | +10.91% | $1,294,876.62 |
+| VVV/USDT:USDT | +5.84% | $2,577,472.62 |
+| LIT/USDT:USDT | +5.22% | $4,113,217.41 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| ALLO/USDT:USDT | below_1h_threshold | +1.30% | +1.30% |
-| EDEN/USDT:USDT | below_1h_threshold | +1.22% | +1.22% |
-| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +0.95% | +0.95% |
-| FET/USDT:USDT | below_1h_threshold | +0.80% | +0.80% |
-| ZEC/USDT:USDT | below_1h_threshold | +0.76% | +0.76% |
+| EDEN/USDT:USDT | below_1h_threshold | +3.82% | +4.03% |
+| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +0.95% | +1.16% |
+| ALLO/USDT:USDT | below_1h_threshold | +0.93% | +1.14% |
+| FET/USDT:USDT | below_1h_threshold | +0.68% | +0.89% |
+| FARTCOIN/USDT:USDT | below_1h_threshold | +0.62% | +0.84% |
 
 ## 7. 次に見るべき不足
 
