@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-10T01:51:23.752940+00:00
+- generated_at: 2026-12-10T01:56:13.381848+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20818**
 
@@ -70,30 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-10T01:51:10.069707+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -1.81% price=48806.7
-- Funnel: target 1110 → liquid 148 → pre 50 → checked 50 → surge 0 → strict 0
+- 更新: 2026-12-10T01:56:03.593365+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -1.65% price=48884.7
+- Funnel: target 1110 → liquid 149 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| POWER/USDT:USDT | +12.67% | $5,146,313.27 |
-| KAT/USDT:USDT | +9.38% | $1,686,642.69 |
-| SKYAI/USDT:USDT | +8.53% | $1,216,090.70 |
-| SQQQ/USDT:USDT | +5.44% | $2,571,648.69 |
-| UVXY/USDT:USDT | +4.47% | $27,488,980.86 |
+| POWER/USDT:USDT | +12.84% | $5,171,670.01 |
+| KAT/USDT:USDT | +9.30% | $1,686,982.22 |
+| SKYAI/USDT:USDT | +8.75% | $1,218,310.61 |
+| SQQQ/USDT:USDT | +4.69% | $2,573,823.00 |
+| BTW/USDT:USDT | +3.96% | $8,386,695.61 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| SOXS/USDT:USDT | below_1h_threshold | +4.01% | +5.82% |
-| UVXY/USDT:USDT | below_1h_threshold | +3.23% | +5.04% |
-| POWER/USDT:USDT | below_1h_threshold | +2.27% | +4.08% |
-| SQQQ/USDT:USDT | below_1h_threshold | +2.01% | +3.82% |
-| INIT/USDT:USDT | below_1h_threshold | +0.65% | +2.46% |
+| SOXS/USDT:USDT | below_1h_threshold | +4.01% | +5.67% |
+| UVXY/USDT:USDT | below_1h_threshold | +3.23% | +4.89% |
+| POWER/USDT:USDT | below_1h_threshold | +2.42% | +4.07% |
+| SQQQ/USDT:USDT | below_1h_threshold | +2.01% | +3.66% |
+| INIT/USDT:USDT | below_1h_threshold | +0.87% | +2.52% |
 
 ## 7. 次に見るべき不足
 
