@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-09T23:56:30.535737+00:00
+- generated_at: 2026-12-10T00:01:27.550177+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20817**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-09T23:56:15.557585+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.14% price=50412.1
-- Funnel: target 1110 → liquid 147 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 80.3 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-10T00:01:12.891325+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.07% price=50368.1
+- Funnel: target 1110 → liquid 147 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| SKYAI/USDT:USDT | +11.22% | $1,109,295.07 |
-| ALLO/USDT:USDT | +9.56% | $7,502,567.78 |
-| PONS/USDT:USDT | +9.00% | $2,586,016.09 |
-| KAT/USDT:USDT | +8.58% | $1,236,211.23 |
-| POWER/USDT:USDT | +8.47% | $5,100,683.64 |
+| SKYAI/USDT:USDT | +11.43% | $1,103,828.93 |
+| POWER/USDT:USDT | +10.37% | $5,041,788.43 |
+| ALLO/USDT:USDT | +8.76% | $7,510,874.81 |
+| PONS/USDT:USDT | +8.25% | $2,576,535.26 |
+| SOXL/USDT:USDT | +7.01% | $887,960,403.27 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| SOXL/USDT:USDT | below_1h_threshold | +3.89% | +3.74% |
-| SNXX/USDT:USDT | below_1h_threshold | +3.09% | +2.94% |
-| KORU/USDT:USDT | below_1h_threshold | +2.92% | +2.77% |
-| ZEC/USDT:USDT | below_1h_threshold | +2.84% | +2.70% |
-| AVGOSTOCK/USDT:USDT | below_1h_threshold | +2.79% | +2.65% |
+| POWER/USDT:USDT | below_1h_threshold | +1.71% | +1.78% |
+| NVIDIA/USDT:USDT | below_1h_threshold | +0.48% | +0.56% |
+| MSTU/USDT:USDT | below_1h_threshold | +0.46% | +0.53% |
+| APE/USDT:USDT | below_1h_threshold | +0.42% | +0.49% |
+| ORCLSTOCK/USDT:USDT | below_1h_threshold | +0.38% | +0.45% |
 
 ## 7. 次に見るべき不足
 
