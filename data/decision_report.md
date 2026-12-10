@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-10T06:56:23.102622+00:00
+- generated_at: 2026-12-10T07:01:16.070809+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20834**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-10T06:56:08.399429+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.26% price=48767.8
+- 更新: 2026-12-10T07:01:06.129791+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.07% price=48788.5
 - Funnel: target 1111 → liquid 148 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BTW/USDT:USDT | +23.47% | $8,942,030.46 |
-| EDEN/USDT:USDT | +17.31% | $17,320,952.03 |
-| NIL/USDT:USDT | +8.28% | $2,380,500.65 |
-| NMR/USDT:USDT | +6.77% | $1,199,598.65 |
-| LIT/USDT:USDT | +5.33% | $4,276,287.63 |
+| BTW/USDT:USDT | +23.44% | $8,730,013.31 |
+| EDEN/USDT:USDT | +18.81% | $16,670,297.16 |
+| NIL/USDT:USDT | +7.22% | $2,383,861.82 |
+| NMR/USDT:USDT | +6.74% | $1,185,735.82 |
+| APE/USDT:USDT | +5.48% | $2,028,596.09 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| ZRO/USDT:USDT | below_1h_threshold | +4.53% | +4.27% |
-| NIL/USDT:USDT | below_1h_threshold | +3.73% | +3.47% |
-| APE/USDT:USDT | below_1h_threshold | +3.23% | +2.97% |
-| BTW/USDT:USDT | below_1h_threshold | +2.87% | +2.61% |
-| DOT/USDT:USDT | below_1h_threshold | +1.73% | +1.48% |
+| NVDL/USDT:USDT | below_1h_threshold | +1.42% | +1.49% |
+| EDEN/USDT:USDT | below_1h_threshold | +0.79% | +0.86% |
+| SPCXSTOCK/USDT:USDT | below_1h_threshold | +0.70% | +0.77% |
+| NBISSTOCK/USDT:USDT | below_1h_threshold | +0.68% | +0.75% |
+| NVIDIA/USDT:USDT | below_1h_threshold | +0.67% | +0.74% |
 
 ## 7. 次に見るべき不足
 
