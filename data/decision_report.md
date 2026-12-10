@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-10T00:26:29.144055+00:00
+- generated_at: 2026-12-10T00:31:24.975811+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20817**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-10T00:26:16.946975+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -0.67% price=50067.0
+- 更新: 2026-12-10T00:31:13.123009+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -0.61% price=50095.8
 - Funnel: target 1110 → liquid 147 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| SKYAI/USDT:USDT | +12.20% | $1,118,617.73 |
-| POWER/USDT:USDT | +11.10% | $5,115,855.22 |
-| KAT/USDT:USDT | +8.66% | $1,621,704.69 |
-| PONS/USDT:USDT | +7.87% | $2,632,897.64 |
-| APE/USDT:USDT | +7.23% | $2,257,775.44 |
+| SKYAI/USDT:USDT | +11.62% | $1,123,191.09 |
+| KAT/USDT:USDT | +10.69% | $1,625,553.33 |
+| POWER/USDT:USDT | +10.42% | $5,122,973.27 |
+| PONS/USDT:USDT | +6.75% | $2,638,494.80 |
+| APE/USDT:USDT | +5.70% | $2,260,213.85 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| POWER/USDT:USDT | below_1h_threshold | +2.22% | +2.89% |
-| APE/USDT:USDT | below_1h_threshold | +2.09% | +2.76% |
-| SKYAI/USDT:USDT | below_1h_threshold | +1.06% | +1.73% |
-| KAT/USDT:USDT | below_1h_threshold | +0.63% | +1.30% |
-| NVIDIA/USDT:USDT | below_1h_threshold | +0.48% | +1.15% |
+| KAT/USDT:USDT | below_1h_threshold | +2.74% | +3.35% |
+| POWER/USDT:USDT | below_1h_threshold | +1.60% | +2.21% |
+| SKYAI/USDT:USDT | below_1h_threshold | +0.53% | +1.14% |
+| NVIDIA/USDT:USDT | below_1h_threshold | +0.48% | +1.10% |
+| VVV/USDT:USDT | below_1h_threshold | +0.43% | +1.04% |
 
 ## 7. 次に見るべき不足
 
