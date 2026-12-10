@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-10T03:56:35.237316+00:00
+- generated_at: 2026-12-10T04:01:15.794585+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20828**
 
@@ -70,32 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-10T03:56:14.585578+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.09% price=48856.3
-- Funnel: target 1111 → liquid 148 → pre 50 → checked 50 → surge 2 → strict 1
-- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 78.4 >= 65=1
-- データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
+- 更新: 2026-12-10T04:01:06.364801+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.08% price=48833.6
+- Funnel: target 1111 → liquid 146 → pre 50 → checked 50 → surge 0 → strict 0
+- Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BTW/USDT:USDT | +17.92% | $8,160,003.60 |
-| EDEN/USDT:USDT | +10.53% | $16,328,350.64 |
-| SKYAI/USDT:USDT | +10.20% | $1,292,550.52 |
-| POWER/USDT:USDT | +5.86% | $5,306,720.51 |
-| LIT/USDT:USDT | +5.18% | $4,290,215.72 |
+| BTW/USDT:USDT | +17.92% | $7,844,702.71 |
+| EDEN/USDT:USDT | +10.52% | $15,740,230.56 |
+| SKYAI/USDT:USDT | +10.27% | $1,284,092.42 |
+| VVV/USDT:USDT | +5.33% | $2,557,030.37 |
+| LIT/USDT:USDT | +4.86% | $4,094,034.35 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +2.41% | +2.51% |
-| NMR/USDT:USDT | below_1h_threshold | +1.39% | +1.48% |
-| PORTAL/USDT:USDT | below_1h_threshold | +1.24% | +1.33% |
-| VIRTUAL/USDT:USDT | below_1h_threshold | +1.13% | +1.22% |
-| CBRSSTOCK/USDT:USDT | below_1h_threshold | +1.09% | +1.19% |
+| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +0.95% | +1.03% |
+| SAMSUNGSTOCK/USDT:USDT | below_1h_threshold | +0.56% | +0.64% |
+| ALLO/USDT:USDT | below_1h_threshold | +0.45% | +0.53% |
+| NBISSTOCK/USDT:USDT | below_1h_threshold | +0.43% | +0.51% |
+| UVXY/USDT:USDT | below_1h_threshold | +0.41% | +0.49% |
 
 ## 7. 次に見るべき不足
 
