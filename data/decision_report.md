@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-10T01:46:28.053514+00:00
+- generated_at: 2026-12-10T01:51:23.752940+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20818**
 
@@ -39,9 +39,9 @@
 
 ## 2. $100 Live Portfolio
 
-- 残高: **$122.62** / 初期 $100.00 (+22.62%)
-- 確定トレード: 306件 (TP 113 / SL 183 / EXP 10)
-- 最新: SOXL/USDT:USDT TP_HIT PnL +8.00% 残高後 $122.62
+- 残高: **$122.86** / 初期 $100.00 (+22.86%)
+- 確定トレード: 307件 (TP 114 / SL 183 / EXP 10)
+- 最新: MSTU/USDT:USDT TP_HIT PnL +8.00% 残高後 $122.86
 - 最新戦略メタ: tier=S, direction=short, entry=MARKET
 
 ## 3. Safe Adaptive DryRun ($100)
@@ -70,30 +70,30 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-10T01:46:13.597770+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -1.37% price=49025.0
-- Funnel: target 1110 → liquid 147 → pre 50 → checked 50 → surge 0 → strict 0
+- 更新: 2026-12-10T01:51:10.069707+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -1.81% price=48806.7
+- Funnel: target 1110 → liquid 148 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| POWER/USDT:USDT | +11.37% | $5,135,579.52 |
-| KAT/USDT:USDT | +9.82% | $1,685,953.46 |
-| SKYAI/USDT:USDT | +9.33% | $1,213,750.72 |
-| SQQQ/USDT:USDT | +4.51% | $2,565,849.70 |
-| BTW/USDT:USDT | +4.23% | $8,352,308.89 |
+| POWER/USDT:USDT | +12.67% | $5,146,313.27 |
+| KAT/USDT:USDT | +9.38% | $1,686,642.69 |
+| SKYAI/USDT:USDT | +8.53% | $1,216,090.70 |
+| SQQQ/USDT:USDT | +5.44% | $2,571,648.69 |
+| UVXY/USDT:USDT | +4.47% | $27,488,980.86 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| SOXS/USDT:USDT | below_1h_threshold | +4.01% | +5.38% |
-| UVXY/USDT:USDT | below_1h_threshold | +3.23% | +4.60% |
-| SQQQ/USDT:USDT | below_1h_threshold | +2.01% | +3.38% |
-| POWER/USDT:USDT | below_1h_threshold | +1.10% | +2.47% |
-| INIT/USDT:USDT | below_1h_threshold | +0.70% | +2.07% |
+| SOXS/USDT:USDT | below_1h_threshold | +4.01% | +5.82% |
+| UVXY/USDT:USDT | below_1h_threshold | +3.23% | +5.04% |
+| POWER/USDT:USDT | below_1h_threshold | +2.27% | +4.08% |
+| SQQQ/USDT:USDT | below_1h_threshold | +2.01% | +3.82% |
+| INIT/USDT:USDT | below_1h_threshold | +0.65% | +2.46% |
 
 ## 7. 次に見るべき不足
 
