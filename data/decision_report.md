@@ -1,41 +1,41 @@
 # Decision Report
 
-- generated_at: 2026-12-10T00:51:27.746138+00:00
+- generated_at: 2026-12-10T00:56:20.668523+00:00
 - source: `data/experiments.json` + archive=True
-- closed shadow trades: **20817**
+- closed shadow trades: **20818**
 
 ## 1. 今日の判断
 
-- 結論: **MARKET SHORTは実行候補。直近EV +1.04% / filled 20/20。**
-- 全期間 MARKET基準: n=20817, expectancy=+0.02%
-- 直近20件 MARKET基準: n=20, expectancy=+1.04%
+- 結論: **MARKET SHORTは実行候補。直近EV +1.39% / filled 20/20。**
+- 全期間 MARKET基準: n=20818, expectancy=+0.02%
+- 直近20件 MARKET基準: n=20, expectancy=+1.39%
 - live採用条件: `MARKET`のみ / EV >= +0.20% / filled >= 10
 
 ### 実行可能ランキング (現executorで正確に測れるもの)
 
 | strategy | filled/total | fill率 | avg PnL | 実質EV |
 |---|---:|---:|---:|---:|
-| MARKET | 20/20 | 100.0% | +1.04% | **+1.04%** |
+| MARKET | 20/20 | 100.0% | +1.39% | **+1.39%** |
 
 ### シャドウ上位 SHORT (まだ実行に直結しない候補を含む)
 
 | strategy | filled/total | fill率 | avg PnL | 実質EV |
 |---|---:|---:|---:|---:|
-| LIMIT_1PCT | 17/20 | 85.0% | +1.49% | **+1.27%** |
-| LIMIT_2PCT | 13/20 | 65.0% | +1.91% | **+1.24%** |
-| MARKET | 20/20 | 100.0% | +1.04% | **+1.04%** |
-| LIMIT_ATR | 13/20 | 65.0% | +1.44% | **+0.94%** |
-| LIMIT_3PCT | 10/20 | 50.0% | +0.88% | **+0.44%** |
+| LIMIT_1PCT | 17/20 | 85.0% | +1.90% | **+1.61%** |
+| LIMIT_2PCT | 13/20 | 65.0% | +2.44% | **+1.58%** |
+| MARKET | 20/20 | 100.0% | +1.39% | **+1.39%** |
+| LIMIT_ATR | 12/20 | 60.0% | +1.78% | **+1.07%** |
+| LIMIT_3PCT | 9/20 | 45.0% | +1.09% | **+0.49%** |
 
 ### シャドウ上位 LONG
 
 | strategy | filled/total | fill率 | avg PnL | 実質EV |
 |---|---:|---:|---:|---:|
-| LIMIT_6PCT_LONG | 10/20 | 50.0% | +0.96% | **+0.48%** |
+| LIMIT_6PCT_LONG | 11/20 | 55.0% | +1.60% | **+0.88%** |
+| LIMIT_FIB1272_LONG | 9/20 | 45.0% | +0.55% | **+0.25%** |
+| LIMIT_5PCT_LONG | 12/20 | 60.0% | +0.40% | **+0.24%** |
 | LIMIT_7PCT_LONG | 8/20 | 40.0% | +0.57% | **+0.23%** |
-| LIMIT_FIB1272_LONG | 8/20 | 40.0% | +0.41% | **+0.17%** |
 | LIMIT_9PCT_LONG | 3/20 | 15.0% | +1.10% | **+0.16%** |
-| LIMIT_5PCT_LONG | 11/20 | 55.0% | +0.25% | **+0.14%** |
 
 ## 2. $100 Live Portfolio
 
@@ -47,7 +47,7 @@
 ## 3. Safe Adaptive DryRun ($100)
 
 - 残高: **$2,453.64** / 初期 $100.00 (+2353.64%)
-- 確定: 8293件 (Win 2361 / Loss 2658 / Flat 3274) / skip 9085件
+- 確定: 8293件 (Win 2361 / Loss 2658 / Flat 3274) / skip 9086件
 - 成長率目線: 平均log +0.000386 / 幾何平均 +0.039% per trade / maxDD +9.04%
 - 次の候補: `LIMIT_5PCT` (selected_by_recent_avg_log_return) / risk 0.50% / daily stop 2.0% / DD stop 10.0%
 - 最新: KAT/USDT:USDT `LIMIT_5PCT` EXPIRED account +0.00% 残高後 $2,453.64
@@ -55,7 +55,7 @@
 ## 4. Robust Adaptive DryRun ($100)
 
 - 残高: **$538.08** / 初期 $100.00 (+438.08%)
-- 確定: 5719件 (Win 1517 / Loss 1204 / Flat 2998) / skip 8509件
+- 確定: 5719件 (Win 1517 / Loss 1204 / Flat 2998) / skip 8510件
 - 成長率目線: 平均log +0.000294 / 幾何平均 +0.029% per trade / maxDD +4.29%
 - 次の候補: `見送り` (no_strategy_passed_robust_filters) / robust_score n/a / risk 0.35% / cost 0.15% / daily stop 1.5% / DD stop 8.0%
 - 最新: EDEN/USDT:USDT `LIMIT_FIB1272` EXPIRED account +0.00% 残高後 $538.08
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-10T00:51:13.457131+00:00 / 保存件数 288/288
-- BTC: BEARISH 1h -1.08% price=49860.1
+- 更新: 2026-12-10T00:56:10.351039+00:00 / 保存件数 288/288
+- BTC: BEARISH 1h -1.14% price=49829.6
 - Funnel: target 1110 → liquid 147 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| POWER/USDT:USDT | +10.65% | $5,152,908.88 |
-| KAT/USDT:USDT | +9.86% | $1,632,664.02 |
-| SKYAI/USDT:USDT | +9.83% | $1,151,489.16 |
-| PONS/USDT:USDT | +5.40% | $2,666,062.74 |
-| APE/USDT:USDT | +5.26% | $2,286,989.31 |
+| KAT/USDT:USDT | +12.21% | $1,638,131.71 |
+| POWER/USDT:USDT | +10.29% | $5,166,261.41 |
+| SKYAI/USDT:USDT | +9.95% | $1,157,810.49 |
+| PONS/USDT:USDT | +7.50% | $2,689,694.88 |
+| APE/USDT:USDT | +5.48% | $2,287,679.06 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| KAT/USDT:USDT | below_1h_threshold | +2.63% | +3.71% |
-| POWER/USDT:USDT | below_1h_threshold | +1.80% | +2.88% |
-| LIT/USDT:USDT | below_1h_threshold | +1.16% | +2.24% |
-| VVV/USDT:USDT | below_1h_threshold | +0.65% | +1.73% |
-| NVIDIA/USDT:USDT | below_1h_threshold | +0.48% | +1.56% |
+| KAT/USDT:USDT | below_1h_threshold | +4.15% | +5.29% |
+| POWER/USDT:USDT | below_1h_threshold | +1.48% | +2.62% |
+| LIT/USDT:USDT | below_1h_threshold | +1.15% | +2.29% |
+| NVIDIA/USDT:USDT | below_1h_threshold | +0.48% | +1.62% |
+| APE/USDT:USDT | below_1h_threshold | +0.42% | +1.56% |
 
 ## 7. 次に見るべき不足
 

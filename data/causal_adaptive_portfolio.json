@@ -4,7 +4,7 @@
   "initial_capital": 100.0,
   "balance": 117.6114169450822,
   "started_at": "2026-07-11T08:56:50.346675+00:00",
-  "updated_at": "2026-12-10T00:51:24.371606+00:00",
+  "updated_at": "2026-12-10T00:56:18.418128+00:00",
   "high_watermark": 128.08262302711162,
   "max_drawdown_pct": 8.205992703625467,
   "loss_streak": 0,
@@ -285510,7 +285510,7 @@
     "reason": "selected_by_causal_log_growth",
     "causal_score": 9.571202262298479e-05,
     "robust_score": 9.571202262298479e-05,
-    "causal_history_count": 20815,
+    "causal_history_count": 20816,
     "fast": {
       "strategy": "LIMIT_5PCT",
       "direction": "short",
@@ -285583,9 +285583,14 @@
     },
     "alternatives": [
       {
+        "strategy": "MARKET",
+        "direction": "short",
+        "causal_score": 8.75795021114826e-05
+      },
+      {
         "strategy": "LIMIT_9PCT_LONG",
         "direction": "long",
-        "causal_score": 7.209262671514625e-05
+        "causal_score": 7.173263515991163e-05
       }
     ]
   },
