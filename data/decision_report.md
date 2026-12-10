@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-10T06:11:21.799051+00:00
+- generated_at: 2026-12-10T06:16:21.913145+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20833**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-10T06:11:07.071619+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.17% price=48724.6
+- 更新: 2026-12-10T06:16:08.454116+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.14% price=48712.5
 - Funnel: target 1111 → liquid 148 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BTW/USDT:USDT | +21.02% | $8,411,092.15 |
-| EDEN/USDT:USDT | +19.23% | $16,473,827.85 |
-| SKYAI/USDT:USDT | +9.69% | $1,306,853.46 |
-| NMR/USDT:USDT | +6.97% | $1,181,148.79 |
-| LIT/USDT:USDT | +5.62% | $4,173,169.75 |
+| BTW/USDT:USDT | +23.37% | $8,480,076.65 |
+| EDEN/USDT:USDT | +18.14% | $16,527,236.58 |
+| SKYAI/USDT:USDT | +8.13% | $1,329,501.12 |
+| NMR/USDT:USDT | +7.26% | $1,181,473.10 |
+| VVV/USDT:USDT | +5.35% | $2,650,576.50 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| SOXS/USDT:USDT | below_1h_threshold | +1.56% | +1.39% |
-| NMR/USDT:USDT | below_1h_threshold | +1.15% | +0.98% |
-| LIT/USDT:USDT | below_1h_threshold | +0.90% | +0.73% |
-| NIL/USDT:USDT | below_1h_threshold | +0.77% | +0.60% |
-| BTW/USDT:USDT | below_1h_threshold | +0.76% | +0.59% |
+| BTW/USDT:USDT | below_1h_threshold | +2.79% | +2.64% |
+| SOXS/USDT:USDT | below_1h_threshold | +1.56% | +1.42% |
+| NMR/USDT:USDT | below_1h_threshold | +1.46% | +1.32% |
+| FARTCOIN/USDT:USDT | below_1h_threshold | +0.85% | +0.70% |
+| XPL/USDT:USDT | below_1h_threshold | +0.77% | +0.63% |
 
 ## 7. 次に見るべき不足
 
