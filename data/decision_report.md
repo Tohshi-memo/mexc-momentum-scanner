@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-10T02:41:35.458706+00:00
+- generated_at: 2026-12-10T02:46:34.160171+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20819**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-10T02:41:18.848472+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.26% price=48967.1
+- 更新: 2026-12-10T02:46:17.593801+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.12% price=48897.8
 - Funnel: target 1110 → liquid 148 → pre 50 → checked 50 → surge 1 → strict 1
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
@@ -80,21 +80,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| POWER/USDT:USDT | +12.20% | $5,183,007.95 |
-| SKYAI/USDT:USDT | +10.06% | $1,246,030.36 |
-| KAT/USDT:USDT | +8.22% | $1,716,527.33 |
-| BTW/USDT:USDT | +4.62% | $8,038,337.52 |
-| LIT/USDT:USDT | +4.05% | $4,249,019.68 |
+| POWER/USDT:USDT | +12.03% | $5,187,740.41 |
+| SKYAI/USDT:USDT | +10.18% | $1,246,682.98 |
+| KAT/USDT:USDT | +8.14% | $1,717,133.04 |
+| BTW/USDT:USDT | +6.01% | $8,056,537.51 |
+| SQQQ/USDT:USDT | +3.51% | $2,857,456.18 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| SQQQ/USDT:USDT | below_1h_threshold | +4.16% | +3.90% |
-| UVXY/USDT:USDT | below_1h_threshold | +3.54% | +3.28% |
-| ZETA/USDT:USDT | below_1h_threshold | +3.36% | +3.10% |
-| BLESS/USDT:USDT | below_1h_threshold | +2.60% | +2.34% |
-| TRUMPOFFICIAL/USDT:USDT | below_1h_threshold | +2.42% | +2.16% |
+| SQQQ/USDT:USDT | below_1h_threshold | +4.16% | +4.04% |
+| UVXY/USDT:USDT | below_1h_threshold | +3.54% | +3.43% |
+| BLESS/USDT:USDT | below_1h_threshold | +2.92% | +2.80% |
+| TRUMPOFFICIAL/USDT:USDT | below_1h_threshold | +2.55% | +2.44% |
+| ZETA/USDT:USDT | below_1h_threshold | +2.14% | +2.03% |
 
 ## 7. 次に見るべき不足
 
