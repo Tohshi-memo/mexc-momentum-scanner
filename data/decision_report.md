@@ -1,13 +1,13 @@
 # Decision Report
 
-- generated_at: 2026-12-10T03:46:30.681554+00:00
+- generated_at: 2026-12-10T03:51:35.561151+00:00
 - source: `data/experiments.json` + archive=True
-- closed shadow trades: **20825**
+- closed shadow trades: **20826**
 
 ## 1. 今日の判断
 
 - 結論: **MARKET SHORTは実行候補。直近EV +1.77% / filled 20/20。**
-- 全期間 MARKET基準: n=20825, expectancy=+0.02%
+- 全期間 MARKET基準: n=20826, expectancy=+0.02%
 - 直近20件 MARKET基準: n=20, expectancy=+1.77%
 - live採用条件: `MARKET`のみ / EV >= +0.20% / filled >= 10
 
@@ -23,7 +23,7 @@
 |---|---:|---:|---:|---:|
 | LIMIT_2PCT | 14/20 | 70.0% | +2.96% | **+2.07%** |
 | MARKET | 20/20 | 100.0% | +1.77% | **+1.77%** |
-| LIMIT_ATR | 10/20 | 50.0% | +2.91% | **+1.46%** |
+| LIMIT_ATR | 9/20 | 45.0% | +3.44% | **+1.55%** |
 | LIMIT_1PCT | 17/20 | 85.0% | +1.42% | **+1.21%** |
 | LIMIT_3PCT | 11/20 | 55.0% | +1.21% | **+0.67%** |
 
@@ -47,7 +47,7 @@
 ## 3. Safe Adaptive DryRun ($100)
 
 - 残高: **$2,453.64** / 初期 $100.00 (+2353.64%)
-- 確定: 8293件 (Win 2361 / Loss 2658 / Flat 3274) / skip 9093件
+- 確定: 8293件 (Win 2361 / Loss 2658 / Flat 3274) / skip 9094件
 - 成長率目線: 平均log +0.000386 / 幾何平均 +0.039% per trade / maxDD +9.04%
 - 次の候補: `LIMIT_5PCT` (selected_by_recent_avg_log_return) / risk 0.50% / daily stop 2.0% / DD stop 10.0%
 - 最新: KAT/USDT:USDT `LIMIT_5PCT` EXPIRED account +0.00% 残高後 $2,453.64
@@ -55,7 +55,7 @@
 ## 4. Robust Adaptive DryRun ($100)
 
 - 残高: **$538.08** / 初期 $100.00 (+438.08%)
-- 確定: 5719件 (Win 1517 / Loss 1204 / Flat 2998) / skip 8517件
+- 確定: 5719件 (Win 1517 / Loss 1204 / Flat 2998) / skip 8518件
 - 成長率目線: 平均log +0.000294 / 幾何平均 +0.029% per trade / maxDD +4.29%
 - 次の候補: `見送り` (no_strategy_passed_robust_filters) / robust_score n/a / risk 0.35% / cost 0.15% / daily stop 1.5% / DD stop 8.0%
 - 最新: EDEN/USDT:USDT `LIMIT_FIB1272` EXPIRED account +0.00% 残高後 $538.08
@@ -63,39 +63,39 @@
 ## 5. Causal Adaptive DryRun ($100)
 
 - 残高: **$117.61** / 初期 $100.00 (+17.61%)
-- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8988件
+- 確定: 3310件 (Win 959 / Loss 1303 / Flat 1048) / pending 0件 / skip 8990件
 - 検証方式: 検出時点より前にクローズ済みの結果だけで選択し、active中に戦略を固定
 - 次の候補: `LIMIT_5PCT` (selected_by_causal_log_growth) / causal_score +0.000090 / risk 0.175% / cost 0.15% / batch最大 2件 / open risk上限 1.05% / DD stop 8.0%
 - 最新: MARSCOIN/USDT:USDT `MARKET` EXPIRED account +0.03% 残高後 $117.61
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-10T03:46:13.030051+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.13% price=48966.1
-- Funnel: target 1111 → liquid 148 → pre 50 → checked 50 → surge 1 → strict 0
-- Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 77.6 >= 65=1
+- 更新: 2026-12-10T03:51:14.923783+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.09% price=48858.7
+- Funnel: target 1111 → liquid 148 → pre 50 → checked 50 → surge 2 → strict 1
+- Surge前reject: below_1h_threshold=48, below_relative_strength=0, invalid_ohlcv=0, errors=0
+- Strict後reject: 4h RSI 78.3 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BTW/USDT:USDT | +14.01% | $8,056,220.51 |
-| POWER/USDT:USDT | +12.36% | $5,242,502.66 |
-| SKYAI/USDT:USDT | +10.89% | $1,286,545.71 |
-| EDEN/USDT:USDT | +7.12% | $16,162,564.57 |
-| LIT/USDT:USDT | +5.23% | $4,282,232.56 |
+| BTW/USDT:USDT | +16.85% | $8,113,184.04 |
+| POWER/USDT:USDT | +12.31% | $5,247,093.53 |
+| SKYAI/USDT:USDT | +10.79% | $1,289,463.48 |
+| EDEN/USDT:USDT | +9.05% | $16,225,682.57 |
+| LIT/USDT:USDT | +5.63% | $4,289,568.92 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| BTW/USDT:USDT | below_1h_threshold | +4.10% | +3.97% |
-| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +2.41% | +2.28% |
-| NMR/USDT:USDT | below_1h_threshold | +1.81% | +1.68% |
-| POWER/USDT:USDT | below_1h_threshold | +1.78% | +1.65% |
-| PORTAL/USDT:USDT | below_1h_threshold | +1.46% | +1.33% |
+| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +2.41% | +2.50% |
+| NMR/USDT:USDT | below_1h_threshold | +2.14% | +2.23% |
+| ICNT/USDT:USDT | below_1h_threshold | +2.09% | +2.18% |
+| POWER/USDT:USDT | below_1h_threshold | +1.85% | +1.94% |
+| PORTAL/USDT:USDT | below_1h_threshold | +1.52% | +1.61% |
 
 ## 7. 次に見るべき不足
 
