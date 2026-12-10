@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-10T01:06:14.403129+00:00
+- generated_at: 2026-12-10T01:11:25.352010+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20818**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-10T01:06:04.816651+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.00% price=49706.5
+- 更新: 2026-12-10T01:11:10.248426+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h +0.06% price=49736.1
 - Funnel: target 1110 → liquid 145 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| KAT/USDT:USDT | +15.40% | $1,644,077.71 |
-| POWER/USDT:USDT | +10.95% | $5,086,974.16 |
-| SKYAI/USDT:USDT | +9.69% | $1,168,153.46 |
-| PONS/USDT:USDT | +6.97% | $2,673,260.81 |
-| LIT/USDT:USDT | +5.13% | $4,138,668.04 |
+| KAT/USDT:USDT | +19.04% | $1,650,431.22 |
+| POWER/USDT:USDT | +11.49% | $5,092,512.65 |
+| SKYAI/USDT:USDT | +10.16% | $1,170,687.01 |
+| PONS/USDT:USDT | +6.75% | $2,680,693.16 |
+| LIT/USDT:USDT | +5.39% | $4,170,588.05 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| ZETA/USDT:USDT | below_1h_threshold | +2.09% | +2.09% |
-| SQQQ/USDT:USDT | below_1h_threshold | +2.01% | +2.01% |
-| NMR/USDT:USDT | below_1h_threshold | +0.76% | +0.77% |
-| PORTAL/USDT:USDT | below_1h_threshold | +0.74% | +0.74% |
-| POWER/USDT:USDT | below_1h_threshold | +0.70% | +0.70% |
+| ZETA/USDT:USDT | below_1h_threshold | +2.30% | +2.24% |
+| KAT/USDT:USDT | below_1h_threshold | +2.17% | +2.11% |
+| SQQQ/USDT:USDT | below_1h_threshold | +2.01% | +1.95% |
+| POWER/USDT:USDT | below_1h_threshold | +1.18% | +1.12% |
+| NMR/USDT:USDT | below_1h_threshold | +0.85% | +0.79% |
 
 ## 7. 次に見るべき不足
 
