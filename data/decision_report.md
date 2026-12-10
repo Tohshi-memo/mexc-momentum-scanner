@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-10T06:51:24.809221+00:00
+- generated_at: 2026-12-10T06:56:23.102622+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20834**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-10T06:51:10.003744+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h +0.15% price=48717.5
+- 更新: 2026-12-10T06:56:08.399429+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.26% price=48767.8
 - Funnel: target 1111 → liquid 148 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BTW/USDT:USDT | +23.40% | $8,868,900.10 |
-| EDEN/USDT:USDT | +16.73% | $17,265,393.95 |
-| NIL/USDT:USDT | +6.46% | $2,372,651.77 |
-| NMR/USDT:USDT | +6.43% | $1,199,233.81 |
-| APE/USDT:USDT | +5.26% | $2,114,914.20 |
+| BTW/USDT:USDT | +23.47% | $8,942,030.46 |
+| EDEN/USDT:USDT | +17.31% | $17,320,952.03 |
+| NIL/USDT:USDT | +8.28% | $2,380,500.65 |
+| NMR/USDT:USDT | +6.77% | $1,199,598.65 |
+| LIT/USDT:USDT | +5.33% | $4,276,287.63 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| APE/USDT:USDT | below_1h_threshold | +3.23% | +3.07% |
-| BTW/USDT:USDT | below_1h_threshold | +2.81% | +2.66% |
-| NIL/USDT:USDT | below_1h_threshold | +1.99% | +1.84% |
-| ZRO/USDT:USDT | below_1h_threshold | +1.70% | +1.54% |
-| SOXS/USDT:USDT | below_1h_threshold | +1.56% | +1.41% |
+| ZRO/USDT:USDT | below_1h_threshold | +4.53% | +4.27% |
+| NIL/USDT:USDT | below_1h_threshold | +3.73% | +3.47% |
+| APE/USDT:USDT | below_1h_threshold | +3.23% | +2.97% |
+| BTW/USDT:USDT | below_1h_threshold | +2.87% | +2.61% |
+| DOT/USDT:USDT | below_1h_threshold | +1.73% | +1.48% |
 
 ## 7. 次に見るべき不足
 
