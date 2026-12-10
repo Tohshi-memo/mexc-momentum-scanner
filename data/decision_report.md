@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-10T04:01:15.794585+00:00
+- generated_at: 2026-12-10T04:06:26.477651+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20828**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-10T04:01:06.364801+00:00 / 保存件数 288/288
-- BTC: STAGNANT 1h -0.08% price=48833.6
+- 更新: 2026-12-10T04:06:11.796293+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.00% price=48873.2
 - Funnel: target 1111 → liquid 146 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BTW/USDT:USDT | +17.92% | $7,844,702.71 |
-| EDEN/USDT:USDT | +10.52% | $15,740,230.56 |
-| SKYAI/USDT:USDT | +10.27% | $1,284,092.42 |
-| VVV/USDT:USDT | +5.33% | $2,557,030.37 |
-| LIT/USDT:USDT | +4.86% | $4,094,034.35 |
+| BTW/USDT:USDT | +16.35% | $7,876,084.37 |
+| EDEN/USDT:USDT | +10.85% | $15,857,412.43 |
+| SKYAI/USDT:USDT | +10.63% | $1,294,234.40 |
+| VVV/USDT:USDT | +5.83% | $2,561,236.98 |
+| FET/USDT:USDT | +5.21% | $4,845,454.20 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +0.95% | +1.03% |
-| SAMSUNGSTOCK/USDT:USDT | below_1h_threshold | +0.56% | +0.64% |
-| ALLO/USDT:USDT | below_1h_threshold | +0.45% | +0.53% |
-| NBISSTOCK/USDT:USDT | below_1h_threshold | +0.43% | +0.51% |
-| UVXY/USDT:USDT | below_1h_threshold | +0.41% | +0.49% |
+| ALLO/USDT:USDT | below_1h_threshold | +1.30% | +1.30% |
+| EDEN/USDT:USDT | below_1h_threshold | +1.22% | +1.22% |
+| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +0.95% | +0.95% |
+| FET/USDT:USDT | below_1h_threshold | +0.80% | +0.80% |
+| ZEC/USDT:USDT | below_1h_threshold | +0.76% | +0.76% |
 
 ## 7. 次に見るべき不足
 
