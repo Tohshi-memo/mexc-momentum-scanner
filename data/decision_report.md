@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-10T03:31:21.306837+00:00
+- generated_at: 2026-12-10T03:36:32.172463+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20822**
 
@@ -70,32 +70,32 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-10T03:31:11.820326+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.40% price=49100.4
+- 更新: 2026-12-10T03:36:17.460931+00:00 / 保存件数 288/288
+- BTC: BULLISH 1h +0.23% price=49013.8
 - Funnel: target 1111 → liquid 148 → pre 50 → checked 50 → surge 1 → strict 0
 - Surge前reject: below_1h_threshold=49, below_relative_strength=0, invalid_ohlcv=0, errors=0
-- Strict後reject: 4h RSI 75.5 >= 65=1
+- Strict後reject: 4h RSI 77.0 >= 65=1
 - データ欠損注意: open_interest_usd 0%, oi_change_pct 0%, long_short_ratio 0%
 
 ### 24h上昇上位
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BTW/USDT:USDT | +12.28% | $7,988,112.31 |
-| SKYAI/USDT:USDT | +10.51% | $1,281,520.71 |
-| POWER/USDT:USDT | +9.64% | $5,220,054.70 |
-| VVV/USDT:USDT | +5.64% | $2,627,901.80 |
-| LIT/USDT:USDT | +5.58% | $4,240,571.36 |
+| BTW/USDT:USDT | +14.17% | $8,012,737.97 |
+| POWER/USDT:USDT | +11.43% | $5,233,829.14 |
+| SKYAI/USDT:USDT | +10.75% | $1,285,352.45 |
+| VVV/USDT:USDT | +6.00% | $2,635,834.47 |
+| KAT/USDT:USDT | +5.14% | $1,728,456.28 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| BTW/USDT:USDT | below_1h_threshold | +2.50% | +2.10% |
-| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +2.41% | +2.01% |
-| PONS/USDT:USDT | below_1h_threshold | +1.81% | +1.41% |
-| ZEC/USDT:USDT | below_1h_threshold | +1.77% | +1.36% |
-| VVV/USDT:USDT | below_1h_threshold | +1.61% | +1.21% |
+| BTW/USDT:USDT | below_1h_threshold | +4.24% | +4.01% |
+| ZHIPUSTOCK/USDT:USDT | below_1h_threshold | +2.41% | +2.19% |
+| VVV/USDT:USDT | below_1h_threshold | +1.98% | +1.75% |
+| ZEC/USDT:USDT | below_1h_threshold | +1.54% | +1.31% |
+| PORTAL/USDT:USDT | below_1h_threshold | +1.40% | +1.18% |
 
 ## 7. 次に見るべき不足
 
