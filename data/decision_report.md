@@ -1,6 +1,6 @@
 # Decision Report
 
-- generated_at: 2026-12-10T06:26:27.466110+00:00
+- generated_at: 2026-12-10T06:31:24.427950+00:00
 - source: `data/experiments.json` + archive=True
 - closed shadow trades: **20833**
 
@@ -70,8 +70,8 @@
 
 ## 6. Latest Market Context
 
-- 更新: 2026-12-10T06:26:13.027218+00:00 / 保存件数 288/288
-- BTC: BULLISH 1h +0.21% price=48746.0
+- 更新: 2026-12-10T06:31:09.926601+00:00 / 保存件数 288/288
+- BTC: STAGNANT 1h -0.07% price=48607.0
 - Funnel: target 1111 → liquid 148 → pre 50 → checked 50 → surge 0 → strict 0
 - Surge前reject: below_1h_threshold=50, below_relative_strength=0, invalid_ohlcv=0, errors=0
 
@@ -79,21 +79,21 @@
 
 | symbol | 24h | volume |
 |---|---:|---:|
-| BTW/USDT:USDT | +23.73% | $8,608,631.20 |
-| EDEN/USDT:USDT | +18.84% | $16,713,479.57 |
-| NMR/USDT:USDT | +6.30% | $1,185,303.11 |
-| FARTCOIN/USDT:USDT | +5.91% | $4,807,074.06 |
-| LIT/USDT:USDT | +5.42% | $4,252,354.11 |
+| BTW/USDT:USDT | +21.85% | $8,638,185.51 |
+| EDEN/USDT:USDT | +21.72% | $16,861,388.71 |
+| NMR/USDT:USDT | +6.93% | $1,191,876.43 |
+| NIL/USDT:USDT | +5.48% | $2,350,283.83 |
+| FARTCOIN/USDT:USDT | +5.29% | $4,811,192.10 |
 
 ### Near Miss
 
 | symbol | reason | 1h | RS |
 |---|---|---:|---:|
-| BTW/USDT:USDT | below_1h_threshold | +3.09% | +2.87% |
-| ALLO/USDT:USDT | below_1h_threshold | +1.92% | +1.71% |
-| SOXS/USDT:USDT | below_1h_threshold | +1.56% | +1.35% |
-| XPL/USDT:USDT | below_1h_threshold | +1.46% | +1.25% |
-| FARTCOIN/USDT:USDT | below_1h_threshold | +1.45% | +1.24% |
+| SOXS/USDT:USDT | below_1h_threshold | +1.56% | +1.63% |
+| BTW/USDT:USDT | below_1h_threshold | +1.52% | +1.59% |
+| APE/USDT:USDT | below_1h_threshold | +1.29% | +1.36% |
+| NMR/USDT:USDT | below_1h_threshold | +1.17% | +1.24% |
+| NIL/USDT:USDT | below_1h_threshold | +1.04% | +1.12% |
 
 ## 7. 次に見るべき不足
 
